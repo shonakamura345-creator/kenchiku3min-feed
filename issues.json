@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261127de82415",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kobe proposes Japan's first vacancy tax on empty condos in its city center, aiming to start by FY2030",
+            "summary": "On Nov 27, the city of Kobe submitted a bill to its city council for a vacancy tax on owners of condominium units in the city center where no one is registered as living. If passed, it would be the first tax of its kind in Japan.",
+            "body": [
+              "The city of Kobe, the port city west of Osaka, submitted a bill on Nov 27 to its city council, which opened its session that day, to create a vacancy tax. It would apply to owners of units in condominium buildings in the city center, mainly around the Sannomiya and Motomachi districts, where no one has registered their residence. If passed, it would be Japan's first tax aimed only at vacant condo units. After passage, the city needs the consent of the Minister of Internal Affairs and Communications, and it aims to introduce the tax by FY2030 (Japan's fiscal year starts in April).",
+              "The tax would be 0.7% of the unit's assessed building value, plus an amount based on location and floor area. Whether a unit is lived in would be judged mainly by whether anyone is listed there in Japan's resident registry, the official record of where people live. Units with an assessed value under ¥4 million, and units used as offices or for other business, would be exempt. Reductions or exemptions would apply when owners have moved their registration temporarily because of a job transfer or an inheritance, or when a unit has been listed for rent for less than a year.",
+              "According to the city, about 6,700 of the roughly 26,000 condo units in the city center, about one in four, have no registered resident. The aim is to reduce units bought as investments and left empty, and to get homes in the center actually used. The bill will go through committee review, and a vote at a plenary session of the council is expected on Dec 4."
+            ],
+            "commentary": "One in four. That's the share of condo units in central Kobe where no one is registered as living. Look up at a condo tower near the station at night, and you'll see windows here and there that never light up, right? This bill is about putting a tax on those dark windows. A building stays healthy only when people live in it, open the windows and run the water. In a closed-up unit, a plumbing problem or mold tends to go unnoticed for longer. And as empty units increase, fewer people are around to take on roles in the owners' association, the body that runs and maintains the building. From an architect's point of view, this is about how long the building lasts. On the other hand, there's the hard question of how this fits with the property of people who bought as an investment. Giving reductions for job transfers and inheritances is, I think, a nod to where that line should be drawn. It's an attempt to tie owning a unit to living in it, through a tax. Who should homes in the city center be for? What do you think?",
+            "briefing": [
+              "The bill is called the Kobe City Ordinance on the Tax on Non-Residential Housing in City-Center Condominiums. It is a non-statutory general tax with no restriction on how the revenue is used, and because it is a new tax not defined in Japan's Local Tax Act, introducing it requires the consent of the Minister of Internal Affairs and Communications.",
+              "Whether a unit is non-residential is expected to be judged mainly by the resident registry, while also looking at records such as tax payments. The taxpayer is the owner of the empty unit, not a tenant.",
+              "At the plenary session, one question asked why the tax covers all condominiums rather than only high-rise towers. The mayor explained that the aim is to encourage the use of housing in the city center."
+            ],
+            "hojosen": [
+              {
+                "title": "After the tower rules",
+                "body": "Kobe has restricted the construction of new high-rise condo towers in its city center, as part of a policy to draw offices and commercial uses to the center. The vacancy tax turns to how units in existing buildings are used. It broadens the city's tools, from limiting how much gets built to encouraging how homes are used."
+              },
+              {
+                "title": "Vacancy taxes abroad",
+                "body": "Taxes on empty homes or units exist in places such as the Canadian province of British Columbia, France and Spain. Kobe's expert panel compared these overseas examples as it discussed the design of the system. In Japan, the city of Kyoto has decided to introduce a tax to promote the use of non-resident housing, covering second homes and vacant houses, but Kobe's is the first to focus on vacant condo units."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-11-29-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "東急不動産（公式・PR TIMES）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000791.000006953.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo approves rights conversion plan for Shibuya's Koen-dori West redevelopment, which will also rebuild a school",
+            "summary": "The Koen-dori West redevelopment in Tokyo's Shibuya Ward received approval of its rights conversion plan on Nov 27. The project goes together with rebuilding Jinnan Elementary School, a public school next to the site.",
+            "body": [
+              "Developer Tokyu Land Corporation and its partners announced that the Koen-dori West District Category 1 Urban Redevelopment Project in Udagawa-cho and Jinnan 1-chome, Shibuya Ward, received approval of its rights conversion plan from the Governor of Tokyo on Nov 27. An urban redevelopment project is a Japanese scheme in which landowners pool their plots to build a larger complex. The area covers about 1.4 hectares (3.5 acres). Centered on the site of the Shibuya Homes apartment building, the plan calls for a mixed-use complex about 140 m (460 ft) tall. Shibuya Ward's Jinnan Elementary School, next door, will also be rebuilt and redeveloped.",
+              "The complex is planned to include housing, offices, shops and multipurpose space, as well as a medical facility that can serve patients in foreign languages. Tokyo Metropolitan Government documents put the total floor area at about 70,000 m² (750,000 sq ft). The stated goals include strengthening local disaster resilience, by securing an evacuation shelter for local residents through the school rebuild, and by measures for commuters stranded after a disaster.",
+              "The plan transfers unused floor area from the school site to the redevelopment, and in return the school building is rebuilt with private money. The urban plan was decided in January 2024, and the redevelopment association was approved in September 2025. With this approval, the project moves toward construction, aiming for completion in FY2032 (Japan's fiscal year starts in April)."
+            ],
+            "commentary": "Above the elementary school, there's 'sky' that isn't being used. This redevelopment is built around that idea. Every plot of land has a cap on how much floor space can be built on it. It's called the floor area ratio, or FAR. Think of it as how much water you're allowed to pour into a cup, and a low school building often fills less than half of its cup. The leftover is moved to the redevelopment next door, and in return, private money rebuilds the school. That's how this use of air rights works. The ward gets a new school and an evacuation shelter while keeping its own costs down, and the redevelopment gets to add floor space. A well-made trade, right? But putting a price on the sky is not a simple calculation. Since public assets are involved, I think it matters to explain carefully what goes into that figure. Following the Shibuya 2-chome West district, which we reported on Nov 25, another redevelopment in Shibuya has moved to the construction stage. The target for completion is FY2032.",
+            "briefing": [
+              "Tokyu Land Corporation is taking part as the specified agent and as a participating association member. A specified agent takes over part of the association's work, handling construction and acquiring the extra floor space created for sale. Shimizu Corporation and Tokyu Construction have been reported as the builders.",
+              "Sources differ on the number of floors, with some giving 33 stories above ground and others 34. All of them agree on a height of about 140 m (460 ft).",
+              "According to Tokyo Metropolitan Government documents, the project aims to create a safe and comfortable mixed-use district, through measures such as securing an evacuation shelter by rebuilding the school and providing for stranded commuters. The area lies on the west side of Koen-dori, the street that runs northwest from Shibuya Station."
+            ],
+            "hojosen": [
+              {
+                "title": "How air rights work",
+                "body": "Transferring air rights means moving unused floor area from one site to another. In the restoration of Tokyo Station's Marunouchi building, the floor area above the station was sold to surrounding buildings, and the money went to the restoration work. It is a way to keep low-rise facilities such as historic buildings and schools while sharing money with development around them."
+              },
+              {
+                "title": "What rights conversion is",
+                "body": "A rights conversion plan sets out how landowners' current rights to land and buildings will be swapped for floor space and other rights in the new building. Once it is approved, the project moves on to vacating and demolishing the existing buildings, so it is seen as a major milestone before a redevelopment begins construction."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-11-29-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "ポンピドゥー・センター（公式）",
           "sourceURL": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "A former Citroën garage in Brussels opens as the Kanal museum with the Centre Pompidou on Nov 28",
+            "summary": "In Brussels, Belgium, Kanal, a museum in a renovated 1930s car garage, opened on Nov 28. It covers about 40,000 m² (430,000 sq ft).",
+            "body": [
+              "Kanal, a new museum of modern and contemporary art and architecture, opened on Nov 28 in Brussels, the Belgian capital. It occupies a former garage and showroom of the carmaker Citroën beside the canal, and covers about 40,000 m² (430,000 sq ft). The UK architecture outlet Dezeen describes it as Europe's largest museum development.",
+              "The renovation was designed by Atelier Kanal, a team of three firms: EM2N of Zurich, noAarchitecten of Brussels and Sergison Bates of London. The three were selected as the designers in 2018. New exhibition spaces and event areas were built inside the old car halls, while the original showroom architecture was kept visible as much as possible.",
+              "The exhibitions were developed with the Centre Pompidou in Paris, and ten exhibitions open with the museum. One of them, A Truly Immense Journey, brings together more than 350 works, mostly from the Centre Pompidou's collection. The museum aims to be a place where people gather to enjoy not only visual art but also performance, music, film and architecture."
+            ],
+            "commentary": "A building that was once a car showroom has been reborn as a museum. Citroën's garage went up in the 1930s. It was built to line up and repair cars, so it has big spaces to begin with. Here's the thing: buildings like this are actually very well suited to museums. You can bring in large works, and it's easy to move the walls for each exhibition. It's like a school gym that gets divided up differently for every event. In this renovation, exhibition rooms and event spaces were fitted inside while keeping as much of the original showroom in view as possible. It was a decision not to turn everything into a plain white box. Japan, too, has plenty of factories and warehouses that have finished their working lives, right? Tear down and rebuild, or keep the frame? Judging how much an old building can take on will be an important part of design from here on. I think that's the kind of era we're in.",
+            "briefing": [
+              "The garage was built for Citroën in 1933 and 1934. After Citroën moved out in 2014, the Brussels-Capital Region bought it in 2015, and its conversion into a cultural facility began.",
+              "The renovation is reported to cost about €230 million. Another report says Brussels has spent €360 million, including operating costs.",
+              "The Centre Pompidou's official website also gives the opening date as Nov 28. The museum stands on Sainctelette Square in central Brussels."
+            ],
+            "hojosen": [
+              {
+                "title": "The Pompidou's reach",
+                "body": "The Centre Pompidou has partner venues in places such as Malaga in Spain and Shanghai in China, and keeps showing its collection around the world. Its main building in Paris has been closed for a major renovation since fall 2025, so having places where the collection can still be used matters to the museum as well."
+              },
+              {
+                "title": "Industrial sites into museums",
+                "body": "Turning factories, power stations and other industrial buildings into museums is common in Europe, as with London's Tate Modern, a converted power station. One reason is that tall, column-free spaces adapt easily to large works and changing exhibitions."
+              }
+            ]
+          }
         }
       ]
     },
@@ -7033,7 +7108,12 @@
         "issue-2026-11-25",
         "issue-2026-11-24",
         "issue-2026-11-23"
-      ]
+      ],
+      "en": {
+        "title": "This week in Japanese architecture",
+        "dateRangeText": "Nov 23 – Nov 29",
+        "heroTitle": "The week Shuri Castle's main hall opened to the public, Okayama's new city hall fully opened, and Kobe proposed Japan's first vacancy tax on empty condos. Plus rights conversion approvals for two Shibuya redevelopments, the opening of the Meiji Yasuda Shinjuku Building next to Shinjuku Station, Shigeru Ban's plan for a new art prep school building, suspensions over faulty work at Kitakyushu Airport, and the openings of the London Museum and Brussels' Kanal"
+      }
     },
     {
       "id": "feature-2026-w47",
