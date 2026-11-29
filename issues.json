@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "イオンモール（公式）",
           "sourceURL": "https://kyodonewsprwire.jp/release/202611119913",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Mall developer Aeon Mall revives an empty building near Fukushima Station as the Fukushima Hirai Building",
+            "summary": "The Honmachi Hirai Building in central Fukushima, empty since 2022, reopened on Nov 27 as the Fukushima Hirai Building after seismic work and other renovations led by Aeon Mall.",
+            "body": [
+              "The Honmachi Hirai Building in the Honmachi area of Fukushima, the capital of Fukushima Prefecture in northeastern Japan, reopened on Nov 27 as the Fukushima Hirai Building after a renovation. The building stands near Fukushima Station. It had been empty since 2022, when the restaurants on its first and second floors closed. It is owned by Hirai, a local wholesaler of household hardware.",
+              "The revival was led by Aeon Mall, a company known for large suburban shopping malls. It leased the building and carried out renovations including seismic work. The city of Fukushima also supported the renovation costs, seeing the project as a way to bring life back to the city center.",
+              "Tenants include a restaurant serving local sake and regional dishes, a new concept from the udon noodle shop Ando, and beauty and wellness businesses. There is also a community space for sharing what the area has to offer. The project puts a building more than 50 years old back to use as a new hub in the center of town."
+            ],
+            "commentary": "It opened on Nov 27, a Friday. Near Fukushima Station, a building that had been empty since 2022 has its lights on again. In regional towns in Japan, you often see a dark, empty building left standing alone near the station, right? What I find interesting here is that Aeon Mall took the role of the tenant, not the builder. A company that has built big malls in the suburbs leased one old building by the station, fixed it up and brought in shops. Think of it like not building a new house, but fixing up your family's empty home and renting it out. A building put up more than 50 years ago dates from before the 1981 seismic code, the line that separates older and newer buildings in Japan. So when you reuse it, the first hurdle is earthquake safety, before any stylish interior. Clear that, and the columns and beams still have plenty of work left in them. It took about four years for this empty building to open again.",
+            "briefing": [
+              "The building is owned by Hirai, a household hardware wholesaler. Aeon Mall leased the building and took charge of the renovation and operations, while the city of Fukushima supported the renovation costs, a partnership between the private sector and local government.",
+              "The building became empty when the restaurants on its first and second floors closed. From 2022 on, no tenants moved in.",
+              "Tenants are a restaurant serving local sake and regional dishes, a new concept from Ando centered on udon noodles, and beauty and wellness businesses such as a beauty salon. A community space for sharing local information was also added."
+            ],
+            "hojosen": [
+              {
+                "title": "A mall developer goes downtown",
+                "body": "Aeon Mall is known for building and running large shopping centers on wide suburban sites. It is unusual for such a company to lease and revive a single mid-sized building by a station. Around Fukushima Station, the Nakago Fukushima department store closed in 2020, and keeping the city center lively has been a challenge."
+              },
+              {
+                "title": "Old buildings and seismic safety",
+                "body": "Japan's seismic code under the Building Standards Act was overhauled in June 1981, and buildings from before then are called \"old seismic code\" buildings. Reusing such a building for a new purpose requires a seismic assessment and retrofit, and that cost often holds owners back from reviving them. Local government support for renovation costs, as in this case, is one way to lower that barrier."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-11-30-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "北海道ニュースUHB",
           "sourceURL": "https://www.uhb.jp/news/single.html?id=63576",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Yakumo, a Hokkaido town that scrapped a Kengo Kuma-supervised town hall, presents a plan cut to 4,700 m² (51,000 sq ft)",
+            "summary": "The town of Yakumo in Hokkaido, which scrapped its Kengo Kuma-supervised town hall plan after material costs soared, is presenting residents with a new draft that cuts the floor area to about 4,700 m² (51,000 sq ft).",
+            "body": [
+              "The town of Yakumo in Hokkaido, Japan's northernmost main island, has drawn up a draft design for its new town hall and has been holding briefings for residents across the town since Nov 24. The draft sets the total floor area at about 4,700 m² (51,000 sq ft), in a low building of no more than two stories. It is smaller than the previous plan.",
+              "The original plan was a town hall of about 6,150 m² (66,000 sq ft), with design supervision by architect Kengo Kuma and designed by a joint venture of Nihonyanagi Keiichi Architects and Kengo Kuma and Associates. But soaring material prices and other factors meant construction costs were expected to rise by about ¥900 million, and two rounds of bidding both failed because no contractor bid. The town scrapped the design, and residents criticized the town because about ¥190 million spent on design fees and other costs had gone to waste.",
+              "After hearing residents' views at the briefings, the town plans to finalize a basic design in February 2027 and then invite public comment."
+            ],
+            "commentary": "From 6,150 m² (66,000 sq ft) to 4,700 m² (51,000 sq ft). Yakumo's new town hall will lose nearly a quarter of its floor area. A town hall is the public building people use most, to get a residence certificate or handle paperwork for their kids, right? The reason the plan was scrapped is money, more than the design. Construction costs were expected to rise by about ¥900 million, and in two rounds of bidding not a single contractor stepped forward. In clothing terms, it's like the fabric price going up 30% before the suit is even cut, and no tailor willing to take the job. At that point, the only option is to redo the design. Cutting the size means giving something up. Is it the size of the service counters, the room in the waiting area, or the number of meeting rooms? Whatever is cut will affect how residents use the building for decades. Within a limited budget, who gets to decide what stays and what goes?",
+            "briefing": [
+              "The scrapped original plan estimated construction costs at about ¥3.3 billion. With material prices soaring, an increase of about ¥900 million was unavoidable if the plan went ahead as it was.",
+              "Kengo Kuma's office reportedly issued a comment questioning the decision to scrap the design.",
+              "The resident briefings have been held at several venues in the town since Nov 24. After them, the town aims to put together a basic design by around February 2027."
+            ],
+            "hojosen": [
+              {
+                "title": "Failed bids across Japan",
+                "body": "With materials and labor getting more expensive, failed tenders, where no contractor bids on a public building, and reviews of project budgets are happening across Japan. In Takaoka, Toyama Prefecture, which we reported on Nov 10, seven options for the city hall were presented to the council, ranging from a full rebuild at ¥25.6 billion to a seismic retrofit at ¥3.6 billion. It is no longer certain that a building can be finished at the price set when it was planned."
+              },
+              {
+                "title": "Design fees don't come back",
+                "body": "For public buildings in Japan, it is common to hire the architect for the design and the contractor for construction separately. If the construction tender fails after the design is done, the design fees have already been paid, and only the plan goes back to square one. How far to check the construction cost outlook at the design stage has become a heavy issue for the local governments that commission buildings."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-11-30-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "ターナー＆タウンゼント（公式）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000005.000162683.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo is the world's most expensive place to build a data center for the fourth year running, with Osaka second",
+            "summary": "British consultancy Turner & Townsend has released its global comparison of data center construction costs. Tokyo ranked as the most expensive for the fourth straight year, and Osaka came in second.",
+            "body": [
+              "Turner & Townsend, a British construction consultancy, has released the 2026-27 edition of its Data Centre Cost Index, which compares data center construction costs around the world. Based on more than 500 projects in 62 markets, it calculates the average construction cost per watt of a facility's power capacity, in US dollars.",
+              "Tokyo came in at $18.28 per watt, ranking first in the world for the fourth year in a row. That is up about 20% from $15.20 in the previous edition. Osaka was second at $17.15. Zurich was third and Singapore fourth.",
+              "The reasons cited for rising costs include larger facilities driven by growing demand for AI computing, higher material and labor costs, the difficulty of securing power and land, and a shortage of skilled workers. At the same time, the certainty and stability of projects are cited as reasons Japan is chosen despite the high cost."
+            ],
+            "commentary": "Picture an electric kettle that draws 1,000 watts. Build a space in Tokyo for computers that use that same amount of power, and the building alone works out to about $18,000. That's $18.28 per watt, the highest price in the world for four years running. Every time you ask an AI something on your phone, a machine somewhere in a building is giving off heat, right? A data center is less a building than a giant electrical and cooling machine. Much of the money goes into electrical equipment and the air conditioning that carries heat away. Here's the key point. The electricians and HVAC workers who install that equipment are the same people working on office buildings, hospitals and condo projects. The more data center sites there are, the more those workers get pulled away from other sites. In the end, that affects the schedules and prices of the buildings around us. I think the AI story has become a story about construction sites too.",
+            "briefing": [
+              "Third place went to Zurich at $15.93 per watt, and fourth to Singapore at $15.39. Japanese cities took the top two spots.",
+              "Osaka rose from fourth in the previous edition to second. It had entered the world's top five for the first time in the previous edition, so it has moved up two years in a row.",
+              "This makes four straight years at the top for Tokyo. Its cost rose about 20% from $15.20 per watt in the previous edition, and costs are still climbing."
+            ],
+            "hojosen": [
+              {
+                "title": "Competing for building services trades",
+                "body": "In a data center, electrical and mechanical systems make up a large share of the building cost. The skilled workers who install them are also essential on office, hospital and factory sites. In areas where large data center or semiconductor plant projects overlap, multiple sites end up competing for the same workers, which can easily affect the schedules and costs of other buildings."
+              },
+              {
+                "title": "The government steps in on labor",
+                "body": "As we reported on Nov 9, the Japanese government plans to tackle the construction labor shortage with a cross-ministry task force to support construction of AI and semiconductor facilities. The high cost of building data centers can be seen as one example of the construction workforce shortage showing up in the numbers."
+              }
+            ]
+          }
         }
       ]
     },
