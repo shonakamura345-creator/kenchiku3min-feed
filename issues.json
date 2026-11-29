@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-11-30",
+      "date": "2026-11-30",
+      "weekday": "月",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-11-30-s1",
+          "number": 1,
+          "title": "福島駅前の空きビル、イオンモールが借り上げて再生 「ふくしまひらいビル」27日開業",
+          "summary": "福島市本町で2022年から空きビルだった「本町ひらいビル」が、耐震工事などを経て、11月27日に「ふくしまひらいビル」として開業しました。",
+          "body": [
+            "福島市本町の「本町ひらいビル」が、改修を終えて11月27日、「ふくしまひらいビル」として新たに開業しました。福島駅の近くに建つこのビルは、1・2階に入っていた飲食店が閉店し、2022年から空きビルになっていました。ビルを所有するのは地元の家庭金物卸売会社「ひらい」です。",
+            "再生を担ったのはイオンモールです。郊外の大型ショッピングモールで知られる同社がビルを借り上げ、耐震工事などの改修を進めてきました。福島市も、中心市街地のにぎわいづくりにつながるとして、改修費用を支援しています。",
+            "館内には、福島の地酒や郷土料理を楽しめる飲食店、うどん店「庵ど」の新業態、美容・健康系の店舗などが入り、地域の魅力を発信するコミュニティスペースも設けられました。開業から50年以上がたつビルを、まちなかの新しい拠点として使い直す試みです。"
+          ],
+          "commentary": "開業日は11月27日、金曜日でした。福島駅の近くで、2022年から空いていたビルに、もう一度明かりがともりました。駅前に、明かりの消えたビルがぽつんと残っている光景、地方の街でよく見かけますよね。今回おもしろいのは、イオンモールが「建てる側」ではなく「借りる側」に回ったことなんです。郊外に大きなモールを建ててきた会社が、駅前の古いビルを1棟借りて、直して、お店を集める。家に例えるなら、新しい家を建てずに、空いている実家を手入れして人に貸すような話です。50年以上前に建ったビルは、1981年の新しい耐震基準より前の生まれです。だから使い直すときの最初の壁は、内装のおしゃれさより先に、地震への備えなんです。ここを越えられれば、柱や梁はまだまだ働けます。空きビルが再び開くまでに、およそ4年かかりました。",
+          "briefing": [
+            "建物の所有者は家庭金物卸売業の「ひらい」です。イオンモールが建物を借り上げて改修と運営を担い、福島市が改修費用を支援する形で、民間と行政が協力しました。",
+            "空きビルになったきっかけは、1階と2階に入っていた飲食店の閉店でした。2022年以降、テナントが入らない状態が続いていました。",
+            "入居するのは、地酒や郷土料理の飲食店、うどんを中心とした「庵ど」の新業態、美容サロンなどの美容・健康系の店舗です。あわせて、地域の情報を発信するコミュニティスペースが設けられました。"
+          ],
+          "sources": [
+            {
+              "name": "イオンモール（公式）",
+              "url": "https://kyodonewsprwire.jp/release/202611119913"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82684"
+            },
+            {
+              "name": "福島民報",
+              "url": "https://www.minpo.jp/news/moredetail/20260227130617"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "モールが街なかへ",
+              "body": "イオンモールは、郊外の広い敷地に大型の商業施設を建てて運営する会社として知られています。そうした会社が、駅前の中規模なビル1棟を借りて再生するのは珍しい動きです。福島駅周辺では2020年に百貨店の中合福島店が閉店しており、中心市街地のにぎわいをどう保つかが課題になってきました。"
+            },
+            {
+              "title": "古いビルと耐震",
+              "body": "1981年6月に建築基準法の耐震基準が大きく改められ、それより前に建った建物は「旧耐震」と呼ばれます。旧耐震のビルを新しい用途で使い直すには、耐震診断と補強が欠かせず、その費用が再生をためらわせる理由になりがちです。今回のように行政が改修費を支援する仕組みは、その壁を下げる手段の一つです。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "イオンモール（公式）",
+          "sourceURL": "https://kyodonewsprwire.jp/release/202611119913",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-11-30-s2",
+          "number": 2,
+          "title": "隈研吾氏監修案を白紙にした北海道八雲町、新庁舎の素案を説明 延べ4700㎡に縮小",
+          "summary": "資材高騰で隈研吾氏監修の新庁舎計画を白紙にした北海道八雲町が、延べ床面積を約4700平方メートルに縮小した素案を町民に説明しています。",
+          "body": [
+            "北海道八雲町は、新しい役場庁舎の設計素案をまとめ、11月24日から町内で町民説明会を開いています。素案では、延べ床面積をおよそ4700平方メートルとし、2階建て以下の低い建物にする方向です。これまでの計画よりも規模を小さくしました。",
+            "もとの計画は、建築家の隈研吾氏がデザインを監修し、二本柳慶一建築研究所と隈研吾建築都市設計事務所の共同体が設計した、延べ床面積約6150平方メートルの庁舎でした。しかし資材価格の高騰などで建設費が約9億円増える見込みとなり、2度の入札はどちらも応札する業者がなく不調に終わりました。町は設計を白紙に戻し、設計費などに使った約1億9000万円が無駄になったとして、町民から批判の声も上がりました。",
+            "町は説明会での意見を踏まえて、2027年2月に基本設計案を固め、その後パブリックコメントを行う予定です。"
+          ],
+          "commentary": "6150平方メートルから、4700平方メートルへ。八雲町の新しい庁舎は、床の広さを4分の1近く削ることになりました。役場って、住民票を取りに行ったり、子どもの手続きをしたり、町の人がいちばんよく通う公共建築ですよね。白紙になった理由は、設計のデザインよりも、お金の事情なんです。建設費は約9億円増える見込みになり、2度の入札で手を挙げる建設会社が一社も現れませんでした。洋服でいえば、仕立てる前に生地代が3割上がり、引き受けてくれる仕立て屋も見つからない状態です。こうなると、設計を作り直すしかありません。規模を削れば、何かを手放すことになります。窓口の広さなのか、待合のゆとりなのか、会議室の数なのか。そして削った分は、これから何十年も町の人の使い勝手に響きます。限られた予算の中で、残すものと削るものを決めるのは誰なんでしょうね。",
+          "briefing": [
+            "白紙になったもとの計画では、建設費をおよそ33億円と見込んでいました。資材高騰の影響で、そのままでは約9億円の増額が避けられない見通しでした。",
+            "設計を白紙に戻す決定について、隈研吾氏の事務所は疑問を呈するコメントを出したと報じられています。",
+            "町民説明会は11月24日から町内の複数の会場で開かれています。町は説明会のあと、2027年2月をめどに基本設計案をまとめる方針です。"
+          ],
+          "sources": [
+            {
+              "name": "北海道ニュースUHB",
+              "url": "https://www.uhb.jp/news/single.html?id=63576"
+            },
+            {
+              "name": "HTB北海道ニュース",
+              "url": "https://www.htb.co.jp/news/archives_40650.html"
+            },
+            {
+              "name": "北海道建設新聞",
+              "url": "https://e-kensin.net/n/n4656a994b6ff?gs=7849e0985e670b762a9a7cdc55fbb7f8"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "各地の入札不調",
+              "body": "資材と人件費の上昇で、公共建築の入札に建設会社が手を挙げない「入札不調」や、事業費の見直しが各地で起きています。11月10日号でお伝えした富山県高岡市の庁舎整備では、全面新築の256億円から耐震補強の36億円まで、7つの案が議会に示されました。計画を立てた時点の値段で、完成まで建てきれるとは限らない時代になっています。"
+            },
+            {
+              "title": "設計費は戻らない",
+              "body": "公共建築では、設計を設計事務所に、工事を建設会社に、別々に発注するのが一般的です。設計が終わってから工事の入札が不調になると、それまでの設計費は支払われたまま、計画だけがやり直しになります。設計の段階で工事費の見通しをどこまで確かめておくかが、発注する自治体にとって重い課題になっています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "北海道ニュースUHB",
+          "sourceURL": "https://www.uhb.jp/news/single.html?id=63576",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-11-30-s3",
+          "number": 3,
+          "title": "データセンターの建設費、東京が4年連続で世界一 大阪も2位、英コンサル調べ",
+          "summary": "英国のターナー＆タウンゼントが、データセンター建設コストの世界比較を発表しました。東京が4年連続で最も高く、大阪も2位に入りました。",
+          "body": [
+            "英国の建設コンサルタント会社ターナー＆タウンゼントは、世界のデータセンターの建設費を比べた「データセンター建設コスト指数」の2026〜27年版を発表しました。世界62の市場で進む500件あまりのプロジェクトをもとに、施設の電力容量1ワットあたりの平均建設費を米ドルで算出したものです。",
+            "東京は1ワットあたり18.28ドルで、4年連続の世界1位でした。前年版の15.20ドルから約2割上がっています。大阪は17.15ドルで2位に入りました。3位はチューリッヒ、4位はシンガポールでした。",
+            "コストを押し上げている理由として、AI向けの計算需要の拡大による施設の大型化に加え、資材費と労務費の上昇、電力と用地の確保の難しさ、熟練した労働者の不足が挙げられています。一方で、コストが高くても日本が選ばれる理由として、事業の確実性や安定性が指摘されています。"
+          ],
+          "commentary": "消費電力1000ワットの電気ケトルを思い浮かべてみてください。それと同じだけの電気を使う計算機を置く場所を東京でつくると、建物代だけで約1万8000ドルかかる計算なんです。1ワットあたり18.28ドル。4年連続で、世界で一番高い値段です。スマホでAIに質問するたび、どこかの建物で機械が熱を出しているんですよね。データセンターは、建物というより巨大な電気と冷房の機械です。お金の多くは、電気の設備と、熱を逃がす空調に使われます。ここで大事なのは、その設備を組み立てる電気や空調の職人さんが、オフィスビルや病院、マンションの現場と同じ人たちだということです。データセンターの現場が増えるほど、ほかの現場から職人さんが引っ張られます。巡り巡って、身近な建物の工期や値段にも響いてくるんです。AIの話は、もう建築の現場の話でもあるんだと思います。",
+          "briefing": [
+            "順位の3位はチューリッヒで1ワットあたり15.93ドル、4位はシンガポールで15.39ドルでした。上位2つを日本の都市が占めています。",
+            "大阪は前年版の4位から2位に順位を上げました。前年版で初めて世界のトップ5に入っており、2年続けて順位を上げた形です。",
+            "東京の首位は、これで4年連続です。前年版の1ワットあたり15.20ドルから約2割上がり、コストの上昇が続いています。"
+          ],
+          "sources": [
+            {
+              "name": "ターナー＆タウンゼント（公式）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000005.000162683.html"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=189885"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/web-kan/1315061"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "設備職人の取り合い",
+              "body": "データセンターは、建物の費用の大きな部分を電気設備と空調設備が占めます。これらを担う設備の技能者は、オフィスや病院、工場の現場でも欠かせない存在です。大型のデータセンターや半導体工場の計画が重なる地域では、同じ職人を複数の現場が奪い合う形になり、ほかの建物の工期や工事費にも影響が出やすくなります。"
+            },
+            {
+              "title": "国も人材対策へ",
+              "body": "11月9日号でお伝えしたとおり、政府はAI・半導体工場などの建設を支えるため、建設人材の不足に省庁横断のタスクフォースで取り組む方針を示しています。データセンターの建設費の高さは、建設の担い手不足が数字に表れた一つの例ともいえます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "ターナー＆タウンゼント（公式）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000005.000162683.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-11-29",
       "date": "2026-11-29",
       "weekday": "日",
@@ -6894,233 +7040,6 @@
             "三菱UFJ銀行（公式）": "MUFG Bank (official)",
             "時事通信（Yahoo!ニュース）": "Jiji Press (Yahoo! News)",
             "東京新聞（共同通信）": "Tokyo Shimbun (Kyodo News)"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-10-31",
-      "date": "2026-10-31",
-      "weekday": "土",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 11,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-10-31-s1",
-          "number": 1,
-          "title": "京都の約150の建築が扉を開く「京都モダン建築祭」きょう開幕 5年目は東山大茶会も",
-          "summary": "京都市内13エリア・約150件の建築が参加する「2026年京都モダン建築祭」が開幕。11月8日までの9日間、普段は入れない建物も公開されます。",
-          "body": [
-            "京都に残るモダン建築を一斉に公開するイベント「2026年京都モダン建築祭」が、10月31日に始まりました。会期は11月8日までの9日間です。北山・松ヶ崎、西陣、御所西、東山、岡崎、京都駅・七条など市内13エリアから、約150件の建築が参加します。主催は京都モダン建築祭実行委員会と京都市です。",
-            "見学の中心は、「建築祭パスポート」を持っていれば自由に回れる「パスポート公開」で、61件が対象です。前期の10月31日・11月1日と、後期の11月7日・8日の計4日間に分けて公開され、事前の申し込みは要りません。このほか、専門家などが建物を案内する事前申込制のガイドツアーが約120コース用意されています。",
-            "開催5年目の今年は、記念企画として「東山大茶会」も開かれます。1921（大正10）年に開かれた東山大茶会にちなんだ企画で、東山一帯と近隣エリアの約50件が参画する予定です。"
-          ],
-          "commentary": "京都というと、お寺や町家を思い浮かべる方が多いですよね。でも実は、京都にはレンガや鉄筋コンクリートでできた近代の建物もたくさん残っているんです。銀行、学校、教会、喫茶店。観光地の間を歩いていると、何気なく通り過ぎてしまう建物たちです。この建築祭のいいところは、その「通り過ぎていた建物」の中に入れることだと思います。外から見る建物は、本でいえば表紙です。階段の手すりのカーブや、窓から床に落ちる光の形は、中に入らないと読めないんです。しかも参加する建物には、いまも会社や学校として使われているものが含まれています。持ち主が協力して扉を開けてくれるから成り立つ催しなんです。前期のパスポート公開は、きょうとあすの2日間です。",
-          "briefing": [
-            "パスポートの通常価格（税込）は、一般の通期パスが5,000円、前期・後期のどちらかだけ使えるパスが各3,000円です。29歳以下を対象にしたU29通期パスは2,000円に抑えられています。",
-            "パスポート公開の時間は各日10時からで、前期は一部の夜間公開を含めて19時まで、後期は17時までです。建物ごとに公開日や時間が異なるため、公式サイトでの確認が案内されています。",
-            "ガイドツアーは定員制で、会期中は毎日開かれます。参加費は建築祭パスポート（通期・前期・U29）を持っていれば無料、持っていない場合は一般1,000円（税込）です。"
-          ],
-          "sources": [
-            {
-              "name": "京都モダン建築祭実行委員会（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000002.000187262.html"
-            },
-            {
-              "name": "京都市（公式）",
-              "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000356392.html"
-            },
-            {
-              "name": "美術展ナビ",
-              "url": "https://artexhibition.jp/topics/news/20260716-AEJ2949324/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "広がる一斉公開",
-              "body": "期間を区切って多くの建物を一斉に公開する催しは、大阪の「イケフェス大阪」など各地に広がっています。10月24日号でお伝えしたイケフェス大阪2026も、過去最多の参加でした。普段は入れないオフィスや学校を、所有者の協力で見られる点が共通しています。"
-            },
-            {
-              "title": "公開が支える保存",
-              "body": "近代の建物は文化財に指定されていないものも多く、所有者の判断で建て替えられることも少なくありません。多くの人が中を見て価値を知ることは、使い続けるという選択を後押しする材料の一つになります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "京都モダン建築祭実行委員会（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000002.000187262.html",
-          "shoComment": "",
-          "en": {
-            "title": "Kyoto Modern Architecture Festival opens about 150 buildings across the city",
-            "summary": "The 2026 Kyoto Modern Architecture Festival opened today with about 150 buildings in 13 areas of the city. Through November 8, visitors can step inside buildings that are normally closed to the public.",
-            "body": [
-              "The 2026 Kyoto Modern Architecture Festival, which opens up Kyoto's surviving modern buildings all at once, began on October 31 and runs for nine days through November 8. About 150 buildings are taking part across 13 areas of the city, including Kitayama and Matsugasaki in the north, the old textile district of Nishijin, Goshonishi (west of the Kyoto Imperial Palace), Higashiyama, Okazaki, and the area around Kyoto Station and Shichijo. The festival is organized by the Kyoto Modern Architecture Festival Executive Committee and the City of Kyoto.",
-              "The core of the festival is the “passport opening,” in which 61 buildings can be visited freely by anyone holding a festival passport. They open on four days split into two periods, October 31 and November 1 in the first half and November 7 and 8 in the second, and no advance booking is needed. On top of that, there are about 120 guided tours, led by experts and others, that require advance registration.",
-              "For its fifth year, the festival is also holding a special event, the Higashiyama Grand Tea Gathering. It takes its name from a Higashiyama Grand Tea Gathering held in 1921, and about 50 buildings in the Higashiyama area and neighboring districts are expected to take part."
-            ],
-            "commentary": "When people think of Kyoto, most picture temples and machiya, the city's traditional wooden townhouses, right? But Kyoto actually has plenty of modern buildings made of brick and reinforced concrete, too. Banks, schools, churches, old-style coffee shops. They're the buildings you walk right past on your way from one sightseeing spot to the next. What I like about this festival is that it lets you go inside those buildings you used to pass by. Seeing a building from the outside is like looking at the cover of a book. The curve of a stair handrail, the shape of the light that falls from a window onto the floor: you can't read those unless you go in. And some of the participating buildings are still in use as offices and schools. The whole event only works because the owners agree to open their doors. The first round of passport openings is today and tomorrow.",
-            "briefing": [
-              "Standard passport prices, tax included, are ¥5,000 for a general pass covering the whole festival and ¥3,000 each for a pass valid only in the first or second half. The U29 full-festival pass, for visitors aged 29 and under, is kept to ¥2,000.",
-              "Passport openings start at 10 a.m. each day and run until 7 p.m. in the first half, including some evening openings, and until 5 p.m. in the second half. Opening days and hours differ by building, so visitors are asked to check the official website.",
-              "Guided tours have limited spaces and run every day of the festival. They are free for holders of a festival passport (full festival, first half, or U29); without one, the fee is ¥1,000 for general visitors, tax included."
-            ],
-            "hojosen": [
-              {
-                "title": "Open-house festivals spread",
-                "body": "Events that open many buildings at once for a set period are spreading across Japan, including Ikefes Osaka, Osaka's open-architecture festival. Ikefes Osaka 2026, which we reported on Oct 24, also drew record participation. What these events share is a chance to see offices and schools that are normally closed, thanks to the cooperation of their owners."
-              },
-              {
-                "title": "Opening doors to save buildings",
-                "body": "Many modern buildings in Japan are not designated as cultural properties, and it is not unusual for owners to decide to tear them down and rebuild. When many people see the inside and learn what a building is worth, that becomes one of the things that can support the choice to keep using it."
-              }
-            ]
-          },
-          "namesEn": {
-            "京都モダン建築祭実行委員会（公式）": "Kyoto Modern Architecture Festival Executive Committee (official)",
-            "京都市（公式）": "Kyoto City (official)",
-            "美術展ナビ": "Bijutsuten Navi"
-          }
-        },
-        {
-          "id": "issue-2026-10-31-s2",
-          "number": 2,
-          "title": "国内建設受注、4〜9月は6年ぶりの減少 民間16%減、大型再開発の見直し相次ぐ",
-          "summary": "日本建設業連合会の集計で、2026年4〜9月の国内建設受注額がコロナ禍の20年度以来6年ぶりに減少。民間からの受注が16%減りました。",
-          "body": [
-            "日本建設業連合会（日建連）は10月28日、会員企業による2026年4〜9月の国内建設受注額を公表しました。年度の上半期として減少するのは、新型コロナウイルスの影響を受けた2020年度以来、6年ぶりです。受注の多くを占める民間からの受注が、前年の同じ時期より16%減りました。",
-            "減少の背景として、建設費の高騰を受けて大型の再開発計画の見直しが相次いでいることが挙げられています。9月単月で見ても、国内の受注額は約1.9兆円で、前年同月を1割以上下回りました。",
-            "このアプリでも、前橋市中心街の再開発の縮小（10月27日号）や、中野サンプラザ再整備計画の改定の延期（10月8日号）をお伝えしてきました。個々の計画で起きていた見直しが、業界全体の数字にも表れた形です。"
-          ],
-          "commentary": "6年ぶりの減少です。建設業界が不景気になったのかと思いますよね。でも実は、現場の人手はむしろ足りない状態が続いています。じゃあ何が起きているのか。建てたい側の予算と、建てるための値段が合わなくなっているんです。資材も人件費も上がって、計画をつくった頃のお金では同じビルが建たない。行きつけのお店でメニューを開いたら、全部の値段が書き換わっていた。あの感覚に近いと思います。そうなると事業者は、規模を小さくするか、時期をずらすか、いったん止めるかを選ぶことになります。前橋も中野も、その選択の結果でした。ただ、計画が小さくなるのは悪いことばかりではないと僕は思うんです。駅前に超高層を建てる以外の、街の更新の仕方を考えるきっかけにもなります。受注が落ちたこの時間を、街の側はどう使えばいいんでしょうね。",
-          "briefing": [
-            "9月単月の国内受注は約1.9兆円で、前年同月から14%台の減少でした。上半期の減少傾向が、直近の月でも続いていることになります。",
-            "前年の2025年度上半期は、民間からの受注が大きく伸び、過去20年で最も高い水準を記録していました。今回はその高い水準からの減少です。",
-            "日建連の受注調査は、大手・準大手を中心とする会員企業の受注を集計したものです。中小の建設会社を含む業界全体の統計とは範囲が異なります。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC267A00W6A021C2000000/"
-            },
-            {
-              "name": "JC-NET",
-              "url": "https://n-seikei.jp/2026/10/post-122352.html"
-            },
-            {
-              "name": "日刊産業新聞",
-              "url": "https://www.japanmetal.com/news-t20261029151314.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "見直しの連鎖",
-              "body": "建設費の上昇を受けて、各地の再開発は計画の縮小や時期の延期を迫られています。前橋市では事業費が当初より2割増え、小中一貫校を含む計画を断念しました。中野サンプラザの再整備も、計画の改定が2027年5月へ延びています。"
-            },
-            {
-              "title": "受注は先の景色",
-              "body": "受注額は、これから数年かけて工事になる仕事の量を表す数字です。いま現場がどれだけ忙しいかではなく、2〜3年先の街づくりの勢いを先回りして映す指標として見られています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC267A00W6A021C2000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's domestic construction orders fall for first time in six years as redevelopments are rethought",
-            "summary": "Domestic construction orders tallied by the Japan Federation of Construction Contractors fell in April to September 2026, the first decline in six years. Orders from the private sector dropped 16%.",
-            "body": [
-              "The Japan Federation of Construction Contractors (Nikkenren), the main industry group for Japan's large general contractors, released its members' domestic construction orders for April to September 2026 on October 28. It is the first decline for the first half of a fiscal year since fiscal 2020, which was hit by the coronavirus pandemic. (Japan's fiscal year starts in April.) Orders from the private sector, which make up most of the total, fell 16% from the same period a year earlier.",
-              "One reason given for the drop is that, with construction costs soaring, large redevelopment plans are being reconsidered one after another. September alone also saw domestic orders of about ¥1.9 trillion, more than 10% below the same month a year earlier.",
-              "In this app, we have reported on the scaling back of a redevelopment in central Maebashi, a city in Gunma Prefecture north of Tokyo (Oct 27), and on the delay in revising the plan to rebuild Nakano Sunplaza, a landmark complex in Tokyo's Nakano district (Oct 8). The rethinking that was happening project by project is now showing up in the numbers for the industry as a whole."
-            ],
-            "commentary": "The first drop in six years. You'd think the construction industry has hit a slump, right? But actually, construction sites are still short of workers. So what's going on? The budgets of the people who want to build and the price of building no longer match. Materials and labor have both gone up, and the money set aside when a plan was drawn up can't build the same building anymore. It's close to that feeling when you open the menu at your regular restaurant and every price has been rewritten. When that happens, developers have to choose: make it smaller, push it back, or stop for now. Maebashi and Nakano were both the result of that choice. Still, I don't think smaller plans are all bad. They can be a chance to think about ways of renewing a city other than putting up a skyscraper in front of the station. So how should cities use this time while orders are down?",
-            "briefing": [
-              "Domestic orders for September alone were about ¥1.9 trillion, down just over 14% from the same month a year earlier. That means the downward trend of the first half continued into the most recent month.",
-              "In the first half of fiscal 2025, a year earlier, orders from the private sector grew sharply and reached their highest level in the past 20 years. This year's decline comes from that high level.",
-              "Nikkenren's order survey adds up the orders of its member companies, mainly large and mid-tier contractors. Its scope differs from statistics for the industry as a whole, which include small and midsize builders."
-            ],
-            "hojosen": [
-              {
-                "title": "A chain of rethinks",
-                "body": "With construction costs rising, redevelopments around Japan are being forced to scale back or delay. In Maebashi, project costs rose 20% above the original estimate, and the plan, which included a combined elementary and junior high school, was abandoned. The revision of the plan to rebuild Nakano Sunplaza has also been pushed back to May 2027."
-              },
-              {
-                "title": "Orders show what's ahead",
-                "body": "Construction orders measure the amount of work that will turn into construction over the next several years. Rather than showing how busy sites are now, they are watched as an indicator that previews the momentum of city building two to three years out."
-              }
-            ]
-          },
-          "namesEn": {
-            "日刊産業新聞": "Nikkan Sangyo Shimbun",
-            "日本経済新聞": "Nikkei"
-          }
-        },
-        {
-          "id": "issue-2026-10-31-s3",
-          "number": 3,
-          "title": "マリノアシティ福岡跡地は「三井アウトレットパーク 福岡マリノア」に 27年4月開業",
-          "summary": "三井不動産と福岡地所が福岡市西区で建設中の商業施設の名称が決定。2027年4月に約220店舗で開業し、既存建物の一部は改修して生かします。",
-          "body": [
-            "三井不動産と福岡地所は10月29日、福岡市西区の「マリノアシティ福岡」跡地で建設中の商業施設の名称を「三井アウトレットパーク 福岡マリノア」に決めたと発表しました。開業は2027年4月の予定で、九州最大の店舗数となる約220店舗が出店する見込みです。",
-            "施設は、屋外型の「アウトレット棟」と、飲食店などが入る「ハーバー棟」の2棟で構成されます。計画では、旧施設のアウトレット棟を建て替える一方で、既存の建物の一部は改修して再び使います。工事は2025年11月に始まり、竣工は2027年3月の予定です。",
-            "前身のマリノアシティ福岡は、2000年に九州初の本格的なアウトレットモールとして開業した施設です。開業から四半世紀を経て、同じ場所で再出発することになります。"
-          ],
-          "commentary": "新しいアウトレットの中に、旧施設の建物が改修されて残ります。今回の計画は、全部を壊して更地からつくり直すのではなく、アウトレットの建物は建て替え、既存の商業棟は手を入れて使い続ける組み合わせなんです。家でいえば、傷んだ離れは建て直して、まだしっかりした母屋は内装を一新する。そんなイメージです。設計する側からすると、全部まっさらにしたほうが、図面はすっきり描けますよね。それでも残すのは、使える骨組みを生かせば、工事の量も解体で出る廃材も減らせるからだと思います。2000年に九州初の本格的なアウトレットとして生まれた場所が、新しい棟と引き継いだ棟の両方で再スタートする。建設費が上がり続けるいま、こういう「全部は壊さない建て替え」が、商業施設でも当たり前になっていくんだと思います。",
-          "briefing": [
-            "敷地面積は約8万5200m2、延床面積は立体駐車場棟を含めて約11万7800m2です。新築の商業棟（地上2階）、既存建物を改修した商業棟（地上4階）、立体駐車場棟2棟で構成されます。",
-            "2025年11月の着工時の発表では約200店舗、2027年春開業の計画でした。今回の発表で店舗数は約220店舗に増え、開業時期も2027年4月と具体的になりました。",
-            "ハーバー棟には、スーパーマーケットのロピアが九州最大級の店舗面積で出店する予定です。今回の発表では出店予定店舗の一部も公表され、九州初出店の店も含まれています。"
-          ],
-          "sources": [
-            {
-              "name": "三井不動産（公式）",
-              "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1029/"
-            },
-            {
-              "name": "福岡地所（公式）",
-              "url": "https://fukuokajisho.com/cms/wp-content/uploads/2025/11/251105_【仮称三井アウトレットパーク-福岡】着工について.pdf"
-            },
-            {
-              "name": "トラベル Watch",
-              "url": "https://travel.watch.impress.co.jp/docs/news/2152237.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "郊外モールの更新期",
-              "body": "2000年前後に各地で開業した郊外型の大型商業施設は、開業から四半世紀がたち、設備の更新や建て替えを考える時期に入っています。すべてを建て替えるか、使える部分を残して改修するかは、建設費が高い今、事業の成否を左右する判断になっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "三井不動産（公式）",
-          "sourceURL": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1029/",
-          "shoComment": "",
-          "en": {
-            "title": "Former Marinoa City Fukuoka site to reopen as Mitsui Outlet Park Fukuoka Marinoa in April 2027",
-            "summary": "Mitsui Fudosan and Fukuoka Jisho have named the shopping center they are building in Fukuoka's Nishi Ward. It will open in April 2027 with about 220 stores, and part of the existing buildings will be renovated and reused.",
-            "body": [
-              "Mitsui Fudosan and Fukuoka Jisho announced on October 29 that the shopping center under construction on the site of the former Marinoa City Fukuoka, in Nishi Ward of Fukuoka City, will be called Mitsui Outlet Park Fukuoka Marinoa. Fukuoka is the largest city on Kyushu, Japan's southwestern main island. The center is scheduled to open in April 2027 with about 220 stores, the largest store count in Kyushu.",
-              "The complex will consist of two buildings: an open-air Outlet Building and a Harbor Building housing restaurants and other tenants. Under the plan, the old facility's outlet building is being replaced, while part of the existing buildings will be renovated and put back into use. Construction started in November 2025 and is due to be completed in March 2027.",
-              "Its predecessor, Marinoa City Fukuoka, opened in 2000 as Kyushu's first full-scale outlet mall. A quarter century after it opened, the site is getting a fresh start in the same place."
-            ],
-            "commentary": "Inside the new outlet mall, buildings from the old one will stay, renovated. This plan doesn't tear everything down and start again from an empty lot. It combines rebuilding the outlet buildings with fixing up the existing commercial building and keeping it in use. Think of a house: you rebuild the worn-out annex out back, and give the main house, which is still solid, a whole new interior. That's the picture. From a designer's point of view, starting with a completely clean slate makes for neater drawings, right? I think the reason to keep part of it anyway is that reusing a structure that still works cuts both the amount of construction and the waste from demolition. A place that was born in 2000 as Kyushu's first full-scale outlet mall is starting over with both new buildings and inherited ones. With construction costs still climbing, I think this kind of rebuild that doesn't tear everything down is going to become normal for shopping centers, too.",
-            "briefing": [
-              "The site covers about 85,200 m² (917,000 sq ft), and total floor area, including the parking structures, is about 117,800 m² (1.27 million sq ft). The complex consists of a new two-story commercial building, a four-story commercial building converted from an existing building, and two parking structures.",
-              "When construction began in November 2025, the plan called for about 200 stores and an opening in spring 2027. With this announcement, the store count has grown to about 220, and the opening has been pinned down to April 2027.",
-              "The Harbor Building will house a store of the supermarket chain Lopia with one of the largest sales floors in Kyushu. The announcement also named some of the planned tenants, including stores that will be opening in Kyushu for the first time."
-            ],
-            "hojosen": [
-              {
-                "title": "Suburban malls reach renewal age",
-                "body": "Large suburban shopping centers that opened across Japan around 2000 are now a quarter century old and have reached the point where owners must think about upgrading equipment or rebuilding. With construction costs high, choosing between rebuilding everything and renovating the parts that still work has become a decision that can make or break a project."
-              }
-            ]
-          },
-          "namesEn": {
-            "トラベル Watch": "Travel Watch",
-            "三井不動産（公式）": "Mitsui Fudosan (official)",
-            "福岡地所（公式）": "Fukuoka Jisho (official)"
           }
         }
       ]
