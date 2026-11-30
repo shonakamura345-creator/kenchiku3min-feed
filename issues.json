@@ -1,6 +1,147 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-01",
+      "date": "2026-12-01",
+      "weekday": "火",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-01-s1",
+          "number": 1,
+          "title": "10月の住宅着工は10.0%減の6万4695戸 分譲マンションは3割減、建築費の高騰が響く",
+          "summary": "国土交通省が11月30日に発表した10月の新設住宅着工戸数は6万4695戸で、前年同月より10.0%減りました。2カ月連続の減少です。",
+          "body": [
+            "国土交通省は11月30日、10月に工事が始まった住宅の戸数（新設住宅着工戸数）を発表しました。全国で6万4695戸と、前年同月に比べて10.0%減り、2カ月連続のマイナスとなりました。建築費の高騰で、住宅を建てたり買ったりする需要が弱まっていることが背景とみられています。",
+            "落ち込みが目立ったのは分譲マンションで、前年同月比30.6%減の8082戸でした。分譲住宅全体でも15.4%減っています。一方、分譲の一戸建ては1.3%増と、わずかながらプラスでした。個人が自分の土地に建てる持ち家は4.5%減、賃貸アパートなどの貸家は9.1%減でした。",
+            "地域別に見ると、首都圏が8.6%減、中部圏が3.4%減、近畿圏が13.4%減、それ以外の地域が11.9%減と、すべての地域で前年を下回りました。"
+          ],
+          "commentary": "10月に工事が始まった分譲マンションは8082戸。去年の10月より3割少ない数です。駅前の空き地に白い仮囲いが立って、「ここに何ができるんだろう」と眺めたこと、皆さんにもありますよね。その仮囲いの数が、目に見えて減っているということなんです。実は着工の数字は、少し先の街の姿を先取りしています。マンションは工事を始めてから完成まで、規模によっては2〜3年かかります。今月の減少は、数年後に新しく売り出される部屋の少なさとして表れてきます。一方で、分譲の一戸建ては1.3%増えました。建てる費用が上がると、大きな建物ほど計画の組み直しに時間がかかる。そんな差が、今回の数字に出ているんだと思います。",
+          "briefing": [
+            "前年の2025年10月の着工は7万1871戸で、前の年より3.2%増えていました。当時は持ち家が減る一方、貸家と分譲住宅が増えていました。今年の10月は、その水準から7000戸あまり少なくなった計算です。",
+            "直前の9月分（10月30日公表）も前年同月比2.7%減で、持ち家・貸家・分譲住宅がそろって減っていました。8月分は6.1%増だったため、9月から減少に転じた形です。"
+          ],
+          "sources": [
+            {
+              "name": "中日新聞（共同通信）",
+              "url": "https://www.chunichi.co.jp/article/1346852"
+            },
+            {
+              "name": "日本プランナーズ",
+              "url": "https://www.japan-planners.com/blog/8197/"
+            },
+            {
+              "name": "国土交通省（9月分・公式）",
+              "url": "https://www.mlit.go.jp/report/press/content/kencha809.pdf"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "着工統計の読み方",
+              "body": "新設住宅着工は、その月に工事が始まった住宅を戸数で数える統計で、国土交通省が毎月公表しています。マンションは1棟で数百戸がまとめて数えられるため、大きな物件の着工が翌月にずれるだけで、月ごとの数字が大きく動きます。単月の増減だけでなく、数カ月の流れで見るのが基本です。"
+            },
+            {
+              "title": "高い価格と少ない供給",
+              "body": "11月21日号では、首都圏の新築マンションの10月の平均価格が9308万円で、3カ月連続で下がったとお伝えしました。価格は依然として高い水準にあり、そのうえで着工の戸数が大きく減っています。高い価格と少ない供給が同時に起きているのが、いまのマンション市場の姿です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "中日新聞（共同通信）",
+          "sourceURL": "https://www.chunichi.co.jp/article/1346852",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-01-s2",
+          "number": 2,
+          "title": "金町の教習所跡地で40階・約850戸のタワマン着工 「クロス金町」Ⅱ期、31年4月完成へ",
+          "summary": "JR金町駅近くの自動車教習所跡地で進む再開発「クロス金町」で、地上40階建ての住宅棟を含むⅡ期工事が11月25日に始まりました。",
+          "body": [
+            "東京都葛飾区のJR金町駅の近くで進む「東金町一丁目西地区第一種市街地再開発事業」（クロス金町）で、Ⅱ期の新築工事が11月25日に始まりました。再開発組合と、事業に加わる三菱地所、三菱地所レジデンス、三井不動産レジデンシャルが発表しました。敷地は、もともと自動車教習所があった場所です。",
+            "Ⅱ期では、鉄筋コンクリート造・地上40階地下1階、高さ約150mの住宅棟を建てます。総戸数は約850戸の計画です。あわせて、Ⅰ期で開業した商業施設「MARK IS 葛飾かなまち」を増築し、公益施設なども整備します。設計は佐藤総合計画、施工はフジタが担います。",
+            "Ⅰ期で商業施設をつくり、Ⅱ期で住宅を建てる二段構えの再開発で、Ⅱ期の完成は2031年4月末の予定です。"
+          ],
+          "commentary": "教習所のコースだった土地に、高さ150mの塔が建ちます。おもしろいのは、Ⅰ期でできた商業施設の屋上に、教習所が入っていることなんです。屋上が駐車場になっているスーパーはよくありますよね。ここでは、その屋上で車の運転を習います。土地を「平らに広く使う」から「重ねて使う」へ。再開発らしい解き方だと思います。再開発は、地権者の土地を一度まとめ、高く建てて生まれた床を分け合う仕組みです。ケーキを切り分ける代わりに、何段にも重ねてから配るイメージに近いです。皆さんの最寄り駅の前にも、平屋の店や広い駐車場が並ぶ一角があるかもしれません。Ⅱ期は、重ねた床の多くを住まいにあてる段階です。完成すると、駅前に約850戸の部屋が加わります。",
+          "briefing": [
+            "再開発区域全体の建物の延べ面積は、約15.9万㎡です。",
+            "Ⅰ期の「MARK IS 葛飾かなまち」は2025年9月3日に開業しました。約50店舗が入り、建物の屋上には自動車教習所があります。",
+            "2025年5月の発表時点では、Ⅱ期の完成は2030年11月ごろとされていました。今回の着工にあわせて示された完成予定は2031年4月末で、5カ月ほど後ろにずれています。"
+          ],
+          "sources": [
+            {
+              "name": "三菱地所（公式）",
+              "url": "https://www.mec.co.jp/news/detail/2026/11/25_mec261125_higashikanamachi"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2159164.html"
+            },
+            {
+              "name": "R.E.port",
+              "url": "https://www.re-port.net/article/news/0000083454/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "各駅停車の駅が変わる",
+              "body": "金町駅はJR常磐線の各駅停車が停まる駅で、快速は停まりません。そうした駅の前で、高さ150m級の超高層住宅が建つ計画として注目されています。東京の東側では、11月7日号でお伝えした亀戸駅北口のように、駅前の大きな土地をまとめて再開発する動きが続いています。"
+            },
+            {
+              "title": "参加組合員とは",
+              "body": "市街地再開発では、地権者に戻す床とは別に、新しく生まれた床（保留床）を売って事業費をまかないます。参加組合員は、この保留床を取得することを約束して再開発組合に加わる事業者のことです。マンションを含む再開発では、デベロッパーが参加組合員となり、住宅の分譲を担うのが一般的な形です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "三菱地所（公式）",
+          "sourceURL": "https://www.mec.co.jp/news/detail/2026/11/25_mec261125_higashikanamachi",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-01-s3",
+          "number": 3,
+          "title": "ガウディ没後100年の特別展が渋谷で開幕 自筆の図面や模型、家具など約160点が来日",
+          "summary": "アントニ・ガウディの没後100年を記念した特別展が11月28日、東急プラザ渋谷で始まりました。自筆の図面や模型、家具など約160点を展示します。",
+          "body": [
+            "スペインの建築家アントニ・ガウディ（1852〜1926年）の没後100年を記念した「アントニ・ガウディ. 建築と芸術：没後100年特別展」が、11月28日、東京・渋谷の東急プラザ渋谷3階で開幕しました。会期は2027年1月27日までです。",
+            "会場には、カタルーニャ工科大学のガウディ講座が持つ「ETSABアーカイブ」や、バルセロナ・デザイン博物館などから集めた約160点が並びます。自筆の建築図面や水彩画、立体模型のほか、ガウディが手がけたオリジナルの家具や鉄細工も展示されています。",
+            "展示はイントロダクションと8つのテーマで構成されています。建築を学んだ青年期から、パトロンとなる実業家エウゼビ・グエルとの出会い、カサ・バトリョやカサ・ミラといった都市の住宅、晩年のサグラダ・ファミリアまで、仕事の歩みを年代順にたどります。東京のあとは、大阪への巡回も予定されています。"
+          ],
+          "commentary": "ネックレスを両手で持って垂らすと、きれいなU字になります。ガウディは、あの形を上下さかさまにして、教会の柱やアーチの形を決めました。放送でも話したんですが、僕がガウディをすごいと思う理由の一つが、この「形を重力に決めさせる」発想なんです。吊るした紐には、引っ張る力しかかかりません。さかさまにすれば、押す力だけで立つ形になります。石は押されると強く、引っ張られると弱い素材なので、理にかなっているわけです。奇抜な形に見えて、実は筋の通った形なんですよね。設計用のソフトもない時代に、これを建物全体でやりました。会場で模型を見かけたら、柱がどちらに傾いているかを確かめて、重さの流れを目でたどってみてください。",
+          "briefing": [
+            "開場時間は11時から22時30分（最終入場は21時30分）で、1時間ごとの日時指定入場制です。",
+            "東急プラザ渋谷の展覧会は、2026年1〜3月に天王洲の寺田倉庫で開かれた「NAKED meets ガウディ展」とは別の展覧会です。",
+            "展覧会は、ガウディの代表作の紹介にとどまらず、建築と内装、自然光、風の通り道までを一体として考えた「総合芸術」の考え方をテーマに掲げています。会場には、没入型の空間演出も取り入れられています。"
+          ],
+          "sources": [
+            {
+              "name": "CSTS Enterprises（公式）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000017.000179677.html"
+            },
+            {
+              "name": "みんなの経済新聞ネットワーク",
+              "url": "https://news.yahoo.co.jp/articles/47c215f4b05fe1641c033897c5b574e6a0590091"
+            },
+            {
+              "name": "LWL online",
+              "url": "https://www.lwl-style.com/gaudi-exhibition-shibuya-2026-post-0000592/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "逆さ吊りの模型",
+              "body": "ガウディは、糸に小さなおもりを下げて吊るし、その形を上下逆さにして柱やアーチの形を決める模型を使いました。吊るした糸の形をひっくり返すとアーチになるという考え方は、17世紀のイギリスの科学者ロバート・フックが先に示していました。ガウディはそれを建物全体の形を決める方法にまで広げました。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "CSTS Enterprises（公式）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000017.000179677.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-11-30",
       "date": "2026-11-30",
       "weekday": "月",
@@ -6920,237 +7061,6 @@
           "namesEn": {
             "Infrastructure NSW（公式）": "Infrastructure NSW (official)",
             "美術手帖": "Bijutsu Techo"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-01",
-      "date": "2026-11-01",
-      "weekday": "日",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 11,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-01-s1",
-          "number": 1,
-          "title": "豊田通商が東京本社を品川から八重洲へ 東京駅前の高さ約218m再開発ビルに2030年度移転",
-          "summary": "豊田通商は10月29日、東京本社を東京駅前の八重洲一丁目北地区の再開発ビルへ移すと発表しました。2030年度をめどに順次移転し、名古屋本社は残ります。",
-          "body": [
-            "トヨタグループの商社、豊田通商は10月29日、東京本社を2030年度をめどに移転すると発表しました。現在の拠点は品川の品川フロントビルで、移転先は東京都中央区で進む「八重洲一丁目北地区第一種市街地再開発事業」の南街区に建つビルです。移転は順次進める予定です。",
-            "同社は名古屋と東京に本社を置く2本社制をとっており、名古屋本社は引き続き本社機能を担います。東京駅前を選んだ理由として、社員にとっての便利さに加え、周辺に取引先が多いことが挙げられています。",
-            "移転先の南街区は、地上44階・地下3階、高さ約218mの超高層ビルです。2024年11月に着工し、2029年度の竣工を予定しています。JR東京駅に直結し、首都高速道路の地下化にあわせて、日本橋川沿いに水辺の空間を整える計画も含まれています。"
-          ],
-          "commentary": "東京駅の日本橋口を出て北へ少し歩くと、日本橋川に突き当たります。いまは川の上に首都高の高架がかぶさり、昼でも薄暗い場所です。今回の移転先は、まさにその川沿いで建設中のビルなんです。この再開発のおもしろいところは、ビル単体ではなく、川とセットで計画されている点だと思います。首都高が地下に潜ると、川の上に空が戻ってきます。そこで初めて、川に顔を向けた建物のつくり方ができるようになる。これまで川沿いのビルは、高架に背を向けるように建つしかありませんでした。玄関をどちらに向けるかが、半世紀ぶりに選び直せる場所なんです。10月17日号でお伝えしたANAの本社も、同じ八重洲の別の再開発ビルに移ります。大企業の本社が東京駅前に集まる流れの中で、2029年度、日本橋川の岸に44階建てが立ち上がります。",
-          "briefing": [
-            "豊田通商は、この再開発ビルの一部を東京建物から借りたトヨタ不動産と賃貸借契約を結ぶ形で入居します。グループの不動産会社を通した間接的な賃借です。",
-            "八重洲一丁目北地区の再開発は南街区と北街区からなり、南街区が2029年度、北街区が2032年度の竣工予定です。再開発組合には東京建物や東京ガス不動産などが加わっています。"
-          ],
-          "sources": [
-            {
-              "name": "豊田通商（公式）",
-              "url": "https://www.toyota-tsusho.com/press/detail/261029_006955.html"
-            },
-            {
-              "name": "東京建物（公式）",
-              "url": "https://tatemono.com/news/20241210.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFD296280Z21C26A0000000/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "八重洲に集まる本社",
-              "body": "東京駅の八重洲側では、東京ミッドタウン八重洲、TOFROM YAESU、YAESU COREと、駅前の大規模再開発が続いています。10月にはANAが八重洲二丁目の「YAESU CORE」への本社移転を決めました。オフィスの新築が駅前に集中し、企業が交通の便を理由に移る動きが重なっています。"
-            },
-            {
-              "title": "首都高の地下化",
-              "body": "日本橋川の上を通る首都高速道路は、日本橋周辺の区間を地下に移す工事が進んでいます。高架がなくなった後の川沿いをどう使うかは、周辺の再開発が水辺の広場や歩行者空間を組み込んで担う形です。八重洲一丁目北地区もその一つに位置づけられています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "豊田通商（公式）",
-          "sourceURL": "https://www.toyota-tsusho.com/press/detail/261029_006955.html",
-          "shoComment": "",
-          "en": {
-            "title": "Toyota Tsusho to move its Tokyo head office from Shinagawa to a new tower by Tokyo Station",
-            "summary": "Toyota Tsusho announced on October 29 that it will move its Tokyo head office to a redevelopment tower in the Yaesu 1-chome North District, right by Tokyo Station. The move will happen in stages, targeting fiscal 2030, and the Nagoya head office will stay.",
-            "body": [
-              "Toyota Tsusho, the Toyota group's trading company, announced on October 29 that it will relocate its Tokyo head office by around fiscal 2030 (Japan's fiscal year runs April to March). The office is now in the Shinagawa Front Building in Shinagawa, a business and rail hub in southern Tokyo. Its new home will be the tower going up on the south block of the Yaesu 1-chome North District Type 1 Urban Redevelopment Project in Chuo Ward. Yaesu is the district on the east side of Tokyo Station, and an urban redevelopment project is a Japanese scheme in which landowners pool their plots to build a larger complex. The company plans to move in stages.",
-              "The company runs a two-headquarters system with head offices in Nagoya, the largest city in Aichi Prefecture in central Japan, where the Toyota group is based, and in Tokyo. The Nagoya head office will continue to serve as a headquarters. The reasons given for choosing the Tokyo Station area include convenience for employees and the large number of business partners nearby.",
-              "The south block tower will rise 44 stories above ground with three basement levels, reaching about 218 m (715 ft). Construction began in November 2024, and completion is scheduled for fiscal 2029. The building will connect directly to JR Tokyo Station, and the plan includes creating waterfront space along the Nihonbashi River as the Metropolitan Expressway, Tokyo's urban toll highway, is moved underground there."
-            ],
-            "commentary": "Leave Tokyo Station by the Nihonbashi exit and walk a little north, and you run into the Nihonbashi River. Right now the elevated Metropolitan Expressway sits over the river, and it's a dim spot even in the daytime. The new head office is going into a building under construction right on that riverbank. What I find interesting about this redevelopment is that it's planned together with the river, not as a standalone building. Once the expressway goes underground, the sky comes back over the river. Only then can you design buildings that face the water. Until now, buildings along the river had no choice but to stand with their backs to the elevated highway. This is a place where, for the first time in half a century, you get to choose again which way the front door faces. ANA (All Nippon Airways), which we reported on Oct 17, is also moving its head office to a different redevelopment tower in the same Yaesu area. As big companies gather their head offices in front of Tokyo Station, a 44-story tower will rise on the bank of the Nihonbashi River in fiscal 2029.",
-            "briefing": [
-              "Toyota Tsusho will move in under a lease with Toyota Real Estate, which is renting part of the tower from Tokyo Tatemono. In other words, the company is leasing the space indirectly through a group real estate company.",
-              "The Yaesu 1-chome North District redevelopment consists of a south block and a north block, with completion scheduled for fiscal 2029 and fiscal 2032, respectively. Members of the redevelopment association include Tokyo Tatemono and Tokyo Gas Real Estate."
-            ],
-            "hojosen": [
-              {
-                "title": "Head offices flock to Yaesu",
-                "body": "On the Yaesu side of Tokyo Station, large redevelopments in front of the station keep coming, from Tokyo Midtown Yaesu to TOFROM YAESU and YAESU CORE. In October, ANA decided to move its head office to YAESU CORE in Yaesu 2-chome. New office construction is concentrated in front of the station, and companies are relocating there for the transport access."
-              },
-              {
-                "title": "Burying the expressway",
-                "body": "Work is underway to move the section of the Metropolitan Expressway that runs over the Nihonbashi River around Nihonbashi, Tokyo's historic merchant district, underground. How the riverbanks will be used once the elevated road is gone is being shaped by surrounding redevelopments that build in waterfront plazas and pedestrian spaces. The Yaesu 1-chome North District is one of them."
-              }
-            ]
-          },
-          "namesEn": {
-            "日本経済新聞": "Nikkei",
-            "東京建物（公式）": "Tokyo Tatemono (official)",
-            "豊田通商（公式）": "Toyota Tsusho (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-01-s2",
-          "number": 2,
-          "title": "福岡空港に新複合施設「TABISIA」 商業とホテル、バス乗り場の11階建てが27年夏開業",
-          "summary": "福岡国際空港が国内線ターミナル直結の新複合施設の名称を「TABISIA」に決定。地上11階建てに商業とホテル、バスターミナルが入り、2027年夏ごろ開業します。",
-          "body": [
-            "福岡空港を運営する福岡国際空港株式会社は10月27日、国内線旅客ターミナルビルに直結して建設中の複合施設の名称を「TABISIA（タビジア）」に決めたと発表しました。グランドオープンは2027年夏ごろの予定です。名称は「旅」と「アジア」、想像や幻想を意味する「ファンタジア」を組み合わせた造語で、コンセプトは「旅する空港」です。",
-            "建物は地上11階建てで、延べ床面積は約4万3300平方メートル、総事業費は約450億円とされています。1〜4階が商業施設、5〜11階がホテルです。1階には路線バスや高速バスが発着するバスターミナルを、2階には国内線と国際線を結ぶ連絡バスの乗降場を設けます。",
-            "商業部分には約180店舗が入り、既存の国内線ターミナルビルの店舗と合わせると約280店舗になる見込みです。4階はアジアの料理を集めたフロアで、台湾やタイなどから日本初出店となる7店舗を含む44店舗が並ぶ予定です。"
-          ],
-          "commentary": "飛行機を降りて、到着ロビーを抜けて、バス乗り場まで歩く。空港での移動は、だいたいこの一本道ですよね。TABISIAは、その一本道の途中に11階建てを差し込むような計画なんです。1階にバスターミナル、2階に国際線へ向かう連絡バスの乗り場。つまり、乗り換えのために必ず通る場所の上に、お店とホテルを積み重ねています。駅ビルが改札の上にデパートを載せてきたのと同じ考え方を、空港でやっているわけです。設計の目線で見ると、難しいのは動線の交通整理だと思います。急いでバスに向かう人と、ゆっくりお店を見たい人が、同じ建物の中ですれ違う。案内表示ひとつで、使いやすさが大きく変わる種類の建物なんです。今度空港でバスに乗り継ぐときは、到着口からバス乗り場まで何分歩いたか、時計を見ておいてください。",
-          "briefing": [
-            "4階のアジア料理フロアの名称は「ASIYONG（アジヨン）」です。出店する台湾やタイのブランドには、ミシュランガイドのビブグルマンに選ばれた店も含まれると発表されています。",
-            "名称の発表は10月27日で、あわせて公式サイトでTABISIAの案内が始まりました。開業日や出店店舗の詳細は、今後順次公表される予定です。"
-          ],
-          "sources": [
-            {
-              "name": "福岡国際空港（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000002.000193161.html"
-            },
-            {
-              "name": "Aviation Wire",
-              "url": "https://www.aviationwire.jp/archives/353111"
-            },
-            {
-              "name": "トラベル Watch",
-              "url": "https://travel.watch.impress.co.jp/docs/news/2151470.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "空港の街化",
-              "body": "空港を飛行機に乗るためだけの場所から、買い物や宿泊、交通の乗り換えを兼ねる場所に変える動きが各地で進んでいます。都心から地下鉄で数駅という近さの福岡空港は、空港そのものを街の目的地にしやすい条件がそろった空港の一つです。"
-            },
-            {
-              "title": "続く福岡の更新",
-              "body": "福岡では天神・博多駅周辺の再開発に加え、10月31日号でお伝えしたマリノアシティ跡地のアウトレット建て替えなど、商業施設の更新が相次いでいます。空港の新施設もその流れに加わり、2027年は福岡の商業の地図が大きく変わる年になりそうです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "福岡国際空港（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000002.000193161.html",
-          "shoComment": "",
-          "en": {
-            "title": "Fukuoka Airport's new 11-story complex TABISIA, with shops, a hotel and a bus terminal, opens in 2027",
-            "summary": "Fukuoka International Airport Co. has named its new complex connected to the domestic terminal TABISIA. The 11-story building will house shops, a hotel and a bus terminal, and is set to open around summer 2027.",
-            "body": [
-              "Fukuoka International Airport Co., which operates Fukuoka Airport in Fukuoka, the largest city on the southern island of Kyushu, announced on October 27 that the complex it is building with a direct connection to the domestic passenger terminal will be called TABISIA. The grand opening is planned for around summer 2027. The name is a coined word combining tabi (Japanese for travel), Asia and fantasia, meaning imagination or fantasy, and the concept is “the traveling airport.”",
-              "The 11-story building will have a total floor area of about 43,300 m² (466,000 sq ft), and the total project cost is put at about ¥45 billion. Floors one through four will be retail, and floors five through 11 a hotel. The first floor will have a bus terminal for local and highway buses, and the second floor a stop for the shuttle buses linking the domestic and international terminals.",
-              "The retail space will hold about 180 shops, bringing the total to about 280 when combined with those in the existing domestic terminal. The fourth floor will gather food from across Asia, with 44 restaurants planned, including seven from places such as Taiwan and Thailand that are opening in Japan for the first time."
-            ],
-            "commentary": "Get off the plane, walk through the arrivals lobby, head to the bus stop. Moving through an airport is usually one straight path like that, right? TABISIA is a plan to slot an 11-story building into the middle of that path. A bus terminal on the first floor, and on the second floor the stop for the shuttle bus to the international terminal. In other words, shops and a hotel are stacked on top of the places you have to pass through to make a connection. It's the same idea Japanese train stations have long used, putting department stores above the ticket gates, now applied to an airport. From a designer's point of view, I think the hard part is sorting out the flow of people. People rushing to catch a bus pass people who want to browse the shops at a leisurely pace, all in the same building. It's the kind of building where a single sign can make a big difference in how easy it is to use. Next time you connect to a bus at an airport, check your watch and see how many minutes it takes to walk from the arrival gate to the bus stop.",
-            "briefing": [
-              "The Asian food floor on the fourth floor is called ASIYONG. The company says the Taiwanese and Thai brands opening there include restaurants that have been selected for the Michelin Guide's Bib Gourmand.",
-              "The name was announced on October 27, when the official TABISIA website also began introducing the complex. Details such as the opening date and the shops will be released over time."
-            ],
-            "hojosen": [
-              {
-                "title": "Airports becoming towns",
-                "body": "Across Japan, airports are being turned from places just for catching flights into places that also serve shopping, overnight stays and transport connections. Fukuoka Airport, only a few subway stops from the city center, is one of the airports with the right conditions to make the airport itself a destination in the city."
-              },
-              {
-                "title": "Fukuoka keeps renewing",
-                "body": "In Fukuoka, beyond the redevelopments around Tenjin and Hakata Station, the city's two main downtown hubs, retail facilities are being renewed one after another, including the outlet rebuild on the former Marinoa City site that we reported on Oct 31. The airport's new complex joins that trend, and 2027 looks likely to be a year when Fukuoka's retail map changes significantly."
-              }
-            ]
-          },
-          "namesEn": {
-            "トラベル Watch": "Travel Watch",
-            "福岡国際空港（公式）": "Fukuoka International Airport (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-01-s3",
-          "number": 3,
-          "title": "11月の住宅ローン10年固定、大手4行が下げ 三菱UFJは3.89%に上げて判断分かれる",
-          "summary": "大手5銀行が10月30日に11月の住宅ローン金利を発表。10年固定の最優遇金利は4行が引き下げ、三菱UFJ銀行だけが引き上げて年3.89%になりました。",
-          "body": [
-            "国内の大手5銀行は10月30日、11月に適用する住宅ローン金利を発表しました。期間10年の固定型の最優遇金利は、三井住友銀行など4行が前月から引き下げました。一方、三菱UFJ銀行は引き上げ、年3.89%としています。",
-            "引き下げの背景には、このところの長期金利の低下があるとみられています。固定型の住宅ローン金利は、国債の利回りなど市場の長期金利の動きを参考に、各行が毎月見直しています。",
-            "同じ大手行でも、11月の判断は上げと下げに分かれた形です。住宅ローンを借りる人にとっては、借りる銀行と時期によって、同じ10年固定でも金利に差が出る状況になっています。"
-          ],
-          "commentary": "皆さん、住宅ローンの金利って、毎月変わるものだと知っていましたか。固定金利は「借りたあとは変わらない」金利ですが、借りる月ごとの値段は毎月見直されているんです。だから同じ家でも、契約する月が一つずれるだけで、35年分の支払いが変わります。今回は大手4行が下げ、1行だけが上げました。実はこれ、建築の側から見ても他人事ではありません。住宅の予算は、建物の値段と金利の掛け算で決まるからです。建物の値段は資材や人手の不足で上がり続けています。そこに金利が重なると、同じ予算で建てられる家は小さくなる。延べ床を数平方メートル削るか、設備のグレードを落とすか。設計の打ち合わせで出てくる「あと少し削れませんか」は、銀行の金利表とつながっているんです。来月の数字が上がるか下がるか、誰にも決められないその数字に、家の広さが左右されているんですよね。",
-          "briefing": [
-            "11月の金利を発表した大手5銀行は、三菱UFJ銀行、三井住友銀行、みずほ銀行、りそな銀行、三井住友信託銀行です。10年固定で引き上げに動いたのは三菱UFJ銀行だけでした。",
-            "三菱UFJ銀行の公式サイトでは、2026年11月に借り入れる場合の固定10年の金利を年3.89%と案内しています。適用には同行の定める条件があります。",
-            "最優遇金利は、各行が条件を満たした借り手に適用する、もっとも低い金利です。実際の金利は審査や借入条件によって変わります。"
-          ],
-          "sources": [
-            {
-              "name": "三菱UFJ銀行（公式）",
-              "url": "https://www.bk.mufg.jp/kariru/jutaku/yuuguu/index.html"
-            },
-            {
-              "name": "東京新聞（共同通信）",
-              "url": "https://www.tokyo-np.co.jp/article/525108"
-            },
-            {
-              "name": "時事通信（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/0f09c9b3be16f07e0075abcec0a92baada87bfe9"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "建設費と金利",
-              "body": "10月21日号でお伝えした首都圏の新築マンションは、4〜9月の平均価格が初めて1億円を超えました。10月22日号の注文住宅の取得費も14年連続で上がっています。建物の値段が上がる中で金利も高止まりすれば、住宅の広さや仕様を見直す動きにつながります。"
-            },
-            {
-              "title": "固定と変動の差",
-              "body": "変動金利は日銀の政策金利の影響を受けやすく、固定金利は市場の長期金利の影響を受けやすい仕組みです。どちらが有利かは今後の金利の動き次第で、設計や資金計画では返済額の上振れに余裕を持たせておくことが基本になります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "三菱UFJ銀行（公式）",
-          "sourceURL": "https://www.bk.mufg.jp/kariru/jutaku/yuuguu/index.html",
-          "shoComment": "",
-          "en": {
-            "title": "Four big Japanese banks cut 10-year fixed mortgage rates for November; MUFG raises to 3.89%",
-            "summary": "Japan's five major banks announced their November mortgage rates on October 30. Four cut their lowest preferential rate on 10-year fixed loans, while MUFG Bank alone raised it, to 3.89% a year.",
-            "body": [
-              "Japan's five major banks announced on October 30 the mortgage rates that will apply in November. Four of them, including Sumitomo Mitsui Banking Corporation, lowered their best preferential rate on 10-year fixed-rate loans from the previous month. MUFG Bank, by contrast, raised its rate, to 3.89% a year.",
-              "The cuts are thought to reflect the recent fall in long-term interest rates. Each bank reviews its fixed mortgage rates monthly, using movements in market long-term rates, such as government bond yields, as a reference.",
-              "Even among the major banks, November's decisions were split between raising and cutting. For borrowers, this means the same 10-year fixed loan can carry a different rate depending on which bank they borrow from and when."
-            ],
-            "commentary": "Did you know that mortgage rates change every month? A fixed rate is one that doesn't change after you borrow, but the rate you get depends on the month you borrow, and banks review it every month. So even for the same house, signing just one month earlier or later changes what you pay over 35 years. This time, four big banks cut and just one raised. Here's the thing: seen from the architecture side, this isn't someone else's problem. A housing budget comes down to the price of the building multiplied by the interest rate. Building prices keep rising because of shortages of materials and labor. Add interest rates on top of that, and the house you can build on the same budget gets smaller. Do you trim a few square meters of floor area, or downgrade the fixtures? When someone asks “Can we cut just a little more?” in a design meeting, that question is tied to the bank's rate sheet. Nobody can decide whether next month's number goes up or down. And yet that number is shaping how big our homes can be, isn't it?",
-            "briefing": [
-              "The five major banks that announced November rates are MUFG Bank, Sumitomo Mitsui Banking Corporation, Mizuho Bank, Resona Bank and Sumitomo Mitsui Trust Bank. MUFG Bank was the only one to raise its 10-year fixed rate.",
-              "MUFG Bank's official website lists a 10-year fixed rate of 3.89% a year for loans taken out in November 2026. Conditions set by the bank apply.",
-              "The best preferential rate is the lowest rate each bank offers to borrowers who meet its conditions. Actual rates vary depending on screening and loan terms."
-            ],
-            "hojosen": [
-              {
-                "title": "Building costs and rates",
-                "body": "As we reported on Oct 21, the average price of new condominiums in the Tokyo metropolitan area for April through September topped ¥100 million for the first time. The cost of acquiring a custom-built house, which we covered on Oct 22, has also risen for 14 years in a row. If interest rates stay high while building prices rise, people will start rethinking the size and specifications of their homes."
-              },
-              {
-                "title": "Fixed vs. variable",
-                "body": "Variable rates tend to be influenced by the Bank of Japan's policy rate, while fixed rates are more influenced by long-term market rates. Which is better depends on where rates go from here, and in design and financial planning, the basic rule is to leave room for repayments coming in higher than expected."
-              }
-            ]
-          },
-          "namesEn": {
-            "三菱UFJ銀行（公式）": "MUFG Bank (official)",
-            "時事通信（Yahoo!ニュース）": "Jiji Press (Yahoo! News)",
-            "東京新聞（共同通信）": "Tokyo Shimbun (Kyodo News)"
           }
         }
       ]
