@@ -51,7 +51,31 @@
           "reliability": "高",
           "sourceName": "中日新聞（共同通信）",
           "sourceURL": "https://www.chunichi.co.jp/article/1346852",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's housing starts fell 10.0% in October to 64,695 units, with condo starts down 30%",
+            "summary": "Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) said on Nov 30 that construction began on 64,695 new homes in October, down 10.0% from a year earlier. It was the second straight monthly decline.",
+            "body": [
+              "Construction began on 64,695 new housing units across Japan in October, down 10.0% from the same month last year, according to figures released on Nov 30 by the Ministry of Land, Infrastructure, Transport and Tourism (MLIT). It was the second month in a row of year-on-year declines. Soaring construction costs are seen as weakening demand from people who build or buy homes.",
+              "The sharpest drop was in condominiums built for sale, which fell 30.6% to 8,082 units. Homes built for sale as a whole fell 15.4%. Detached houses built for sale, by contrast, edged up 1.3%. Owner-built homes, which individuals build on their own land, fell 4.5%, and rental housing such as apartment buildings fell 9.1%.",
+              "By region, starts fell 8.6% in the greater Tokyo area, 3.4% in the Chubu region around Nagoya, 13.4% in the Kinki region around Osaka, and 11.9% in the rest of the country, so every region came in below last year."
+            ],
+            "commentary": "Construction began on 8,082 condos for sale in October. That's 30% fewer than last October. You've probably walked past an empty lot near a station, surrounded by white construction hoarding, and wondered what was going up there, right? The number of those hoardings is visibly shrinking. Here's the thing: housing start figures give you an early look at what a city will look like a little later. Depending on its size, a condo building can take two to three years from the start of construction to completion. This month's drop will show up a few years from now as fewer new homes on the market. Meanwhile, detached houses for sale rose 1.3%. When building costs go up, the bigger the building, the longer it takes to rework the plan. I think that gap is what shows up in these numbers.",
+            "briefing": [
+              "In October 2025, a year earlier, starts totaled 71,871 units, up 3.2% from the year before. At the time, owner-built homes declined while rental housing and homes built for sale increased. This October's figure works out to more than 7,000 units below that level.",
+              "The September figures, released on Oct 30, were also down 2.7% year on year, with owner-built homes, rental housing and homes for sale all declining. August had been up 6.1%, so starts turned downward from September."
+            ],
+            "hojosen": [
+              {
+                "title": "How to read housing starts",
+                "body": "Japan's new housing starts statistic counts, by number of units, the homes on which construction began in a given month, and MLIT publishes it every month. Because a single condo building is counted as hundreds of units at once, a large project starting a month later can swing the monthly figure sharply. The basic approach is to look at the trend over several months rather than one month's rise or fall."
+              },
+              {
+                "title": "High prices, thin supply",
+                "body": "On Nov 21, we reported that the average price of a new condo in the greater Tokyo area was ¥93.08 million in October, the third straight monthly decline. Prices remain high, and on top of that, the number of starts has dropped sharply. High prices and thin supply happening at the same time is what the condo market looks like right now."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-01-s2",
@@ -96,7 +120,32 @@
           "reliability": "高",
           "sourceName": "三菱地所（公式）",
           "sourceURL": "https://www.mec.co.jp/news/detail/2026/11/25_mec261125_higashikanamachi",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Construction starts on a 40-story, 850-unit tower on a former driving school site in Kanamachi, Tokyo",
+            "summary": "At Cross Kanamachi, a redevelopment on the site of a former driving school near JR Kanamachi Station in Tokyo, the second phase of construction, including a 40-story residential tower, began on Nov 25.",
+            "body": [
+              "The second phase of construction began on Nov 25 at Cross Kanamachi, the Higashi-Kanamachi 1-chome West District Urban Redevelopment Project near JR Kanamachi Station in Tokyo's Katsushika Ward. It is an urban redevelopment project, a Japanese scheme in which landowners pool their plots to build a larger complex. The announcement came from the redevelopment association and the companies taking part in the project: Mitsubishi Estate, Mitsubishi Jisho Residence and Mitsui Fudosan Residential. The site was originally home to a driving school.",
+              "Phase two will build a residential tower of reinforced concrete, 40 stories above ground and one below, about 150 m (490 ft) tall. It is planned to have about 850 homes. The phase will also expand MARK IS Katsushika Kanamachi, the shopping center that opened in phase one, and add public facilities and more. AXS Satow is the architect and Fujita Corporation is the contractor.",
+              "The redevelopment is built in two steps, with the shopping center in phase one and the housing in phase two. Phase two is scheduled to be completed at the end of April 2031."
+            ],
+            "commentary": "A 150 m (490 ft) tower is going up on land that used to be a driving course. The interesting part is that a driving school sits on the roof of the shopping center built in phase one. Supermarkets with parking on the roof are common, right? Here, people learn to drive on the roof. Going from using land flat and wide to stacking uses on top of each other. I think that's a very redevelopment-style solution. Redevelopment works by pooling landowners' plots, building tall, and sharing out the floor space that's created. It's less like slicing up a cake and more like stacking it into several tiers before handing out pieces. In front of your nearest station, too, there may be a block of one-story shops or a large parking lot. Phase two is the stage where most of the stacked floors go to housing. When it's done, about 850 homes will be added in front of the station.",
+            "briefing": [
+              "The total floor area of the buildings across the redevelopment area is about 159,000 m² (1.7 million sq ft).",
+              "MARK IS Katsushika Kanamachi, built in phase one, opened on Sep 3, 2025. It has about 50 stores, and there is a driving school on the building's roof.",
+              "When the project was announced in May 2025, phase two was expected to be completed around November 2030. The completion date given with this start of construction is the end of April 2031, about five months later."
+            ],
+            "hojosen": [
+              {
+                "title": "A local-train station changes",
+                "body": "Kanamachi Station is served by local trains on the JR Joban Line, and rapid trains don't stop there. The plan has drawn attention as a 150 m-class high-rise residential tower going up in front of such a station. In eastern Tokyo, as with the area north of Kameido Station that we reported on Nov 7, efforts to redevelop large blocks of land in front of stations are continuing."
+              },
+              {
+                "title": "What participating members do",
+                "body": "In a Japanese urban redevelopment project, the costs are covered by selling newly created floor space, known as reserved floor space, separate from the space returned to the original landowners. Participating members are companies that join the redevelopment association by agreeing to acquire this reserved floor space. In redevelopments that include condos, it is common for developers to become participating members and handle the sale of the homes."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-01-s3",
@@ -137,7 +186,28 @@
           "reliability": "高",
           "sourceName": "CSTS Enterprises（公式）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000017.000179677.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Gaudi centenary exhibition opens in Tokyo's Shibuya with about 160 drawings, models and furniture from Spain",
+            "summary": "A special exhibition marking 100 years since the death of Antoni Gaudi opened on Nov 28 at Tokyu Plaza Shibuya in Tokyo. It shows about 160 items, including his own drawings, models and furniture.",
+            "body": [
+              "\"Antoni Gaudi. Architecture and Art: Special Exhibition Commemorating the 100th Anniversary of His Death\" opened on Nov 28 on the third floor of Tokyu Plaza Shibuya, a shopping complex in Tokyo's Shibuya district. It marks 100 years since the death of the Spanish architect Antoni Gaudi (1852-1926). The exhibition runs until Jan 27, 2027.",
+              "On display are about 160 items gathered from sources including the ETSAB Archive held by the Gaudi Chair at the Polytechnic University of Catalonia and the Design Museum of Barcelona. Besides drawings and watercolors in Gaudi's own hand and three-dimensional models, the show includes original furniture and ironwork he designed.",
+              "The exhibition is organized into an introduction and eight themes. It traces his work in chronological order, from his youth studying architecture, to his meeting with the industrialist Eusebi Guell, who became his patron, to city residences such as Casa Batllo and Casa Mila, and finally the Sagrada Familia in his later years. After Tokyo, the exhibition is also scheduled to travel to Osaka."
+            ],
+            "commentary": "Hold a necklace in both hands and let it hang, and it forms a neat U shape. Gaudi turned that shape upside down and used it to set the forms of a church's columns and arches. As I said on my show, one of the reasons I think Gaudi is remarkable is this idea of letting gravity decide the shape. A hanging string carries only pulling forces. Flip it over, and you get a shape that stands with only pushing forces. Stone is strong when pushed and weak when pulled, so it makes perfect sense. It looks like an eccentric shape, but it's actually a shape with solid logic behind it, isn't it? He did this for whole buildings, in an age without design software. If you're in Tokyo and spot one of the models at the show, check which way the columns lean, and follow the flow of weight with your eyes.",
+            "briefing": [
+              "Opening hours are 11 a.m. to 10:30 p.m. (last entry 9:30 p.m.), with timed-entry tickets for each hour.",
+              "The exhibition at Tokyu Plaza Shibuya is separate from \"NAKED meets Gaudi,\" an exhibition held at Warehouse Terrada in Tennozu, Tokyo, from January to March 2026.",
+              "Rather than simply presenting Gaudi's major works, the exhibition takes as its theme his idea of total art, in which architecture, interiors, natural light and even the paths of the wind were conceived as one. The venue also uses immersive spatial effects."
+            ],
+            "hojosen": [
+              {
+                "title": "The upside-down hanging model",
+                "body": "Gaudi used models in which strings were hung with small weights, and the shapes they formed were turned upside down to set the forms of columns and arches. The idea that flipping the shape of a hanging string gives you an arch had already been put forward by Robert Hooke, the 17th-century English scientist. Gaudi expanded it into a way of deciding the form of an entire building."
+              }
+            ]
+          }
         }
       ]
     },
