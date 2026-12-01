@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-02",
+      "date": "2026-12-02",
+      "weekday": "水",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-02-s1",
+          "number": 1,
+          "title": "建設DXの見本市「JAPAN BUILD TOKYO」きょう開幕 フィジカルAIゾーン新設",
+          "summary": "建築・土木・不動産の先端技術展「JAPAN BUILD TOKYO」が12月2日、東京ビッグサイトで開幕しました。会期は4日までです。",
+          "body": [
+            "建築・土木・不動産の分野の新しい技術を集めた展示会「JAPAN BUILD TOKYO －建築・土木・不動産の先端技術展－」が、12月2日に東京ビッグサイトで始まりました。11回目の開催で、会期は4日までの3日間、時間は午前10時から午後5時までです。",
+            "会場は、建設DX展、住宅DX展、不動産テックEXPO、スマートビルディングEXPOなど10の専門展で構成され、500社を超える企業が出展しています。今回は、建設業のフィジカルAIゾーン、測量・ドローンゾーン、建物のスマート化ゾーンが新たに設けられました。",
+            "会期中には全60講演のセミナーも開かれます。受講は無料ですが、来場の登録とは別に事前の申し込みが必要です。清水建設の技術者によるトンネル工事の省人化の講演や、建設用3Dプリンターの最前線を扱う講演などが予定されています。"
+          ],
+          "commentary": "今回の目玉の一つが、新しく設けられた「フィジカルAI」のゾーンです。チャットで質問に答えるAIは、画面の中にいますよね。フィジカルAIは、体を持って現実の空間で動くAIのことなんです。部屋の形を覚えて走り回るお掃除ロボットを、工事現場の大きさにしたものだと思ってもらうと近いです。なぜ建設の展示会でこれが柱になるのか。放送でも話したんですが、建設業界では2040年までに122万人の担い手が減ると言われています。図面を描く、測る、見回る。人の手がかかってきた仕事を、どこまで機械に渡せるか。それを各社が持ち寄って見せ合う場が、この展示会です。並ぶのは500社を超える企業、セミナーは60講演。会期は4日までの3日間です。",
+          "briefing": [
+            "主催者の公式Xは「日本最大級 550社が出展する」と案内しています。一方、公式サイトの出展社一覧には516社が掲載されており、併催展の数え方などで数字に幅があります。",
+            "12月2日には、特別講演として「建設DXアワード最優秀技術は現場を変えるのか？」と題したセッションが予定されています。",
+            "建設DX展は、今年7月1日から3日にも「建設DX展＋（プラス）」として東京ビッグサイトで追加開催されました。主催者は図面管理や現場の進捗共有、人手不足といった課題を挙げ、職種を問わず来場を呼びかけていました。"
+          ],
+          "sources": [
+            {
+              "name": "JAPAN BUILD TOKYO（公式・出展社一覧）",
+              "url": "https://www.japan-build.jp/tokyo/ja-jp/search/2026ui1202/directory.html"
+            },
+            {
+              "name": "monosashi",
+              "url": "https://monosashi-media.com/event/japan-build-tokyo-2026/"
+            },
+            {
+              "name": "PR TIMES（出展企業の発表）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000188.000122420.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "現場を歩くAI",
+              "body": "11月8日号では、大林組と東北大学が災害にも強い「フィジカルAI」の研究所を立ち上げたとお伝えしました。清水建設も今年7月、東京駅日本橋口前で建設中の「Torch Tower」の現場で、カメラを持ったヒューマノイドに決められた順路を巡回させる実証を行っています。ゼネコン各社が、見回りや塗装のような現場の仕事にAIロボットを使う研究を本格化させています。"
+            },
+            {
+              "title": "国も人材確保に動く",
+              "body": "11月9日号では、建設人材の不足に政府が省庁横断のタスクフォースを設けたことを取り上げました。AIや半導体の工場の建設を支えるため、年内に政策をまとめる方針です。展示会に並ぶ省人化の技術は、こうした人手不足への答えの一つとして位置づけられています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "JAPAN BUILD TOKYO（公式・出展社一覧）",
+          "sourceURL": "https://www.japan-build.jp/tokyo/ja-jp/search/2026ui1202/directory.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-02-s2",
+          "number": 2,
+          "title": "横浜花博の会場を報道公開 隈研吾氏監修のテーマ館「ねっこ」、CLTを交互に組む",
+          "summary": "来年3月に開幕する横浜の国際園芸博覧会の協会が、隈研吾氏監修のテーマ館「ねっこ」など4施設の整備状況を報道陣に公開しました。",
+          "body": [
+            "2027年国際園芸博覧会（GREEN×EXPO 2027）の博覧会協会は11月26日、横浜市瀬谷区と旭区にまたがる会場で整備中の施設を報道陣に公開しました。対象は、テーマ館「ねっこ」、園芸文化館「いろはにわ」、屋内出展施設「はなめぐり」、日本政府苑の4施設です。",
+            "テーマ館は建築家の隈研吾氏が監修した木造の建物で、CLT（直交集成板）を交互に組み合わせ、屋根に向かって木材が細くなっていく意匠を採用しています。木の組み方で、植物が成長していく様子を表す設計だと伝えられています。日本政府苑は約2.5ヘクタールと会場で最大の展示で、2棟の建物と庭園を設け、真鶴町の小松石や14種類の桜を使って「令和の日本庭園」を表現します。",
+            "協会が管理するエリアでは、建物の骨組みの工事はおおむね終わりつつあり、今後は道路の舗装や造園工事が進みます。花の植え付けは12月から始まり、来年2月ごろにかけてピークを迎える予定です。博覧会の会期は2027年3月19日から9月26日までです。"
+          ],
+          "commentary": "木の板を、木目の向きを変えながら重ねていく。CLTはそうやってつくる板なんです。以前、鳥取のCLT工場を紹介した動画でも話したんですが、木は1枚だと反ったり割れたりしやすい。でも縦、横、縦と向きを交互にすると、反ろうとする力が打ち消し合って強い1枚になります。ベニヤ板を分厚くしたもの、と思ってもらうとイメージしやすいです。テーマ館「ねっこ」は、その板をさらに交互に組み上げて、屋根に向かって細くしていく形です。地面から伸びる根や茎のように、木の組み方そのものが植物の育ち方を表している。構造が、そのまま展示のテーマを語る建物です。木造の大きな建物は、これからも増えていくと思います。博覧会は、多くの人がその空間を自分の体で確かめられる場です。来年3月、あの木の組み方の下に立つとどんな光が落ちてくるのか、開幕まで気長に見ていきたいです。",
+          "briefing": [
+            "会場は旧上瀬谷通信施設の跡地です。テーマ館「ねっこ」、園芸文化館「いろはにわ」、屋内出展施設「はなめぐり」の愛称は公募で選ばれ、協会が9月15日に発表しました。",
+            "園芸文化館は、江戸時代から受け継がれた日本の園芸の美意識と技術を、実物や体験を通して伝える施設です。協会は「江戸の植木屋・花屋敷」をテーマにした展示イメージ図も公表しています。",
+            "テーマ館は「植物を中心に」を掲げ、植物の力や日本の伝統的な自然観を、見て、触れて、学べる展示を準備しています。"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/531263"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=189899"
+            },
+            {
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/bd25c83c0ec2ad41b056660650ebd1781e239c70"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "万博から花博へ",
+              "body": "2025年の大阪・関西万博では、木造の大屋根リングが会場のシンボルになりました。続く横浜の花博でも、主要な展示施設に木造が選ばれています。博覧会の建物は、新しい構法を多くの人に体験してもらう実験の場としての役割も担ってきました。"
+            },
+            {
+              "title": "CLTとは",
+              "body": "CLTは、ひき板を繊維の方向が直交するように重ねて接着した厚いパネルです。床や壁にそのまま使え、中高層の木造建築を可能にする材料として広がってきました。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東京新聞",
+          "sourceURL": "https://www.tokyo-np.co.jp/article/531263",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-02-s3",
+          "number": 3,
+          "title": "米メンフィス美術館、ヘルツォーク＆ド・ムーロン設計の新館が6日開館 地元住民は無料",
+          "summary": "米テネシー州のメンフィス美術館が、ミシシッピ川沿いに建てた新館を12月6日に開館します。主に木でつくられ、地元の郡の住民は入館無料です。",
+          "body": [
+            "アメリカ・テネシー州メンフィスの美術館「メンフィス美術館」（旧メンフィス・ブルックス美術館）が、12月6日（日）にダウンタウンの新館で開館します。設計はスイスの建築設計事務所ヘルツォーク＆ド・ムーロンで、地元の設計事務所アーキマニアが、現地で設計の責任を負うアーキテクト・オブ・レコードを務めました。",
+            "新館はミシシッピ川を見下ろす高台に建ち、延べ面積は約1万1475平方メートルです。建物は主に集成材などのマスティンバー（大断面の木材）でつくられ、屋上のアートパーク、川沿いの野外劇場、地域に開いた中庭を備えています。",
+            "開館日は無料のグランドオープニングイベントとして開かれます。美術館はメンフィス市を含むシェルビー郡の住民について、今後ずっと入館料を無料にする方針を示しています。"
+          ],
+          "commentary": "川沿いの高台に建つ美術館の、柱や床の多くが木です。マスティンバーというのは、薄い板を何枚も貼り合わせて、太く大きな木の部材にしたものです。まな板を何十枚も重ねて1本の柱にする、くらいの感覚でしょうか。1万平方メートルを超える美術館を主に木でつくるのは、海外でも大きな挑戦です。もう一つ目を引くのが、郡の住民はずっと無料という方針です。建物の設計では、屋上のアートパークや野外劇場、中庭のように、チケットを買わなくても入れる場所が用意されています。展示室だけでなく、街の人が日常的に立ち寄れる場所として建物を開いているんです。美術館の入り口のハードルを下げるのは、建物の形なのか、料金なのか。その費用を誰が負担するのがいいのか、皆さんはどう思いますか。",
+          "briefing": [
+            "新館の場所は、ダウンタウンのフロント・ストリートとユニオン・アベニューの角です。床面積は12万3500平方フィートと発表されています。",
+            "休館日は火曜日と水曜日です。チケットは12月6日から美術館の公式サイトと窓口で販売されます。",
+            "建設は2023年7月に始まったと報じられており、今年1月の時点で美術館は工事中の写真と新しい完成予想図を公開していました。"
+          ],
+          "sources": [
+            {
+              "name": "Memphis Art Museum（公式）",
+              "url": "https://www.memphisartmuseum.org/press-releases/memphis-art-museum-unveils-inaugural-art-program-major-new-commissions-ahead-of-december-6-opening"
+            },
+            {
+              "name": "The Art Newspaper",
+              "url": "https://www.theartnewspaper.com/2026/06/17/memphis-art-museum-opening-date-exhibitions-free-admission-locals"
+            },
+            {
+              "name": "ARTnews",
+              "url": "https://www.artnews.com/art-news/news/memphis-art-museum-announces-opening-date-programming-1234789541/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "日本との接点",
+              "body": "ヘルツォーク＆ド・ムーロンは、日本では東京・表参道のプラダ青山店（2003年）の設計で知られる事務所です。今回の美術館は、同じ事務所が大きな木造の公共建築に取り組んだ例になります。"
+            },
+            {
+              "title": "木造の美術館",
+              "body": "同じ号で取り上げた横浜花博のテーマ館のように、大きな公共建築を木でつくる動きは日本でも海外でも広がっています。鉄やコンクリートに比べて材料をつくるときの二酸化炭素の排出が少ないことが、理由の一つに挙げられてきました。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "Memphis Art Museum（公式）",
+          "sourceURL": "https://www.memphisartmuseum.org/press-releases/memphis-art-museum-unveils-inaugural-art-program-major-new-commissions-ahead-of-december-6-opening",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-01",
       "date": "2026-12-01",
       "weekday": "火",
@@ -6906,241 +7052,6 @@
             "JAXA 有人宇宙技術部門": "JAXA Human Spaceflight Technology Directorate",
             "デジタル建設ニュース": "Digital Construction News",
             "竹中工務店（公式）": "Takenaka Corporation (official)"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-02",
-      "date": "2026-11-02",
-      "weekday": "月",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-02-s1",
-          "number": 1,
-          "title": "改正建築基準法施行令がきのう施行 資材が足りないときに備え「型式適合認定」に新たな類型",
-          "summary": "住宅の円滑な供給を目的に、改正建築基準法施行令が11月1日に施行されました。型式適合認定の拡充に加え、採光・防火・危険物の規制も合理化されます。",
-          "body": [
-            "国土交通省が9月11日に閣議決定し、9月16日に公布した「建築基準法施行令の一部を改正する政令」が、11月1日に施行されました。建物の安全性を保ちながら、住宅の円滑な供給や新しい設備の導入を後押しすることが目的です。",
-            "柱になるのは型式適合認定制度の拡充です。これまでの「建築物全体」「建築設備を除いた建築物」「建築設備」の3つの類型に、「構造耐力に関する規定」への適合を対象とする類型が加わりました。特定の建築資材が手に入りにくくなった場合でも、構造耐力の審査の省略を受けたうえで、代わりの資材に関わる部分だけを個別に確認審査する運用ができるようになります。",
-            "あわせて3つの規制も見直されました。児童福祉施設などのうち、利用者の滞在時間が短く衛生上の支障がないと国土交通大臣が定める施設は、採光規制の対象から外れます。一定の防耐火性能をもつ建物は防火・避難規制の対象から除く道が開かれ、用途地域ごとの危険物の総量規制では、大臣の基準に合う燃料用ガス設備が除外されます。"
-          ],
-          "commentary": "レシピごと、国の検定を通しておく。型式適合認定は、そんな仕組みなんです。同じ間取り・同じ構造の家をたくさん建てるハウスメーカーは、あらかじめ「この型なら基準に合っている」と認めてもらっておくと、一棟ごとの確認申請で審査の一部を省けます。困るのは、材料が一つ手に入らなくなったときですよね。これまでは、レシピの一部を差し替えるだけで、検定済みという前提が崩れかねませんでした。今回の改正で、構造の部分だけを型として認めてもらい、差し替えた資材のところだけ個別に審査を受ける、という使い分けができるようになります。実は、ここで省けるのは審査の手間であって、現場の確認ではありません。認定どおりに建っているかを見る目は、むしろ大事になると思うんです。認定の類型は、これで4つになりました。",
-          "briefing": [
-            "政令は9月11日に閣議決定、9月16日に公布されました。関係する告示や建築基準法施行規則の改正も、10月末に公布して11月1日に施行する予定と案内されていました。",
-            "採光規制と防火・避難規制の適用除外は、いずれも国土交通大臣が定める基準を満たす場合に限られます。具体的な基準は告示で示されるため、実務での判断には告示の確認が欠かせません。",
-            "危険物の総量規制の見直しは、圧縮ガスや可燃性ガスを燃料とする設備の導入を後押しする狙いがあります。住宅地を含む用途地域で、新しいエネルギー設備を置きやすくする措置です。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/report/press/house05_hh_001149.html"
-            },
-            {
-              "name": "弁護士JPニュース",
-              "url": "https://www.ben54.jp/news/4054"
-            },
-            {
-              "name": "ハウジング・トリビューン",
-              "url": "https://htonline.sohjusha.co.jp/20260917-1/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "型式認定と量産住宅",
-              "body": "型式適合認定は、同じ仕様の住宅を繰り返し建てる事業者にとって、確認審査を効率化する仕組みとして使われてきました。一方で、仕様のどこかを変えると認定の前提が崩れるため、資材の調達先を変えにくいという面がありました。今回の類型追加は、その硬さを部分的にほぐす改正です。"
-            },
-            {
-              "title": "続く規制の合理化",
-              "body": "建築基準法まわりでは、2025年4月の4号特例の縮小のように審査を厳しくする改正と、手続きや規制を合理化する改正が並行して進んでいます。今回は後者で、安全性の基準そのものは下げずに、審査の進め方と適用範囲を見直す形です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001149.html",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's revised building rules take effect, adding a new type approval route for material shortages",
-            "summary": "A revised Cabinet Order under Japan's Building Standards Act took effect on November 1 to keep housing supply flowing smoothly. It expands the type conformity certification system and streamlines rules on natural lighting, fire safety and hazardous materials.",
-            "body": [
-              "A Cabinet Order amending the Order for Enforcement of the Building Standards Act, Japan's national building code, took effect on November 1. The amendment, led by the Ministry of Land, Infrastructure, Transport and Tourism (MLIT), was approved by the Cabinet on September 11 and promulgated on September 16. Its aim is to support a smooth supply of housing and the introduction of new equipment while keeping buildings safe.",
-              "The centerpiece is an expansion of type conformity certification, a system in which a standardized design is certified in advance as meeting the code, so that parts of the review can be skipped in building confirmation, Japan's pre-construction check that a design complies with the Building Standards Act. Until now there were three categories: the entire building, the building excluding its building services (mechanical and electrical systems), and building services alone. A new category has been added that covers compliance with the provisions on structural strength. If a particular building material becomes hard to get, the structural review can still be skipped, and only the parts involving the substitute material are checked individually.",
-              "Three other sets of rules were also revised. Among child welfare facilities and similar buildings, those designated by the MLIT minister as places where users stay only briefly and there is no hygiene concern are now exempt from the natural lighting rules, which require a minimum window area in certain rooms. A path has opened to exempt buildings with a certain level of fire resistance from fire safety and evacuation rules. And under the caps on the total amount of hazardous materials allowed in each zoning district, fuel gas equipment that meets the minister's standards is now excluded."
-            ],
-            "commentary": "Get the whole recipe certified by the government in advance. That's basically what type conformity certification is. Homebuilders that put up lots of houses with the same floor plan and the same structure get approval up front that this type meets the code, and then they can skip part of the review each time they apply for a permit on an individual house. The trouble comes when one ingredient becomes unavailable, right? Until now, swapping out even part of the recipe could undermine the whole premise that it had been certified. With this amendment, builders can get just the structural part certified as a type and have only the substituted material reviewed individually. Here's the catch, though: what you save is time spent on the review, not the checks at the site. I think having someone actually look at whether the house is built as certified becomes even more important. With this change, there are now four categories of certification.",
-            "briefing": [
-              "The order was approved by the Cabinet on September 11 and promulgated on September 16. The government had also announced that related ministerial notices and amendments to the Building Standards Act's enforcement regulations would be issued at the end of October and take effect on November 1.",
-              "The exemptions from the natural lighting rules and from the fire safety and evacuation rules apply only when standards set by the MLIT minister are met. The specific standards are laid out in ministerial notices, so practitioners will need to check those notices before making decisions.",
-              "The revised cap on hazardous materials is meant to encourage the installation of equipment that runs on compressed or flammable gas as fuel. It is a measure to make it easier to place new energy equipment in zoning districts, including residential ones."
-            ],
-            "hojosen": [
-              {
-                "title": "Type approval and mass-produced homes",
-                "body": "Type conformity certification has been used by builders who repeatedly put up houses to the same specifications, as a way to make reviews more efficient. But changing any part of the specification could undermine the basis for the certification, which made it hard to switch material suppliers. The new category partly loosens that rigidity."
-              },
-              {
-                "title": "Streamlining continues",
-                "body": "Around the Building Standards Act, amendments that tighten reviews, such as the April 2025 scaling back of the so-called Category 4 exemption, which had let small wooden houses designed by a licensed architect skip parts of the review, are moving forward alongside amendments that streamline procedures and rules. This one is the latter kind: it leaves the safety standards themselves unchanged and revises how reviews are carried out and where the rules apply."
-              }
-            ]
-          },
-          "namesEn": {
-            "ハウジング・トリビューン": "Housing Tribune",
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "弁護士JPニュース": "Bengoshi JP News"
-          }
-        },
-        {
-          "id": "issue-2026-11-02-s2",
-          "number": 2,
-          "title": "ノースサファリ、違法建築物の撤去期限後も獣舎など残る 札幌市がきょう立ち入り検査",
-          "summary": "市街化調整区域に無許可で建てた建物の除却命令の期限が10月31日に過ぎました。動物と建物が残り、札幌市は11月2日に検査し、刑事告発も検討します。",
-          "body": [
-            "札幌市南区の動物園「ノースサファリサッポロ」をめぐり、札幌市が違法建築物の撤去を命じた除却命令の期限が10月31日に過ぎました。期限の日を迎えても、旧園内には獣舎などの建物が残っていると、複数のテレビ局が報じています。",
-            "この施設は、建物を原則として建てられない市街化調整区域に、許可を得ないまま飼育施設などを建て、約20年にわたって営業してきました。札幌市は3月23日、運営会社に対し37棟の違法建築物を10月末までにすべて撤去するよう除却命令を出していました。市が10月9日に行った立ち入り検査では、25棟が残っていたとされています。",
-            "撤去を難しくしているのが、園内に残る動物です。9月末の時点で約220頭が残っていました。札幌市はきょう11月2日に立ち入り検査を行って建物と動物の状況を確かめ、状況によっては刑事告発なども検討するとしています。"
-          ],
-          "commentary": "「現に動物がいる建物なので、撤去の速度には限界がある」。運営会社側は、そう主張してきました。ここが、この問題の難しいところなんです。ふつう違法建築の是正は、建物を壊せば終わります。でもこの施設では、獣舎そのものが約220頭の生き物の住まいです。壊す前に、引っ越し先をつくらなければいけない。動物の管理を引き継いだ会社が新しい飼育施設を計画していますが、候補地の用地交渉は難航していると報じられています。市街化調整区域は、街が際限なく広がらないように「ここは原則として建てない場所」と線を引いたエリアですよね。家の近くの田畑や山林が、急に住宅地にならないのはこの線のおかげです。約20年、その線の内側で営業が続いてきました。違反が長く続くほど、元に戻すのに時間も費用もかかる。違反を早いうちに見つけて止める仕組みは、どうあるべきなんでしょうね。",
-          "briefing": [
-            "札幌市が3月に出した除却命令の対象は37棟でした。10月9日の検査で市は25棟が残っていたとしていますが、運営会社の代表は残る建築物を22棟と説明しており、数字には食い違いがあります。",
-            "残った動物の管理は北海道アニマルワールドが引き継いでいます。同社は新たな保護飼育施設を計画しており、候補地は札幌近郊の3か所ですが、用地交渉に時間がかかっていると報じられています。",
-            "運営会社の代表は報道機関の取材に対し、すぐの撤去は難しく、年内も厳しいとの見方を示しています。"
-          ],
-          "sources": [
-            {
-              "name": "HTB北海道ニュース（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/ee7f3e047abc15a434bc2fa90fb99f92abdc35b6"
-            },
-            {
-              "name": "北海道ニュースUHB",
-              "url": "https://www.uhb.jp/news/single.html?id=56444"
-            },
-            {
-              "name": "テレビ朝日系（ANN）",
-              "url": "https://www.home-tv.co.jp/news/content/?news_id=000544280"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "市街化調整区域とは",
-              "body": "都市計画法は、街の区域を、積極的に市街地にする市街化区域と、市街化を抑える市街化調整区域に分けています。調整区域で建物を建てるには原則として開発許可などが必要で、無許可の建築は是正の対象になります。農地や山林を守り、道路や下水道を整備する範囲を広げすぎないための仕組みです。"
-            },
-            {
-              "title": "是正の最後の手段",
-              "body": "除却命令に従わない場合、行政は刑事告発や、所有者に代わって撤去する行政代執行に進むことができます。ただ代執行は費用と手間が大きく、実際に使われる例は多くありません。今回は建物の中に動物がいるため、移送先の確保が先に必要になる点で、一般の違法建築の是正よりも手順が複雑です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "HTB北海道ニュース（Yahoo!ニュース）",
-          "sourceURL": "https://news.yahoo.co.jp/articles/ee7f3e047abc15a434bc2fa90fb99f92abdc35b6",
-          "shoComment": "",
-          "en": {
-            "title": "Illegal buildings still stand at Sapporo's North Safari zoo after the removal deadline passes",
-            "summary": "The deadline to remove buildings put up without permission in a zone where construction is restricted passed on October 31. With animals and structures still on site, the city of Sapporo inspects on November 2 and is also considering a criminal complaint.",
-            "body": [
-              "The deadline set in a demolition order issued by the city of Sapporo, the largest city on the northern island of Hokkaido, passed on October 31 for illegal buildings at North Safari Sapporo, a zoo in the city's Minami Ward. Several TV stations reported that animal enclosures and other buildings were still standing on the former zoo grounds when the deadline arrived.",
-              "The facility built animal housing and other structures without permission in an urbanization control area, where construction is in principle not allowed, and operated there for about 20 years. On March 23, the city ordered the operating company to remove all 37 illegal buildings by the end of October. At the city's on-site inspection on October 9, 25 buildings were reportedly still standing.",
-              "What makes removal difficult is the animals still on the grounds. As of the end of September, about 220 animals remained. The city is conducting an on-site inspection today, November 2, to check on the buildings and the animals, and says it may consider steps such as filing a criminal complaint depending on what it finds."
-            ],
-            "commentary": "“These are buildings with animals actually living in them, so there's a limit to how fast we can remove them.” That's what the operator has argued. And that's what makes this case so difficult. Normally, correcting an illegal building is over once the building comes down. But here, the animal housing itself is home to about 220 living creatures. Before you can demolish it, you have to build somewhere for them to move. The company that took over the animals' care is planning a new facility, but negotiations for candidate sites have reportedly run into trouble. An urbanization control area is a zone where a line has been drawn saying that, as a rule, nothing gets built here, so that cities don't sprawl endlessly. In Japan, it's thanks to that line that the farmland and woods near people's homes don't suddenly turn into housing developments. For about 20 years, the zoo kept operating on the restricted side of that line. The longer a violation goes on, the more time and money it takes to undo. What should a system for catching and stopping violations early look like?",
-            "briefing": [
-              "The city's March demolition order covered 37 buildings. The city said 25 remained at its October 9 inspection, but the operating company's representative has put the number of remaining buildings at 22, so the figures don't match.",
-              "Care of the remaining animals has been taken over by Hokkaido Animal World. The company is planning a new protective care facility, with three candidate sites near Sapporo, but land negotiations are reportedly taking time.",
-              "The operating company's representative told reporters that immediate removal would be difficult and that even finishing within the year would be hard."
-            ],
-            "hojosen": [
-              {
-                "title": "What an urbanization control area is",
-                "body": "Japan's City Planning Act divides urban areas into urbanization promotion areas, where development is actively encouraged, and urbanization control areas, where it is held back. Building in a control area generally requires a development permit or similar approval, and unpermitted construction is subject to enforcement. The system protects farmland and forests and keeps the area that roads and sewers must serve from spreading too far."
-              },
-              {
-                "title": "Enforcement's last resort",
-                "body": "If an owner does not comply with a demolition order, the government can file a criminal complaint or move to administrative execution by proxy, in which it removes the structures itself in place of the owner. But execution by proxy is costly and labor-intensive, and it is not often used in practice. Here, because animals are inside the buildings, somewhere to move them has to be secured first, which makes the process more complicated than ordinary enforcement against illegal buildings."
-              }
-            ]
-          },
-          "namesEn": {
-            "HTB北海道ニュース（Yahoo!ニュース）": "HTB Hokkaido News (Yahoo! News)",
-            "テレビ朝日系（ANN）": "TV Asahi Network (ANN)",
-            "北海道ニュースUHB": "Hokkaido News UHB"
-          }
-        },
-        {
-          "id": "issue-2026-11-02-s3",
-          "number": 3,
-          "title": "シドニーに新博物館「パワーハウス・パラマタ」 日仏ユニットのモロー・クスノキ設計で7日開館",
-          "summary": "シドニー西部のパラマタに、延べ約3万m2の新博物館が11月7日に開館します。設計はパリを拠点とする日仏の建築家ユニット、モロー・クスノキです。",
-          "body": [
-            "オーストラリア・シドニー西部のパラマタで、新しい博物館「パワーハウス・パラマタ」が11月7日に開館します。ニューサウスウェールズ州政府が整備を進めてきた施設で、延べ床面積は約3万m2です。",
-            "設計は、パリを拠点にフランスと日本の建築家が組むユニット「モロー・クスノキ」が主任設計者を務め、オーストラリアの建築事務所ジェントンが現地設計者として加わりました。モロー・クスノキは2019年に国際設計競技で選ばれ、当初は2025年の完成を予定していました。建物はレンドリースの施工で2026年4月に完成し、その後は展示の設営や周辺の公共空間の仕上げが進められてきました。",
-            "開館時には5つの展覧会が始まります。そのうち「Task Eternal」と「The Mall」の2つは、OMAの研究部門AMOと、中国のOPEN Architectureという建築事務所が展示デザインに協力しています。"
-          ],
-          "commentary": "建物の外側を、細かな格子の骨組みがすっぽり覆っています。設計したモロー・クスノキは、フランス人のニコラ・モローさんと、日本人のヒロコ・クスノキさんがパリで組むユニットです。日本の建築家が海外のコンペで大きな公共施設を勝ち取る例は、隈研吾さんやSANAAが有名ですよね。でも実は、ヨーロッパを拠点に、日本人と外国人が組んで世界のコンペに挑むチームも少なくないんです。外骨格というのは、柱や梁を建物の内側に隠さず、外の面に出してしまう考え方です。カニの殻を想像するとわかりやすいと思います。殻が体を支えるぶん、中身は自由に使える。博物館のように、大きな展示物を入れ替え続ける建物とは相性がいいやり方なんです。2019年のコンペから7年。日本ゆかりの建築家の名前が海外の大型施設に並ぶ、そういう時代なんだと思います。",
-          "briefing": [
-            "パラマタはシドニー中心部から西へ離れた都市で、パワーハウスはもともと中心部のウルティモに本館を構える博物館です。新館は州政府のインフラ部局が整備事業を担いました。",
-            "延べ床面積は、ArchDailyや美術手帖が約3万m2と伝える一方、州政府の事業ページは博物館部分を1万8000m2としており、数え方の違いがあるとみられます。",
-            "開館記念の展覧会には「Task Eternal」「The Mall」「The Dark」などが並びます。開館に合わせたフェスティバルでは、設計者のモロー・クスノキの2人も登壇者として紹介されています。"
-          ],
-          "sources": [
-            {
-              "name": "Infrastructure NSW（公式）",
-              "url": "https://www.infrastructure.nsw.gov.au/projects-nsw/completed/powerhouse-parramatta/"
-            },
-            {
-              "name": "ArchDaily",
-              "url": "https://www.archdaily.com/1183902/oma-amo-and-open-architecture-design-opening-exhibitions-for-powerhouse-parramatta-in-sydney-australia"
-            },
-            {
-              "name": "美術手帖",
-              "url": "https://bijutsutecho.com/magazine/news/headline/32943/pictures/1"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "郊外に文化施設を",
-              "body": "パワーハウス・パラマタは、文化施設が集まりがちな都心ではなく、人口が増える西部郊外に大型の博物館を置く計画として進められてきました。都心から離れた場所に文化の拠点をつくり、街の重心を動かそうとする試みは、各国の大都市で見られます。"
-            },
-            {
-              "title": "展示も建築家が",
-              "body": "開館展のうち2つは、建築設計事務所が展示デザインに協力しています。建物だけでなく、中で見せる展示の空間まで建築家が手がける例は、近年の美術館・博物館で増えています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "Infrastructure NSW（公式）",
-          "sourceURL": "https://www.infrastructure.nsw.gov.au/projects-nsw/completed/powerhouse-parramatta/",
-          "shoComment": "",
-          "en": {
-            "title": "Moreau Kusunoki's Powerhouse Parramatta museum opens November 7 in western Sydney",
-            "summary": "A new museum of about 30,000 m² (323,000 sq ft) opens on November 7 in Parramatta, in western Sydney. It was designed by Moreau Kusunoki, a Paris-based practice formed by French and Japanese architects.",
-            "body": [
-              "Powerhouse Parramatta, a new museum in Parramatta in western Sydney, Australia, opens on November 7. The project was developed by the New South Wales state government, and the building has a total floor area of about 30,000 m² (323,000 sq ft).",
-              "Moreau Kusunoki, a Paris-based practice formed by a French architect and a Japanese architect, served as lead designer, with the Australian firm Genton joining as local architect. Moreau Kusunoki was selected through an international design competition in 2019, and completion was originally planned for 2025. Built by Lendlease, the building was completed in April 2026, and since then work has continued on installing the exhibitions and finishing the surrounding public spaces.",
-              "Five exhibitions open with the museum. For two of them, “Task Eternal” and “The Mall,” the exhibition design was supported by AMO, the research arm of OMA, the firm founded by Rem Koolhaas, and by OPEN Architecture, an architecture firm from China."
-            ],
-            "commentary": "A fine lattice framework wraps the whole outside of the building. Moreau Kusunoki, the practice behind it, is a duo based in Paris: Nicolas Moreau from France and Hiroko Kusunoki from Japan. When Japanese architects win big public projects in competitions abroad, the famous examples are Kengo Kuma and SANAA, right? But actually, there are quite a few teams based in Europe where Japanese and non-Japanese architects join forces to compete worldwide. An exoskeleton like this means you don't hide the columns and beams inside the building; you put them out on the exterior. Picture a crab's shell and it's easy to understand. Since the shell holds up the body, the inside is free to use however you like. That's a good fit for a building like a museum, which keeps swapping large exhibits in and out. Seven years since the 2019 competition. I think we're in an era when the names of architects with ties to Japan show up on major facilities overseas.",
-            "briefing": [
-              "Parramatta is a city some distance west of central Sydney. The Powerhouse is a museum whose main site is in Ultimo, in central Sydney. The new museum was delivered by the state government's infrastructure agency.",
-              "ArchDaily and the Japanese art magazine Bijutsu Techo report the total floor area as about 30,000 m² (323,000 sq ft), while the state government's project page gives the museum portion as 18,000 m² (194,000 sq ft). The difference appears to come from how the space is counted.",
-              "The opening exhibitions include “Task Eternal,” “The Mall” and “The Dark.” The festival marking the opening also lists the two architects of Moreau Kusunoki among its speakers."
-            ],
-            "hojosen": [
-              {
-                "title": "Culture in the suburbs",
-                "body": "Powerhouse Parramatta was planned to put a large museum not in the city center, where cultural facilities tend to cluster, but in the growing western suburbs. Building cultural hubs away from the center to shift a city's center of gravity is an approach seen in major cities in many countries."
-              },
-              {
-                "title": "Architects design the shows, too",
-                "body": "Architecture firms helped design two of the opening exhibitions. Architects shaping not just the building but also the exhibition spaces inside it has become more common at art museums and museums in recent years."
-              }
-            ]
-          },
-          "namesEn": {
-            "Infrastructure NSW（公式）": "Infrastructure NSW (official)",
-            "美術手帖": "Bijutsu Techo"
           }
         }
       ]
