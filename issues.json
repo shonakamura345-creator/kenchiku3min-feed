@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "JAPAN BUILD TOKYO（公式・出展社一覧）",
           "sourceURL": "https://www.japan-build.jp/tokyo/ja-jp/search/2026ui1202/directory.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "JAPAN BUILD TOKYO, a trade show for construction tech, opens today with a new physical AI zone",
+            "summary": "JAPAN BUILD TOKYO, a show of advanced technology for architecture, civil engineering and real estate, opened on Dec 2 at Tokyo Big Sight, the city's largest convention center. It runs through Dec 4.",
+            "body": [
+              "\"JAPAN BUILD TOKYO: Advanced Technology Expo for Architecture, Civil Engineering and Real Estate,\" a trade show gathering new technology in those fields, opened on Dec 2 at Tokyo Big Sight, the convention center on Tokyo's waterfront. This is the 11th edition. It runs for three days through Dec 4, from 10 a.m. to 5 p.m.",
+              "The show is made up of 10 specialist exhibitions, including the Construction DX Expo, the Housing DX Expo, the Real Estate Tech Expo and the Smart Building Expo, with more than 500 exhibiting companies. (DX stands for digital transformation.) This year adds three new zones: physical AI for construction, surveying and drones, and smart buildings.",
+              "A seminar program of 60 talks also runs during the show. The talks are free, but they require advance registration separate from the visitor registration. Scheduled talks include one by a Shimizu Corporation engineer on reducing labor in tunnel construction, and one on the latest in 3D printers for construction."
+            ],
+            "commentary": "One of the highlights this year is the new physical AI zone. A chatbot that answers your questions lives inside a screen, right? Physical AI is AI with a body that moves around in real space. Think of a robot vacuum that learns the shape of your room and scoots around, then scale it up to a construction site. Why is this a pillar of a construction trade show? As I said on my show, Japan's construction industry is said to be on track to lose 1.22 million workers by 2040. Drawing plans, measuring, walking the site on patrol. How much of the work that has always taken human hands can be handed over to machines? This show is where companies bring their answers and show them to each other. More than 500 companies, 60 seminar talks. It runs for three days, through Dec 4.",
+            "briefing": [
+              "The organizer's official X account describes it as \"one of Japan's largest, with 550 exhibitors.\" The exhibitor list on the official website, however, shows 516 companies, so the figure varies depending on how co-located shows are counted.",
+              "On Dec 2, a special session titled \"Will the top technology of the Construction DX Awards change construction sites?\" is scheduled.",
+              "The Construction DX Expo also held an extra edition, \"Construction DX Expo Plus,\" at Tokyo Big Sight on July 1 to 3 this year. The organizer pointed to challenges such as managing drawings, sharing site progress and labor shortages, and invited visitors from every kind of job."
+            ],
+            "hojosen": [
+              {
+                "title": "AI that walks the site",
+                "body": "On Nov 8 we reported that Obayashi Corporation and Tohoku University had set up a research institute for physical AI that can also hold up in disasters. In July this year, Shimizu Corporation also ran a trial at the construction site of Torch Tower, in front of the Nihonbashi exit of Tokyo Station, in which a humanoid robot holding a camera patrolled a set route. Japan's general contractors are stepping up research into using AI robots for site work such as patrols and painting."
+              },
+              {
+                "title": "The government steps in too",
+                "body": "On Nov 9 we covered the government's new cross-ministry task force on the shortage of construction workers. It plans to put together policies by the end of the year to support the construction of AI and semiconductor plants. The labor-saving technology on display at the show is positioned as one answer to this shortage."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-02-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "東京新聞",
           "sourceURL": "https://www.tokyo-np.co.jp/article/531263",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Yokohama flower expo shows press its Kengo Kuma-supervised theme pavilion of interlocking CLT",
+            "summary": "The organizer of the international horticultural expo opening in Yokohama next March showed the press the progress on four facilities, including the theme pavilion Nekko, whose design was supervised by Kengo Kuma.",
+            "body": [
+              "On Nov 26, the association organizing the 2027 International Horticultural Expo (GREEN x EXPO 2027) showed reporters facilities under construction at the venue, which spans Seya and Asahi wards in Yokohama, the port city just south of Tokyo. The four facilities were the theme pavilion Nekko (\"roots\"), the horticulture culture pavilion Irohaniwa, the indoor exhibition hall Hanameguri, and the Japanese Government Garden.",
+              "The theme pavilion is a timber building whose design was supervised by architect Kengo Kuma. It combines CLT (cross-laminated timber) panels in an alternating pattern, with the timber members growing thinner toward the roof. The way the wood is assembled is reported to express the way plants grow. The Japanese Government Garden is the largest exhibit at the venue, at about 2.5 hectares (6.2 acres). It will have two buildings and a garden, and will use Komatsu stone from the town of Manazuru and 14 varieties of cherry trees to create a \"Japanese garden of the Reiwa era,\" the name of Japan's current imperial era.",
+              "In the area managed by the association, work on the building structures is largely wrapping up, and road paving and landscaping will follow. Planting of flowers starts in December and is expected to peak around February. The expo runs from March 19 to Sept 26, 2027."
+            ],
+            "commentary": "You stack wooden boards, changing the direction of the grain each time. That's how CLT is made. As I said in a video introducing a CLT factory in Tottori, a single board of wood tends to warp and crack. But if you alternate the direction, lengthwise, crosswise, lengthwise, the forces trying to warp it cancel each other out, and you get one strong panel. It's easiest to picture as a very thick sheet of plywood. The theme pavilion Nekko goes a step further and assembles those panels in an alternating pattern, getting thinner toward the roof. Like roots and stems growing up from the ground, the way the wood is put together itself expresses how plants grow. It's a building whose structure tells the theme of the exhibit. I think we'll see more large timber buildings from here on. An expo is a place where many people can experience such spaces with their own bodies. Next March, what kind of light will fall when you stand under that woodwork? I'm happy to keep watching patiently until it opens.",
+            "briefing": [
+              "The venue is the former site of the Kamiseya communications facility. The nicknames Nekko for the theme pavilion, Irohaniwa for the horticulture culture pavilion and Hanameguri for the indoor exhibition hall were chosen through a public call for names, and the association announced them on Sept 15.",
+              "The horticulture culture pavilion conveys the aesthetics and techniques of Japanese gardening handed down since the Edo period (1603-1868), through real objects and hands-on experiences. The association has also released an image of an exhibit themed on \"Edo-era nurseries and flower gardens.\"",
+              "Under the motto \"Plants at the center,\" the theme pavilion is preparing exhibits where visitors can see, touch and learn about the power of plants and Japan's traditional view of nature."
+            ],
+            "hojosen": [
+              {
+                "title": "From Expo to flower expo",
+                "body": "At Expo 2025 Osaka, Kansai, the timber Grand Ring became the symbol of the venue. At the Yokohama horticultural expo that follows, timber was again chosen for the main exhibition facilities. Expo buildings have also served as testing grounds where many people can experience new construction methods."
+              },
+              {
+                "title": "What CLT is",
+                "body": "CLT is a thick panel made by gluing layers of sawn boards so that the grain of each layer runs at right angles to the next. It can be used directly for floors and walls, and it has spread as a material that makes mid- and high-rise timber buildings possible."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-02-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "Memphis Art Museum（公式）",
           "sourceURL": "https://www.memphisartmuseum.org/press-releases/memphis-art-museum-unveils-inaugural-art-program-major-new-commissions-ahead-of-december-6-opening",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Memphis Art Museum's new Herzog & de Meuron building opens Dec 6, free for local residents",
+            "summary": "The Memphis Art Museum in Tennessee opens its new building on the Mississippi River on Dec 6. The building is made mainly of wood, and residents of the local county get free admission.",
+            "body": [
+              "The Memphis Art Museum (formerly the Memphis Brooks Museum of Art) in Memphis, Tennessee, opens in its new downtown building on Sunday, Dec 6. It was designed by the Swiss architecture firm Herzog & de Meuron, with local firm archimania serving as architect of record, the firm with legal responsibility for the design on site.",
+              "The new building stands on a bluff overlooking the Mississippi River, with a total floor area of about 11,475 m² (123,500 sq ft). It is built mainly of mass timber, large structural members made from glued laminated wood, and includes a rooftop art park, a riverfront amphitheater and a courtyard open to the community.",
+              "Opening day will be held as a free grand opening celebration. The museum says admission will be free in perpetuity for residents of Shelby County, which includes the city of Memphis."
+            ],
+            "commentary": "At this museum on a bluff above the river, many of the columns and floors are wood. Mass timber means thin boards glued together, many at a time, into thick, large wooden members. Picture stacking dozens of cutting boards into a single column. Building a museum of more than 10,000 m² (108,000 sq ft) mainly from wood is a big challenge, even outside Japan. The other thing that catches the eye is the policy of free admission forever for county residents. The design includes places you can enter without buying a ticket, like the rooftop art park, the amphitheater and the courtyard. The building is opened up not just as galleries, but as a place where people in the city can drop by in their daily lives. Is it the shape of the building or the price of admission that lowers the barrier at a museum's entrance? And who should pay for it? What do you think?",
+            "briefing": [
+              "The new building is at the corner of Front Street and Union Avenue downtown. Its floor area has been announced as 123,500 square feet.",
+              "The museum is closed on Tuesdays and Wednesdays. Tickets go on sale on Dec 6 on the museum's official website and at the door.",
+              "Construction was reported to have started in July 2023, and in January this year the museum released construction photos and updated renderings."
+            ],
+            "hojosen": [
+              {
+                "title": "A link to Japan",
+                "body": "In Japan, Herzog & de Meuron is known for designing the Prada Aoyama store (2003) on Tokyo's Omotesando avenue. This museum is an example of the same firm taking on a large timber public building."
+              },
+              {
+                "title": "Timber museums",
+                "body": "As with the Yokohama horticultural expo's theme pavilion covered in this same issue, the move to build large public buildings from wood is spreading both in Japan and abroad. One reason often given is that making the materials emits less carbon dioxide than steel or concrete."
+              }
+            ]
+          }
         }
       ]
     },
