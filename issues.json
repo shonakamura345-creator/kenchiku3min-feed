@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-03",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-03-s1",
+          "number": 1,
+          "title": "大阪城の東・森之宮に1万人超のアリーナ 大阪メトロ、三菱地所など5社を優先交渉権者に",
+          "summary": "大阪メトロは11月30日、大阪城東部地区の開発で、1万人以上が入るアリーナを核にする区画の優先交渉権者に三菱地所など5社を選びました。",
+          "body": [
+            "大阪メトロは11月30日、大阪城の東側に広がる「大阪城東部地区」の1.5期開発のうち、B地区の事業を担う優先交渉権者を選んだと発表しました。選ばれたのは三菱地所を代表とするグループです。三菱地所レジデンス、丸紅都市開発、チケット販売のぴあ、コンサートの興行を手がけるLive Nation Japanを加えた5社で構成されています。",
+            "場所は大阪市城東区森之宮一丁目で、敷地面積は約2万2000平方メートルです。収容規模1万人以上の多目的アリーナを核にした開発を計画しています。今後、大阪メトロとグループが協議を進め、事業の中身を具体的に詰めていきます。",
+            "このB地区は、2025年度に大阪メトロと大阪公立大学が事業者を募集した際、応募がなく公募が取りやめになった経緯があります。その後、地区ごとに個別に進める方針に切り替え、今回の選定にこぎつけました。"
+          ],
+          "commentary": "1万人が一度に帰る場面を想像してみてください。皆さんもライブの帰り、駅の改札までなかなか進めなかったことがありますよね。アリーナの計画で実はいちばん難しいのは、客席よりもこの「帰り道」なんです。だから大きなアリーナは、駅とセットで考えます。森之宮では、大阪メトロ中央線を約1.1km延ばした新駅が、2028年春に開業する予定です。駅をつくる会社が、駅前の土地の使い道も決める。電車で来て電車で帰る人の流れまで、一つの計画の中で描けるのが、この開発の強みだと思います。一度は応募ゼロで止まった区画でした。チケットのぴあと、ライブ興行のLive Nation Japanを加えた5社で、ようやく動き出します。敷地は約2万2000平方メートルです。",
+          "briefing": [
+            "大阪メトロは、中央線の森ノ宮駅から約1.1km線路を延ばした先に「（仮称）森之宮新駅」をつくる計画で、2024年に国から軌道事業の特許を取得しています。新駅の開業は2028年春の予定です。",
+            "大阪府と大阪市は、新駅の開業に合わせて駅ビルの整備や大規模なアリーナ・ホールの導入を進め、2028年春からのまちびらきを目指す方針を示してきました。",
+            "アリーナの事業費や開業の時期、アリーナ以外に何を併設するかは、今回の発表では明らかにされていません。"
+          ],
+          "sources": [
+            {
+              "name": "Osaka Metro（公式）",
+              "url": "https://subway.osakametro.co.jp/news/news_release/20261130_barea.php"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2160613.html"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/web-kan/1317246"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "大阪にアリーナ続々",
+              "body": "大阪市浪速区のクボタ旧本社跡地でも、三井不動産と関電不動産開発が、収容約1万2500人の多目的アリーナを核にした複合開発「Kubota field」を進めています。開業は2032年以降の予定です。関西では大型のスポーツや音楽イベントを開けるアリーナが足りないとされ、民間の大きな計画が相次いでいます。"
+            },
+            {
+              "title": "駅から街をつくる",
+              "body": "森之宮新駅は、大阪メトロの車両基地の跡地に生まれる新しい街の玄関口として計画されています。大勢が一度に集まって一度に帰るアリーナは、駅からの近さと人の流れのさばき方で、使い勝手が大きく変わります。鉄道会社が駅と街を一緒に計画する進め方は、関西の私鉄が長く得意としてきたやり方でもあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "Osaka Metro（公式）",
+          "sourceURL": "https://subway.osakametro.co.jp/news/news_release/20261130_barea.php",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-03-s2",
+          "number": 2,
+          "title": "吉祥寺の武蔵野公会堂、改修をやめて解体へ 1964年開館、小さめの暫定施設と広場に",
+          "summary": "武蔵野市は、資材高騰で入札を中止していた武蔵野公会堂の改修を取りやめ、解体して面積を抑えた暫定施設と広場を整える方向で検討に入りました。",
+          "body": [
+            "東京都武蔵野市は11月25日の市長定例記者会見で、吉祥寺南町にある武蔵野公会堂について、予定していた改修工事を取りやめ、建物を解体する方向で検討していることを明らかにしました。跡地には、今より面積を抑えた暫定的な文化施設と広場を整備する考えで、2030年度のオープンを目指します。",
+            "公会堂は1964年に開館し、60年以上がたって老朽化が進んでいました。市は改修工事を発注する予定でしたが、中東情勢の悪化による資材価格の高騰や調達の不確実さを理由に、今年4月に入札手続きを中止していました。事業費は予算ベースで約35億円にのぼる見込みでした。",
+            "市は7月と10月の市議会の全員協議会で議論を重ねたうえで、休館が長引くのを避け、吉祥寺のパークエリアのまちづくりへの影響を抑えるため、解体の方向性を示しました。ただし、まだ最終決定ではありません。市は今後、基本計画を早めに改定する方針です。"
+          ],
+          "commentary": "築60年を超えた建物を、あと何年使うのか。武蔵野市の資料が示した答えは「残り約17年」でした。築80年まで使う前提で数えると、改修しても働けるのは17年ほど。そこに予算ベースで約35億円がかかります。古い車に大きな修理代をかけるか、乗り換えるかの判断に近いんです。改修で壁や設備は新しくなっても、骨組みの年齢は戻りません。だから修理代は「あと何年使えるか」で割って考えます。今回は、その割り算が合わなかった。ただ、公会堂は吉祥寺の駅近くで60年以上使われてきたホールです。次の暫定施設は、今より小さくなります。何を残して、何を手放すのか。その線を引くのは行政なのか、使ってきた市民なのか、皆さんはどう思いますか。",
+          "briefing": [
+            "市の資料は、築80年まで使う前提では、改修後に使える期間は残り約17年だと整理しています。その期間に対して事業費が大きく膨らむことに、市民の理解を得るのは難しいと判断しました。",
+            "市は入札を止めた理由として、石油由来の主な建築資材の供給不足が起き始め、工期が延びたり、工事が途中で止まったりするおそれがあったことも挙げていました。",
+            "公会堂は現在、当面の間閉館しています。暫定施設の具体的な規模や設備は、これから検討される段階です。"
+          ],
+          "sources": [
+            {
+              "name": "武蔵野市（公式資料）",
+              "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/053/515/20260513-1.pdf"
+            },
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/531587"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/archives/1315299"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "縮める公共建築",
+              "body": "11月30日号では、北海道八雲町が新庁舎の床面積を約6150平方メートルから約4700平方メートルに縮める素案を示したことを、11月10日号では富山県高岡市が全面新築から耐震補強まで7つの案を議会に示したことをお伝えしました。建設費の高騰を受けて、自治体が公共施設の規模や進め方を見直す動きが各地で続いています。"
+            },
+            {
+              "title": "直すか、建て直すか",
+              "body": "古い建物を改修するか建て替えるかは、工事費の大きさだけでは決まりません。改修した後に何年使えるか、その間の維持費はいくらかを合わせて比べます。武蔵野市が「残り約17年」を判断の材料に挙げたのは、この考え方に沿ったものです。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "武蔵野市（公式資料）",
+          "sourceURL": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/053/515/20260513-1.pdf",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-03-s3",
+          "number": 3,
+          "title": "土を3Dプリントした壁で熊本地震の復興住宅 Lib Work、国交省の次世代住宅事業に採択",
+          "summary": "熊本の住宅会社Lib Workが、土を主原料にした3Dプリント土壁の戸建てで国の補助事業に採択されました。完成後は地震の被災者向けに販売します。",
+          "body": [
+            "熊本県の住宅会社Lib Work（リブワーク）は12月2日、土を主な原料にした3Dプリント土壁を使う震災復興住宅の実証プロジェクトが、国土交通省の「次世代住宅プロジェクト2026（第2回）」に採択されたと発表しました。第2回の採択は2事業者でした。",
+            "計画では、柱や梁などの主な構造を木造とし、3Dプリンターで造形した土壁を組み合わせた戸建て住宅を1棟建てます。施工のしやすさや住み心地、耐久性などを確かめます。完成後はしばらくモデルハウスとして使い、その後、今年7月に起きた令和8年熊本地震で被災した人に向けた復興住宅として販売する計画です。",
+            "同社は2025年、熊本県山鹿市に、土を主原料とした約100平方メートルの3Dプリント住宅「Lib Earth House model B」を完成させています。今回の土壁には、その開発で培った材料技術を使います。"
+          ],
+          "commentary": "お城の土塀や、古い蔵の白い壁の中身。日本の家は昔から、土で壁をつくってきました。土壁は、梅雨には湿気を吸って、乾いた日には吐き出すんです。押し入れの除湿剤が、壁一面に広がっているようなものだと思ってください。ただ、土を何度も塗り重ねる左官の仕事は手間がかかります。皆さんの周りでも、土壁の家を建てる話はあまり聞かないですよね。そこを3Dプリンターに任せようというのが、今回の試みです。ケーキにクリームを絞るように、ノズルから土を少しずつ積み上げて壁にします。値段も完成の時期も、まだ発表されていません。それでも、地震で家を失った人が実際に暮らす家として、まず1棟で確かめる。新しい工法が試作から暮らしの側へ一歩進む、そういう段階に来たんだと思います。",
+          "briefing": [
+            "令和8年熊本地震は、7月28日午後4時27分ごろ、熊本県熊本地方の深さ16kmを震源に起きたマグニチュード7.1の地震です。宇城市と氷川町で震度7を観測しました。",
+            "土壁の材料には、同社が特許（第7784587号）を取った技術を使います。前身のmodel Bは、木の軸組に土のプリント壁を組み合わせるハイブリッド構法で、骨組みもプリント壁も耐震等級3相当の強度があるとしています。",
+            "model Bは、イタリアの3DプリンターメーカーWASPと組んで開発され、6000万円で販売予約を受け付けたと報じられました。今回の復興住宅の価格や完成時期は、発表では明らかにされていません。",
+            "次世代住宅プロジェクトは、先導的な住まいづくりの取り組みを国が支援する事業です。調査設計の費用や建設工事費、効果の検証にかかる費用などの2分の1を補助します。"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省（公式）",
+              "url": "https://www.mlit.go.jp/report/press/house04_hh_001377.html"
+            },
+            {
+              "name": "PR TIMES（Lib Workの発表）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000185.000022440.html"
+            },
+            {
+              "name": "R.E.port",
+              "url": "https://www.re-port.net/article/news/0000082821/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "なぜ土の壁なのか",
+              "body": "土壁は、竹を編んだ下地に土を塗り重ねてつくる日本の伝統的な壁です。湿気を調整し、役目を終えれば土に還せる素材として見直されています。一方で、塗っては乾かすを繰り返すため工期が長く、手がける左官職人も減っています。3Dプリンターで壁を造形する方法は、その手間を機械に置き換える試みの一つです。"
+            },
+            {
+              "title": "被災地の住まい",
+              "body": "11月16日号では、能登半島地震で焼けた輪島の朝市通りに、地震後初めての建物として木造2階建ての店舗兼住宅が完成したことをお伝えしました。災害のあとの住まいづくりでは、早く建てることと、長く安心して暮らせることをどう両立するかが、各地で問われています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "国土交通省（公式）",
+          "sourceURL": "https://www.mlit.go.jp/report/press/house04_hh_001377.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-02",
       "date": "2026-12-02",
       "weekday": "水",
@@ -6910,235 +7057,6 @@
             "テレビ朝日系（ANN）": "TV Asahi Network (ANN)",
             "内閣府（公式）": "Cabinet Office (official)",
             "時事ドットコム": "Jiji.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-03",
-      "date": "2026-11-03",
-      "weekday": "火",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-03-s1",
-          "number": 1,
-          "title": "皇居三の丸尚蔵館がきょう全面開館 2期棟が加わり展示面積は約8倍、若冲の全30幅も",
-          "summary": "皇居東御苑の皇居三の丸尚蔵館が、2期にわたる建て替えを終えて11月3日に全面開館しました。展示室は3室になり、展示面積は以前の約8倍に広がります。",
-          "body": [
-            "皇室に伝わった美術品を収める皇居三の丸尚蔵館（東京・千代田区、皇居東御苑内）が、文化の日の11月3日に全面開館しました。前日の2日には報道陣に館内が公開されています。旧館を2期に分けて建て替える事業で、2023年11月3日に第1期棟が開館して現在の名前に改められ、旧館の跡地に建てられた第2期棟が今回加わりました。",
-            "全面開館で展示室は3室になり、展示面積は旧施設の約160m2から約8倍の約1300m2に広がりました。管理運営は宮内庁から国立文化財機構に移っています。隣には同時に「大手休憩所」が開業し、皇居で初めてのカフェが入ります。",
-            "開館を記念する特別展「皇居の至宝―美いづるところ」は2027年1月24日まで開かれます。伊藤若冲の《動植綵絵》全30幅がそろって並ぶほか、正倉院宝物が皇居で初めて一般に公開されます。"
-          ],
-          "commentary": "160m2から、約1300m2へ。旧館の展示室は、ちょっと広めのコンビニくらいの大きさでした。皇室に伝わった名品が数千点あるのに、一度に見せられるのはほんのひと握り。それを、建物を2回に分けて建て替えることで広げたのが今回の事業なんです。実は、この「2回に分ける」が肝でした。1期棟を先に建てて収蔵品の引っ越し先をつくり、空いた旧館を壊して、その跡に2期棟を建てる。美術品は預ける倉庫を探すのも大変なので、お店を開けたまま改装するような段取りになるんですよね。場所が皇居の中だというのも、ほかの美術館にはない条件です。石垣とお濠に囲まれた東御苑に、新しい建物を目立たせすぎずに置く必要がありました。若冲の30幅が一つの部屋に並ぶのは、この広さがあってこそです。特別展の会期は、2027年1月24日までです。",
-          "briefing": [
-            "設計は日建設計が担当しています。宮内庁は2016年に「三の丸尚蔵館増築・改修ほか設計業務」を同社に発注しており、2期にわたる建て替えを同じ設計者が通して手がけました。",
-            "第1期棟は2023年11月3日に開館し、このとき名前が「三の丸尚蔵館」から「皇居三の丸尚蔵館」に改められました。今回の全面開館は、そこからちょうど3年後の同じ文化の日にあたります。",
-            "特別展では、皇居で初めてとなる正倉院宝物の一般公開も行われます。"
-          ],
-          "sources": [
-            {
-              "name": "皇居三の丸尚蔵館（公式）",
-              "url": "https://shozokan.nich.go.jp/news/260904"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?k=2026110200758&g=soc&m=rss"
-            },
-            {
-              "name": "美術手帖",
-              "url": "https://bijutsutecho.com/magazine/news/report/33011"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "動かしながら建て替える",
-              "body": "収蔵品を抱えたまま美術館を建て替えるには、先に新しい収蔵庫をつくって引っ越し、空いた建物を壊すという手順が必要になります。今回も1期棟の完成から全面開館まで約3年をかけました。博物館や病院のように機能を止められない建物の更新では、この段階的な建て替えがよく使われます。"
-            },
-            {
-              "title": "宮内庁から国立へ",
-              "body": "三の丸尚蔵館はもともと宮内庁の施設でしたが、建て替えに合わせて管理運営が国立文化財機構に移されました。皇室の美術品を「国の文化財」として公開していく体制に切り替わったといえます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "皇居三の丸尚蔵館（公式）",
-          "sourceURL": "https://shozokan.nich.go.jp/news/260904",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo's imperial art museum Sannomaru Shozokan fully opens with eight times the gallery space",
-            "summary": "Sannomaru Shozokan, the museum of the Japanese imperial family's art collection in the East Gardens of the Imperial Palace in Tokyo, fully opened on November 3 after a two-phase rebuild. It now has three galleries and about eight times the exhibition space it had before.",
-            "body": [
-              "The Sannomaru Shozokan (the Museum of the Imperial Collections), which holds art passed down through Japan's imperial family, fully opened on November 3, Culture Day, a national holiday. The museum is in Tokyo's Chiyoda Ward, inside the East Gardens of the Imperial Palace, the part of the palace grounds in central Tokyo that is open to the public. The press was shown inside the day before, on November 2.",
-              "The project replaced the old museum in two phases. The Phase 1 building opened on November 3, 2023, when the museum took its current name, and the Phase 2 building, built on the site of the old museum, has now been added.",
-              "With the full opening, the museum has three galleries, and its exhibition space has grown about eightfold, from about 160 m² (1,700 sq ft) in the old facility to about 1,300 m² (14,000 sq ft). Management has moved from the Imperial Household Agency, the government body that handles the affairs of the imperial family, to the National Institutes for Cultural Heritage, which also runs the Tokyo and Kyoto National Museums. Next door, the Ote rest house opened at the same time, bringing the first cafe ever to the Imperial Palace.",
-              "A special exhibition on the treasures of the Imperial Palace marks the opening and runs until January 24, 2027. It brings together all 30 scrolls of Colorful Realm of Living Beings, the celebrated set of bird-and-flower paintings by the eighteenth-century Kyoto painter Ito Jakuchu. It is also the first time treasures from the Shosoin, the eighth-century imperial storehouse in Nara, have been shown to the public at the Imperial Palace."
-            ],
-            "commentary": "From 160 m² (1,700 sq ft) to about 1,300 m² (14,000 sq ft). The old galleries were about the size of a slightly roomy convenience store, the kind of konbini you find on every corner in Japan. The imperial family's collection includes thousands of masterpieces, yet only a tiny handful could be shown at any one time. This project widened that window by rebuilding the museum in two rounds. Here's the thing: splitting it in two was the key. First you build Phase 1 so the collection has somewhere to move. Then you tear down the emptied old building and put Phase 2 on its site. Finding a warehouse to store artworks is hard in itself, so the whole thing ends up like renovating a shop while keeping it open, right? The location adds a condition no other museum faces: it's inside the Imperial Palace. In the East Gardens, surrounded by stone walls and moats, the new building had to sit quietly without standing out too much. Jakuchu's 30 scrolls can hang together in one room only because of this extra space. The special exhibition runs until January 24, 2027.",
-            "briefing": [
-              "The design is by Nikken Sekkei. The Imperial Household Agency commissioned the firm in 2016 for design work on the extension and renovation of the Sannomaru Shozokan, so the same architect saw the two-phase rebuild through from start to finish.",
-              "The Phase 1 building opened on November 3, 2023, and at that point the museum's Japanese name gained the prefix Kokyo, meaning Imperial Palace. The full opening falls exactly three years later, on the same Culture Day.",
-              "The special exhibition also includes the first public showing of Shosoin treasures at the Imperial Palace."
-            ],
-            "hojosen": [
-              {
-                "title": "Rebuilding while staying open",
-                "body": "To rebuild a museum while it still holds its collection, you first build new storage, move everything in, and then demolish the emptied building. Here, about three years passed between the completion of the Phase 1 building and the full opening. This kind of phased rebuild is common when updating buildings that can't simply shut down, such as museums and hospitals."
-              },
-              {
-                "title": "From palace agency to national body",
-                "body": "The Sannomaru Shozokan was originally a facility of the Imperial Household Agency, but its management moved to the National Institutes for Cultural Heritage along with the rebuild. It marks a shift to a setup that presents the imperial family's art to the public as national cultural property."
-              }
-            ]
-          },
-          "namesEn": {
-            "時事ドットコム": "Jiji.com",
-            "皇居三の丸尚蔵館（公式）": "The Museum of the Imperial Collections, Sannomaru Shozokan (official)",
-            "美術手帖": "Bijutsu Techo"
-          }
-        },
-        {
-          "id": "issue-2026-11-03-s2",
-          "number": 2,
-          "title": "日建連と不動協、現場の休み方で溝 ゼネコンは「土日閉所」、不動産側は「シフト制」",
-          "summary": "ゼネコンの日建連と不動産大手の不動協が、担い手確保を巡る協議の中身を明らかにしました。育成費の負担では歩み寄る一方、休日の取り方では意見が分かれています。",
-          "body": [
-            "ゼネコンなどでつくる日本建設業連合会（日建連）と、不動産大手が加盟する不動産協会（不動協）が、建設業の担い手確保を巡る協議の状況を10月下旬に明らかにしました。両団体は今年、業界の枠を超えた初めての協議体を設けており、実務者レベルの幹事会で工期や働き方などの課題を話し合ってきました。",
-            "協議では、技能者などの担い手を育てる費用を、発注者である不動産業界も負担する仕組みを検討することについて、前向きな意見が出ました。一方で現場の休日の確保では、不動協が工期が延びるのを抑えるために交代で休む「シフト制」を提案したのに対し、日建連は交代要員の確保や引き継ぎの負担を理由に、現場ごと土日に閉める「土日閉所」を基本とする立場を示し、議論は平行線となっています。",
-            "両団体は2027年春をめどに対応方針を取りまとめる予定です。方針に沿って各社が任意で取り組むほか、両団体で政府に要望することも想定しています。"
-          ],
-          "commentary": "同じ「週休2日」でも、休み方は二通りあります。現場ごと土日に門を閉めるか、人を入れ替えながら現場は毎日動かすか。不動産会社の側から見ると、シフト制のほうが工期は延びにくいんです。ビルの完成が1カ月遅れれば、テナントの入居も家賃収入もそのぶん後ろにずれますから。ただ、ゼネコンの言い分にも理由があります。工事現場の仕事は、コンビニのレジ打ちのように誰が入っても同じ、とはいきません。昨日どこまで鉄筋を組んだか、どの職人さんに何を頼んだかを、毎日引き継ぐのは、想像以上に大変じゃないですか。もう一つ大事なのは、職人さん側の事情です。現場が土日に閉まっていれば、家族と休みを合わせられる。若い人に選ばれる仕事にするには、ここが効くと思うんです。工期とお金を出すのは発注者、人を集めて現場を回すのは施工者。休みの形を決めるのは、どちらなんでしょうね。",
-          "briefing": [
-            "日建連は2024年1月にも、時間外労働の上限規制が建設業に適用される「2024年問題」を前に、不動協に適正な工期の設定など働き方改革への協力を求めていました。今回の協議体は、その要請から一歩進んで、発注者と受注者が同じ席で課題を話し合う場です。",
-            "協議体では担い手確保のほか、建設費の上昇や供給力の確保など複数のテーマを扱っています。2026年度中には外国人材の獲得などをテーマに幹事会をさらに数回開く予定です。",
-            "取りまとめる方針には法的な拘束力はなく、各社が任意で取り組む形が想定されています。発注者側の費用負担がどこまで実際の契約に反映されるかが、今後の焦点になります。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC280EZ0Y6A021C2000000/"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=188838"
-            },
-            {
-              "name": "日本工業経済新聞",
-              "url": "https://www.nikoukei.co.jp/news/detail/563935"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "発注者が変わる番",
-              "body": "建設現場の週休2日はこれまで、主に国や自治体の公共工事で、工期や費用に休日分を見込む形で広がってきました。民間工事では発注者の理解が欠かせず、マンションやオフィスビルの大口発注者である不動産大手の姿勢が鍵を握ってきました。"
-            },
-            {
-              "title": "「閉所」と「休日」の違い",
-              "body": "建設業界では、技能者一人ひとりが週2日休む「週休2日（交代）」と、現場そのものを週2日閉める「4週8閉所」を区別して扱います。閉所のほうが休みが確実に取れる反面、工期は延びやすく、どちらを基本にするかで発注者と施工者の利害が分かれます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC280EZ0Y6A021C2000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's contractors and developers split over how construction sites should take days off",
-            "summary": "Nikkenren, the lobby group for Japan's general contractors, and Fudokyo, the association of major real estate developers, have disclosed where their talks on securing construction workers stand. They are moving closer on sharing training costs but disagree on how sites should take days off.",
-            "body": [
-              "The Japan Federation of Construction Contractors (Nikkenren), the main lobby group for Japan's general contractors, and the Real Estate Companies Association of Japan (Fudokyo), whose members include the country's largest developers, disclosed in late October where their talks on securing the construction workforce stand. This year the two groups set up their first-ever forum spanning the two industries, and a working-level steering committee has been discussing issues such as construction schedules and working conditions.",
-              "In the talks, there were positive views on considering a system in which the real estate industry, as the client that commissions the buildings, also shares the cost of training skilled tradespeople and other workers. On securing days off at construction sites, however, the two sides remain far apart. Fudokyo proposed a shift system, in which workers take turns having days off, to keep schedules from stretching out. Nikkenren, citing the difficulty of finding replacement workers and the burden of handovers, took the position that the basic approach should be closing entire sites on Saturdays and Sundays.",
-              "The two groups plan to draw up a policy by around spring 2027. Member companies would follow it on a voluntary basis, and the groups also expect to make joint requests to the government."
-            ],
-            "commentary": "Even under the same goal of two days off a week, there are two ways to take them. You either lock the gates of the whole site on weekends, or you keep the site running every day and rotate the people. From a developer's point of view, the shift system keeps schedules from slipping. If a building is finished a month late, tenant move-ins and rental income get pushed back by that much. But the contractors have their reasons too. Construction work isn't like running the register at a convenience store, where anyone who steps in does the same job. Handing over, every single day, how far the rebar got yesterday and which tradesperson was asked to do what is harder than you'd imagine, isn't it? One more important point is the workers' side. If the site is closed on weekends, they can line up their days off with their families. I think that's what will count in making this a job young people choose. The client sets the schedule and puts up the money; the builder gathers the people and runs the site. So which of them should decide what days off look like?",
-            "briefing": [
-              "In January 2024, ahead of the so-called 2024 problem, when caps on overtime work were set to start applying to the construction industry, Nikkenren had already asked Fudokyo to cooperate on work-style reform, including setting reasonable construction schedules. The new forum goes a step further, bringing clients and contractors to the same table to discuss these issues.",
-              "Besides securing workers, the forum covers several topics, including rising construction costs and maintaining the industry's capacity to build. The steering committee plans to meet several more times during fiscal 2026 (Japan's fiscal year runs April to March) on themes such as recruiting foreign workers.",
-              "The policy will not be legally binding; companies are expected to follow it voluntarily. The next question is how far the clients' share of costs will actually be reflected in real contracts."
-            ],
-            "hojosen": [
-              {
-                "title": "The client's turn to change",
-                "body": "Two days off a week at construction sites has spread so far mainly through public works commissioned by national and local governments, which build the days off into schedules and budgets. In private projects, the client's understanding is essential, so the stance of the big developers, the major clients for condominiums and office buildings, has been key."
-              },
-              {
-                "title": "Site closures vs. days off",
-                "body": "Japan's construction industry distinguishes between two days off a week on a rotating basis, where each worker takes two days off weekly, and closing sites eight days every four weeks, where the site itself shuts two days a week. Closures make days off more certain but tend to lengthen schedules, and which one becomes the norm is where the interests of clients and contractors split."
-              }
-            ]
-          },
-          "namesEn": {
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun",
-            "日本工業経済新聞": "Nihon Kogyo Keizai Shimbun",
-            "日本経済新聞": "Nikkei"
-          }
-        },
-        {
-          "id": "issue-2026-11-03-s3",
-          "number": 3,
-          "title": "竹中工務店が「宇宙建築推進室」を新設 月面インフラや自律施工の技術開発を本格化",
-          "summary": "竹中工務店が11月1日付で技術本部に「宇宙建築推進室」を設けました。宇宙での居住空間の設計や、人がいなくても進む施工技術などの開発を担います。",
-          "body": [
-            "竹中工務店は11月1日付で、技術本部に「宇宙建築推進室」を設置しました。宇宙建築の事業に経営資源を継続して投じるための、本格的な推進体制として位置づけています。",
-            "推進室は、宇宙での居住空間の設計・開発、人がその場にいなくても機械が工事を進める自律施工の技術、月面のインフラ整備などに関する技術開発を進めます。JAXA（宇宙航空研究開発機構）や海外の機関との連携も進める方針です。",
-            "同社ではこれまで、社内の有志による「竹中宇宙建築タスクフォース」が関連技術の開発や産学官の連携を担ってきました。新しい推進室は、この活動を発展させ、会社として宇宙建築の事業に責任を持つ組織となります。"
-          ],
-          "commentary": "月の上には、職人さんも重機のオペレーターもいません。地球からは約38万km、資材を運ぶだけでも大変です。だから宇宙建築では、「人がいなくても建つ」技術が真ん中に来るんです。たとえるなら、ロボット掃除機に家を建ててもらうようなもの。指示を受けた機械が、自分で地面を均したり、ブロックを積んだりする世界です。実は、この技術は地上の現場にもそのまま返ってきます。職人さんが足りない、夜間や危ない場所での作業を減らしたい。宇宙で鍛えた自律施工は、そうした地上の悩みにもそのまま効くはずなんです。もう一つは、暮らしの質です。狭い宇宙の居住空間で、どう窓を取り、どう光や緑を感じてもらうか。これは、住宅を設計するときの悩みとよく似ています。有志の集まりが、会社の正式な部署になる。宇宙建築も、そういう段階に入ったんだと思います。",
-          "briefing": [
-            "同社は2024年度から、東京大学、九州大学、JAXAが共同で進める月面ベースキャンプの研究開発に参画しています。宇宙で野菜を育てて食べるなど、居住空間の快適さに関わる研究にも取り組んできました。",
-            "国土交通省は文部科学省と連携し、月面での建設を見据えた「宇宙無人建設革新技術開発」を進めています。無人で施工する技術を地上の建設現場にも生かすことが狙いの一つです。",
-            "推進室の設置は、竹中工務店が10月に公表した11月1日付の機構改革の一つとして発表されました。前身のタスクフォースとは今後も連携しながら事業を進めます。"
-          ],
-          "sources": [
-            {
-              "name": "竹中工務店（公式）",
-              "url": "https://www.takenaka.co.jp/news/2026/10/10/"
-            },
-            {
-              "name": "デジタル建設ニュース",
-              "url": "https://digital-construction.jp/news/4167"
-            },
-            {
-              "name": "JAXA 有人宇宙技術部門",
-              "url": "https://humans-in-space.jaxa.jp/biz-lab/case/detail/003534.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "ゼネコンと宇宙",
-              "body": "国内の大手ゼネコンでは、月面での建設や居住を見据えた研究が少しずつ広がっています。国の無人建設の技術開発プロジェクトに参加する企業も多く、遠隔操作や自動化の技術は、まず地上の現場の人手不足対策として使われ始めています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "竹中工務店（公式）",
-          "sourceURL": "https://www.takenaka.co.jp/news/2026/10/10/",
-          "shoComment": "",
-          "en": {
-            "title": "Takenaka Corporation launches a space architecture office to develop lunar infrastructure",
-            "summary": "Takenaka Corporation, one of Japan's five largest general contractors, set up a Space Architecture Promotion Office in its technology division on November 1. It will develop designs for living spaces in space and construction technology that works without people on site.",
-            "body": [
-              "Takenaka Corporation, one of Japan's five largest general contractors, established a Space Architecture Promotion Office within its technology division on November 1. The company describes it as a full-fledged setup for continuing to invest management resources in the space architecture business.",
-              "The office will develop technology for designing living spaces in space, for autonomous construction, in which machines carry out the work without people present at the site, and for building infrastructure on the Moon. It also plans to work more closely with JAXA (the Japan Aerospace Exploration Agency) and with organizations overseas.",
-              "Until now, this work had been handled by the Takenaka Space Architecture Task Force, a volunteer group of employees that developed related technology and built partnerships with industry, academia and government. The new office builds on that activity and becomes the unit that takes corporate responsibility for the space architecture business."
-            ],
-            "commentary": "On the Moon, there are no tradespeople and no heavy-equipment operators. It's about 380,000 km (236,000 miles) from Earth, and just getting materials there is a huge job. That's why technology that lets things get built without people sits at the center of space architecture. Think of it as asking a robot vacuum to build your house. Machines take instructions, then level the ground and stack blocks on their own. Here's the interesting part: this technology comes straight back to construction sites on Earth. We're short on tradespeople, and we want less work at night and in dangerous places. Autonomous construction honed in space should help with exactly those problems here on the ground. The other part is quality of life. In a cramped living space in space, how do you place the windows, and how do you let people feel light and greenery? That's very similar to the questions you wrestle with when designing a house. A volunteer group becomes an official department of the company. I think space architecture has entered that stage.",
-            "briefing": [
-              "Since fiscal 2024, the company has taken part in research and development on a lunar base camp jointly led by the University of Tokyo, Kyushu University and JAXA. It has also worked on research into the comfort of living spaces, such as growing and eating vegetables in space.",
-              "The Ministry of Land, Infrastructure, Transport and Tourism (MLIT) is working with the Ministry of Education, Culture, Sports, Science and Technology (MEXT) on a program to develop innovative technology for unmanned construction in space, with construction on the Moon in mind. One of its aims is to apply unmanned construction technology to building sites on Earth as well.",
-              "The new office was announced as part of an organizational restructuring, effective November 1, that Takenaka disclosed in October. The office will keep working with the task force that preceded it."
-            ],
-            "hojosen": [
-              {
-                "title": "General contractors in space",
-                "body": "Among Japan's major general contractors, research aimed at building and living on the Moon is gradually spreading. Many companies take part in the national program for unmanned construction technology, and remote-control and automation technology is first being put to use at construction sites on Earth to deal with labor shortages."
-              }
-            ]
-          },
-          "namesEn": {
-            "JAXA 有人宇宙技術部門": "JAXA Human Spaceflight Technology Directorate",
-            "デジタル建設ニュース": "Digital Construction News",
-            "竹中工務店（公式）": "Takenaka Corporation (official)"
           }
         }
       ]
