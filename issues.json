@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "建設ニュース",
           "sourceURL": "https://www.constnews.com/?p=161904",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Construction starts on Ace Hotel Osaka, a 13-story, 179-room hotel on a long-vacant Dotonbori site",
+            "summary": "Mitsubishi Estate and Fujita began building a hotel on Dec 1 on part of the former New Japan Namba site in Dotonbori, Osaka's famous nightlife district. Ace Hotel, the US brand, will run it, with opening planned for 2029.",
+            "body": [
+              "On Dec 1, developer Mitsubishi Estate and general contractor Fujita began construction of a new hotel in Dotonbori 2-chome, in Osaka's Chuo Ward, under the working name Dotonbori 2-chome Hotel Project. It will be run by Ace Hotel, the lifestyle hotel brand founded in Seattle. It is the brand's first location in Osaka Prefecture and its third in Asia, after Kyoto and Fukuoka.",
+              "The building will be a 13-story steel structure with 179 guest rooms. The site covers about 2,000 m² (22,000 sq ft), and the total floor area is about 10,305 m² (111,000 sq ft). Besides the rooms, the plan includes several restaurants, a rooftop bar and a lobby, meant to be used not only by hotel guests but also by local residents and tourists. Completion is scheduled for January 2029, with the hotel set to open the same year.",
+              "The site is about a two-minute walk from Namba Station on the Osaka Metro subway. It is part of the former site of New Japan Namba, a leisure building, and had sat empty for a long time. After a company acquired the land in 2022, a plan for a 30-story mixed-use building was reported, but the land later passed to Mitsubishi Estate, and construction has now begun as a separate project."
+            ],
+            "commentary": "You probably think a hotel lobby is a place only guests are allowed into, right? Ace Hotel's idea is actually the opposite. The lobby, the restaurants and the rooftop bar are open to people who aren't staying there. In a Japanese house, it's like lending out the doiri, the earthen-floored entry space, so neighbors can stop in for a chat. From an architect's point of view, what really matters here is how the ground floor facing the street is designed. How much of the lobby you can see from the sidewalk, how low the step is, how light the door feels. Those small differences decide whether people get drawn in or just walk past. The site is a prime spot two minutes from Namba Station that sat empty for years. Thirteen stories, 179 rooms, and how much of that floor space will go to people from the neighborhood? A place to sleep that calls itself the city's living room. I think that's the kind of era hotels are in now.",
+            "briefing": [
+              "The developers are Mitsubishi Estate and Fujita. IAO Takeda Design is the architect and Fujita is the builder. Mitsubishi Jisho Sekkei is handling construction management, overseeing the schedule and costs on the owner's side, and Ace Hotel will operate the hotel.",
+              "In Fukuoka, it was decided in 2024 that Ace Hotel would open in a mixed-use building Mitsubishi Estate is developing in the Tenjin district. That hotel will have 192 rooms and is scheduled to open in 2027.",
+              "The exterior design, the number of restaurants, the size of the rooftop bar and room rates were not disclosed in this announcement."
+            ],
+            "hojosen": [
+              {
+                "title": "Hotels that open to the city",
+                "body": "Hotels that put lobbies and restaurants open to non-guests front and center are called lifestyle hotels. Rather than earning only from rooms, the idea is to draw people to the ground floor and the roof so the building itself becomes a gathering place for the city. In busy entertainment districts, how the edge between hotel and street is designed shapes a hotel's character."
+              },
+              {
+                "title": "A prime lot left empty",
+                "body": "After the New Japan Namba building was demolished, the land changed hands several times, and at one point a 30-story mixed-use tower was reported. With large developments being scaled back around Japan as construction costs rise, the site has finally moved to construction as a 13-story hotel."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-04-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "東京メトロ（公式）",
           "sourceURL": "https://www.tokyometro.jp/news/2026/224801.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo's Nakano Station opens a new west gate and a 19 m-wide passage over the tracks on Dec 6",
+            "summary": "Nakano City, JR East, Tokyo Metro and the UR Urban Renaissance Agency will open a new west ticket gate and a north-south passage over the tracks at Nakano Station, west of central Tokyo, at noon on Dec 6. The station building opens on Dec 9.",
+            "body": [
+              "Four organizations, Nakano City, East Japan Railway (JR East), Tokyo Metro and the UR Urban Renaissance Agency, will open a north-south passage and an elevated station building, a station concourse that sits above the tracks, on the west side of Nakano Station at noon on Dec 6. A new West Gate is located on the second floor of the elevated station building, and the new exits have been named Shin-Kitaguchi (New North Exit) and Shin-Minamiguchi (Momozonoguchi) (New South Exit).",
+              "The north-south passage is a pedestrian-only walkway that crosses the tracks to link the Nakano 3-chome and Nakano 4-chome neighborhoods. It is about 80 m (260 ft) long and 19 m (62 ft) wide. The station building has four elevators, eight escalators and an accessible restroom, among other facilities, and the West Gate will have seven ticket machines and eight fare gates. On the same day, part of the pedestrian deck in the New North Exit plaza, leading toward the Nakano Shiki no Mori district and the Kakoicho area, will also open.",
+              "Six shops inside the gates will open early on Dec 6. Atre Nakano, the station building integrated with the elevated station, is scheduled to open on Dec 9 with about 70 shops."
+            ],
+            "commentary": "Nineteen meters wide. That's about three-quarters of the long side of a school swimming pool. And a passage that wide crosses about 80 meters over the tracks. Train tracks are a road for trains, but for people on foot they act like a wall splitting a town into north and south. You've probably noticed you just never seem to go to the other side of the station, right? An elevated station puts a bridge over that wall and gathers the gates and the passage on the second floor. Once there's a way to cross north and south without going through the gates, the shops and parks on the other side suddenly become part of your neighborhood. Here's the thing: what matters most in a passage like this isn't its length but its width. Is there enough room for people heading both ways in the morning rush to pass each other without getting stuck? Four elevators and eight escalators are there to handle that flow too. If you're ever getting off at Nakano after the 6th, stand at the edge of the passage and compare how the north and south sides of town look.",
+            "briefing": [
+              "Only part of the station area opens this time. The full New North Exit plaza is scheduled for completion in fiscal 2029 and the South Exit plaza in fiscal 2028, so construction will continue.",
+              "Media reports expect the new West Gate to ease congestion around the existing North Gate, where people coming in and out have been concentrated.",
+              "The new West Gate and the north-south passage were built by Nakano City, JR East, Tokyo Metro and the UR Urban Renaissance Agency, each handling a different part. The four announced the opening date together in July 2026."
+            ],
+            "hojosen": [
+              {
+                "title": "What happens to Sunplaza",
+                "body": "On the north side of the station, the redevelopment of the former Nakano Sunplaza site went back to square one after the previous developer group withdrew because of soaring construction costs. Nakano City is redoing the plan with a target of completion in fiscal 2034, based on a hall of about 3,000 seats and a cap of about 1,100 homes. So the station gates and passage came first, and the big building in front of the station is still to come."
+              },
+              {
+                "title": "The elevated station",
+                "body": "A station building set on top of the tracks, with the gates and a free public passage gathered on the second floor, is called an elevated station in Japan. Because one passage can connect the north and south sides of a town split by the tracks, it has often been chosen when suburban stations are rebuilt. At busy stations like Nakano, the width of the passage and the number of elevators and escalators make a big difference in how usable it is."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-04-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "KAI（公式）",
           "sourceURL": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kengo Kuma's KAI swimming and bathing center opens Dec 5 in Copenhagen, with 10 pools under brick towers",
+            "summary": "KAI, a swimming and bathing complex designed by Kengo Kuma and Associates, opens on Dec 5 in Copenhagen, Denmark. It has 10 indoor and outdoor pools.",
+            "body": [
+              "KAI, a complex for swimming and bathing, opens on Dec 5 on Papiroen (Paper Island) in the harbor of Copenhagen, the capital of Denmark. It was designed by Kengo Kuma and Associates. Cornelius Voge of Denmark worked on the concept stage, and Vilhelm Lauritzen Architects, also Danish, took the project from detailed design through completion.",
+              "The building covers about 5,800 m² (62,000 sq ft). Five brick-clad towers rise from a low glass base. The ground floor has a 25 m (82 ft) lap pool, a teaching pool and three children's play pools, while the upper levels hold hot-and-cold and therapy pools plus two outdoor pools, one of which looks out over the harbor. In all, there are 10 indoor and outdoor pools.",
+              "Opening day on the 5th will be an open house from noon to 6 p.m., with swimming, wellness and cultural programs free of charge. Regular hours start at 6 a.m. on the 6th. The waterfront areas facing the harbor were not finished in time for the opening and are expected to be completed in early 2027."
+            ],
+            "commentary": "Five brick towers on top of glass. That's KAI in a single line. Brick, which should feel heavy, sits on clear glass. From a distance it also works as a landmark, like the chimney of a Japanese sento, a neighborhood public bath, telling you there's hot water over there. Copenhagen's harbor has long been lined with old brick warehouses. A new building wrapped in the same material as its surroundings. In Japan, Kuma is known for layering thin pieces of wood, but the idea of choosing materials anew for each place and blending in with what's around is the same here too. Picture the public swimming pool in your own town. A square box, fluorescent lights. A different kind of public pool is joining the Nordic world. Admission costs the same as Copenhagen's municipal pools.",
+            "briefing": [
+              "Construction cost 989 million Danish kroner. Of that, the Nordea-fonden foundation paid 546 million kroner and the City of Copenhagen paid 443 million kroner.",
+              "The client is Ejendomsfonden Vandkulturhuset Papiroen, a foundation set up to build the facility.",
+              "Local media report that free opening-day tickets ran out soon after booking opened. During the open house hours, visitors can enter without a ticket."
+            ],
+            "hojosen": [
+              {
+                "title": "A city that swims in its harbor",
+                "body": "Copenhagen is known as a city that cleaned up its harbor water and built harbor baths where people can swim right in the city center. KAI also plans to complete its waterfront area facing the harbor in 2027, so the indoor pools and the harbor's edge work together as one facility."
+              },
+              {
+                "title": "Working with local firms abroad",
+                "body": "In April 2026, Kengo Kuma and Associates, teamed with British firms, also won the international competition for the new wing of the National Gallery in London. For large public buildings overseas, it is common to split the roles, with the Japanese office leading the concept and a local firm handling detailed design and construction."
+              }
+            ]
+          }
         }
       ]
     },
