@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-04",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 11,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-04-s1",
+          "number": 1,
+          "title": "道頓堀に「エースホテル大阪」着工 旧ニュージャパンなんば跡に13階・179室、29年開業",
+          "summary": "三菱地所とフジタは12月1日、大阪・道頓堀の旧ニュージャパンなんば跡地でホテルを着工しました。米国発のエースホテルが入り、2029年に開業する予定です。",
+          "body": [
+            "三菱地所とフジタは12月1日、大阪市中央区道頓堀2丁目で進める「（仮称）大阪市中央区道頓堀2丁目ホテル計画」の新築工事に着手しました。米シアトル発のホテルブランド「エースホテル」が入る予定で、大阪府内では初めての出店です。アジアでは京都、福岡に続く3拠点目になります。",
+            "建物は鉄骨造の地上13階建てで、客室は179室です。敷地面積は約2000平方メートル、延べ床面積は約1万305平方メートル。客室のほかに複数のレストランやルーフトップバー、ロビーを設け、宿泊客だけでなく地域の人や観光客も使える場所にする計画です。竣工は2029年1月の予定で、同じ年の開業を目指します。",
+            "敷地は大阪メトロのなんば駅から歩いて約2分。かつてのレジャービル「ニュージャパンなんば」の跡地の一部で、長く更地になっていました。2022年に土地を取得した会社のもとで30階建ての複合ビル構想が報じられたこともありましたが、その後土地は三菱地所に移り、別の計画として今回の着工を迎えました。"
+          ],
+          "commentary": "ホテルのロビーって、泊まる人しか入っちゃいけない場所だと思っていませんか、皆さん。エースホテルの考え方は、実はその逆なんです。ロビーもレストランも屋上のバーも、泊まらない人に開く。家でいえば、玄関の土間を近所の人の立ち話に貸し出すような感覚です。建築の目で見ると、ここで効いてくるのは道に面した1階のつくり方なんです。通りからロビーの中がどれだけ見えるか、入口の段差や扉がどれだけ軽いか。その少しの差で、人が吸い込まれるか素通りするかが決まります。場所はなんば駅から歩いて2分、長く更地のままだった一等地。13階建て、179室のうち、どれだけの床を街の人のために使うのか。泊まる場所が街の居間を名乗る、そういう時代のホテルなんだと思います。",
+          "briefing": [
+            "事業主は三菱地所とフジタの2社です。設計はIAO竹田設計、施工はフジタが担当します。三菱地所設計は、発注者の側で工事の進め方や費用を管理するコンストラクションマネジメントを受け持ち、ホテルの運営はエースホテルが行います。",
+            "福岡では、三菱地所が天神で進める複合ビル計画にエースホテルが出店することが2024年に決まっています。客室数は192室で、開業は2027年の予定です。",
+            "建物の外観デザインや、レストランの店数、ルーフトップバーの規模、宿泊料金などは、今回の発表では明らかにされていません。"
+          ],
+          "sources": [
+            {
+              "name": "建設ニュース",
+              "url": "https://www.constnews.com/?p=161904"
+            },
+            {
+              "name": "TRAICY",
+              "url": "https://www.traicy.com/posts/20261201392362/"
+            },
+            {
+              "name": "遊都総研",
+              "url": "https://yutosoken.com/wp/2026/12/02/mec-346/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "街に開くホテル",
+              "body": "宿泊客以外も気軽に使えるロビーや飲食店を前面に出すホテルは「ライフスタイルホテル」と呼ばれます。客室だけで稼ぐのではなく、1階や屋上に人が集まることで、建物そのものを街の居場所にする考え方です。人通りの多い繁華街ほど、通りとの境目をどう設計するかがホテルの個性を左右します。"
+            },
+            {
+              "title": "更地が続いた一等地",
+              "body": "ニュージャパンなんばの跡地は、解体後に土地の持ち主が何度か替わり、30階建ての複合ビル構想が報じられたこともありました。建設費の高騰で大型開発の計画が見直される例が各地で続くなか、13階建てのホテルとして着工にこぎつけました。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "建設ニュース",
+          "sourceURL": "https://www.constnews.com/?p=161904",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-04-s2",
+          "number": 2,
+          "title": "中野駅に西改札と南北通路、6日正午に開通 線路をまたぐ幅19mの通路、駅ビルは9日開業",
+          "summary": "中野区、JR東日本、東京メトロ、UR都市機構は12月6日正午、中野駅の西側に新しい西改札と、線路をまたぐ南北通路の供用を始めます。",
+          "body": [
+            "中野区、JR東日本、東京メトロ、UR都市機構の4者は、中野駅の西側で整備してきた南北通路と橋上駅舎（線路の上に載る駅舎）の供用を、12月6日の正午に始めます。橋上駅舎の2階に「西改札」が新しくでき、出口の名前は「新北口」と「新南口（桃園口）」に決まりました。",
+            "南北通路は線路をまたいで中野三丁目と中野四丁目を結ぶ歩行者専用の道で、長さは約80メートル、幅は19メートルあります。橋上駅舎にはエレベーター4基、エスカレーター8基、バリアフリートイレなどを設け、西改札には券売機7台と改札機8台を置きます。同じ日に、新北口の駅前広場のうち、中野四季の都市方面と囲町方面へ向かう歩行者デッキの一部も使えるようになります。",
+            "改札の中にはエキナカの店舗6店が6日に先行して開業します。橋上駅舎と一体になった駅ビル「アトレ中野」は12月9日に開業する予定で、約70店舗が入ります。"
+          ],
+          "commentary": "幅19メートル。学校のプールの長い辺の、4分の3ほどの幅です。そんな通路が、線路の上を約80メートル渡ります。線路は電車にとっては道でも、歩く人にとっては街を南と北に分ける塀のようなものなんです。皆さんも、駅の反対側にはなぜか足が向かない、ってことありますよね。橋上駅舎は、その塀の上に橋を架けて、改札と通路を2階にまとめるつくり方です。改札を通らずに南北を行き来できる道ができると、反対側の店や公園が急に「近所」になります。実はこういう通路で大事なのは、長さより幅なんです。朝の通勤で両方向の人がすれ違っても詰まらない余白があるかどうか。エレベーター4基、エスカレーター8基という数も、その流れをさばくためです。6日以降に中野で降りたら、通路の端から北と南の街の見え方を比べてみてください。",
+          "briefing": [
+            "今回使えるようになるのは駅前の一部です。新北口の駅前広場は全体の完成が2029年度、南口の駅前広場は2028年度の完成を予定しており、工事はこの先も続きます。",
+            "報道では、西改札ができることで、これまで人の出入りが集中していた既存の北口改札まわりの混雑が和らぐと見込まれています。",
+            "西改札の新設と南北通路は、中野区とJR東日本、東京メトロ、UR都市機構が役割を分けて整備してきました。供用開始は2026年7月に4者がそろって発表していました。"
+          ],
+          "sources": [
+            {
+              "name": "東京メトロ（公式）",
+              "url": "https://www.tokyometro.jp/news/2026/224801.html"
+            },
+            {
+              "name": "JR東日本（公式）",
+              "url": "https://www.jreast.co.jp/press/2026/ueno_j/20260707_u01.pdf"
+            },
+            {
+              "name": "鉄道コム",
+              "url": "https://www.tetsudo.com/news/4137/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "サンプラザの行方",
+              "body": "駅の北側にあった中野サンプラザの跡地は、建設費の高騰で以前の事業者グループが撤退し、計画が白紙に戻りました。中野区は2034年度の竣工を目標に計画をやり直しており、3000人規模のホールを基本に、住宅は1100戸を上限の目安としています。駅の改札と通路が先にでき、駅前の大きな建物はこれから、という順番になりました。"
+            },
+            {
+              "title": "橋上駅舎という形",
+              "body": "線路の上に駅舎を載せ、改札と自由に通れる通路を2階にまとめる形式を橋上駅舎と呼びます。線路で分かれた南北の街を一本の通路でつなげるため、郊外の駅の建て替えでよく選ばれてきました。中野のように乗降客の多い駅では、通路の幅と昇降設備の数が使い勝手を大きく左右します。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東京メトロ（公式）",
+          "sourceURL": "https://www.tokyometro.jp/news/2026/224801.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-04-s3",
+          "number": 3,
+          "title": "隈研吾氏設計の水泳・入浴施設「KAI」5日にコペンハーゲンで開館 レンガの塔に10のプール",
+          "summary": "隈研吾建築都市設計事務所が設計した水泳・入浴施設「KAI」が12月5日、デンマークのコペンハーゲンで開館します。屋内外に10のプールを備えます。",
+          "body": [
+            "デンマークの首都コペンハーゲンの港に浮かぶパピア島（Papirøen）で、水泳と入浴の複合施設「KAI」が12月5日に開館します。設計は隈研吾建築都市設計事務所です。構想段階はデンマークのCornelius Vöge、詳細設計から完成までは同じくデンマークのVilhelm Lauritzen Architectsが担いました。",
+            "建物の広さは約5800平方メートル。ガラス張りの低い基壇の上に、レンガで覆われた5つの塔が立ち上がる構成です。1階には25メートルの競泳用プールや練習用プール、子ども向けの遊びのプール3つがあり、上の階には温冷浴やセラピー用のプール、屋外のプール2つを配置しました。屋外プールの一つからは港を見渡せます。プールの数は屋内外あわせて10です。",
+            "開館日の5日は正午から午後6時までのオープンハウスとし、水泳やウェルネス、文化プログラムを無料で開放します。通常の営業は6日の午前6時から始まります。港に面した水辺のエリアは開館に間に合わず、2027年の早い時期に完成する見込みです。"
+          ],
+          "commentary": "ガラスの上に、レンガの塔が5本。KAIの姿をひと言でいうと、そうなります。重たいはずのレンガが、透明なガラスの上に載っている。遠くから見ると、銭湯の煙突のように「あそこにお湯がある」と分かる目印にもなるんです。コペンハーゲンの港沿いには、レンガ積みの古い倉庫が並んできました。新しい建物を、まわりと同じ素材で包む。隈さんの建築は日本では木の細い材を重ねる表現で知られていますが、素材を土地ごとに選び直して周りになじませる考え方は、ここでも変わっていないんです。皆さんの街の市民プールを思い浮かべてみてください。四角い箱に、蛍光灯の光。それとは違う公共のプールが、北欧で一つ増えます。入場料は、コペンハーゲン市営プールと同じ水準です。",
+          "briefing": [
+            "建設費は9億8900万デンマーク・クローネです。このうち5億4600万クローネを財団のNordea-fonden（ノルデア財団）、4億4300万クローネをコペンハーゲン市が負担しました。",
+            "建築主は、施設の建設のために設けられた財団「Ejendomsfonden Vandkulturhuset Papirøen」です。",
+            "開館日の無料チケットは予約の受け付けが始まるとすぐになくなったと、現地メディアが伝えています。オープンハウスの時間帯は、チケットがなくても施設に入れる扱いになります。"
+          ],
+          "sources": [
+            {
+              "name": "KAI（公式）",
+              "url": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026"
+            },
+            {
+              "name": "Nordea-fonden（公式）",
+              "url": "https://nordeafonden.dk/about-nordea-fonden/new-waterfront-landmark-opens-in-copenhagen"
+            },
+            {
+              "name": "CPH Magazine",
+              "url": "https://cphmagazine.com/articles/free-opening-day-tickets-to-copenhagen-s-new-kai-swimming-pool-claimed-within-ho"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "港で泳げる街",
+              "body": "コペンハーゲンは港の水質を改善し、街なかの港で泳げる「ハーバーバス」を整えてきた都市として知られています。KAIも港に面した水辺のエリアを2027年に完成させる予定で、建物の中のプールと港の水辺を一つの施設として使う構成です。"
+            },
+            {
+              "title": "海外で地元と組む",
+              "body": "隈研吾建築都市設計事務所は2026年4月、ロンドンのナショナル・ギャラリー新棟の国際コンペでも、英国の設計事務所と組んだチームで最優秀に選ばれました。海外の大型の公共建築では、構想は日本の事務所、実施設計や現場は地元の事務所と役割を分けて進める体制がよく取られます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "KAI（公式）",
+          "sourceURL": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-03",
       "date": "2026-12-03",
       "weekday": "木",
@@ -6915,236 +7061,6 @@
             "khb東日本放送": "khb Higashinippon Broadcasting",
             "三菱地所（公式）": "Mitsubishi Estate (official)",
             "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-04",
-      "date": "2026-11-04",
-      "weekday": "水",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-04-s1",
-          "number": 1,
-          "title": "松本の古い建物19会場にアート 「マツモト建築芸術祭」第2期が開幕、浅間温泉も初参加",
-          "summary": "長野県松本市の歴史ある建物を会場にした「マツモト建築芸術祭2026 ADVANCE」の第2期が11月3日に開幕。18組が19会場で展示します。",
-          "body": [
-            "長野県松本市で、市内の歴史ある建物を会場にアート作品を展示する「マツモト建築芸術祭2026 ADVANCE」の第2期が、11月3日に開幕しました。会期は12月13日までで、国内外の18組のアーティストが、市内18施設・19会場で19の展覧会を開きます。参加作家には、李禹煥さん、チームラボ、ジュリアン・オピーさんらが名を連ねています。",
-            "今回は会場を「城下町」「旧六九商店街」「浅間温泉」「西」の4エリアに広げ、浅間温泉が初めて加わりました。浅間温泉エリアでは、大正8（1919）年に建てられた私設図書館「松門文庫」、かつて芸妓が稽古をした旧浅間温泉芸苑組合、老舗旅館の大浴場を改修したブックホテル「松本本箱」、空き家になった旧土産物店の4施設が会場になります。",
-            "第2期は、まちを歩いて会場を巡る周遊型の形式で、建築と作品の関係に焦点を当てます。"
-          ],
-          "commentary": "大浴場だった場所に、本が並んでいます。浅間温泉の「松本本箱」は、老舗旅館のお風呂を改修したブックホテルです。今回の芸術祭は、こういう「もとは別の用途だった建物」を会場に選んでいるのが面白いところなんです。美術館の展示室は、作品だけに目が向くよう、わざと白くて何もない箱につくられています。でも芸妓さんの稽古場や土産物店は違います。床の板の色や天井の低さ、窓から入る光に、その建物が過ごしてきた時間が残っている。そこに作品を置くと、作品を見ているつもりで、いつの間にか建物のほうも見ているんですよね。空き家になった旧土産物店が会場に入っているのも大事な点です。人が入る理由ができれば、閉じていた建物の中をもう一度見てもらえます。大正8年に建った松門文庫も、会場の一つです。",
-          "briefing": [
-            "旧六九商店街エリアでは、atelier m4 今町スタジオ、旧油三洋裁店、旧高松屋商店の3施設が会場になります。かつての洋裁店や商店の建物が、そのまま展示空間として使われます。",
-            "これまでの回は中心市街地を軸に開かれてきましたが、今回は温泉街まで会場を広げました。開場時間や休みの日は会場ごとに異なるため、訪れる前に公式サイトで確認するよう呼びかけられています。",
-            "今年は2期構成で、第1期は松本市立博物館を舞台に、複数の映像作品を同じ空間に並べる形式でした。芸術祭は「東アジア文化都市2026松本」のメインプログラムの一つに位置づけられています。"
-          ],
-          "sources": [
-            {
-              "name": "マツモト建築芸術祭（公式）",
-              "url": "https://maaf.jp/area-map/venue_2026_14"
-            },
-            {
-              "name": "美術手帖",
-              "url": "https://bijutsutecho.com/magazine/news/exhibition/33119"
-            },
-            {
-              "name": "市民タイムスWEB",
-              "url": "https://www.shimintimes.co.jp/news/2026/10/post-15470/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "見る祭と使う祭",
-              "body": "近年は京都モダン建築祭やイケフェス大阪のように、ふだん入れない建物を公開する「建築祭」が全国で増えています。マツモト建築芸術祭は、建物を公開するだけでなく、そこにアート作品を置いて見せる点が特徴です。建物そのものを見せる催しと、建物を舞台として使う催しの両方が広がっているといえます。"
-            },
-            {
-              "title": "空き家に人を入れる",
-              "body": "芸術祭の会場に空き店舗や空き家を使う取り組みは、各地の芸術祭で行われてきました。期間限定でも人が出入りすることで、建物の状態が確かめられ、その後の使い道を考えるきっかけにもなります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "マツモト建築芸術祭（公式）",
-          "sourceURL": "https://maaf.jp/area-map/venue_2026_14",
-          "shoComment": "",
-          "en": {
-            "title": "Matsumoto Architecture Art Festival opens its second phase across 19 old buildings, now including a hot spring town",
-            "summary": "The second phase of the Matsumoto Architecture Art Festival 2026 ADVANCE, which places art in historic buildings in Matsumoto, Nagano Prefecture, opened on November 3. Eighteen artists and groups are showing work at 19 venues.",
-            "body": [
-              "The second phase of the Matsumoto Architecture Art Festival 2026 ADVANCE opened on November 3 in Matsumoto, a castle town in Nagano Prefecture in the mountains of central Japan. The festival shows artworks inside the city's historic buildings. Running until December 13, it brings together 18 artists and groups from Japan and abroad, who are presenting 19 exhibitions at 19 venues in 18 buildings across the city. Participants include Lee Ufan, teamLab and Julian Opie.",
-              "This time the festival has spread into four areas: the castle town, the former Rokku shopping street, Asama Onsen and the west of the city. Asama Onsen, a hot spring town on the edge of Matsumoto, is taking part for the first time. Its four venues are a private library built in 1919, the former hall where geisha once practiced their arts, Matsumoto Honbako, a book hotel created by converting the large communal bath of a long-established inn, and a former souvenir shop that had been sitting empty.",
-              "The second phase is a walking format in which visitors tour the venues around the city, with a focus on the relationship between the buildings and the works."
-            ],
-            "commentary": "Where there used to be a big communal bath, there are now shelves of books. Matsumoto Honbako in Asama Onsen is a book hotel made by converting the bathhouse of a long-established inn. What makes this festival interesting is that it picks buildings like this, ones that were originally made for something else. A museum gallery is deliberately built as a plain white box, so your eyes go only to the art. But a geisha practice hall or a souvenir shop is different. The color of the floorboards, the low ceilings, the light coming through the windows all hold the time the building has lived through. Put a work of art in there, and while you think you're looking at the art, at some point you start looking at the building too, right? It also matters that the empty former souvenir shop is one of the venues. Once people have a reason to step inside, a building that had been shut gets seen again. The private library built in 1919 is one of the venues too.",
-            "briefing": [
-              "In the former Rokku shopping street area, the venues are three buildings: atelier m4 Imamachi Studio, a former dressmaker's shop and a former store. Old shop buildings are being used as exhibition spaces just as they are.",
-              "Past editions centered on the downtown area, but this time the venues extend all the way to the hot spring town. Opening hours and closing days differ from venue to venue, so visitors are asked to check the official website before going.",
-              "This year the festival has two phases. The first phase, held at the Matsumoto City Museum, placed several video works together in the same space. The festival is one of the main programs of Culture City of East Asia 2026 Matsumoto, a yearly program in which Japan, China and South Korea each name a city to host cultural events."
-            ],
-            "hojosen": [
-              {
-                "title": "Festivals to see, festivals to use",
-                "body": "In recent years, architecture festivals that open up buildings normally closed to the public, such as the Kyoto Modern Architecture Festival and Ikefes Osaka (the Living Architecture Museum Festival Osaka), have been multiplying across Japan. The Matsumoto festival stands out because it doesn't just open the buildings; it places artworks inside them. Both kinds of events, those that show the buildings themselves and those that use buildings as a stage, are spreading."
-              },
-              {
-                "title": "Bringing people into empty buildings",
-                "body": "Art festivals in many parts of Japan have used empty shops and vacant houses as venues. Even for a limited period, having people come and go lets the condition of a building be checked, and can prompt thinking about what to do with it next."
-              }
-            ]
-          },
-          "namesEn": {
-            "マツモト建築芸術祭（公式）": "Matsumoto Architectural Art Festival (official)",
-            "市民タイムスWEB": "Shimin Times WEB",
-            "美術手帖": "Bijutsu Techo"
-          }
-        },
-        {
-          "id": "issue-2026-11-04-s2",
-          "number": 2,
-          "title": "千代田区、再開発マンションに「5年間の転売禁止」を要請 個別の事業者へは初めて",
-          "summary": "東京都千代田区が10月27日、再開発で建つ新築分譲マンションに引き渡し後5年間の転売禁止を設けるよう、三菱地所レジデンスなどに要請しました。",
-          "body": [
-            "東京都千代田区は10月27日、区内の再開発で計画されている新築分譲マンションについて、引き渡し後5年間は転売を禁止する特約を設けるよう、三菱地所レジデンスなどに要請しました。同じ名義で複数の住戸を買うことの禁止も求めています。投機目的の購入を抑え、価格の高騰を和らげる狙いです。",
-            "対象は、市街地再開発事業などで容積率の緩和や補助金を受けて建てられる分譲マンションに限られ、純粋な民間開発の物件は含みません。区は2025年7月に、大手デベロッパーの業界団体である不動産協会へ同様の要請をしていましたが、個別の事業者に求めるのは今回が初めてです。"
-          ],
-          "commentary": "5年。新築マンションを買ってから、売ってはいけない期間として区が求めた長さです。民間どうしの売買に、なぜ区が口を出すのか。カギは「再開発」という条件にあります。再開発では、広場や歩道をつくってまちに貢献する代わりに、建物をふつうより大きく建ててよいことがあるんです。敷地の広さに対して、どれだけの床を積み上げてよいかという上限、つまり容積率を引き上げる仕組みです。補助金という税金が入ることもあります。まちのために特別に認めた床が、すぐ転売されて値上がりの材料になる。区が対象を再開発の物件に絞ったのは、そこを問題にしているからだと読めます。一方で、転勤や家族の事情で数年のうちに手放したい人もいるはずですよね。公共の手が入った住まいは、誰のためのものなんでしょうね。",
-          "briefing": [
-            "区が2025年7月に不動産協会へ要請した後、協会側は投機的な購入への対策を打ち出していました。今回の個別要請は、業界団体への呼びかけから一歩踏み込んだ形です。",
-            "要請は法律による規制ではなく、売買契約に特約を入れるよう事業者に求めるものです。純粋な民間開発のマンションは対象に含まれていません。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCC272K50X21C26A0000000/"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/524317"
-            },
-            {
-              "name": "毎日新聞（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/f9e870fa68c9db040c7c2a10ddfa75570a0bceba"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "容積率の緩和",
-              "body": "再開発では、公開空地や道路の整備など公共への貢献と引き換えに、通常より大きな容積率が認められることがあります。都心の超高層マンションの多くは、こうした仕組みで生まれた床でできています。その床の使われ方に自治体が条件をつけようとしているのが今回の要請です。"
-            },
-            {
-              "title": "1億円を超えた平均",
-              "body": "首都圏の新築マンションは、2026年4〜9月の平均価格が初めて1億円を超え、1億1494万円になりました（10月21日号でお伝えしました）。価格の高騰に投資目的の購入が影響しているとの見方があり、自治体が対策に乗り出す背景になっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOCC272K50X21C26A0000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo's Chiyoda Ward asks developers to ban resale of redevelopment condos for five years",
-            "summary": "On October 27, Chiyoda Ward in central Tokyo asked Mitsubishi Estate Residence and other developers to add a clause banning resale for five years after handover to new condominiums planned in its redevelopment projects. It is the first time the ward has made such a request to individual companies.",
-            "body": [
-              "Chiyoda Ward, the district at the heart of Tokyo that includes the Imperial Palace and the Marunouchi business area, on October 27 asked Mitsubishi Estate Residence and other developers to include a special clause banning resale for five years after handover in the contracts for new condominiums planned in the ward's redevelopment projects. It also asked them to ban buyers from purchasing multiple units under the same name. The aim is to curb speculative buying and ease soaring prices.",
-              "The request covers only condominiums built through urban redevelopment projects and similar schemes that receive a floor-area bonus or subsidies. Purely private developments are not included. In July 2025, the ward made a similar request to the Real Estate Companies Association of Japan, the industry group for major developers, but this is the first time it has made the request to individual companies."
-            ],
-            "commentary": "Five years. That is how long the ward wants buyers of new condos to wait before they can sell. Why would a ward get involved in a sale between private parties? The key is the condition that these are redevelopment projects. In a redevelopment, a building is sometimes allowed to be bigger than usual in exchange for contributing to the city, for example by creating a plaza or a sidewalk. It works by raising the floor area ratio, the cap on how much floor space you can stack up relative to the size of the site. Subsidies, which means tax money, can also be involved. So floor space that was specially allowed for the good of the city gets resold right away and becomes fuel for rising prices. The ward limiting the request to redevelopment properties suggests that this is what it sees as the problem. On the other hand, there must be people who need to sell within a few years because of a job transfer or family circumstances, right? A home that public measures helped build: who is it really for?",
-            "briefing": [
-              "After the ward's request to the Real Estate Companies Association of Japan in July 2025, the association came up with measures against speculative purchases. This new request to individual companies goes a step further than a call to an industry group.",
-              "The request is not a legal regulation. It asks developers to put a special clause in their sales contracts. Condominiums from purely private developments are not covered."
-            ],
-            "hojosen": [
-              {
-                "title": "The floor-area bonus",
-                "body": "In a redevelopment, a larger floor area ratio than usual is sometimes allowed in exchange for contributions to the public, such as open public space or new roads. Many of the high-rise condominiums in central Tokyo are made of floor space created this way. This request is the local government trying to attach conditions to how that floor space is used."
-              },
-              {
-                "title": "An average above ¥100 million",
-                "body": "The average price of a new condominium in the Tokyo metropolitan area topped ¥100 million for the first time in April to September 2026, reaching ¥114.94 million, as we reported on Oct 21. Some see investment purchases as a factor behind the price surge, and that is part of why local governments are stepping in."
-              }
-            ]
-          },
-          "namesEn": {
-            "日本経済新聞": "Nikkei (official)",
-            "東京新聞": "Tokyo Shimbun",
-            "毎日新聞（Yahoo!ニュース）": "Mainichi Shimbun (Yahoo! News)"
-          }
-        },
-        {
-          "id": "issue-2026-11-04-s3",
-          "number": 3,
-          "title": "防災庁が11月2日に発足 初代担当相が「最低3日、できれば1週間分」の備蓄を緊急要請",
-          "summary": "災害対応の司令塔となる防災庁が11月2日に発足。初代担当相の細野豪志氏は、水や食料を最低3日分、できれば1週間分備えるよう国民に要請しました。",
-          "body": [
-            "災害対応の司令塔となる「防災庁」が11月2日に発足しました。首相をトップとし、細野豪志氏が初代の担当相を務めます。省庁を横断して防災・災害対応を取りまとめる組織で、各省庁への勧告権も持ちます。",
-            "細野担当相は発足初日に「緊急要請」を出し、国民に水や食料、携帯トイレを最低3日分、できれば1週間分備蓄するよう呼びかけました。あわせて自治体や各省庁にも防災対策の強化を求め、年内をめどに対応の状況を確認するとしています。"
-          ],
-          "commentary": "最低3日、できれば1週間。この備蓄の呼びかけは、実は「家にいられること」が前提なんです。避難所に行かずに自宅で過ごす在宅避難は、建物が無事で、中が安全であって初めて成り立ちます。水は1人1日3リットルが目安とされています。4人家族で1週間なら84リットル、2リットルのペットボトルで42本です。これをどこに置くかは、立派な住まいの設計の問題なんですよね。もう一つは家具です。揺れで倒れた本棚が廊下をふさぐと、建物が無事でも外に出られなくなります。備蓄は、家の耐震と家具の置き方とセットで考える話だと思うんです。今度水を買い足すときは、玄関や廊下ではなく、崩れても通り道をふさがない場所に置いてみてください。",
-          "briefing": [
-            "発足日の11月2日は、政府が閣議決定で定めました。細野氏は復興相も務めています。",
-            "細野氏は発足前の10月13日の記者会見で、11月2日の発足時に各省庁へ要請を出す考えを示し、勧告権は要請が十分に実現されない場合の次の段階の手段だと説明していました。",
-            "備蓄の対象として挙げられた携帯トイレは、断水で水洗トイレが使えなくなったときのためのものです。水や食料と並べて呼びかけられた点が、今回の要請の特徴です。"
-          ],
-          "sources": [
-            {
-              "name": "内閣府（公式）",
-              "url": "https://www.cao.go.jp/minister/2609_g_hosono/kaiken/20261013kaiken.html"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?k=2026110200085&g=pol"
-            },
-            {
-              "name": "テレビ朝日系（ANN）",
-              "url": "https://news.yahoo.co.jp/articles/93128b47cf00aeec0bcc77f1293fdc6f1701738e"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "在宅避難と耐震",
-              "body": "大きな地震のあと、避難所の混雑や生活環境の問題から、自宅が安全なら自宅で過ごす「在宅避難」が勧められるようになっています。その前提になるのが建物の耐震性で、1981年に導入された新耐震基準が一つの目安とされます。備蓄の呼びかけは、住まいの安全性と切り離せません。"
-            },
-            {
-              "title": "調整役から司令塔へ",
-              "body": "これまで国の防災は、内閣府の防災担当が各省庁の調整役を担ってきました。防災庁は首相をトップに置き、勧告権を持つことで、より強い司令塔を目指します。熊本地震からの復旧が続くなかでの発足になりました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "内閣府（公式）",
-          "sourceURL": "https://www.cao.go.jp/minister/2609_g_hosono/kaiken/20261013kaiken.html",
-          "shoComment": "",
-          "en": {
-            "title": "Japan launches its new Disaster Management Agency, and its first minister urges households to stock up",
-            "summary": "Japan's Disaster Management Agency, the new command center for disaster response, launched on November 2. Its first minister, Goshi Hosono, asked the public to stock at least three days', and ideally a week's, worth of water and food.",
-            "body": [
-              "Japan's Disaster Management Agency, set up to act as the country's command center for disaster response, launched on November 2. It is headed by the prime minister, and Goshi Hosono serves as its first minister. The agency coordinates disaster prevention and response across government ministries and has the power to issue recommendations to them.",
-              "On the agency's first day, Hosono issued an emergency request asking the public to stockpile water, food and portable toilets for at least three days, and ideally for a week. He also asked local governments and ministries to strengthen their disaster measures, and said the government would check on their progress by the end of the year."
-            ],
-            "commentary": "At least three days, ideally a week. Here's the thing: this call to stock up assumes that you can stay in your home. Sheltering at home instead of going to an evacuation center only works if the building survives and it's safe inside. The usual guideline for water is 3 liters per person per day. For a family of four for a week, that's 84 liters, or 42 two-liter bottles. Where you put all that is a real question of home design, isn't it? The other issue is furniture. If a bookcase falls in the shaking and blocks the hallway, you can't get out even if the building is fine. I think stockpiling is something to think about together with your home's earthquake resistance and how your furniture is arranged. Next time you buy more water, try storing it somewhere other than the entryway or the hallway, where it won't block your way out even if it topples.",
-            "briefing": [
-              "The launch date of November 2 was set by a Cabinet decision. Hosono also serves as Minister for Reconstruction, the post that oversees recovery from major disasters.",
-              "At a press conference on October 13, before the launch, Hosono said he intended to issue requests to the ministries when the agency launched on November 2. He explained that the power to issue recommendations is the next step to use if requests are not fully carried out.",
-              "The portable toilets on the list are for when water outages make flush toilets unusable. Listing them alongside water and food is a distinctive feature of this request."
-            ],
-            "hojosen": [
-              {
-                "title": "Sheltering at home and seismic safety",
-                "body": "After major earthquakes, sheltering at home if it is safe has come to be recommended, because evacuation centers get crowded and living conditions there are hard. That depends on the building's earthquake resistance, and the 1981 seismic code, the line that separates older and newer buildings in Japan, is one benchmark. A call to stockpile can't be separated from how safe your home is."
-              },
-              {
-                "title": "From coordinator to command center",
-                "body": "Until now, the disaster management office of the Cabinet Office coordinated the national government's disaster work across ministries. The new agency, with the prime minister at its head and the power to issue recommendations, aims to be a stronger command center. It launched while recovery from this year's Kumamoto earthquake is still under way."
-              }
-            ]
-          },
-          "namesEn": {
-            "テレビ朝日系（ANN）": "TV Asahi Network (ANN)",
-            "内閣府（公式）": "Cabinet Office (official)",
-            "時事ドットコム": "Jiji.com"
           }
         }
       ]
