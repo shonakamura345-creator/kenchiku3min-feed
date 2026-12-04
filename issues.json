@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-05",
+      "date": "2026-12-05",
+      "weekday": "土",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 11,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-05-s1",
+          "number": 1,
+          "title": "プリツカー賞のワン・シュウ氏らの展覧会がワタリウムで開幕 日本初の本格個展、茶室も新築",
+          "summary": "中国の建築家ユニット、ワン・シュウ氏とルー・ウェンユー氏の展覧会が12月4日に東京・外苑前で開幕。日本で初めての本格的な個展です。",
+          "body": [
+            "東京・外苑前のワタリウム美術館で12月4日、中国の建築家ユニット、ワン・シュウ（王澍）氏とルー・ウェンユー（陸文宇）氏の展覧会「ワン・シュウ＋ルー・ウェンユー展 建築すなわち庭」が始まりました。2人にとって日本で初めての本格的な展覧会で、会期は2027年3月28日までです。",
+            "展示は、原寸のモックアップ、図面、模型、スケッチ、映像、写真で構成され、この展覧会のために新しく設計・施工された茶室も含まれます。展示空間の全体を一つの「庭」に見立てる構成です。タイトルの「建築すなわち庭（建築即園林）」は、中国の伝統的な庭園「園林」の研究から生まれた2人の考え方を表しています。",
+            "2人は1997年に中国・杭州で設計事務所「アマチュア・アーキテクチャー・スタジオ」を立ち上げました。解体された村から集めた瓦やレンガ、土、木、竹といった素材を使う作風で知られます。ワン・シュウ氏は2012年、中国の建築家として初めてプリツカー建築賞を受賞しました。2人は2027年のヴェネチア・ビエンナーレ国際建築展の総合キュレーターにも選ばれています。"
+          ],
+          "commentary": "屋根や壁に積まれた瓦が、一枚ずつ色も形も違う。ワン・シュウさんとルー・ウェンユーさんの建物には、取り壊された村から集めた古い瓦やレンガを積み直したものが多いんです。古着をほどいて、パッチワークのバッグに縫い直す感覚に近いと思います。消えていく家の材料が、新しい建物の壁として残るわけです。展覧会の名前「建築すなわち庭」は、中国の伝統的な庭園の研究から生まれた考え方です。建物を正面から眺める完成品としてより、庭のように歩き回って体験するものとして考える。日本の回遊式庭園を歩くときの、角を曲がるたびに景色が変わるあの感じですよね。今回はそれを、模型や図面だけでなく原寸の部分模型と、新しく建てた茶室で見せています。2人は2027年のヴェネチア・ビエンナーレ国際建築展の総合キュレーターでもあります。来年の世界の建築展を率いる2人の考え方を、外苑前で先に見られます。会期は3月28日までです。",
+          "briefing": [
+            "会期は2026年12月4日から2027年3月28日まで。観覧料は大人1,500円です。月曜休館ですが、1月11日と3月22日は開館します。",
+            "開幕翌日の12月5日には、日本女子大学成瀬記念講堂でシンポジウム「建築すなわち庭」が開かれます。参加には事前の申し込みが必要です。",
+            "2人の代表作の一つ、中国・浙江省の寧波博物館は2008年竣工で、延床面積は約3万㎡です。解体された集落のレンガや瓦を集めて積み直した外壁は「瓦爿壁（わーぱんへき）」と呼ばれます。",
+            "2人が総合キュレーターを務める第20回ヴェネチア・ビエンナーレ国際建築展は、2027年5月8日から11月21日まで開かれます。テーマは「Do Architecture」です。"
+          ],
+          "sources": [
+            {
+              "name": "美術手帖",
+              "url": "https://bijutsutecho.com/magazine/news/exhibition/32952"
+            },
+            {
+              "name": "artscape",
+              "url": "https://artscape.jp/exhibitions/83023/"
+            },
+            {
+              "name": "ヴェネチア・ビエンナーレ（公式）",
+              "url": "https://www.labiennale.org/en/news/wang-shu-and-lu-wenyu-curators-biennale-architettura-2027"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "古材を積む設計",
+              "body": "中国では都市開発の過程で多くの村や古い街並みが取り壊されてきました。2人はそこで出た瓦やレンガを集め、職人の手で積み直して新しい建物の外壁にしてきました。新築でありながら土地の記憶を残す方法として、世界の建築界で注目されてきた手法です。"
+            },
+            {
+              "title": "ビエンナーレへ",
+              "body": "ヴェネチア・ビエンナーレ国際建築展は2年に一度開かれる、建築の世界で最も注目される展覧会の一つです。総合キュレーターはその回のテーマを決め、世界中の出展者を選ぶ役割を担います。2人は過去にも2006年、2010年、2016年に同展に参加しています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "美術手帖",
+          "sourceURL": "https://bijutsutecho.com/magazine/news/exhibition/32952",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-05-s2",
+          "number": 2,
+          "title": "淀川の鉄道橋の溶接不良、日本橋梁がカナデビアを提訴 再製作費など約52億円を請求",
+          "summary": "阪神なんば線の淀川橋梁の架け替えで部材に溶接不良が見つかった問題で、日本橋梁がカナデビアを提訴。約52億円の支払いを求めています。",
+          "body": [
+            "橋梁会社の日本橋梁は11月30日、阪神なんば線の淀川橋梁の改築工事で使う橋の部材に溶接不良があった問題をめぐり、部材を製作したカナデビア（旧日立造船）を相手取って大阪地方裁判所に訴えを起こしました。日本橋梁の親会社であるオリエンタル白石が同日に公表しました。請求額は52億5758万3860円と遅延損害金です。",
+            "公表によると、日本橋梁は、求められる品質を満たさない溶接の欠陥が確認されたことに伴う橋の取り替えなどの費用の負担をカナデビアに求めて協議してきましたが、合意の見通しが立たず、訴訟に踏み切りました。カナデビアは費用負担について、関係者と協議を続けているとしています。",
+            "淀川橋梁の改築は、国土交通省近畿地方整備局と阪神電気鉄道が進めている事業で、洪水や高潮に備えて橋脚の数を減らし、橋の高さを上げるものです。2026年3月には、淀川の左岸側のトラス橋の一部区間で溶接不良が見つかり、部材をつくり直して架け直すことが発表されていました。どちらに責任があるかは、今後の裁判で判断されます。"
+          ],
+          "commentary": "52億5758万3860円。橋の部材のつくり直しにかかる費用をめぐり、会社どうしが裁判で争うことになりました。鉄の橋や鉄骨の建物は、工場で鋼の板を溶接して部材をつくり、現場に運んで組み上げます。溶接は、2枚の板を熱で溶かして一つにする作業です。ボンドで貼るのとは違って、うまく溶け合ったかどうかは表面を見ても分かりにくいんですよね。だから、超音波などで中を確かめる検査があるんです。発注者から元請け、元請けから部材をつくる工場へと仕事が渡っていくと、品質を誰がどこで確かめ、問題が出たときに費用を誰が持つのか、その線引きが難しくなります。今回の橋は、洪水から街を守るために高く架け替える工事です。どちらに責任があるかは裁判で判断されることなので、ここでは書きません。ただ、工場の中で起きたことを現場がどこまで見抜けるのかは、橋にも建物にも共通する課題だと思います。",
+          "briefing": [
+            "日本橋梁はオリエンタル白石の連結子会社です。オリエンタル白石は、今回の訴訟の提起による2027年3月期の連結業績予想の変更はないとしています。",
+            "2026年3月17日の近畿地方整備局淀川河川事務所と阪神電気鉄道の発表では、再製作・再架設にかかる費用は「製作受注者」が負担することで合意したとされていました。工程は阪神電気鉄道が精査し、国も事業期間への影響を精査するとしていました。",
+            "淀川河川事務所の事業の進捗資料では、2026年度の作業予定に「工程精査中」と注記されています。"
+          ],
+          "sources": [
+            {
+              "name": "オリエンタル白石（公式・IR）",
+              "url": "https://ir.orsc.co.jp/ja/ir/news/auto_20261130588209/pdfFile.pdf"
+            },
+            {
+              "name": "日経クロステック",
+              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02848/"
+            },
+            {
+              "name": "阪神電気鉄道（公式）",
+              "url": "https://www.hanshin.co.jp/press/docs/20260317_yodogawa_kyouryou.pdf"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "工場製作と現場",
+              "body": "鋼橋や鉄骨造の建物では、部材の大半を工場で製作し、現場ではボルトや溶接でつなぐだけにするのが一般的です。工場の中の工程は現場の担当者からは見えにくく、製作会社の品質管理と、受け入れる側の検査の両方で品質を守る仕組みになっています。"
+            },
+            {
+              "title": "重なる請負の線",
+              "body": "大きな工事では、発注者・元請け・製作会社と契約が何層にも重なります。不具合が見つかると、誰が直し、誰が費用を負担するかを当事者どうしで協議し、まとまらなければ裁判で決めることになります。費用の負担と工期の遅れは、別々の問題として扱われることも少なくありません。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "オリエンタル白石（公式・IR）",
+          "sourceURL": "https://ir.orsc.co.jp/ja/ir/news/auto_20261130588209/pdfFile.pdf",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-05-s3",
+          "number": 3,
+          "title": "フラット35の12月金利、3.85%で過去最高 現行制度になった17年10月以降で最も高く",
+          "summary": "長期固定の住宅ローン「フラット35」の12月の金利は、最も低いもので3.85%に。前月から0.04ポイント上がり、過去最高を更新しました。",
+          "body": [
+            "長期固定金利の住宅ローン「フラット35」の12月の適用金利が12月1日に公表され、返済期間21年以上35年以下・融資率9割以下の最も低い金利は年3.85%になりました。前月の3.81%から0.04ポイント上がり、現在の制度になった2017年10月以降で最も高い水準です。",
+            "フラット35は、住宅金融支援機構が民間の金融機関と組んで提供している住宅ローンで、借りた時点の金利が返済の終わりまで変わらないのが特徴です。固定金利の水準は長期金利の動きをもとに決まり、長期金利の高止まりが今回の上昇の背景にあると報じられています。",
+            "住宅ローンの多くは、申し込んだときではなく、家の引き渡しに合わせて融資が実行される月の金利が適用されます。これから家を建てたり買ったりする人にとっては、契約した時点よりも、引き渡しの時期の金利が返済額を左右することになります。"
+          ],
+          "commentary": "皆さん、住宅ローンの「3.85%」と聞いて、高いと感じますか。フラット35は、借りたときの金利が最後まで変わらないローンです。12月の金利は、いまの仕組みになった2017年10月以降でいちばん高くなりました。0.04ポイントの上げ幅は小さく見えます。でも35年の返済では、雨どいから落ちる一滴ずつがバケツにたまるように、利息が積み上がっていくんです。建築の側から見ると、効いてくるのは家の値段より「借りられる額」です。毎月払える額には上限があるので、金利が上がると、同じ月々の返済で建てられる家は小さくなります。そうなると、床面積を少し削る、部屋数を見直す、建て替えをやめて今の家を直す。そんな相談が増えていくと思うんです。設計の打ち合わせの前に、金利が今より上がった場合の返済額も一度試算してみてください。",
+          "briefing": [
+            "融資率9割超の場合の最低金利は3.96%で、こちらも前月から0.04ポイント上がりました。",
+            "返済期間20年以下の「フラット20」の最低金利は年3.53%です。",
+            "金利の水準は取り扱う金融機関ごとに異なります。表面の金利だけでなく、融資手数料などを含めた実質の負担で比べる必要があります。"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA0145G0R01C26A2000000/"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261201de84310"
+            },
+            {
+              "name": "ダイヤモンド不動産研究所",
+              "url": "https://diamond-fudosan.jp/articles/-/121850"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "金利と家の広さ",
+              "body": "住宅ローンは、年収に対する年間返済額の割合に上限を設けて審査されるのが一般的です。金利が上がると同じ返済額で借りられる総額が減るため、建築費が上がっている今は、延床面積や仕様を見直して予算に合わせる動きにつながりやすくなります。"
+            },
+            {
+              "title": "引き渡し月の金利",
+              "body": "注文住宅では、契約から引き渡しまでに半年から1年以上かかることも珍しくありません。その間に金利が動くと、計画時の資金計画と実際の返済額がずれます。工期の延びが、返済額の増加というかたちで施主の負担になることもあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日本経済新聞",
+          "sourceURL": "https://www.nikkei.com/article/DGXZQOUA0145G0R01C26A2000000/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-04",
       "date": "2026-12-04",
       "weekday": "金",
@@ -6971,239 +7118,6 @@
           },
           "namesEn": {
             "Architectural Record（公式）": "Architectural Record (official)"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-05",
-      "date": "2026-11-05",
-      "weekday": "木",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-05-s1",
-          "number": 1,
-          "title": "川崎市の担当部長を官製談合の疑いで逮捕 塗装・防水工事の非公表価格を業界団体に漏らしたか",
-          "summary": "川崎市発注の塗装・防水工事の入札で、非公表の工事価格を業界団体側に漏らした疑いで、神奈川県警が11月4日に市の担当部長を逮捕しました。",
-          "body": [
-            "神奈川県警は11月4日、川崎市が発注した塗装・防水工事の入札をめぐり、非公表の「工事価格」を業者側に漏らしたとして、市まちづくり局の担当部長（59）を官製談合防止法違反（入札妨害）などの疑いで逮捕しました。県警は認否を明らかにしていません。",
-            "逮捕容疑は、2024年ごろに行われた市内2施設の工事の一般競争入札で、業界団体「川崎塗装業協会」の事務局長に工事価格を伝え、共謀して協会に加盟する2社に落札させた疑いです。部長は当時、同局の施設整備部長でした。事務局長は市の元幹部で、県警は、事務局長が聞き出した工事価格をもとに最低制限価格を割り出し、業者側に伝わっていたとみています。",
-            "県警は協会の事務所や川崎市役所を家宅捜索しました。市のOBも関わって同じような不正が繰り返されていた疑いがあるとみて、関係者から話を聴くなどして実態の解明を進めています。"
-          ],
-          "commentary": "最低制限価格は、公共工事の入札にある「これより安いと失格」というラインです。安すぎる値段で落札されると、手抜きや下請けへのしわ寄せが起きやすい。それを防ぐための仕組みなんです。ただ、このラインは発注者が見積もった工事価格をもとに計算されます。だから工事価格さえ分かれば、ラインのぎりぎり上に札を入れられる。テストの合格点を前もって知っているようなもので、くじ引きに近い競争が、そうではなくなってしまいます。皆さんが払っている税金で建てる施設の値段が、こうして決まっていたとしたら、穏やかではいられないですよね。今回、疑いの中心にいるのは市の元幹部が事務局長を務める業界団体でした。発注する側と受ける側に、元同僚どうしのつながりが残っている。これは川崎だけの話ではなく、全国の自治体が抱える構造だと思います。容疑の段階なので、事実関係はこれからの捜査を待つ必要があります。価格を守る仕組みと人のつながりをどう切り分けるか、各地の発注者も問われていると思います。",
-          "briefing": [
-            "報道によると、対象になったのは市内2施設の塗装・防水工事で、いずれも一般競争入札でした。工事価格は、市が単価をもとに積算した見積額で、入札前には公表されていません。",
-            "事務局長は2009年に市を定年退職した元幹部と報じられています。県警は、協会内で落札する業者を決める仕切り役がいたとみています。",
-            "同じ11月4日には、静岡県発注の工事をめぐり逮捕された県職員と土木建設会社の役員ら3人を、静岡地検が官製談合防止法違反の罪などで起訴したことも報じられました。"
-          ],
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261104de70263"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/526039"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?k=2026110400783&g=soc"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "価格を伏せる理由",
-              "body": "多くの自治体では、予定価格や最低制限価格を事前に公表するかどうかを独自に決めています。事前に公表すると価格を探る働きかけは減る一方、公表額に札が集中してくじ引きになりやすいという指摘もあります。非公表にすれば、今度は価格を知る職員への働きかけが起きうるため、どちらにも弱点があります。"
-            },
-            {
-              "title": "民間でも続く談合",
-              "body": "10月にはマンション大規模修繕工事をめぐり、公正取引委員会が42社の談合を認定し、国交省が発注の適正化に向けた検討を始めています。公共・民間を問わず、発注者が価格を見極める力をどう持つかが、建設業界の共通の課題になっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "NHK",
-          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261104de70263",
-          "shoComment": "",
-          "en": {
-            "title": "Kawasaki city official arrested on suspicion of leaking confidential bid prices for painting and waterproofing work",
-            "summary": "Kanagawa Prefectural Police arrested a senior official of Kawasaki, a city between Tokyo and Yokohama, on November 4 on suspicion of leaking undisclosed construction prices to an industry group ahead of bids for city painting and waterproofing jobs.",
-            "body": [
-              "On November 4, Kanagawa Prefectural Police arrested a senior manager (59) in the urban development bureau of Kawasaki, a large city between Tokyo and Yokohama, on suspicion of violating the Act on Elimination and Prevention of Involvement in Bid Rigging (obstruction of bidding), a law aimed at public officials who help rig public tenders. He is suspected of leaking the city's undisclosed \"construction price\" to contractors ahead of tenders for painting and waterproofing work ordered by the city. Police have not said whether he admits the allegations.",
-              "According to the allegations, around 2024, in open competitive tenders for work at two city facilities, he passed the construction prices to the secretary-general of the Kawasaki Painting Contractors Association, an industry group, and conspired so that two member companies would win the contracts. At the time, he was head of the bureau's facilities department. The secretary-general is a former senior city official. Police believe the secretary-general used the prices he obtained to work out the minimum acceptable bid, and that this figure was then passed on to the contractors.",
-              "Police searched the association's office and Kawasaki City Hall. Suspecting that similar wrongdoing, also involving former city employees, had been repeated, they are questioning people involved to establish the full picture."
-            ],
-            "commentary": "The minimum acceptable bid is the line in a public tender that says, \"bid below this and you're disqualified.\" If a job is won at a price that's too low, cutting corners and squeezing subcontractors become more likely. The system exists to prevent that. But that line is calculated from the construction price the client estimates. So if you know the construction price, you can put in a bid just above the line. It's like knowing the passing score of a test in advance, and a competition that should be close to a lottery stops being one. If the price of a facility built with your tax money was being decided this way, you couldn't stay calm about it, right? In this case, at the center of the allegations is an industry group whose secretary-general is a former senior city official. Ties between former colleagues remain on both the side that orders work and the side that receives it. I think this is not just a Kawasaki problem but a structure that local governments across Japan share. These are still allegations, so the facts will have to wait for the investigation. How to separate the system that protects prices from personal connections is a question I think clients everywhere are being asked.",
-            "briefing": [
-              "According to reports, the jobs in question were painting and waterproofing work at two city facilities, both put out to open competitive tender. The construction price is the city's estimate, calculated from unit costs, and is not made public before the tender.",
-              "The secretary-general is reported to be a former senior official who retired from the city at the mandatory age in 2009. Police believe someone in the association acted as a coordinator who decided which company would win.",
-              "Also on November 4, it was reported that the Shizuoka District Public Prosecutors Office had indicted three people, including a Shizuoka prefectural employee and an executive of a civil engineering company, who had been arrested over work ordered by the prefecture, on charges including violating the same anti-bid-rigging law."
-            ],
-            "hojosen": [
-              {
-                "title": "Why prices are kept secret",
-                "body": "Many local governments in Japan decide for themselves whether to publish the ceiling price or the minimum acceptable bid before a tender. Publishing them in advance reduces attempts to find out the price, but critics point out that bids then cluster at the published figure and the tender turns into a lottery. Keeping them secret means officials who know the price can become targets instead, so both approaches have weak points."
-              },
-              {
-                "title": "Rigging in private work too",
-                "body": "In October, Japan's Fair Trade Commission found that 42 companies had rigged bids for large-scale repair work on condominiums, and the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) began looking at ways to make ordering fairer. In both public and private work, how clients develop the ability to judge prices has become a shared challenge for the construction industry."
-              }
-            ]
-          },
-          "namesEn": {
-            "時事ドットコム": "Jiji.com (official)",
-            "東京新聞": "Tokyo Shimbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-05-s2",
-          "number": 2,
-          "title": "ららぽーとTOKYO-BAY北館Ⅱ期が着工 中央広場を約3倍に広げ、28年夏に全面開業へ",
-          "summary": "千葉・船橋の「ららぽーとTOKYO-BAY」で北館建て替えのⅡ期工事が始まりました。2028年夏の開業で、施設全体は約600店舗になります。",
-          "body": [
-            "三井不動産は11月4日、千葉県船橋市の「三井ショッピングパーク ららぽーとTOKYO-BAY」で進める北館の建て替え計画について、Ⅱ期エリアの建築工事に着手したと発表しました。開業は2028年夏の予定で、これで建て替えが完了し、施設が全面開業します。",
-            "ららぽーとTOKYO-BAYは1981年に開業した、ららぽーとの1号店です。北館の建て替えは2期に分けて進めており、Ⅰ期エリアは2025年10月に96店舗で開業しました。Ⅱ期エリアの店舗数は建て替え前の約150店舗から約200店舗に増え、施設全体では約600店舗の規模になる見込みです。",
-            "Ⅱ期では、これまでの中央広場を約3倍の広さに広げ、スポーツやエンターテインメントのイベントに使える屋内型の「スタジアムコート」を整備します。"
-          ],
-          "commentary": "45年。ららぽーとTOKYO-BAYが、1号店として船橋に開業してからの時間です。大型の商業施設を建て替えるとき、一番難しいのは「営業しながら」という条件なんです。全部閉めて一気に建て替えれば工事は楽ですが、その間お客さんもお店も離れてしまいます。だから敷地を区切って、半分ずつ建て替える。引っ越しで、住みながら部屋を一つずつ片づけていくのに似ています。Ⅰ期が開業して1年で、今度はⅡ期に取りかかる順番です。もう一つ注目したいのが、中央広場を約3倍にする「スタジアムコート」です。皆さんも、ネットで買い物が済む時代に、わざわざ足を運ぶ理由は、店の数より「そこで何が起きているか」に移ってきていると感じませんか。店舗面積を増やすだけでなく、人が集まって見る場所に面積を割いているのは、その表れだと思います。今度大きなショッピングモールに行ったら、吹き抜けや広場が建物のどこにあって、どれくらいの広さか見てみてください。",
-          "briefing": [
-            "北館全体の店舗面積は、建て替え前の約4万5000m2から約6万200m2に広がる計画です。",
-            "全面開業の具体的な日付はまだ示されておらず、「2028年夏」の予定とされています。"
-          ],
-          "sources": [
-            {
-              "name": "三井不動産（公式・PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000001165.000051782.html"
-            },
-            {
-              "name": "トラベル Watch",
-              "url": "https://travel.watch.impress.co.jp/docs/news/2153521.html"
-            },
-            {
-              "name": "繊研新聞",
-              "url": "https://senken.co.jp/posts/mitsuifudosan-261104"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "モールも建て替え期",
-              "body": "1980年代から90年代に郊外で開業した大型商業施設は、建物や設備の更新時期を迎えています。閉館して解体するか、営業を続けながら段階的に建て替えるか、各地で判断が分かれています。"
-            },
-            {
-              "title": "「体験」に面積を",
-              "body": "近年の商業施設では、イベント広場や遊び場、スポーツ施設など、物を売らない場所の面積を広げる例が増えています。来館の動機をつくり、滞在時間を延ばす狙いがあります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "三井不動産（公式・PR TIMES）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000001165.000051782.html",
-          "shoComment": "",
-          "en": {
-            "title": "LaLaport TOKYO-BAY near Tokyo starts phase two of its north wing rebuild, with a full reopening set for summer 2028",
-            "summary": "Construction has begun on the second phase of the north wing rebuild at LaLaport TOKYO-BAY, a shopping mall in Funabashi just east of Tokyo. It opens in summer 2028, bringing the whole mall to about 600 stores.",
-            "body": [
-              "Mitsui Fudosan announced on November 4 that it has started construction on the phase two area of its north wing rebuild at Mitsui Shopping Park LaLaport TOKYO-BAY in Funabashi, Chiba Prefecture, a suburb just east of Tokyo. The opening is planned for summer 2028, which will complete the rebuild and mark the mall's full reopening.",
-              "LaLaport TOKYO-BAY opened in 1981 as the first LaLaport, now a large chain of shopping malls. The north wing is being rebuilt in two phases, and the phase one area opened with 96 stores in October 2025. The phase two area will grow from about 150 stores before the rebuild to about 200, bringing the whole mall to about 600 stores.",
-              "In phase two, the former central plaza will be expanded to about three times its size, creating an indoor \"stadium court\" that can host sports and entertainment events."
-            ],
-            "commentary": "45 years. That's how long it has been since LaLaport TOKYO-BAY opened in Funabashi as the chain's first mall. When you rebuild a big shopping mall, the hardest condition is doing it while staying open. Closing everything and rebuilding in one go makes construction easier, but in the meantime both shoppers and stores drift away. So you divide the site and rebuild it half at a time. It's like moving house while still living there, clearing one room at a time. Phase one opened a year ago, and now it's phase two's turn. The other thing I want to point out is the \"stadium court\" that makes the central plaza about three times bigger. Now that you can do your shopping online, don't you feel the reason to actually go somewhere has shifted from the number of stores to what's happening there? Rather than just adding store space, they're giving floor area to a place where people gather and watch. I think that's a sign of it. Next time you're at a big shopping mall, look at where the atriums and plazas are in the building and how big they are.",
-            "briefing": [
-              "The north wing's total store area is planned to grow from about 45,000 m² (484,000 sq ft) before the rebuild to about 60,200 m² (648,000 sq ft).",
-              "No specific date has been given for the full reopening yet; it is planned for \"summer 2028.\""
-            ],
-            "hojosen": [
-              {
-                "title": "Malls reach rebuilding age",
-                "body": "Many large suburban shopping centers that opened in Japan in the 1980s and 1990s have reached the point where their buildings and equipment need renewal. Across the country, owners are split between closing and demolishing, or rebuilding in stages while staying open."
-              },
-              {
-                "title": "Space for experiences",
-                "body": "Recent shopping centers increasingly devote more floor area to places that don't sell anything, such as event plazas, play areas and sports facilities. The aim is to give people a reason to come and to make them stay longer."
-              }
-            ]
-          },
-          "namesEn": {
-            "トラベル Watch": "Travel Watch",
-            "三井不動産（公式・PR TIMES）": "Mitsui Fudosan (official, PR TIMES press release)",
-            "繊研新聞": "Senken Shimbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-05-s3",
-          "number": 3,
-          "title": "仙台市泉区役所の新庁舎が竣工 地下鉄泉中央駅と直結、民間が建てて市が買い取る方式",
-          "summary": "仙台市泉区役所の建て替えで、地上6階・地下2階の新庁舎が完成し、11月2日に竣工式が開かれました。2027年1月に開庁する予定です。",
-          "body": [
-            "仙台市が進める泉区役所の建て替え事業で、新しい庁舎が完成し、11月2日に竣工式が開かれました。新庁舎は地上6階・地下2階建てで、地下鉄南北線の泉中央駅と直結します。開庁は2027年1月の予定です。",
-            "事業は三菱地所が担い、2024年12月に着工しました。民間の事業者が新庁舎を建て、完成後に市が買い取る方式を採っています。",
-            "今後は旧庁舎を解体し、その跡に駐車場や区民広場などを整備します。敷地の一部では民間施設の開発も計画されており、街区全体の完成は2029年度の予定です。"
-          ],
-          "commentary": "区役所に行く日は、たいてい用事が決まっています。住民票、転入の手続き、子どもの手当。皆さんも、手続きのためだけに雨の中を歩いた経験、ありませんか。だから駅から濡れずに行けることは、思っている以上に効くんです。泉区の新庁舎は、地下鉄の泉中央駅と直結します。今回の建て替えで面白いのは、民間が建てて、完成したものを市が買う方式を選んでいる点です。自治体が自分で設計者と施工者を別々に選ぶやり方だと、入札が不調になると何か月も遅れることがあります。民間に任せれば、設計から工事まで一つの流れで進められる。2024年12月の着工から、ほぼ予定どおりの完成でした。もちろん、市がどこまで中身に注文をつけられるかは、契約の書き方しだいです。旧庁舎を壊したあとには、区民広場が整備されます。街区がすべて完成するのは、2029年度です。",
-          "briefing": [
-            "三菱地所が2024年12月に出した着工時の発表では、竣工は2026年10月末を予定していました。報道によると、工事はほぼその予定どおりに完了しています。",
-            "開庁の時期について、報道では「1月中旬から使い始める」「1月末に開庁」と伝え方に幅があり、具体的な日付は市の発表を待つ必要があります。",
-            "旧庁舎の解体は、新庁舎の開庁後の2月から始まると報じられています。"
-          ],
-          "sources": [
-            {
-              "name": "khb東日本放送",
-              "url": "https://www.khb-tv.co.jp/news/17016452"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189039"
-            },
-            {
-              "name": "三菱地所（公式）",
-              "url": "https://www.mec.co.jp/news/detail/2024/12/19_mec241219_izumi"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "庁舎入札の不調",
-              "body": "建設費の高騰で、自治体の庁舎建設では入札の不調が相次いでいます。10月には那須塩原市が新庁舎で3度目の入札公告を出し、岸和田市は設計施工一括の発注が不調となって分離発注に切り替えました。発注の方式選びが、庁舎計画の成否を左右する場面が増えています。"
-            },
-            {
-              "title": "庁舎を街の核に",
-              "body": "静岡市が清水庁舎を民間の複合ビルに入居させる方針を示すなど、庁舎を単独の建物ではなく、民間の開発と組み合わせて街づくりの拠点にする動きが各地で広がっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "khb東日本放送",
-          "sourceURL": "https://www.khb-tv.co.jp/news/17016452",
-          "shoComment": "",
-          "en": {
-            "title": "Sendai's new Izumi Ward Office is completed, linked to a subway station and built by a developer for the city to buy",
-            "summary": "In Sendai, the largest city in Japan's Tohoku region, the new six-story, two-basement Izumi Ward Office has been completed, with a ceremony held on November 2. It is scheduled to open in January 2027.",
-            "body": [
-              "The new building for the Izumi Ward Office in Sendai, the largest city in the Tohoku region of northeastern Japan, has been completed, and a completion ceremony was held on November 2. A ward office is the local branch of city hall where residents handle everyday paperwork. The new building has six floors above ground and two basement levels, and connects directly to Izumi-Chuo Station on the Sendai Subway Namboku Line. It is scheduled to open in January 2027.",
-              "The project is run by Mitsubishi Estate, and construction began in December 2024. Under the arrangement, the private developer builds the new office and the city buys it once it is finished.",
-              "Next, the old building will be demolished, and parking and a public plaza for residents will be built in its place. Private development is also planned on part of the site, and the whole block is scheduled for completion in fiscal 2029."
-            ],
-            "commentary": "When you go to a ward office, it's usually for something specific: a residence certificate, registering a move, a child allowance. Haven't you ever walked through the rain just to do some paperwork? That's why being able to get there from the station without getting wet matters more than you'd think. The new Izumi Ward Office connects directly to Izumi-Chuo subway station. What's interesting about this rebuild is that the city chose a method where a private company builds it and the city buys the finished building. When a local government picks the designer and the contractor separately, as it usually does, a failed tender can cause delays of months. Hand it to the private sector, and design through construction can move as one process. From the start of construction in December 2024, it was finished almost exactly on schedule. Of course, how much the city can dictate what goes inside depends on how the contract is written. Once the old office is torn down, a public plaza for residents will be built. The whole block will be finished in fiscal 2029.",
-            "briefing": [
-              "When Mitsubishi Estate announced the start of construction in December 2024, completion was planned for the end of October 2026. According to reports, the work was finished almost exactly on that schedule.",
-              "Reports differ on the opening, with some saying the office will start being used in mid-January and others saying it opens at the end of January, so the exact date will need to come from the city.",
-              "Demolition of the old building is reported to begin in February, after the new office opens."
-            ],
-            "hojosen": [
-              {
-                "title": "Failed tenders for city halls",
-                "body": "With construction costs rising, failed tenders for local government office buildings have been piling up in Japan. In October, Nasushiobara issued a tender notice for its new city hall for the third time, and Kishiwada switched to ordering design and construction separately after its design-build tender failed. The choice of procurement method is increasingly deciding whether a government building project succeeds."
-              },
-              {
-                "title": "Offices at the heart of towns",
-                "body": "Shizuoka City has proposed moving its Shimizu branch office into a private mixed-use building, and similar moves are spreading across Japan to combine government offices with private development so they serve as hubs for the town, rather than standing as separate buildings."
-              }
-            ]
-          },
-          "namesEn": {
-            "khb東日本放送": "khb Higashinippon Broadcasting",
-            "三菱地所（公式）": "Mitsubishi Estate (official)",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
           }
         }
       ]
