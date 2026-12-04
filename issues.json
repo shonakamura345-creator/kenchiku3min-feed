@@ -10,6 +10,74 @@
       "updatedAt": "07:00",
       "stories": [
         {
+          "id": "issue-2026-12-04-s4",
+          "number": 4,
+          "title": "一級建築士の製図試験をCADで試行へ 来年3月7都市、AutoCADとVectorworks限定",
+          "summary": "一級建築士試験を実施するセンターは12月3日、製図試験をパソコンで受ける試行試験の参加者募集を発表。CADで受ける人を1,050人募ります。",
+          "body": [
+            "一級建築士試験の実施機関である公益財団法人建築技術教育普及センターは12月3日、「設計製図の試験」のデジタル化に向けた試行試験の参加者募集を発表しました。2027年3月13日（土）に、札幌、仙台、東京、名古屋、大阪、広島、福岡の7都市で行います。出題の形式は2026年の本試験に準じ、製図の時間は11時から17時30分までの6時間30分です。",
+            "募集人数は、CADソフトを使う試行試験が1,050人、従来の紙で受ける試行試験が90人です。CADで受ける人は、AutoCAD 2027（Windowsのみ）かVectorworks 2026を入れたノートパソコンを自分で持ち込みます。試験は専用の試験アプリを使ってオフラインで行い、終わったあとに解答データをアップロードします。法令集と電卓は試験アプリの中に用意され、持ち込みはできません。エスキス用紙は紙で配られます。",
+            "参加に学歴や実務経験の要件はなく、一級建築士を目指している人か、すでに資格を持っている人で、CADを普段から使っている人が対象です。申し込みは2027年1月13日（水）10時から先着順で、定員に達し次第締め切られます。センターは、試行試験の採点結果を合否の判定には使わないこと、将来の試験のデジタル化への移行が決まったわけではないことを明記しています。"
+          ],
+          "commentary": "定規と鉛筆で6時間半。一級建築士の製図試験は、いまも紙に手で図面を描く試験です。でも実務の図面は、CADで描くのが当たり前になっています。試験の道具と仕事の道具がずれていた状態に、ようやく試しに手が入ります。ただ、今回使えるCADはAutoCADとVectorworksの2つだけなんです。普段はJw_cadやArchicadで描いている人も、周りに結構いるんじゃないでしょうか。CADは手になじんだ包丁のようなもので、別の包丁を渡されると、同じ料理でも時間がかかります。しかも今回はあくまで試行で、本試験がCADになると決まったわけではありません。どのソフトなら公平と言えるのか。その線をどこに引くのかは、これからの議論です。皆さんは、どこまで広げるべきだと思いますか。",
+          "briefing": [
+            "会場ごとの定員は東京510人、大阪180人、名古屋120人、福岡90人、仙台60人、広島60人、札幌30人です。会場はいずれもTKPの貸し会議室で、試験の実施はセンターから日本情報産業株式会社（NII）に委託されています。",
+            "パソコンの条件は、メモリ16GB以上、ストレージの空き50GB以上、画面解像度1440×900以上などです。MacはAppleシリコン（M1以上）の13インチ以上のMacBookが対象で、macOS 27は今回は動作保証の対象外です。試験アプリのために管理者権限が必要なので、会社や学校から借りたパソコンは事前の確認が要ります。",
+            "条件を満たすCADを用意できない人には、Vectorworksに限り、試験用の特別ライセンスを1か月間無償で提供する予定です。試験アプリの体験版は2月15日から配布されます。",
+            "報酬は完遂型の15,000円（税込、Amazonギフトカード）で、最後まで受験し、解答データをアップロードし、アンケートに答えた人に支払われます。交通費は自己負担です。採点結果は4月14日ごろ通知されます。"
+          ],
+          "sources": [
+            {
+              "name": "建築技術教育普及センター（公式）",
+              "url": "https://www.jaeic.or.jp/test-digital1.html"
+            },
+            {
+              "name": "建築技術教育普及センター（公式・募集内容PDF）",
+              "url": "https://www.jaeic.or.jp/.assets/%E5%8F%82%E5%8A%A0%E8%80%85%E3%81%AE%E5%8B%9F%E9%9B%86%E5%86%85%E5%AE%B9.pdf"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "手描きの6時間半",
+              "body": "一級建築士試験の二次にあたる設計製図の試験は、与えられた課題に沿って平面図や断面図などを紙に手で描き上げる試験です。限られた時間で正確に描き切る作図の速さが合否を大きく左右するため、受験生は製図板と定規での手描きの練習に多くの時間を費やしてきました。"
+            },
+            {
+              "title": "ソフトの線引き",
+              "body": "今回の試行ではCADソフトが2種類、しかもバージョンまで指定されています。電子法令集や電卓を試験アプリに組み込み、不正を防ぐために追加機能付きのマウスも禁止するなど、受験者ごとに条件がばらつかない仕組みづくりが試されています。どのソフトまで認めるかは、本格導入を考えるうえで避けて通れない論点です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "建築技術教育普及センター（公式）",
+          "sourceURL": "https://www.jaeic.or.jp/test-digital1.html",
+          "shoComment": "",
+          "en": {
+            "title": "Japan to trial taking the first-class architect drafting exam on CAD, limited to AutoCAD and Vectorworks",
+            "summary": "The body that runs Japan's first-class architect exam announced on Dec 3 that it is recruiting 1,050 people to take a trial of the design drafting exam on their own laptops using CAD in March 2027.",
+            "body": [
+              "The Japan Architectural Education and Information Center (JAEIC), the public-interest foundation that administers Japan's first-class kenchikushi (licensed architect) exam, announced on Dec 3 that it is recruiting participants for a trial of a digital version of the exam's design drafting test. The trial will be held on Saturday, Mar 13, 2027, in seven cities: Sapporo, Sendai, Tokyo, Nagoya, Osaka, Hiroshima and Fukuoka. The questions will follow the format of the 2026 exam, and the drafting session runs six and a half hours, from 11:00 to 17:30.",
+              "The center is recruiting 1,050 people for the CAD trial and 90 for a trial on paper, the traditional way. CAD participants bring their own laptops with either AutoCAD 2027 (Windows only) or Vectorworks 2026 installed. The test runs offline in a dedicated exam app, and participants upload their answer data afterward. A building code reference and a calculator are built into the app, so participants may not bring their own code books or calculators. Paper is handed out for rough sketches, known as esquisse.",
+              "There are no education or work-experience requirements. The trial is open to people aiming for the first-class license or who already hold it, as long as they use CAD regularly. Applications open at 10:00 on Wednesday, Jan 13, 2027, on a first-come, first-served basis and close once capacity is reached. The center states clearly that trial scores will not count toward passing the real exam, and that no decision has been made to move the exam to digital."
+            ],
+            "commentary": "Six and a half hours with a ruler and pencil. Japan's first-class architect drafting exam is still a test where you draw by hand on paper. Yet in practice, drawings are made in CAD as a matter of course. The gap between the exam's tools and the job's tools is finally getting a trial run. But only two CAD programs are allowed this time: AutoCAD and Vectorworks. Plenty of people around you probably draw in Jw_cad, a free CAD program widely used in Japan, or Archicad, don't they? CAD is like a kitchen knife that has settled into your hand. Hand someone a different knife, and the same dish takes longer. On top of that, this is only a trial, and nothing has been decided about moving the real exam to CAD. Which programs would count as fair? Where that line gets drawn is still up for debate. How far do you think it should go?",
+            "briefing": [
+              "Capacity by venue is 510 in Tokyo, 180 in Osaka, 120 in Nagoya, 90 in Fukuoka, 60 each in Sendai and Hiroshima, and 30 in Sapporo. All venues are TKP rental conference centers, and the center has contracted Nihon Joho Sangyo (NII) to run the trial.",
+              "Laptop requirements include at least 16 GB of memory, 50 GB of free storage and a screen resolution of at least 1440 x 900. Macs must be MacBooks of 13 inches or larger with Apple silicon (M1 or later), and macOS 27 is not guaranteed to work this time. The exam app needs administrator rights, so anyone using a laptop issued by an employer or school should check in advance.",
+              "For people who cannot get qualifying CAD software, the center plans to provide a special one-month exam license free of charge, for Vectorworks only. A practice version of the exam app will be available from Feb 15.",
+              "Participants receive ¥15,000 (tax included) in Amazon gift cards, paid only to those who stay to the end, upload their answer data and complete a survey. Travel costs are not covered. Scores will be sent out around Apr 14."
+            ],
+            "hojosen": [
+              {
+                "title": "Six and a half hours by hand",
+                "body": "The design drafting test, the second stage of the first-class architect exam, asks candidates to draw floor plans, sections and other drawings by hand on paper to meet a given brief. Because drawing quickly and accurately within the time limit weighs heavily on passing, candidates have spent long hours practicing hand drafting with a drawing board and rulers."
+              },
+              {
+                "title": "Drawing the software line",
+                "body": "This trial specifies just two CAD programs, down to the version. With a digital code reference and a calculator built into the exam app, and mice with extra buttons banned to prevent cheating, the trial is testing ways to keep conditions the same for every candidate. Which software to allow is an unavoidable question for any full rollout."
+              }
+            ]
+          }
+        },
+        {
           "id": "issue-2026-12-04-s1",
           "number": 1,
           "title": "道頓堀に「エースホテル大阪」着工 旧ニュージャパンなんば跡に13階・179室、29年開業",
