@@ -1,6 +1,151 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-06",
+      "date": "2026-12-06",
+      "weekday": "日",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-06-s1",
+          "number": 1,
+          "title": "続報：計画と違う生コン、福岡空港の新管制塔など5件の工事でも使用 麻生コンクリート工業",
+          "summary": "JIS認証を取り消された麻生コンクリート工業の生コンが、福岡空港の新管制塔など国発注の5件の工事でも使われていたことがわかりました。",
+          "body": [
+            "福岡県の麻生コンクリート工業が、計画と異なる種類のセメントで生コンクリートを製造・出荷していた問題で、福岡空港の施設の工事でも使われていたことがわかりました。国土交通省によると、大阪航空局と九州地方整備局が発注した、新しい管制塔や誘導路の新設など5件の工事が対象です。12月4日に複数のテレビ局や新聞が報じました。",
+            "11月12日号でお伝えしたとおり、同社の生コンは11月9日付でJIS（日本産業規格）の認証を取り消されています。配合計画書と違うセメントを使い、その記録を書き換えていたことが、認証機関の調査で確認されました。同社は9月12日から出荷を止めています。",
+            "今回わかった空港の工事では、使われた場所は排水溝などの部分だったと報じられています。国交省は、施工の際に強度試験で基準を満たしていたことを理由に、空港の運用には影響しないとしています。管制塔は2024年に運用が始まっています。"
+          ],
+          "commentary": "2024年から飛行機の離着陸を見守っている福岡空港の管制塔。その敷地でも、計画と違うセメントの生コンが使われていました。国交省の説明では、使われたのは排水溝などで、施工時の強度試験も基準を満たしていたそうです。ここで大事なのは、強度が出ていることと、計画どおりにつくられたことは別の話だという点なんです。料理で言えば、レシピと違う小麦粉で焼いたパンでも、ふくらみは合格かもしれない。でも、長く置いたときの変化までは、その場ではわかりませんよね。セメントの種類は、固まりやすさや、何十年もたったときの傷み方に関わります。だから国も県も市も、自分が発注した工事を一つずつ洗い出しているわけです。約190の現場の洗い出しは、国の工事にまで広がりました。確認作業はまだ続きます。発注者が自分の建物を自分で確かめにいく。その手間が、これからの工事の当たり前になっていくんだと思います。",
+          "briefing": [
+            "対象の5件は、国土交通省の大阪航空局と九州地方整備局が発注した工事です。新管制塔のほか、誘導路の新設工事などが含まれます。",
+            "福岡市は同社に対し、建築基準法に基づいて、不適合の疑いがある生コンを使った建物の施工状況を報告するよう求めています。福岡県も、県発注の工事を含めて使用現場と使用部位を調べています。",
+            "同社のJIS認証は、登録認証機関の日本建築総合試験所が11月9日付で取り消しました。配合計画書と違う種類のセメントで製造したことに加え、記録を改ざんしていたことが理由です。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86386"
+            },
+            {
+              "name": "KBCニュース",
+              "url": "https://kbc.co.jp/news/article.php?id=18641691"
+            },
+            {
+              "name": "TNCテレビ西日本（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/955185a372ca78251a3ae4c54e88e7f5bc170426"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "検査で見える範囲",
+              "body": "生コンは現場に届いた時点で、やわらかさや空気の量などを測り、強度は試験体を固めて後日確かめます。ただ、どの種類のセメントが使われたかは、その場の試験では見分けにくいものです。そのため現場は、工場が出す配合計画書や記録を信じて工事を進めてきました。"
+            },
+            {
+              "title": "発注者ごとの洗い出し",
+              "body": "不適合の生コンが納められた現場は、2021年からの約5年間で約190か所と報告されています。民間の建物、県や市の工事、国の工事と発注者が分かれているため、それぞれが自分の現場で使った部位を調べる形になっています。今回の空港の5件は、国の工事で使用が判明した例です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261204de86386",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-06-s2",
+          "number": 2,
+          "title": "渋谷東武ホテルを全面改装し「東急ステイ渋谷 公園通り」に 205室を134室へ、28年夏",
+          "summary": "東急リゾーツ＆ステイは、渋谷東武ホテルの建物を建て替えずに全面改装し、2028年夏に「東急ステイ渋谷 公園通り」として開業すると発表しました。",
+          "body": [
+            "東急リゾーツ＆ステイは12月2日、東京・渋谷区宇田川町の渋谷東武ホテルの建物を全面的に改装し、「（仮称）東急ステイ渋谷 公園通り」として2028年夏に開業すると発表しました。建物は国際株式会社が所有しており、ホテルの運営者が入れ替わる形です。渋谷東武ホテルは、建物の賃貸借契約が満了するため、2027年2月末ごろをめどに閉館します。",
+            "改装では客室を大きくつくり直します。これまでの205室を134室に減らし、1室あたりの平均面積を約14.8㎡から約22.7㎡に広げます。複数人での宿泊や家族連れ、長めの滞在を想定した構成です。1階には朝から夜まで使えるオールデイダイニングを、地下1階には宿泊者どうしやスタッフとの交流を生むラウンジを設けます。",
+            "工事は2027年4月に始まる予定です。延床面積は9,034㎡で、東急ステイとしては広域渋谷圏で5施設目になります。"
+          ],
+          "commentary": "14.8平方メートルから22.7平方メートルへ。客室1室あたりの広さが、1.5倍ほどになります。14.8平方メートルは、ベッドを置いたら通路とスーツケースを広げる場所がぎりぎり、という広さです。出張で一人泊まるなら困らない。でも家族で泊まると、誰かがスーツケースをまたいで歩くことになりますよね。そこで今回は、部屋の数を205から134に減らして、1室を広げる方を選びました。面白いのは、建物を壊さずにそれをやる点なんです。ホテルの間取りは、柱の位置と、水まわりの配管が通る縦のシャフトでほぼ決まります。2部屋を1部屋にまとめると、浴室が一つ余る。その配管をどう生かすか、どこを塞ぐかが、改装設計の腕の見せどころです。部屋を減らしてでも、一部屋の滞在の質を上げるのか。その答えを宿泊者がどう評価するのか、皆さんはどう見ますか。",
+          "briefing": [
+            "建物の所在地は東京都渋谷区宇田川町3-1です。所有者の国際株式会社の建物を、東急リゾーツ＆ステイが借りて運営します。",
+            "地下1階のラウンジは「Arrival Reset Lounge」と名付けられ、港区南青山の「東急ステイ青山プレミア」などに続いて導入されます。",
+            "閉館は2027年2月末ごろ、着工は2027年4月、開業は2028年夏の予定です。施設名は現時点で仮称です。"
+          ],
+          "sources": [
+            {
+              "name": "東急リゾーツ＆ステイ（公式・PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000001096.000055787.html"
+            },
+            {
+              "name": "シブヤ経済新聞",
+              "url": "https://www.shibukei.com/headline/20327"
+            },
+            {
+              "name": "MICE TIMES ONLINE",
+              "url": "https://micetimes.jp/tokyu-stay-shibuya-news/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "建て替えない選択",
+              "body": "建設費の高騰が続くなか、既存の建物の骨組みを残して用途や中身を入れ替える再生が各地で増えています。この1か月でも、門司港の旧JR九州本社ビルのホテル化や、福島駅前の空きビルの再生が伝えられました。解体と新築にかかる時間を短くできることも、都心の立地では大きな利点です。"
+            },
+            {
+              "title": "所有と運営は別",
+              "body": "ホテルでは、建物を持つ会社と運営する会社が別というのは珍しくありません。賃貸借契約の満了をきっかけに運営者が替わると、ブランドや客室の考え方も一緒に入れ替わります。今回は、所有者は同じまま、運営者の交代にあわせて建物の中身をつくり直す例です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東急リゾーツ＆ステイ（公式・PR TIMES）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000001096.000055787.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-06-s3",
+          "number": 3,
+          "title": "博多駅筑紫口にJR九州が12階のオフィスビル 1階に飲食店、28年8月末に完成へ",
+          "summary": "JR九州は博多駅筑紫口のそばに地上12階のオフィスビルを建てると発表しました。2027年1月に着工し、2028年8月末の完成をめざします。",
+          "body": [
+            "JR九州は12月2日、福岡市博多区の博多駅筑紫口エリアで「（仮称）博多駅東2丁目オフィスプロジェクト」を始めると発表しました。鉄骨造の地上12階建てで、事務所と店舗が入ります。2027年1月に着工し、2028年8月末の竣工をめざします。",
+            "敷地面積は約1,733㎡、延床面積は約11,740㎡です。1階にはカフェや飲食店が入る予定で、建物のまわりには広場や歩行者のための空間も整えます。",
+            "この計画は、福岡市が博多駅周辺で進める再開発促進策「博多コネクティッド」の「博多コネクティッドボーナス」の認定を受けています。条件を満たした建物に容積率の緩和などを認める制度で、JR九州の自社開発で認定を受けたのは「コネクトスクエア博多」に続いて2例目です。"
+          ],
+          "commentary": "新幹線を降りて、筑紫口の改札を出る。目の前にはホテルやオフィスビルが並ぶ、ビジネス街の顔をした出口です。福岡に行ったことがある人なら、あの景色が浮かびますよね。今回のビルは、その筑紫口のすぐそばに建ちます。地上12階で、延床面積は約1万1,740平方メートル。駅前の大型ビルとしては中くらいの規模です。注目したいのは、1階にカフェや飲食店を入れて、まわりに広場や歩く人の空間をつくる点なんです。オフィスビルの1階が受付とエレベーターだけだと、歩道から見えるのは石の壁とガラスの自動ドアだけになります。そこに店があれば、ビルで働かない人も立ち寄れる。この計画は、福岡市の「博多コネクティッドボーナス」で容積率の緩和などを受けられる認定も取っています。筑紫口に、歩いて楽しい1階が一つ増えます。完成は2028年8月末の予定です。",
+          "briefing": [
+            "所在地は福岡市博多区博多駅東2丁目242〜244番地です。用途は事務所と店舗で、構造は鉄骨造です。",
+            "博多コネクティッドボーナスの認定を、JR九州が自社開発で受けたのは2例目です。1例目の「コネクトスクエア博多」は2024年に完成した、同じ筑紫口エリアのオフィスビルです。"
+          ],
+          "sources": [
+            {
+              "name": "JR九州（公式）",
+              "url": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/12/01/20261202_Hakata_Station_East_2-chome_Office_Project.pdf"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2162015.html"
+            },
+            {
+              "name": "遊都総研",
+              "url": "https://yutosoken.com/wp/2026/12/03/jrkyushu-364/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "天神と博多の両輪",
+              "body": "福岡市は、天神地区の建て替えを促す「天神ビッグバン」と並んで、博多駅周辺で「博多コネクティッド」を進めています。博多駅周辺のビルの建て替えを促すため、条件を満たした計画に容積率の緩和などを認めています。"
+            },
+            {
+              "title": "空中都市の中止後",
+              "body": "JR九州は2025年、建設費の高騰を理由に、博多駅の線路の上に大きなビルを建てる「博多駅空中都市プロジェクト」の中止を余儀なくされました。今回は線路上ではない駅近くの土地で、規模を抑えた開発を進める形です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "JR九州（公式）",
+          "sourceURL": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/12/01/20261202_Hakata_Station_East_2-chome_Office_Project.pdf",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-05",
       "date": "2026-12-05",
       "weekday": "土",
@@ -6975,243 +7120,24 @@
           }
         }
       ]
-    },
-    {
-      "id": "issue-2026-11-06",
-      "date": "2026-11-06",
-      "weekday": "金",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-06-s1",
-          "number": 1,
-          "title": "続報：中古住宅の「手入れ」を値段に映す仕組みへ 国交省が維持保全の評価を話し合うWGを設置",
-          "summary": "国交省が11月5日、住宅の点検や修繕の積み重ねをどう評価するかを議論するワーキンググループの開催を発表。中古住宅の値付けの見直しにつなげます。",
-          "body": [
-            "国土交通省は11月5日、「住宅の維持保全状況に係る評価及び既存住宅の性能評価に関する検討ワーキンググループ」の第1回会合を開くと発表しました。住み手がどれだけきちんと点検や修繕をしてきたかを評価する方法と、すでに建っている住宅の性能をどう評価するかを話し合います。",
-            "10月11日号でお伝えした「住宅の維持保全・流通に関する制度検討会」の下に置かれる作業部会の一つです。検討会の下には、住宅の履歴情報や、欠陥への備え・消費者保護を扱うワーキンググループも設けられ、履歴情報のグループは10月28日に初会合を開いています。",
-            "日本経済新聞によると、国交省は定期点検や修繕が適切に行われた住宅について、火災保険やローンの契約などで優遇を受けられるようにすることを検討しています。手入れの履歴を、売買の際に買い手や金融機関が確認できる仕組みも想定しているといいます。"
-          ],
-          "commentary": "築25年の木造住宅は、どれだけ大事に住んでも建物の値段がほぼゼロ。日本の中古住宅の売買では、長くそんな見方が続いてきました。屋根を塗り直しても、外壁のひびを早めに埋めても、査定の紙の上では築年数に負けてしまうんです。車で言えば、毎年きちんと点検に出してきた車と、一度も見せていない車が同じ値段で引き取られるようなものですよね。今回のワーキンググループが扱うのは、その「手入れ」をどう数字にするかです。ポイントは記録だと思うんです。いつ、どこを、誰が直したのか。それが残っていなければ、どれだけ手をかけても買い手からは見えません。逆に言えば、評価の物差しが決まれば、家を直す理由がひとつ増えます。点検の記録は、誰が、どこに、何年残しておくべきなんでしょうね。",
-          "briefing": [
-            "親の検討会である「住宅の維持保全・流通に関する制度検討会」は10月に初会合を開き、2027年3月に最終的な提言をまとめる方針と報じられています。提言は法制度や施策への反映をめざすとされています。",
-            "検討会の下には、今回の「維持保全評価・既存評価」と「履歴情報」に加え、「瑕疵担保履行制度・消費者保護」の三つのワーキンググループが置かれています。瑕疵担保履行制度は、新築住宅の欠陥を補修する費用を保険や供託で確保させる仕組みです。",
-            "国交省は2014年にも、中古戸建て住宅の建物評価を改善するための指針をまとめています。建物を基礎・躯体と内外装・設備に分けて評価し、基礎・躯体は適切に維持管理されていれば少なくとも50〜60年程度の価値があると考える内容でした。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/jutakukentiku/house/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUA298P10Z21C26A0000000/"
-            },
-            {
-              "name": "ハウジング・トリビューン",
-              "url": "https://htonline.sohjusha.co.jp/734-018/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "築20年でゼロの慣行",
-              "body": "日本の中古住宅の取引では、個々の住宅の状態にかかわらず、木造戸建ての建物価値を築20〜25年ほどでゼロとみなす慣行が続いてきました。2014年の国の指針はこれを改めようとしたものですが、市場への定着は道半ばとされています。今回の議論は、評価の物差しに「手入れの実績」を加えようとする点で、その延長線上にあります。"
-            },
-            {
-              "title": "新築高騰が後押し",
-              "body": "首都圏の新築マンションの平均価格が1億円を超えるなど、新築住宅の価格は上がり続けています。新築に手が届きにくくなるなか、すでにある住宅をきちんと評価して流通させることは、住まいの選択肢を広げる手段として注目されています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/jutakukentiku/house/",
-          "shoComment": "",
-          "en": {
-            "title": "Update: Japan moves to let upkeep raise the value of used homes, as MLIT sets up a working group on maintenance records",
-            "summary": "On November 5, Japan's construction and housing ministry announced the first meeting of a working group that will discuss how to evaluate the inspections and repairs owners put into their homes, with an eye to changing how used homes are priced.",
-            "body": [
-              "On November 5, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT), which oversees building and housing policy in Japan, announced that it will hold the first meeting of a working group on evaluating how well homes have been maintained and on assessing the performance of existing homes. The group will discuss how to rate the inspections and repairs that owners have carried out, and how to evaluate the performance of homes that are already built.",
-              "The working group sits under the Study Group on Systems for the Maintenance and Circulation of Housing, which we reported on Oct 11. Other working groups under that study group cover housing history records and protection against defects and for consumers. The housing records group held its first meeting on October 28.",
-              "According to the Nikkei, Japan's main business daily, MLIT is considering letting homes that have received proper regular inspections and repairs qualify for better terms on things like fire insurance and mortgage contracts. It is also said to be looking at a system that would let buyers and lenders check a home's maintenance history when it is sold."
-            ],
-            "commentary": "A wooden house that's 25 years old is worth almost nothing as a building, no matter how carefully it's been lived in. That's how used homes have long been viewed in Japanese real estate deals. You can repaint the roof or fill cracks in the outside walls early, and on the appraisal sheet the building's age still wins. In car terms, it's like a car that's been taken in for inspection every year being bought back for the same price as one that's never been checked, right? What this working group is tackling is how to turn that upkeep into numbers. I think the key is records. When was it fixed, where, and by whom? If that isn't written down, buyers can't see it, no matter how much care went in. Put the other way, once there's a yardstick for evaluating upkeep, owners get one more reason to fix their homes. Who should keep those inspection records, where, and for how many years, I wonder?",
-            "briefing": [
-              "The parent study group, the Study Group on Systems for the Maintenance and Circulation of Housing, held its first meeting in October and is reported to plan its final recommendations for March 2027. The recommendations are meant to feed into laws and policy.",
-              "Under the study group are three working groups: this one on maintenance and existing-home evaluation, one on housing history records, and one on the defect warranty system and consumer protection. The defect warranty system requires builders to secure money, through insurance or deposits, to repair defects in new homes.",
-              "MLIT also drew up guidelines in 2014 to improve how the buildings of used detached houses are valued. They split a building into the foundation and structure on one side and the interior, exterior and equipment on the other, and treated the foundation and structure as keeping value for at least about 50 to 60 years if properly maintained."
-            ],
-            "hojosen": [
-              {
-                "title": "Zero value at 20 years",
-                "body": "In Japan's used-home market, the building on a wooden detached house has long been treated as worth zero after about 20 to 25 years, regardless of its actual condition. The government's 2014 guidelines tried to change that, but they are said to be only partly established in the market. The current discussion extends that effort by adding a home's record of upkeep to the yardstick."
-              },
-              {
-                "title": "Pushed by new-home prices",
-                "body": "Prices of new homes keep rising, with the average price of a new condominium in the Tokyo area topping ¥100 million. As new homes slip out of reach, properly valuing and selling existing homes is drawing attention as a way to widen people's housing options."
-              }
-            ]
-          },
-          "namesEn": {
-            "ハウジング・トリビューン": "Housing Tribune",
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "日本経済新聞": "Nikkei"
-          }
-        },
-        {
-          "id": "issue-2026-11-06-s2",
-          "number": 2,
-          "title": "「空飛ぶクルマ」の離着陸場、愛知県が初の整備計画 県営名古屋空港で28年度内に供用へ",
-          "summary": "愛知県が11月2日、県営名古屋空港に「空飛ぶクルマ」専用の離着陸場を整える基本計画を公表しました。既存の施設を格納庫に使い、2028年度内の供用をめざします。",
-          "body": [
-            "愛知県は11月2日、県営名古屋空港（愛知県豊山町）に、電動で垂直に離着陸する「空飛ぶクルマ」の離着陸場を整備する基本計画を公表しました。県内で初めての専用の離着陸場になります。同日に開いた県のプロジェクト会合で報告しました。",
-            "計画では、空港内にある既存の県飛行研究センターを機体の格納庫として活用し、機体を止める駐機エリアを2カ所設けます。充電器は運航する事業者が設置します。2027年3月までに実施設計を終え、27年度に受変電設備などの工事に入り、28年度内の供用開始を予定しています。",
-            "完成後は、民間事業者によるデモ飛行や遊覧飛行に使ってもらう想定で、将来の商用運航もにらみます。ただし、実際に使えるようになる時期は、機体の開発や国の安全認証の取得の進み具合にも左右されるとしています。"
-          ],
-          "commentary": "新しい滑走路も、大きなターミナルビルも建てません。今回の計画の中心は、すでにある建物の使い回しなんです。空港内の県の研究施設を格納庫にして、機体を止める場所を2カ所つくる。充電器は運航会社が持ち込む。新しく建てるものを最小限に抑えた計画です。空飛ぶクルマの離着陸場は、地上で言えばバス停と車庫と給油所をひとまとめにしたような施設です。滑走路がいらないぶん、思ったよりコンパクトじゃないですか。ただ、機体がいつ飛べるようになるかは、まだ国の認証しだい。だから先に大きな建物をつくらず、既存の空港と施設で始める判断は理にかなっていると思います。駅前やビルの屋上に乗り場が並ぶのは、その先の話です。供用開始の目標は、2028年度内です。",
-          "briefing": [
-            "経済産業省と国土交通省は2026年3月に「空の移動革命に向けたロードマップ」を改訂し、空飛ぶクルマの商用運航の開始時期を2027年から2028年と明記しました。愛知県の計画は、この国の目標時期に合わせた形です。",
-            "愛知県は2026年1月の時点で、県営名古屋空港を社会実装を先導する拠点と位置づけ、2028年度をめどに充電設備などを整える方針を示していました。今回の計画で、その中身とスケジュールが具体的になりました。",
-            "県の過去の調査では、遊覧飛行や二地点間の移動の拠点候補として、愛・地球博記念公園、名古屋城、名古屋港の各エリアも挙げられています。"
-          ],
-          "sources": [
-            {
-              "name": "愛知県（公式）",
-              "url": "https://www.pref.aichi.jp/press-release/nextgeneration-airmobility/soramichi2026-pt7.html"
-            },
-            {
-              "name": "中日新聞",
-              "url": "https://www.chunichi.co.jp/article/1333985"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189057"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "大阪では補助金で",
-              "body": "大阪府は、空飛ぶクルマの専用離着陸場などの拠点を整える民間事業者に補助金を出す制度を設けています。愛知県が県の施設を使って自ら整備するのに対し、大阪は民間の整備を後押しする形で、拠点づくりの進め方は自治体によって分かれています。"
-            },
-            {
-              "title": "既存の空港から始める",
-              "body": "空飛ぶクルマは、機体の安全認証や運航のルールづくりが進行中で、いつ・どれだけ飛ぶかの見通しがまだ固まっていません。そのため各地で、すでに管制や安全管理の仕組みがある空港を最初の拠点にする動きが目立ちます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "愛知県（公式）",
-          "sourceURL": "https://www.pref.aichi.jp/press-release/nextgeneration-airmobility/soramichi2026-pt7.html",
-          "shoComment": "",
-          "en": {
-            "title": "Aichi Prefecture unveils its first plan for a flying-car port, at Prefectural Nagoya Airport by fiscal 2028",
-            "summary": "On November 2, Aichi Prefecture in central Japan released a basic plan for a dedicated takeoff and landing site for flying cars at Prefectural Nagoya Airport. It will reuse an existing building as a hangar and aims to open within fiscal 2028.",
-            "body": [
-              "On November 2, Aichi Prefecture, whose capital is Nagoya, released a basic plan to build a takeoff and landing site for electric vertical takeoff and landing aircraft, known in Japan as flying cars, at Prefectural Nagoya Airport in the town of Toyoyama. It will be the prefecture's first dedicated site for them. The plan was reported at a prefectural project meeting held the same day.",
-              "Under the plan, an existing prefectural flight research center inside the airport will be used as a hangar for the aircraft, and two parking areas for aircraft will be built. Chargers will be installed by the companies that operate the flights. The prefecture plans to finish detailed design by March 2027, start work on power receiving and transforming equipment and other facilities in fiscal 2027, and open the site within fiscal 2028. Japan's fiscal year runs from April to March.",
-              "Once complete, the site is expected to be used by private companies for demonstration flights and sightseeing flights, with commercial service as a future goal. The prefecture notes, however, that when the site can actually be used will also depend on progress in developing the aircraft and in obtaining national safety certification."
-            ],
-            "commentary": "No new runway, and no big terminal building either. The heart of this plan is reusing a building that already exists. A prefectural research facility inside the airport becomes the hangar, and two spots are made for parking aircraft. The operators bring their own chargers. It's a plan that keeps new construction to a minimum. On the ground, a flying-car port is like a bus stop, a garage and a gas station rolled into one. Since there's no runway, it's more compact than you might think, isn't it? But when the aircraft will actually be able to fly still depends on national certification. So I think the decision not to build anything big first, and to start with an existing airport and facility, makes sense. Rows of boarding points in front of train stations and on building rooftops come later. The target for opening is within fiscal 2028.",
-            "briefing": [
-              "In March 2026, Japan's Ministry of Economy, Trade and Industry and the Ministry of Land, Infrastructure, Transport and Tourism revised their roadmap for the air mobility revolution and stated that commercial flying-car service would start between 2027 and 2028. Aichi's plan is timed to match that national target.",
-              "As of January 2026, Aichi had already positioned Prefectural Nagoya Airport as a base to lead the real-world rollout and said it would install charging facilities and more around fiscal 2028. The new plan gives that idea concrete contents and a schedule.",
-              "Earlier prefectural studies also listed the areas around the Aichi Expo memorial park, Nagoya Castle and the Port of Nagoya as candidate bases for sightseeing flights and point-to-point travel."
-            ],
-            "hojosen": [
-              {
-                "title": "Subsidies in Osaka",
-                "body": "Osaka Prefecture runs a subsidy program for private companies that build bases such as dedicated flying-car takeoff and landing sites. While Aichi is building its own site using a prefectural facility, Osaka supports private construction, so local governments are taking different routes."
-              },
-              {
-                "title": "Starting from airports",
-                "body": "Safety certification for flying cars and rules for operating them are still being worked out, so when and how much they will fly is not yet settled. That is why many places are choosing airports, which already have air traffic control and safety management in place, as their first bases."
-              }
-            ]
-          },
-          "namesEn": {
-            "中日新聞": "Chunichi Shimbun",
-            "愛知県（公式）": "Aichi Prefecture (official)",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-06-s3",
-          "number": 3,
-          "title": "米誌の「今年の建築」にブラジル・サンパウロのオフィス アルキペオ、浸水しやすい工場地帯に",
-          "summary": "米建築誌アーキテクチュラル・レコードが、2026年の「ビルディング・オブ・ザ・イヤー」にサンパウロのオフィス複合施設「アルキペオ」を選びました。",
-          "body": [
-            "米国の建築専門誌「アーキテクチュラル・レコード」は、2026年の同誌の建築賞「レコード・アワード」の受賞作を発表し、最高賞にあたる「ビルディング・オブ・ザ・イヤー」に、ブラジル・サンパウロのオフィス複合施設「Arquipeo（アルキペオ）」を選びました。11月4日にニューヨークで表彰が行われました。",
-            "アルキペオは、ブラジルの設計事務所「エストゥジオ・グスタボ・ウトラボ」の設計です。まずオフィス・ワークプレイス部門で受賞し、その中から全体の最高賞にも選ばれました。",
-            "建物があるのは、浸水が起きやすい工業地帯のヴィラ・レオポルディナ地区です。5階建てで主にコンクリート造。外側を穴のあいた鋼板のスクリーンで包み、ずらして配置した柱の格子によって、通り道や中庭、テラスがつながる構成になっています。不動産会社ブルックフィールド・プロパティーズが開発し、2024年10月に開業しました。"
-          ],
-          "commentary": "オフィスビルと聞いて思い浮かぶのは、ガラス張りの高い塔ではないでしょうか。アルキペオは逆で、5階建てと低く、横に大きく広がっています。柱の並びをわざとずらして、その隙間を通り道や中庭、テラスにしているんです。ビルの中を歩くというより、小さな街の路地を抜けていく感覚に近いのだと思います。もう一つ面白いのは場所です。浸水しやすい元工場地帯に建っています。日本でも、湾岸や川沿いの工場跡地がオフィスやマンションに変わる例は珍しくありません。水が出やすい土地で、地面に近い階をどう使うか。工場地帯の記憶を残しながら、新しい働く場所をどうつくるか。日本の再開発と同じ問いを、サンパウロの低いオフィスが先に解こうとしている。そういう時代なんだと思います。",
-          "briefing": [
-            "受賞作の表彰は、同誌が毎年開く「イノベーション・カンファレンス」に合わせてニューヨークで行われました。",
-            "アルキペオは、テナントの要望に合わせて建てる「ビルト・トゥ・スーツ」型の開発です。ブラジルのグリーンビルディング評議会は、ヴィラ・レオポルディナ地区の企業建築と、工業地帯から都市への移り変わりを象徴する建物として紹介しています。",
-            "設計者のグスタボ・ウトラボ氏は、ブラジル中部の寄宿学校「チルドレン・ビレッジ（アルデイア・インファンチウ）」で知られる建築家です。この学校は2018年に英国王立建築家協会（RIBA）の国際賞を受けています。"
-          ],
-          "sources": [
-            {
-              "name": "Architectural Record（公式）",
-              "url": "https://www.architecturalrecord.com/articles/18526-records-2026-building-of-the-year-arquipeo-by-estudio-gustavo-utrabo"
-            },
-            {
-              "name": "GBC Brasil",
-              "url": "https://www.gbcbrasil.org.br/arquipeo-novo-marco-da-arquitetura-corporativa-e-da-transicao-urbana-na-vila-leopoldina/"
-            },
-            {
-              "name": "Hub Imobiliário",
-              "url": "https://hubimobiliario.com/arquipeo-novo-projeto-built-to-suit-da-brookfield-properties-e-entregue-na-vila-leopoldina-em-sao-paulo/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "工場地帯の高密度化",
-              "body": "ヴィラ・レオポルディナ地区はもともと工場が集まっていた地域で、サンパウロ市が主導する都市開発事業のもと、建物の高層化と高密度化が進んでいます。アルキペオは、その流れのなかで低く広い建物を選んだ例です。"
-            },
-            {
-              "title": "ブラジル建築の系譜",
-              "body": "ブラジルは、オスカー・ニーマイヤーやパウロ・メンデス・ダ・ロシャらコンクリートを大胆に使う建築家を生んだ国です。アルキペオの主にコンクリートでつくる構成も、その土地の建築文化とつながっています。"
-            }
-          ],
-          "reliability": "中",
-          "sourceName": "Architectural Record（公式）",
-          "sourceURL": "https://www.architecturalrecord.com/articles/18526-records-2026-building-of-the-year-arquipeo-by-estudio-gustavo-utrabo",
-          "shoComment": "",
-          "en": {
-            "title": "Architectural Record names Sao Paulo office complex Arquipeo its 2026 Building of the Year",
-            "summary": "The US architecture magazine Architectural Record has chosen Arquipeo, an office complex in Sao Paulo, Brazil, as its 2026 Building of the Year. The building sits in a flood-prone industrial district.",
-            "body": [
-              "The US architecture magazine Architectural Record announced the winners of its 2026 Record Awards and gave its top honor, Building of the Year, to Arquipeo, an office complex in Sao Paulo, Brazil. The winners were honored in New York on November 4.",
-              "Arquipeo was designed by the Brazilian firm Estudio Gustavo Utrabo. It first won the Office and Workplace category and was then picked from among the category winners as the overall top building.",
-              "The building stands in Vila Leopoldina, a flood-prone industrial district. It is five stories tall and mainly concrete. It is wrapped in a screen of perforated steel, and a staggered grid of columns creates connected pathways, courtyards and terraces. It was developed by Brookfield Properties and opened in October 2024."
-            ],
-            "commentary": "When you think of an office building, you probably picture a tall glass tower, don't you? Arquipeo is the opposite. It's only five stories and spreads out wide. The column grid is deliberately staggered, and the gaps become pathways, courtyards and terraces. I think it feels less like walking through a building and more like cutting through the alleys of a small town. The other interesting thing is the location. It stands in a former factory district that floods easily. In Japan, too, it's not unusual for old factory sites along the bay or rivers to turn into offices and condominiums. On land prone to flooding, how do you use the floors closest to the ground? How do you create a new place to work while keeping the memory of an industrial area? A low office building in Sao Paulo is trying to answer the same questions Japan's redevelopment faces, ahead of us. I think that's the kind of era we're in.",
-            "briefing": [
-              "The winners were honored in New York alongside the magazine's annual Innovation Conference.",
-              "Arquipeo is a built-to-suit development, meaning it was built to a tenant's requirements. The Green Building Council Brasil describes it as a building that symbolizes corporate architecture in Vila Leopoldina and the district's shift from an industrial area to an urban one.",
-              "The architect, Gustavo Utrabo, is known for the Children Village (Aldeia Infantil), a boarding school in central Brazil. The school received the RIBA International Prize from the Royal Institute of British Architects in 2018."
-            ],
-            "hojosen": [
-              {
-                "title": "Densifying a factory district",
-                "body": "Vila Leopoldina was originally a district full of factories, and under an urban development program led by the City of Sao Paulo, its buildings are getting taller and denser. Arquipeo is an example of choosing a low, wide building within that trend."
-              },
-              {
-                "title": "A Brazilian lineage",
-                "body": "Brazil produced architects such as Oscar Niemeyer and Paulo Mendes da Rocha, who used concrete boldly. Arquipeo's mainly concrete construction connects to that local building culture."
-              }
-            ]
-          },
-          "namesEn": {
-            "Architectural Record（公式）": "Architectural Record (official)"
-          }
-        }
-      ]
     }
   ],
   "weeklyFeatures": [
+    {
+      "id": "feature-2026-w49",
+      "title": "今週の建築ニュースまとめ",
+      "dateRangeText": "11/30-12/6",
+      "heroTitle": "一級建築士の製図試験でCADの試行が決まり、ワン・シュウ氏らの日本初の本格個展が開幕し、計画と違う生コンが福岡空港の工事でも見つかった一週間 森之宮のアリーナ優先交渉権者の決定、武蔵野公会堂の解体方針、中野駅の南北通路開通、道頓堀のエースホテル着工、フラット35金利の過去最高、隈研吾氏のKAIとメンフィス美術館新館の開館",
+      "issueIds": [
+        "issue-2026-12-06",
+        "issue-2026-12-05",
+        "issue-2026-12-04",
+        "issue-2026-12-03",
+        "issue-2026-12-02",
+        "issue-2026-12-01",
+        "issue-2026-11-30"
+      ]
+    },
     {
       "id": "feature-2026-w48",
       "title": "今週の建築ニュースまとめ",
