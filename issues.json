@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-07",
+      "date": "2026-12-07",
+      "weekday": "月",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-07-s1",
+          "number": 1,
+          "title": "リーガロイヤルホテル大阪、関西電力などが1000億円超で取得へ 建て替えと再開発を検討",
+          "summary": "大阪・中之島のリーガロイヤルホテル大阪の土地と建物を、関西電力や三井住友銀行などのグループが外資から買い取る方向だと報じられました。",
+          "body": [
+            "大阪市北区中之島のリーガロイヤルホテル大阪について、関西電力と三井住友銀行を中心とする企業グループが、土地と建物を取得する方向で調整していることがわかりました。12月5日に日本経済新聞や読売新聞が報じました。取得額は1000億円を超える見込みです。",
+            "報道によると、関西電力や三井住友銀行、竹中工務店などが特別目的会社（SPC）をつくり、いまの所有者であるカナダ系の不動産投資会社ベントール・グリーンオーク（BGO）から買い取ります。読売新聞は、取得は今月中旬にもと伝えています。",
+            "グループは取得後、近くの土地での建て替えと、いまホテルが建つ場所の再開発を検討するとされています。大阪を代表する老舗ホテルの建物が、この先どう変わっていくのかが焦点になります。"
+          ],
+          "commentary": "中之島の川沿いに建つ、大阪の迎賓館とも呼ばれてきたホテル。その土地と建物の持ち主が、3年ほどで2度変わろうとしています。2023年に運営会社のロイヤルホテルが外資のファンドに売り、自分は運営だけを続ける形になりました。今回は、関西電力を中心とする日本の企業グループがそれを買い取る動きです。建物の持ち主と、そこで商売をする会社が別々。賃貸マンションの大家さんと住人の関係を、ホテル全体でやっているイメージなんです。注目したいのは「近くで建て替えて、今の場所は再開発」という順番です。家の建て替えで、新しい家ができるまで古い家に住み続けられたら、仮住まいへの引っ越しがいらなくなりますよね。皆さんも、それがどれだけ楽かは想像がつくと思います。ホテルも同じで、営業を止めずに次の建物へ移れます。持ち主が投資ファンドから、関西で事業を続ける企業に替わると、建物を何年使う前提で考えるかも変わってきます。中之島の次の数十年を決める買い物になると思います。",
+          "briefing": [
+            "取得の器となる特別目的会社には、関西電力と三井住友銀行のほか、竹中工務店なども加わると報じられています。日本経済新聞は、関西電力などが取得することが5日にわかったと伝えています。",
+            "いまの所有者のBGOは、2023年にロイヤルホテルからこのホテルの土地と建物を買いました。売却後も、ホテルの運営はロイヤルホテルがBGOから任される形で続けています。",
+            "当時の売却額は公表されていませんが、日本経済新聞は500億円台半ばとみられると報じていました。今回の取得額は、その約2倍にあたる1000億円超の見込みとされています。"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUF179EN0X11C26A1000000/"
+            },
+            {
+              "name": "読売新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/d581d400187332848f218785b2da16a5c53ed7e2"
+            },
+            {
+              "name": "日本経済新聞（2023年の売却報道）",
+              "url": "https://www.nikkei.com/article/DGXZQOUF206XN0Q3A120C2000000/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "持つ会社と営む会社",
+              "body": "ホテルの世界では、建物を持つ会社と、ホテルを運営する会社を分けるやり方が広がっています。運営会社は建物を売って得たお金を本業に回し、持ち主は賃料や売却益で稼ぎます。2023年のリーガロイヤルホテル大阪の売却も、この形でした。"
+            },
+            {
+              "title": "先に建てて後で壊す",
+              "body": "近くの土地に新しい建物を先に建て、移ってから古い建物を壊すやり方は、営業を止めずに建て替える方法として再開発でよく使われます。止まる期間がないぶん、売上や雇用が途切れにくいのが利点です。一方で、新しい建物を建てるための土地を近くに確保できることが前提になります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日本経済新聞",
+          "sourceURL": "https://www.nikkei.com/article/DGXZQOUF179EN0X11C26A1000000/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-07-s2",
+          "number": 2,
+          "title": "金沢・片町の再開発ビル、建設費1.5倍で住宅棟とホテル棟の2棟に分割 ホテル用地は売却へ",
+          "summary": "金沢市片町の再開発で、建設費が当初の約1.5倍に膨らんだため、12階建て1棟の計画を住宅棟とホテル棟の2棟に分ける方針が示されました。",
+          "body": [
+            "金沢市の繁華街・片町で進む「片町四番組海側地区」の市街地再開発で、地元の準備組合が計画を見直す方針を12月2日、金沢市長に説明しました。物価の高騰で建設費が当初の約1.5倍に膨らみ、そのままでは事業が成り立たなくなったためです。",
+            "当初は、約2300平方メートルの敷地に12階建ての複合ビルを1棟建てる計画でした。新しい方針では建物を2棟に分けます。準備組合は、1〜2階を商業施設、3〜12階をマンションとする住居棟を建てます。ホテル部分は約1000平方メートルの土地を民間事業者に売り、その事業者がホテルを建てます。",
+            "ホテル部分には、市街地再開発の「特定建築者制度」を使います。土地の売却代金を住居棟の建設資金に回し、全体の事業費を抑える狙いです。報道によると、ホテル事業者の公募は12月3日から始まりました。"
+          ],
+          "commentary": "ホールケーキを一人で焼くつもりが、材料費が1.5倍に。そこで半分を切り分けて先に売り、その代金で残りを焼く。片町の再開発がとった方法は、ざっくり言うとそういうことなんです。もともとは12階建て1棟に、お店と住まいとホテルを重ねて入れる計画でした。でも一つの建物に用途を重ねるほど、エレベーターや設備の系統を分けたり、階ごとに構造を切り替えたりと、つくりは複雑になります。2棟に分ければ、それぞれを素直につくれる。皆さんも、詰め込みすぎた引き出しより、引き出しを2つに分けた方が使いやすいと感じませんか。建設費が上がった今は、そういう「ほどき方」が現実的な答えになってきています。ただ、ホテルを建てる事業者が決まらなければ、売るはずの土地のお金も入ってきません。11月には函館駅前でも富士駅北口でも、再開発の規模を縮める話が続きました。建設費の高騰が終わらない中で、地方の中心市街地の建物は、誰がどこまで背負ってつくるべきなんでしょうか。",
+          "briefing": [
+            "敷地は、片町の商業施設「片町きらら」と「クラソ」の間の一角です。北國新聞は、準備組合が12月2日に金沢市長へ方向性を説明したと報じています。",
+            "特定建築者制度は、再開発の施行者に代わって、公募で選ばれた民間事業者が建物を建てる仕組みです。今回はホテル部分だけにこの制度を使い、住居棟は組合側が建てる形に分けます。",
+            "石川テレビは、関係者から事業の先行きに強い不安があったことを伝え、今回の見直しを特定建築者制度による再スタートとして報じています。"
+          ],
+          "sources": [
+            {
+              "name": "北國新聞",
+              "url": "https://www.hokkoku.co.jp/articles/-/2308538"
+            },
+            {
+              "name": "MRO北陸放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/e05d923de7fef1be249aa353d0bde39915a7a880"
+            },
+            {
+              "name": "石川テレビ（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/aaf195de17563a78402d9037a49a7266fa999781"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "続く計画の縮小",
+              "body": "建設費の高騰を受けて、再開発の計画を見直す動きは各地で続いています。11月13日号でお伝えした函館駅前の棒二森屋跡は規模を約3割縮小し、11月20日号の富士駅北口は18階から12階に計画を下げました。今回の片町は、建物を分けて一部の土地を売るという別の方法をとりました。"
+            },
+            {
+              "title": "用途を重ねる難しさ",
+              "body": "商業・住宅・ホテルを一つの建物に重ねると、入口や動線、設備の系統を用途ごとに分ける必要があります。さらに、上と下で求められる柱の間隔が違うことも多く、途中の階で構造を切り替える工事が必要になる場合があります。建物を分けると、こうした調整を減らしやすくなります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "北國新聞",
+          "sourceURL": "https://www.hokkoku.co.jp/articles/-/2308538",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-07-s3",
+          "number": 3,
+          "title": "建築確認を取り消された文京区のマンション、高さ約20mに縮めて建て替えへ 約60戸に",
+          "summary": "完成間近で建築確認が取り消され、10年以上使われていない文京区小石川のマンションを、NIPPOが高さを約8m下げて建て替える方針を示しました。",
+          "body": [
+            "東京都文京区小石川2丁目の分譲マンション「ル・サンク小石川後楽園」について、建築主のNIPPOが規模を縮めて建て替える方針を周辺の住民に示しました。朝日新聞が報じました。新しい建物は高さ約20メートルで、今より約8メートル、階数にして2階分ほど低くなり、戸数は約60戸に減る見通しです。",
+            "このマンションは2013年に着工し、ほぼ完成していましたが、周辺住民の審査請求を受けた東京都建築審査会が2015年、避難のための設備に不備があり都の建築安全条例に違反するとして、建築確認を取り消しました。NIPPOなどは取り消しを不服として裁判を起こしましたが、請求は退けられ、最高裁で確定しています。",
+            "NIPPOは2023年8月の住民説明会で、建物を解体して建て替える方針を示していました。今回、高さや戸数の見通しが具体的になった形です。建て替えの時期は、計画の具体化に合わせて精査するとしています。"
+          ],
+          "commentary": "107戸が完売していたマンションが、10年以上、誰も住まないまま立っています。建築確認は、工事を始める前に「この計画は法律に合っています」と確かめてもらう手続きです。ふつうは一度出れば、そのまま完成へ進みます。それが完成間近に、あとから取り消された。テストの答案が採点後に「書き方の決まりに違反」と無効になって、書き直しを命じられたようなものなんです。理由になったのは、避難のための設備の不備でした。火事のとき、住んでいる人が道路まで安全に逃げられるか。皆さんが住むマンションでも、見た目には分かりにくい部分ですが、建物の決まりの中でもいちばん譲れないところです。もう一つの事情は、2014年に文京区がこの一帯に22メートルの高さ制限をかけたことです。計画をつくり直すなら、今のルールに合わせる必要がある。新しい建物の高さは約20メートル。その制限の内側に収まる計画です。",
+          "briefing": [
+            "建物は東京メトロの後楽園駅に近い住宅地にあり、もともと地上8階・地下2階、総戸数107戸の計画でした。事業は当初、NIPPOと神鋼不動産の共同でしたが、2022年に神鋼不動産が撤退し、NIPPOの単独事業になっています。",
+            "11月25日に開かれた住民向けの説明会では、建物の配置図などが示されたと、参加者の記録や地元区議の発信で伝えられています。参加者の記録によると、新しい計画では敷地に接する坂の道路から、建物を下げる距離も広げるとされています。",
+            "朝日新聞によると、住民からは規模の縮小を評価する声がある一方、初めから今の計画にしていればよかったという意見も出ています。"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/407ecb2d735542d43643d30a0b231c276db3c3e9"
+            },
+            {
+              "name": "日経クロステック（2023年の建て替え方針）",
+              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/01926/"
+            },
+            {
+              "name": "説明会の参加記録（note）",
+              "url": "https://note.com/noted_knot5715/n/n7aca7851799e"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "確認は誰でも争える",
+              "body": "建築確認に不服がある周辺住民などは、自治体の建築審査会に審査請求ができます。審査会が違法と判断すれば、確認そのものが取り消されます。工事が進んだ後でも取り消されうることを示した例として、この件は建築の専門誌でもたびたび取り上げられてきました。"
+            },
+            {
+              "title": "あとから来た高さ制限",
+              "body": "文京区は2014年、建物の高さの上限を数字で定める「絶対高さ制限」を導入しました。この敷地の一帯は22メートルが上限です。もとの建物は制限の導入前に確認を受けていたため、取り消し後に計画をつくり直すと、新しい制限に合わせる必要があります。"
+            }
+          ],
+          "reliability": "中",
+          "sourceName": "朝日新聞（Yahoo!ニュース）",
+          "sourceURL": "https://news.yahoo.co.jp/articles/407ecb2d735542d43643d30a0b231c276db3c3e9",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-06",
       "date": "2026-12-06",
       "weekday": "日",
@@ -7054,156 +7200,6 @@
             "デジタル建設ニュース": "Digital Construction News",
             "大林組（公式）": "Obayashi Corporation (official)",
             "日本経済新聞": "Nikkei"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-07",
-      "date": "2026-11-07",
-      "weekday": "土",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 9,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-07-s1",
-          "number": 1,
-          "title": "津田沼パルコ跡地に高さ160mのタワマン 習志野市・船橋市が「特定街区」の都市計画素案",
-          "summary": "津田沼駅北口のパルコ跡地で、習志野市と船橋市が都市計画の素案をまとめました。高さは40mと160mの2街区で、27年度の決定をめざします。",
-          "body": [
-            "千葉県のJR津田沼駅北口にあった「津田沼パルコ」の跡地について、習志野市と船橋市が、再開発のための都市計画の素案をまとめました。敷地を二つの街区に分け、建物の高さの上限をA街区は40メートル、B街区は160メートルとする内容です。",
-            "報道によると、パルコA館の跡地にあたるA街区には6階建ての商業・オフィスビルを、B街区には低い階に商業施設が入る40階程度のタワーマンションを建てる計画です。敷地は二つの市にまたがっているため、両市が足並みをそろえて都市計画の手続きを進め、2027年度中の決定をめざします。",
-            "パルコの閉店後、A館跡地では三井不動産レジデンシャルが10月1日、本格的な開発までの間の暫定活用として駅前広場「ATOCHI」を開いています。今回の素案は、その先の街の姿を初めて数字で示したものです。"
-          ],
-          "commentary": "駅の南と北に、同じくらいの高さの塔が向き合うことになりそうです。北口のB街区の上限は160メートル。南口に建つ超高層マンション「津田沼 ザ・タワー」と、ほぼ同じ高さです。今回使われる「特定街区」は、少し変わった仕組みなんです。ふつう建物の大きさは、用途地域ごとに決まった容積率、つまり敷地の広さに対して床をどれだけ積めるかの上限で縛られます。特定街区では、その街区だけの専用ルールを都市計画で決めて、高さや容積を個別に設定します。洋服で言えば、既製服のサイズ表ではなく、その体に合わせて仕立てるオーダーメイドに近いんですよね。今回は、A街区を低く抑え、B街区を高くする組み合わせです。低いビルの側とタワーが立つ側を、はっきり分けた配分になっています。もう一つ珍しいのは、敷地が船橋市と習志野市の境をまたいでいることです。一つの建物のために、二つの市が同じ都市計画を同時に決める。決定の目標は、2027年度中です。",
-          "briefing": [
-            "報道によると、両市のスケジュールでは、早ければ2028年度にA街区の新築工事に着手し、2031年度の完成を想定しているとされています。B街区の着工時期は、検索で確認できた範囲では示されていません。",
-            "B街区の高さ160メートルは、駅の南口にある超高層マンション「津田沼 ザ・タワー」とほぼ同じ高さだと報じられています。駅の南北に、同じくらいの高さの塔が向き合う形になります。",
-            "A館跡地の駅前広場「ATOCHI」は、三井不動産レジデンシャルが将来の開発までの期間を暫定活用する取り組みとして、2026年10月1日に開業しました。"
-          ],
-          "sources": [
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/sokuho/1305097"
-            },
-            {
-              "name": "日本建設新聞社",
-              "url": "https://www.jcpress.co.jp/wp01/?p=40745"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "特定街区とは",
-              "body": "特定街区は、街区単位で高さや容積率、壁面の位置などを都市計画で個別に定める制度です。その代わりに、広場や歩道などの空地を確保することが求められるのが一般的です。東京の西新宿の超高層ビル群などでも使われてきた、歴史の長い仕組みです。"
-            },
-            {
-              "title": "津田沼の駅前競争",
-              "body": "津田沼駅の周辺は、かつて大型の商業施設が集まり、激しく客を取り合ったことで知られます。百貨店や専門店の撤退が進んだ後、南口でも再開発の計画が動いており、駅の両側で「商業の街」から「住む街」への組み替えが進んでいます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "建設通信新聞",
-          "sourceURL": "https://www.kensetsunews.com/sokuho/1305097",
-          "shoComment": "",
-          "en": {
-            "title": "Two cities near Tokyo draft rules for a 160 m tower on the former Tsudanuma PARCO site",
-            "summary": "Narashino and Funabashi, two cities in Chiba Prefecture east of Tokyo, have drafted a city plan for the former PARCO department store site at Tsudanuma Station. It splits the site into two blocks with height limits of 40 m (130 ft) and 160 m (525 ft), and aims for a final decision in fiscal 2027.",
-            "body": [
-              "Narashino and Funabashi, neighboring cities in Chiba Prefecture east of Tokyo, have drawn up a draft city plan for redeveloping the site of the former Tsudanuma PARCO, a shopping complex at the north exit of JR Tsudanuma Station. The draft divides the land into two blocks and caps building heights at 40 m (130 ft) for Block A and 160 m (525 ft) for Block B.",
-              "According to reports, Block A, on the site of the former PARCO Building A, would get a six-story commercial and office building. Block B would get a tower of about 40 stories, with shops on the lower floors and condominiums above. Because the land straddles the border between the two cities, they will run the city planning procedures together and aim to finalize the plan during fiscal 2027 (April 2027 to March 2028).",
-              "Since PARCO closed, Mitsui Fudosan Residential opened ATOCHI, a plaza in front of the station, on the former Building A site on October 1 as a temporary use until full-scale development begins. The draft is the first time the future of the site has been set out in numbers."
-            ],
-            "commentary": "It looks like the south and north sides of the station will end up with towers of about the same height facing each other. The upper limit for Block B on the north side is 160 m. That's almost the same height as Tsudanuma The Tower, the high-rise condominium on the south side. The system being used here, the special urban block, is a bit unusual. Normally, the size of a building is capped by the floor area ratio (FAR) set for each zoning district, meaning the limit on how much floor space you can stack up relative to the size of the lot. In a special urban block, the city plan sets rules just for that block, fixing its height and floor area one by one. In clothing terms, it's less like picking from a ready-to-wear size chart and more like a made-to-measure suit, right? Here, Block A is kept low and Block B goes high. The plan draws a clear line between the low-rise side and the side where the tower stands. One more unusual point is that the site straddles the border between Funabashi and Narashino. Two cities deciding the same city plan at the same time, for one building. The target for the decision is fiscal 2027.",
-            "briefing": [
-              "According to reports, the two cities' schedule assumes construction of the Block A building could start as early as fiscal 2028, with completion in fiscal 2031. A start date for Block B was not given in what we could confirm.",
-              "Block B's 160 m (525 ft) height is reported to be almost the same as Tsudanuma The Tower, a high-rise condominium at the station's south exit. Towers of similar height would face each other across the station.",
-              "ATOCHI, the plaza on the former Building A site, opened on October 1, 2026, as a project by Mitsui Fudosan Residential to make temporary use of the land until future development."
-            ],
-            "hojosen": [
-              {
-                "title": "What a special urban block is",
-                "body": "A special urban block is a Japanese city planning tool that sets height, floor area ratio, wall positions and similar rules individually for a single block. In return, the developer is generally required to provide open space such as plazas and sidewalks. It is a long-standing system that has also been used for places like the skyscraper district of West Shinjuku in Tokyo."
-              },
-              {
-                "title": "Tsudanuma's retail battles",
-                "body": "The area around Tsudanuma Station was once known for its many large shopping complexes competing hard for customers. After department stores and specialty stores pulled out, redevelopment plans have also moved forward on the south side, and both sides of the station are shifting from a shopping district to a place to live."
-              }
-            ]
-          },
-          "namesEn": {
-            "建設通信新聞": "Kensetsu Tsushin Shimbun (official)",
-            "日本建設新聞社": "Japan Construction News Company (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-07-s2",
-          "number": 2,
-          "title": "亀戸駅北口で約1.8haの再開発へ 地権者が準備組合を設立、NTT都市開発が事業協力",
-          "summary": "JR亀戸駅の北側、明治通りと商店街に接する約1.8haで再開発の準備組合が発足。古い建物の密集や浸水のリスクといった課題の解消をめざします。",
-          "body": [
-            "東京都江東区のJR総武線・東武亀戸線の亀戸駅北口で、市街地再開発に向けた「亀戸五丁目地区市街地再開発準備組合」が設立されました。NTT都市開発が11月5日に発表したもので、設立は9月13日。準備組合は事業協力者として同社を選んでいます。",
-            "検討しているのは、駅の北側で明治通りと亀戸中央通り商店街に接する、亀戸五丁目内の約1.8ヘクタールです。この地区には、古い建物が密集し、道が狭く、水害時に浸水するおそれがあるといった防災上の課題があるとされています。区域は今後の協議で変わる可能性があります。",
-            "今後は準備組合とNTT都市開発が中心になり、土地や建物の権利を持つ人たちの意向を確かめて合意をつくりながら、都市計画や建物の計画、事業計画を検討します。建物の規模や完成時期は、まだ示されていません。"
-          ],
-          "commentary": "駅前の古い店も住まいも、一度たたんで大きな一つの建物に引っ越す。市街地再開発は、ざっくり言えばそういう仕組みなんです。土地や建物の権利を、完成後の新しいビルの床と交換します。だから地区の全員の暮らしと商売に関わる。亀戸五丁目では、地権者108者のうち約6割が準備組合の設立に賛同しました。法律上、本格的な組合をつくるには、土地の所有者などのそれぞれ3分の2以上の同意が必要になります。今回の地区が抱える課題の一つは、浸水のリスクです。江東区は低い土地が広がるエリアで、道が狭く古い建物が並ぶ街区は、水が出たときに逃げにくく、助けにも入りにくい。建て替えで解決できることは多いと思います。一方で、亀戸中央通り商店街に面した、通りに店が並ぶにぎわいも、この街の財産です。防災のための大きな建物と、商店街の路面のにぎわい。その両方をどこまで残せるんでしょうね。",
-          "briefing": [
-            "地権者たちは2023年11月から勉強会を重ね、2024年12月には有志の地権者が「亀戸北口まちづくり発起人会」を組織しました。準備組合の設立にあたっては、地権者108者のうち約6割から賛同を得たとされています。",
-            "準備組合は、正式な再開発組合の前段階にあたる任意の組織です。今後、都市計画の決定や組合の設立認可などの手続きを経て、事業が本格的に動き出します。",
-            "発表はNTT都市開発（NTTアーバンソリューションズグループ）によるもので、事業協力者は、計画づくりや権利者との調整などで準備組合を支える役割を担います。"
-          ],
-          "sources": [
-            {
-              "name": "NTT都市開発（公式）",
-              "url": "https://www.nttud.co.jp/news/detail/id/n28053.html"
-            },
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2154318.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "低い土地と防災",
-              "body": "江東区を含む東京の東部には、地面の高さが満潮時の海面より低い、いわゆる海抜ゼロメートル地帯が広がっています。大きな水害への備えとして、建物を高くしたり、上の階に避難できる場所を設けたりする再開発は、この地域で防災の手段と位置づけられてきました。"
-            },
-            {
-              "title": "準備組合から完成まで",
-              "body": "市街地再開発は、準備組合の発足から都市計画の決定、組合の設立、権利の変換、着工、完成まで、10年を超えることも珍しくありません。初期の段階では、区域や建物の規模が協議の中で変わっていくのが一般的です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "NTT都市開発（公式）",
-          "sourceURL": "https://www.nttud.co.jp/news/detail/id/n28053.html",
-          "shoComment": "",
-          "en": {
-            "title": "Landowners at Tokyo's Kameido Station launch a 1.8-hectare redevelopment group with NTT Urban Development",
-            "summary": "A redevelopment preparation association has formed on about 1.8 hectares (4.4 acres) north of JR Kameido Station in eastern Tokyo, next to Meiji-dori avenue and a shopping street. It aims to address crowded old buildings and flood risk.",
-            "body": [
-              "A preparation association for an urban redevelopment project, a Japanese scheme in which landowners pool their plots to build a larger complex, has been set up at the north exit of Kameido Station in Tokyo's Koto Ward, served by the JR Sobu Line and the Tobu Kameido Line. NTT Urban Development announced on November 5 that the Kameido 5-chome District Urban Redevelopment Preparation Association was formed on September 13 and has chosen the company as its project partner.",
-              "The area under study is about 1.8 hectares (4.4 acres) in Kameido 5-chome, north of the station and bordering Meiji-dori avenue and the Kameido Chuo-dori shopping street. The district is said to face disaster-prevention problems, including densely packed old buildings, narrow streets and a risk of flooding. The boundaries may change through future discussions.",
-              "Going forward, the association and NTT Urban Development will take the lead in confirming the wishes of people who hold rights to land and buildings and building agreement among them, while working on the city plan, the building plan and the project plan. The size of the buildings and the completion date have not yet been announced."
-            ],
-            "commentary": "The old shops and homes in front of the station all close up once and move into one big building. Put simply, that's how an urban redevelopment project works. Rights to land and buildings are exchanged for floor space in the new building once it's done. So it touches the life and business of everyone in the district. In Kameido 5-chome, about 60% of the 108 landowners backed setting up the preparation association. Under the law, forming a full redevelopment association requires the consent of at least two-thirds of each group, such as landowners. One of the problems this district faces is flood risk. Koto Ward is an area of low-lying land, and blocks with narrow streets lined with old buildings are hard to escape from when water rises, and hard for rescuers to get into. I think rebuilding can solve a lot of that. On the other hand, the bustle of shops lining the street along the Kameido Chuo-dori shopping street is also one of this neighborhood's assets. Big buildings for disaster prevention, and the street-level life of a shopping street. How much of both can be kept, I wonder?",
-            "briefing": [
-              "The landowners have held study sessions since November 2023, and in December 2024 a group of volunteer landowners formed the Kameido North Exit Community Development Founders' Group. About 60% of the 108 landowners are said to have supported setting up the preparation association.",
-              "A preparation association is a voluntary body that comes before a formal redevelopment association. The project will get fully underway after procedures such as a city planning decision and approval to form the association.",
-              "The announcement came from NTT Urban Development (part of the NTT Urban Solutions group). A project partner supports the preparation association with tasks such as drawing up plans and coordinating with rights holders."
-            ],
-            "hojosen": [
-              {
-                "title": "Low ground and disaster risk",
-                "body": "Eastern Tokyo, including Koto Ward, has wide areas of so-called zero-meter land, where the ground is lower than sea level at high tide. Redevelopments that raise buildings or add places where people can take refuge on upper floors have been treated as a disaster-prevention measure in this area."
-              },
-              {
-                "title": "From association to completion",
-                "body": "An urban redevelopment project often takes more than 10 years, from forming a preparation association through the city planning decision, setting up the association, converting rights, starting construction and completion. In the early stages, it is common for the boundaries and building size to change through discussions."
-              }
-            ]
-          },
-          "namesEn": {
-            "NTT都市開発（公式）": "NTT Urban Development (official)"
           }
         }
       ]
