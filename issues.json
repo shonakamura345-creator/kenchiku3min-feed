@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "日本経済新聞",
           "sourceURL": "https://www.nikkei.com/article/DGXZQOUF179EN0X11C26A1000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kansai Electric-led group to buy Osaka's Rihga Royal Hotel for over ¥100 billion",
+            "summary": "A group led by Kansai Electric Power and Sumitomo Mitsui Banking is set to buy the land and building of the Rihga Royal Hotel Osaka in Nakanoshima from a foreign owner, according to Japanese media reports.",
+            "body": [
+              "A group of companies centered on Kansai Electric Power and Sumitomo Mitsui Banking Corporation is arranging to buy the land and building of the Rihga Royal Hotel Osaka, in the Nakanoshima district of Kita Ward, Osaka. Nakanoshima is a long, narrow island between two rivers in the center of the city. The Nikkei and the Yomiuri Shimbun reported the plan on Dec 5. The price is expected to top ¥100 billion.",
+              "According to the reports, Kansai Electric, Sumitomo Mitsui Banking, Takenaka Corporation and others will set up a special purpose company (SPC) to buy the property from its current owner, the Canadian real estate investment firm BentallGreenOak (BGO). The Yomiuri reported that the purchase could come as early as mid-December.",
+              "After the purchase, the group is said to be considering a rebuild on nearby land and a redevelopment of the site where the hotel now stands. The question now is how the building of one of Osaka's best-known historic hotels will change from here."
+            ],
+            "commentary": "A hotel on the riverside in Nakanoshima, long called Osaka's guesthouse for state visitors. Its land and building are about to change owners for the second time in roughly three years. In 2023, the hotel's operator, Royal Hotel, sold them to a foreign fund and kept only the job of running the hotel. Now a Japanese group led by Kansai Electric is buying them. The owner of the building and the company doing business in it are separate. Think of it as the landlord and tenant of a rental apartment, but for an entire hotel. What I want to focus on is the order: rebuild nearby, then redevelop the current site. When you rebuild a house, if you can keep living in the old one until the new one is ready, you don't need to move into temporary housing, right? I think you can all imagine how much easier that is. A hotel works the same way. It can move into the next building without closing. When the owner shifts from an investment fund to companies that keep doing business in the Kansai region, the assumption about how many years the building will be used changes too. I think this purchase will shape the next few decades of Nakanoshima.",
+            "briefing": [
+              "Besides Kansai Electric and Sumitomo Mitsui Banking, Takenaka Corporation and others are reported to be joining the special purpose company that will hold the property. The Nikkei reported that it learned on Dec 5 that Kansai Electric and others would make the purchase.",
+              "BGO, the current owner, bought the hotel's land and building from Royal Hotel in 2023. Since the sale, Royal Hotel has continued to run the hotel on BGO's behalf.",
+              "The 2023 price was not disclosed, but the Nikkei reported at the time that it was thought to be in the mid-¥50 billion range. The new price is expected to top ¥100 billion, about twice that."
+            ],
+            "hojosen": [
+              {
+                "title": "Owning versus operating",
+                "body": "In the hotel business, it is increasingly common to split the company that owns the building from the company that runs the hotel. The operator puts the money from selling the building back into its core business, and the owner earns from rent or a later sale. The 2023 sale of the Rihga Royal Hotel Osaka followed this pattern."
+              },
+              {
+                "title": "Build first, demolish later",
+                "body": "Building the new structure first on nearby land, moving in, and only then tearing down the old one is a common way to rebuild without closing in redevelopment projects. With no shutdown period, revenue and jobs are less likely to be interrupted. The catch is that it depends on securing land nearby for the new building."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-07-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "北國新聞",
           "sourceURL": "https://www.hokkoku.co.jp/articles/-/2308538",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kanazawa redevelopment splits into housing and hotel buildings as costs jump 1.5 times",
+            "summary": "In Kanazawa's Katamachi district, a planned 12-story single building will be split into a residential building and a hotel building after construction costs rose to about 1.5 times the original estimate.",
+            "body": [
+              "In Katamachi, the main nightlife and shopping district of Kanazawa, a historic city on the Sea of Japan coast, the local preparatory association behind the Katamachi Yonbangumi Umigawa urban redevelopment project explained a revised plan to the mayor of Kanazawa on Dec 2. An urban redevelopment project is a Japanese scheme in which landowners pool their plots to build a larger complex. Rising prices pushed construction costs to about 1.5 times the original estimate, and the project could no longer work as planned.",
+              "The original plan was a single 12-story mixed-use building on a site of about 2,300 m² (25,000 sq ft). Under the new plan, it will become two buildings. The association will build a residential building with shops on the first and second floors and condominiums on floors 3 through 12. For the hotel portion, about 1,000 m² (11,000 sq ft) of land will be sold to a private company, which will build the hotel.",
+              "The hotel portion will use the specified builder system for urban redevelopment. The money from the land sale will go toward building the residential tower, with the aim of holding down the overall project cost. According to reports, the call for hotel operators began on Dec 3."
+            ],
+            "commentary": "You planned to bake a whole cake by yourself, but the ingredients cost 1.5 times more. So you cut off half, sell it first, and use that money to bake the rest. Roughly speaking, that's what the Katamachi redevelopment did. The original plan stacked shops, homes and a hotel into one 12-story building. But the more uses you stack in one building, the more complex it gets: separate elevator and equipment systems, and a structure that has to switch from one floor to the next. Split it into two buildings, and each one can be built in a simple way. Don't you find two separate drawers easier to use than one overstuffed drawer? With construction costs up, that kind of untangling is becoming the realistic answer. But if no company steps up to build the hotel, the money from the land sale won't come in either. In November, plans in front of Hakodate Station and at Fuji Station's north exit were also scaled back. With construction costs still rising, who should carry how much of the burden of building in the centers of Japan's regional cities?",
+            "briefing": [
+              "The site is a block between Katamachi's Katamachi Kirara and Kuraso shopping buildings. The Hokkoku Shimbun, a local paper, reported that the association explained its direction to the mayor of Kanazawa on Dec 2.",
+              "Under the specified builder system, a private company chosen through an open call builds the building in place of the redevelopment's implementing body. Here, the system will be used only for the hotel portion, and the association will build the residential tower.",
+              "Ishikawa TV reported that people involved had been deeply worried about the project's future, and described the revision as a restart through the specified builder system."
+            ],
+            "hojosen": [
+              {
+                "title": "Plans keep shrinking",
+                "body": "Across Japan, redevelopment plans keep being revised as construction costs rise. The site of the former Bonni Moriya department store in front of Hakodate Station, which we reported on Nov 13, was scaled down by about 30 percent, and the plan at Fuji Station's north exit, reported on Nov 20, dropped from 18 stories to 12. Katamachi has taken a different route: splitting the building and selling part of the land."
+              },
+              {
+                "title": "Why stacking uses is hard",
+                "body": "Stacking shops, housing and a hotel in one building means separating entrances, circulation and building systems for each use. The column spacing needed on upper and lower floors also often differs, which can require switching the structure partway up the building. Splitting into separate buildings makes this kind of coordination easier to avoid."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-07-s3",
@@ -142,7 +192,32 @@
           "reliability": "中",
           "sourceName": "朝日新聞（Yahoo!ニュース）",
           "sourceURL": "https://news.yahoo.co.jp/articles/407ecb2d735542d43643d30a0b231c276db3c3e9",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo condo whose building permit was revoked to be rebuilt 20 m (66 ft) tall",
+            "summary": "NIPPO plans to rebuild a condominium in Koishikawa, Bunkyo Ward, Tokyo, about 8 m lower. Its building confirmation was revoked when it was nearly finished, and it has stood unused for more than 10 years.",
+            "body": [
+              "NIPPO, the developer of Le Cinq Koishikawa Korakuen, a condominium in Koishikawa 2-chome, Bunkyo Ward, Tokyo, has told neighbors it plans to rebuild it at a smaller scale, the Asahi Shimbun reported. The new building will be about 20 m (66 ft) tall, about 8 m (26 ft), or roughly two floors, lower than now, and the number of units is expected to fall to about 60.",
+              "Construction began in 2013, and the building was nearly complete. But in 2015, after neighbors filed an appeal, the Tokyo Metropolitan Building Review Board revoked its building confirmation, Japan's pre-construction check that a design complies with the Building Standards Act. The board found flaws in the evacuation facilities that violated the Tokyo building safety ordinance. NIPPO and its partner sued to overturn the revocation, but the claim was rejected, and the ruling was finalized at the Supreme Court.",
+              "At a briefing for residents in August 2023, NIPPO said it would demolish the building and rebuild. The height and unit count have now become concrete. NIPPO says it will work out the timing of the rebuild as the plan takes shape."
+            ],
+            "commentary": "A condominium whose 107 units had all sold has stood for more than 10 years with nobody living in it. Building confirmation is the process of having someone check, before construction starts, that the plan complies with the law. Normally, once it's issued, a project goes straight through to completion. Here, it was revoked after the fact, when the building was nearly finished. It's like having a test paper ruled invalid after grading for breaking the answer-format rules, and being told to write it again. The reason was flaws in the evacuation facilities. In a fire, can the people living there get safely out to the street? Even in the condo you live in, it's a part that's hard to see, but it's the one part of building rules that can never be compromised. The other factor is that in 2014, Bunkyo Ward set a 22 m (72 ft) height limit for this area. If the plan is redone, it has to meet today's rules. The new building will be about 20 m (66 ft) tall. It's a plan that fits inside that limit.",
+            "briefing": [
+              "The building is in a residential area near Korakuen Station on the Tokyo Metro, and was originally planned with 8 floors above ground, 2 below, and 107 units. The project was first a joint venture between NIPPO and Shinko Real Estate, but Shinko Real Estate withdrew in 2022, leaving NIPPO as the sole developer.",
+              "At a residents' briefing held on Nov 25, a site plan showing the building's placement and other details was presented, according to a participant's notes and posts by a local ward assembly member. According to the participant's notes, the new plan also increases how far the building is set back from the sloping road next to the site.",
+              "According to the Asahi Shimbun, some residents welcomed the smaller scale, while others said it would have been better to plan it this way from the start."
+            ],
+            "hojosen": [
+              {
+                "title": "Anyone can challenge a permit",
+                "body": "Neighbors and others who object to a building confirmation can file an appeal with the local government's building review board. If the board finds it unlawful, the confirmation itself is revoked. As an example showing that a confirmation can be revoked even after construction is well underway, this case has been covered again and again in architecture trade media."
+              },
+              {
+                "title": "A height limit came later",
+                "body": "In 2014, Bunkyo Ward introduced an absolute height limit that sets a numerical cap on building height. In the area around this site, the cap is 22 m (72 ft). The original building received its confirmation before the limit took effect, so once the confirmation was revoked, any new plan has to meet the new limit."
+              }
+            ]
+          }
         }
       ]
     },
