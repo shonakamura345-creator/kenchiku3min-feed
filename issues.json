@@ -1,6 +1,151 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-08",
+      "date": "2026-12-08",
+      "weekday": "火",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-08-s1",
+          "number": 1,
+          "title": "そごう横浜店、2028年春に全館改装で「横浜本店」へ 営業しながら3段階で工事",
+          "summary": "そごう・西武が12月7日、そごう横浜店を3段階で全館改装し、2028年春に「そごう横浜本店」として開業すると発表しました。",
+          "body": [
+            "そごう・西武は12月7日、横浜駅東口のそごう横浜店を全館改装し、2028年春に「エンターテイメント百貨店」として新たに開業すると発表しました。改装後は店名を「そごう横浜本店」に改め、西武池袋本店とともに同社の本店と位置づけます。大型の改装は2018〜2019年以来、約8年ぶりです。",
+            "工事は店を開けたまま3段階で進めます。第1弾として2・3階のラグジュアリーフロアが12月5日に完成し、エルメスが2フロアにまたがる売場で再開しました。第2弾は2027年9月で、6階をライフスタイル、7階を催事場とロフト、8階を大型テナント、屋上を親子で過ごせる広場に変えます。第3弾は2028年3月で、地下1階と1・4・5階が完成し、全館の改装を終える予定です。",
+            "売場の中身も大きく変わります。ファッションブランドは95から150以上に増やし、カフェやバーは11店から17店にして約250席を新たに設ける計画です。同社は、買い物だけでなく、館内で過ごす時間そのものに価値を感じてもらえる百貨店を目指すとしています。"
+          ],
+          "commentary": "95から150以上。そごう横浜店はファッションのブランド数を大きく増やす一方で、カフェやバーも6店増やし、約250席をつくります。売場の一部を「座る場所」に回す、ということなんです。百貨店は長く、床1平方メートルあたりどれだけ売れるかで評価されてきました。その物差しだと、椅子とテーブルは売上を生まない面積です。それでも席を増やすのは、長くいる人ほど館内のあちこちに立ち寄るから。駅のホームのベンチに座ったついでに、売店をのぞいたことってありますよね。あれを建物全体でやろうとしているイメージです。僕がもう一つ注目しているのは、全館を一度に閉めず、3回に分けて工事する点です。営業しながら直すので、工事のたびにお客さんの通り道を組み替えることになります。皆さんが迷わずに歩ける仮の通路を用意するのも、実は設計の大事な仕事なんです。上層階と屋上が変わるのは2027年9月、全館がそろうのは2028年3月です。",
+          "briefing": [
+            "ロレックスは第1弾の完成に先立ち、11月30日に先行して開店しています。改装後の2・3階には、エルメスとロレックスがそれぞれ2フロア構成で入りました。",
+            "第2弾で生まれ変わる6階から屋上までの上層階は、同社が「滞在価値型売場」と呼ぶ売場として開業する計画です。8階に入る大型テナントの名前は、まだ発表されていません。",
+            "第3弾では、地下1階と1・4・5階のファッションフロアを中心に改装します。今回示された日程は、いずれも現時点の予定とされています。"
+          ],
+          "sources": [
+            {
+              "name": "そごう・西武（公式・PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000002573.000031382.html"
+            },
+            {
+              "name": "ヨコハマ経済新聞",
+              "url": "https://www.hamakei.com/headline/13352"
+            },
+            {
+              "name": "流通ニュース",
+              "url": "https://www.ryutsuu.biz/store/s120442.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "店を開けたまま直す",
+              "body": "百貨店や駅ビルの大規模な改装は、店を閉めずにフロアごとに工事を進めるのが一般的です。工事中のフロアを仮の壁で区切り、音の出る作業を閉店後に回すなど、営業と工事を両立させる工夫が欠かせません。全館の改装に1年以上かかることが多いのはこのためです。"
+            },
+            {
+              "title": "百貨店の生き残り策",
+              "body": "地方や郊外では百貨店の閉店が続く一方、ターミナル駅の大型店は高級ブランドと「過ごせる場所」に投資を集める動きが目立ちます。そごう・西武は2023年に米国の投資ファンドの傘下に入り、店舗の再編を進めてきました。今回の改装もその流れの中にあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "そごう・西武（公式・PR TIMES）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000002573.000031382.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-08-s2",
+          "number": 2,
+          "title": "大林組、燃料電池車で使い終えた水素タンクを地下の雨水貯留槽に 清瀬の研究所で実証",
+          "summary": "大林組が、燃料電池車で使い終えた高圧水素タンク8本を組み合わせ、雨水をためて地中にしみ込ませる地下の貯留槽として再利用しました。",
+          "body": [
+            "大林組は12月4日、燃料電池自動車（FCEV）で使い終えた高圧水素タンクを、地下に埋める雨水貯留槽として再利用する取り組みを発表しました。東京都清瀬市にある同社の技術研究所で、タンク8本を組み合わせた容量約500リットルの貯留槽を設置し、実証を始めています。",
+            "設置したのは、研究所の実験棟「オープンラボ3」の外構部分です。敷地に降った雨は側溝を通って雨水マスに集まり、そこから地下の貯留槽に流れ込みます。各タンクの外周には水を外へ逃がす孔を開け、全体を不織布で包んでいます。ためた雨水は、時間をかけて周りの地盤へしみ込ませる仕組みです。",
+            "燃料電池車の水素タンクには水素を充てんできる期限があり、期限を迎えると高圧水素タンクとしては使えなくなります。同社は、燃料電池車が広がるにつれてこうしたタンクが増えるとみて、転用先として雨水貯留槽に着目しました。タンクは高強度の炭素繊維強化プラスチック（CFRP）製で、従来のプラスチック製の貯留材より深く埋められる点も特徴とされています。"
+          ],
+          "commentary": "車の燃料タンクが、地面の下で雨を受け止める。ちょっと意外な組み合わせに聞こえますよね。でも理屈はシンプルなんです。水素タンクは、水素をとても高い圧力で閉じ込めるための容器です。だから、とにかく丈夫。土の重さがずっとかかる地下に埋めるには、その丈夫さがそのまま役に立ちます。雨水貯留槽は、たとえるなら湯船の栓を少しだけ開けておくようなもの。大雨を一度ためて、ゆっくり地面に返していきます。アスファルトや屋根に覆われた街では雨の逃げ場が少ないので、こういう小さな湯船を敷地ごとに持つことが大事なんです。今回はタンク8本で約500リットル。家庭のお風呂2〜3杯分なので、まだ実験の規模です。それでも、燃料電池車が増えるほど材料も増えていく、という順番が僕はいいなと思います。捨てるはずだった部品が、雨対策の部材になるわけです。皆さん、今度大雨の日に歩道を歩いたら、側溝や雨水マスにどれくらいの勢いで水が流れ込んでいるか、少しだけ見てみてください。",
+          "briefing": [
+            "転用の対象には、車で使い終えたタンクのほか、タンクの製造や検査の工程で使われたものも想定しています。",
+            "今回の貯留槽は、雨水を一時的にためてから地盤へ少しずつ浸透させるタイプです。大雨のときに雨水が下水道や川へ一気に流れ出るのを抑えることをねらっています。",
+            "日刊建設工業新聞は、タンクが高強度のCFRP製であることで、埋められる深さを広げられる点を取り上げています。"
+          ],
+          "sources": [
+            {
+              "name": "大林組（公式・PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000184.000118168.html"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=190337"
+            },
+            {
+              "name": "デジタル建設ニュース",
+              "url": "https://digital-construction.jp/news/4315"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "雨をためる街づくり",
+              "body": "都市では地面の多くが舗装や屋根で覆われ、雨が地中にしみ込みにくくなっています。そのため大雨のたびに下水道へ雨水が集中し、内水氾濫の原因になります。敷地の中に雨をためたりしみ込ませたりする施設を設け、流れ出る量を減らす取り組みは、自治体の条例や指導で求められる場面も増えています。"
+            },
+            {
+              "title": "役目を終えた物の転用",
+              "body": "建設業界では、ほかの用途で役目を終えた物を建材に生かす動きが広がっています。11月10日号でお伝えした工事現場の木製仮囲いの再利用や、横浜の園芸博で大阪・関西万博の大屋根リングの木材を使う例など、資源を循環させる取り組みが相次いでいます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "大林組（公式・PR TIMES）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000184.000118168.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-08-s3",
+          "number": 3,
+          "title": "ゲーリー設計のグッゲンハイム・アブダビ、11日開館 最大88mの円錐10基が並ぶ",
+          "summary": "故フランク・ゲーリーが設計したグッゲンハイム・アブダビが12月11日、UAEのサディヤット島で開館します。計画から約20年での開館です。",
+          "body": [
+            "アラブ首長国連邦（UAE）の首都アブダビで、建築家フランク・ゲーリーが設計した美術館「グッゲンハイム・アブダビ」が12月11日に開館します。アブダビ文化観光局が7月に開館日を発表していました。ゲーリーは2025年12月に96歳で亡くなっており、生前に関わった最後期の作品の一つになります。",
+            "美術館はアブダビのサディヤット島の海沿いに建ちます。延床面積は約8万平方メートルで、中央の吹き抜けを囲むように約30の展示室が並びます。外観の特徴は、高さが最大88mに達する10基の円錐形の構造物です。9基はステンレスのメッシュ、1基はオニキスとガラスで覆われ、建物に日陰をつくり、空気の流れを生む役割を持つとされています。",
+            "計画は長い道のりをたどりました。2006年に建設の契約が結ばれたあと、工事の中断を経て、開館まで約20年かかっています。"
+          ],
+          "commentary": "放送でも話したんですが、ゲーリーのすごさは奇抜な形そのものより、施主の話をとことん聞くところにあるんです。ビルバオでは「美術館をつくりたい」という依頼の奥から、「衰退した街を立て直したい」という本当の目的を聞き出しました。その目で今回の建物を見ると、円錐の意味が変わってきます。アブダビは夏の暑さが厳しい土地です。真夏に木陰へ入ると、すっと涼しくなるじゃないですか。高さ88mまである円錐は、あの木陰と風の通り道を建物の上につくる装置として説明されています。煙突のように、温まった空気を上へ逃がす役割もあるとされています。皆さんが写真で見ると、まず形の派手さに目が行くと思います。でも、この土地の暑さにどう答えるかを聞き続けた結果がこの形なんだ、と考えると、ずっと分かりやすくなります。ゲーリー最後期の建物が、彫刻ではなく日差しへの答えとして建った。そういう見方で、開館後の写真を見ていきたいです。",
+          "briefing": [
+            "収蔵の方針は、1960年代以降の世界各地の美術です。展示は年代順ではなく、抽象、ポップカルチャー、土地、言語などのテーマごとに構成するとされています。",
+            "延床面積は約8万平方メートルとする報道が多い一方、4万2000平方メートルとする報道もあり、数え方に違いがあるとみられます。"
+          ],
+          "sources": [
+            {
+              "name": "美術手帖",
+              "url": "https://bijutsutecho.com/magazine/news/headline/32848"
+            },
+            {
+              "name": "Dezeen",
+              "url": "https://www.dezeen.com/2026/07/28/frank-gehry-guggenheim-abu-dhabi-december-opening/"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3646236"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "ビルバオ効果",
+              "body": "1997年に開館したスペインのビルバオ・グッゲンハイム美術館は、衰退していた工業都市に世界中から観光客を呼び込みました。一つの建築が都市の印象を変えた例として「ビルバオ効果」と呼ばれ、その後、多くの都市が有名建築家の美術館を誘致するきっかけになりました。"
+            },
+            {
+              "title": "サディヤット島の文化地区",
+              "body": "同じサディヤット島には、2017年に開館したジャン・ヌーヴェル設計のルーブル・アブダビなどがあります。石油に頼らない経済をめざし、文化と観光を新たな柱に育てるアブダビの戦略の一部です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "美術手帖",
+          "sourceURL": "https://bijutsutecho.com/magazine/news/headline/32848",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-07",
       "date": "2026-12-07",
       "weekday": "月",
@@ -7057,236 +7202,6 @@
           "namesEn": {
             "MVRDV（公式）": "MVRDV (official)",
             "アーキテクチャーフォト": "architecturephoto"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-08",
-      "date": "2026-11-08",
-      "weekday": "日",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-08-s1",
-          "number": 1,
-          "title": "東京・北区のマンション建設現場で作業員が転落し死亡 電線に引っかかり約3000軒が停電",
-          "summary": "7日朝、東京都北区十条仲原のマンション建設現場で57歳の男性作業員が転落し、電線に引っかかった状態で見つかり死亡しました。周辺が一時停電しました。",
-          "body": [
-            "11月7日午前9時半ごろ、東京都北区十条仲原の建設中のマンションの前で、「電柱の上に、高所から転落した人が引っかかっている」と119番通報がありました。引っかかっていたのは、この現場で作業していた57歳の男性で、救助されたあと、死亡が確認されました。",
-            "報道によると、男性は転落した際に電線に引っかかり、その影響で周辺のおよそ3000軒が一時停電しました。また、現場の近くにいた幼い子どもが病院に運ばれたと報じられています。",
-            "警視庁が、男性が転落した経緯や、現場の安全対策の状況などを調べています。"
-          ],
-          "commentary": "建物の外側で作業する職人さんにとって、いちばん身近な危険が「落ちること」なんです。建設現場で亡くなる事故の中で、もっとも多いのが墜落・転落です。だから現場には、何重もの備えがあります。足場に手すりを付ける。体をベルトで足場につなぐ「フルハーネス型」の安全帯を使う。足場の外側をメッシュのシートで覆う。それでも、事故はゼロになっていません。今回は、建物の外にある電線にまで落ちています。もう一つ見ておきたいのは、現場の外にいる人です。現場の横を歩くとき、頭の上に何があるか意識したことはあるでしょうか。足場の途中から斜めに張り出す「朝顔」と呼ばれる防護棚は、歩道を歩く人の頭上に差しかける傘のようなものです。工事の安全は、作業する人と、そのそばを通る人の両方を守る仕組みでできています。今回、何が起きたのか。警視庁の調べを、静かに待ちたいと思います。",
-          "briefing": [
-            "通報があったのは11月7日午前9時半ごろで、場所は北区十条仲原の建設中のマンションの前です。通報の内容は「電柱の上に、高所から転落した人が引っかかっている」というものだったと報じられています。",
-            "男性が電線に引っかかったことで、周辺のおよそ3000軒が一時停電したと、複数の報道が伝えています。",
-            "現場の近くにいた子どもが病院に運ばれたと報じられていますが、けがの程度や、何が当たったのかについては報道によって内容が分かれています。"
-          ],
-          "sources": [
-            {
-              "name": "TBS NEWS DIG（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/f379a7ceb30f8805be09e009576320a379f87263"
-            },
-            {
-              "name": "日テレNEWS（Infoseekニュース）",
-              "url": "https://news.infoseek.co.jp/article/ntv_2026110708897178/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "墜落・転落対策",
-              "body": "高さ2メートル以上の場所での作業では、足場の手すりや安全帯の使用などが法令で求められています。2019年からは、腰に巻くだけのベルト型に代わり、肩や太ももも支える「フルハーネス型」の安全帯の使用が原則となりました。それでも、墜落・転落は建設業の死亡事故の最大の原因であり続けています。"
-            },
-            {
-              "title": "都心の現場と電線",
-              "body": "住宅地の中のマンション工事では、建物と電柱・電線の距離が近いことが少なくありません。電線の近くで作業する場合、電力会社に電線へ防護カバーを付けてもらうなどの対策が取られます。現場の安全は、敷地の内側だけで完結しないということです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "TBS NEWS DIG（Yahoo!ニュース）",
-          "sourceURL": "https://news.yahoo.co.jp/articles/f379a7ceb30f8805be09e009576320a379f87263",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo condo site worker dies after falling onto power lines, cutting power to about 3,000 buildings",
-            "summary": "On the morning of Nov 7, a 57-year-old worker fell at a condominium construction site in Jujo-Nakahara, in Tokyo's Kita Ward, and was found caught on power lines. He was later confirmed dead. The surrounding area briefly lost power.",
-            "body": [
-              "At around 9:30 a.m. on November 7, emergency services received a call saying that “a person who fell from a height is caught on top of a utility pole” in front of a condominium under construction in Jujo-Nakahara, a residential neighborhood in Tokyo's Kita Ward. The person was a 57-year-old man who had been working at the site. He was rescued but then confirmed dead.",
-              "According to news reports, the man became caught on power lines as he fell, and about 3,000 buildings in the area temporarily lost power. Reports also say a young child who was near the site was taken to the hospital.",
-              "The Tokyo Metropolitan Police Department is investigating how the man fell and what safety measures were in place at the site."
-            ],
-            "commentary": "For tradespeople working on the outside of a building, the most familiar danger is falling. Falls are the most common cause of fatal accidents on construction sites. That's why sites have layer after layer of protection. Guardrails on the scaffolding. A full-body harness that ties the worker to the scaffold. Mesh sheeting wrapped around the outside of the scaffold. Even so, accidents have not gone to zero. In this case, the man fell all the way onto power lines outside the building. There's one more group worth thinking about: the people outside the site. When you walk past a construction site, have you ever noticed what's above your head? The protective ledge that juts out at an angle partway up the scaffold, called an “asagao” (morning glory) in Japan, works like an umbrella held over the heads of people on the sidewalk. Construction safety is a system built to protect both the people doing the work and the people passing by. As for what happened this time, I want to wait quietly for the police investigation.",
-            "briefing": [
-              "The call came in at around 9:30 a.m. on November 7, from in front of the condominium under construction in Jujo-Nakahara, Kita Ward. Reports say the caller described “a person who fell from a height” caught on top of a utility pole.",
-              "Several outlets report that about 3,000 buildings in the area briefly lost power because the man was caught on the power lines.",
-              "Reports say a child near the site was taken to the hospital, but accounts differ on how badly the child was hurt and what struck them."
-            ],
-            "hojosen": [
-              {
-                "title": "Fall protection rules",
-                "body": "Japanese law requires measures such as scaffold guardrails and safety harnesses for work at heights of 2 m (6.6 ft) or more. Since 2019, full-body harnesses that also support the shoulders and thighs have been the standard, replacing belts worn only around the waist. Even so, falls remain the leading cause of fatal accidents in Japan's construction industry."
-              },
-              {
-                "title": "Urban sites and power lines",
-                "body": "On condominium projects inside residential neighborhoods, the building is often close to utility poles and power lines. When work happens near power lines, measures such as asking the power company to fit protective covers on the lines are taken. Site safety does not stop at the edge of the lot."
-              }
-            ]
-          },
-          "namesEn": {
-            "TBS NEWS DIG（Yahoo!ニュース）": "TBS NEWS DIG (Yahoo! News)",
-            "日テレNEWS（Infoseekニュース）": "Nippon TV NEWS (Infoseek News)"
-          }
-        },
-        {
-          "id": "issue-2026-11-08-s2",
-          "number": 2,
-          "title": "建築士の設計・監理契約、27年4月から全て書面に 改正建築士法の施行日が決定",
-          "summary": "改正建築士法のうち、設計・工事監理の契約をすべて書面にする規定などが、2027年4月1日に施行されます。政府が10月に政令を決めました。",
-          "body": [
-            "建築士が設計や工事監理を引き受けるときの契約について、すべて書面で結ぶことを義務づける改正建築士法の規定が、2027年4月1日から施行されることになりました。施行日を定める政令などが10月6日に閣議決定され、10月9日に公布されました。",
-            "これまで書面での契約が義務づけられていたのは、延べ面積が300平方メートルを超える建築物の設計・工事監理の契約だけでした。改正後は、建物の大きさに関係なく、建築士が行うすべての設計・工事監理の契約が対象になります。小さな住宅の設計を口約束やメールのやり取りだけで引き受ける、といった進め方はできなくなります。",
-            "あわせて、建築士事務所が契約を結ぼうとするときに、報酬の算定の根拠を明らかにした見積書を作るよう努める「努力義務」も、同じ日から始まります。改正建築士法は7月に成立しており、建築士試験の受験資格の見直しなど、ほかの規定はそれぞれ別に施行日が決まります。"
-          ],
-          "commentary": "木造2階建ての家を一軒、設計してほしい。そう頼まれたとき、これまでは契約書がなくても法律違反にはなりませんでした。延べ面積が300平方メートル以下なら、書面の取り交わしは義務ではなかったからです。300平方メートルは、ふつうの戸建て住宅ならだいたい収まってしまう広さです。つまり、いちばん件数の多い「家の設計」が、ルールの外側にあったんです。書面がないと何が困るか。たとえば、図面を何回まで描き直してもらえるのか。工事が始まってから、建築士が現場をどこまで見に来てくれるのか。頼んだ側と引き受けた側で、思っていた範囲が違うことがあるじゃないですか。お金の話も同じです。今回は見積書に「報酬の算定根拠」を示すよう努めることも加わりました。設計料が何に払われているのかを、紙の上で見えるようにする仕組みです。家を建てる予定がある皆さんは、設計を頼むときに、契約書に「どこまでやってもらえるか」が書いてあるかを確かめてみてください。",
-          "briefing": [
-            "今回閣議決定されたのは、改正建築士法（令和8年法律第74号）の一部の施行期日を定める政令と、施行に必要な規定を整える政令の2本です。国土交通省が10月6日に発表しました。",
-            "見積書の努力義務とあわせて、設計などを頼む発注者の側にも、適正な委託代金で契約を結ぶよう努める責務が設けられます。",
-            "建築士が行う重要事項の説明は、もともと建物の大きさによる要件がなく、今回の書面化の拡大とは別の制度として続きます。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/report/press/house05_hh_001153.html"
-            },
-            {
-              "name": "BuildApp News",
-              "url": "https://news.build-app.jp/article/43063/"
-            },
-            {
-              "name": "静岡県建築士事務所協会（日事連の案内）",
-              "url": "https://www.shijikyo.or.jp/japan-association-of-architectural-firms/10761/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "300m2ラインの由来",
-              "body": "設計・監理契約の書面化は、2015年施行の建築士法改正で、延べ面積300平方メートル超の建築物を対象に義務づけられました。当時は、小規模な建物まで一律に義務づけると負担が大きいとの考えから線が引かれました。今回の改正で、その線がなくなります。"
-            },
-            {
-              "title": "同じ改正法の中身",
-              "body": "7月に成立した改正建築士法には、大学在学中の一級建築士試験の受験を可能にすることや、二級建築士から一級を受けるときの実務経験を短くすることも盛り込まれています。試験制度の見直しは国土交通省の小委員会で議論が続いており、契約ルールとは別のスケジュールで進みます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001153.html",
-          "shoComment": "",
-          "en": {
-            "title": "All design and supervision contracts by Japanese architects must be in writing from April 2027",
-            "summary": "Under the revised Kenchikushi Act, Japan's architect licensing law, every contract for design or construction supervision must be in writing starting April 1, 2027. The government set the date by cabinet order in October.",
-            "body": [
-              "A provision of the revised Kenchikushi Act, the law that governs Japan's licensed architects, will require every contract in which an architect takes on design or construction supervision work to be in writing. It takes effect on April 1, 2027. The cabinet approved the government orders setting the effective date on October 6, and they were promulgated on October 9.",
-              "Until now, written contracts were mandatory only for design and supervision of buildings with a total floor area above 300 m² (3,200 sq ft). After the change, every design and supervision contract by an architect is covered, whatever the size of the building. Taking on the design of a small house on a verbal agreement or a few emails will no longer be allowed.",
-              "From the same date, architecture firms will also have a duty to make an effort, though not a strict obligation, to prepare a written estimate that shows how their fee was calculated when they enter a contract. The revised act was passed in July, and its other provisions, including the review of who can sit the architect exam, will each take effect on separately set dates."
-            ],
-            "commentary": "Say someone asks you to design a single two-story wooden house. Until now, taking that job without a contract didn't break the law. Below 300 m² (3,200 sq ft) of total floor area, exchanging written contracts wasn't required. And 300 m² (3,200 sq ft) is roughly enough to fit almost any ordinary detached house. In other words, the most common job of all, designing a home, sat outside the rule. What goes wrong without paperwork? Say, how many times will the architect redraw the plans? Once construction starts, how often will the architect come to check the site? The client and the architect can end up picturing a different scope, right? Money is the same. This time, an effort to show the basis for the fee in the estimate has been added too. It's a way to make visible, on paper, what the design fee actually pays for. If you're planning to build a house, when you hire someone to design it, check whether the contract spells out what they'll actually do for you.",
-            "briefing": [
-              "The cabinet approved two orders: one setting the effective date for part of the revised Kenchikushi Act (Act No. 74 of 2026) and one putting in place the rules needed to enforce it. The Ministry of Land, Infrastructure, Transport and Tourism (MLIT) announced the decision on October 6.",
-              "Alongside the effort duty on estimates, clients who commission design work will also be expected to make an effort to sign contracts at a fair fee.",
-              "The architect's duty to explain the key terms of the work before signing never had a building-size threshold, and it continues as a separate rule from this expansion of written contracts."
-            ],
-            "hojosen": [
-              {
-                "title": "Where the size threshold came from",
-                "body": "Written design and supervision contracts became mandatory in a revision of the Kenchikushi Act that took effect in 2015, covering buildings over 300 m² (3,200 sq ft) of total floor area. At the time, the line was drawn out of concern that requiring contracts for even small buildings would be too heavy a burden. This revision removes that line."
-              },
-              {
-                "title": "What else the revision does",
-                "body": "The revised Kenchikushi Act passed in July also allows university students to take the first-class kenchikushi exam, Japan's top architect license, while still enrolled, and shortens the work experience needed for second-class license holders to take the first-class exam. An MLIT subcommittee is still discussing the exam changes, which are moving on a separate schedule from the contract rules."
-              }
-            ]
-          },
-          "namesEn": {
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "静岡県建築士事務所協会（日事連の案内）": "Shizuoka Association of Architectural Firms (Nippon Federation of Architects & Engineers Associations guidance)"
-          }
-        },
-        {
-          "id": "issue-2026-11-08-s3",
-          "number": 3,
-          "title": "大林組と東北大学が「次世代建設技術共創研究所」 災害にも強い「フィジカルAI」を5年で",
-          "summary": "大林組と東北大学が11月1日、AIでロボットなどを動かす「タフ・フィジカルAI」の研究拠点を東北大学内に設けました。期間は2031年10月末までです。",
-          "body": [
-            "大手ゼネコンの大林組と東北大学は11月1日、「大林組×東北大学 次世代建設技術共創研究所」を設置しました。場所は東北大学のタフ・サイバーフィジカルAI研究センターの中で、企業が大学の中に研究拠点を置く東北大学の「共創研究所」制度を使っています。",
-            "研究の中心は「タフ・フィジカルAI」です。フィジカルAIは、画面の中で文章や画像を作るAIではなく、ロボットや機械に組み込まれて現実の世界で体を動かすAIのことです。報道によると、建設業の担い手不足と、自然災害の多発に対応することがねらいで、研究の成果は大林組の現場で確かめながら実用化をめざします。",
-            "研究所には、フィジカルAIのほか、土木・建築、ヒトとロボットの協調、3Dコンクリートプリンター、まちづくり、法律・倫理、災害科学・復興など、幅広い分野の専門家が加わります。設置期間は2031年10月末までの5年間です。"
-          ],
-          "commentary": "工場のロボットと、建設現場のロボット。同じロボットでも、置かれる環境がまるで違うんです。工場では、床は平らで、部品はいつも同じ場所に流れてきます。建設現場は毎日形が変わります。きのうまで床だった場所に、きょうは穴が開いている。雨が降れば地面はぬかるみ、資材の置き場所も日によって変わる。家の中で言えば、毎朝家具の配置が変わる部屋で、掃除ロボットを走らせるようなものです。今回の研究所が名前に「タフ」と付けているのは、そういう荒っぽい環境や、災害の現場でも止まらずに動くことを目標にしているからだと読めます。もう一つ目を引くのが、参加分野に「法律・倫理」が入っていることです。人のそばで重い機械が自分で判断して動くとき、事故の責任は誰が負うのか。技術と同じ速さで、ルールも作らないといけない段階に来ているということです。現場にロボットが当たり前にいる光景は、5年後にどこまで近づいているでしょうね。",
-          "briefing": [
-            "東北大学の「共創研究所」制度は、企業が大学の中に研究拠点を設け、大学の研究者と共同で研究開発や人材育成を進める産学連携の仕組みです。",
-            "研究所の目的として、タフ・フィジカルAI技術の研究開発、高度な人材の育成、新しい技術の創出を一体で進めることが掲げられています。",
-            "参加する分野には、エネルギーも含まれています。研究の具体的なテーマや予算の規模は、検索で確認できた範囲では公表されていません。"
-          ],
-          "sources": [
-            {
-              "name": "大林組（公式）",
-              "url": "https://www.obayashi.co.jp/news/detail/news20261105_1.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCC061Q40W6A101C2000000/"
-            },
-            {
-              "name": "デジタル建設ニュース",
-              "url": "https://digital-construction.jp/news/4180"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "ゼネコンと現場ロボ",
-              "body": "大手ゼネコン各社は、人手不足を背景に現場でのロボット活用を競っています。2026年10月には清水建設が米国のヒト型ロボットの新興企業への出資を発表しました。大林組自身も、3Dプリンターで建築基準法に基づく建物「3dpod」を建てた実績があります。"
-            },
-            {
-              "title": "なぜ東北大学か",
-              "body": "東北大学は東日本大震災の被災地にある大学として、災害科学や復興の研究に力を入れてきました。今回の研究所の分野に「災害科学・復興」が入っているのも、その流れの上にあります。災害現場で人の代わりに動ける機械は、建設会社にとって平時の工事と同じくらい重要なテーマです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "大林組（公式）",
-          "sourceURL": "https://www.obayashi.co.jp/news/detail/news20261105_1.html",
-          "shoComment": "",
-          "en": {
-            "title": "Obayashi and Tohoku University open a joint lab for rugged physical AI in construction",
-            "summary": "On Nov 1, general contractor Obayashi and Tohoku University set up a research base at the university for tough physical AI that drives robots and machines. It will run until the end of October 2031.",
-            "body": [
-              "Obayashi Corporation, one of Japan's largest general contractors, and Tohoku University, a national university in Sendai in northeastern Japan, set up the Obayashi x Tohoku University Next-Generation Construction Technology Co-Creation Laboratory on November 1. It sits inside the university's Tough Cyber-Physical AI Research Center and uses the university's co-creation lab program, which lets companies place research bases on campus.",
-              "The focus is what they call tough physical AI. Physical AI is AI that is built into robots and machines and moves in the real world, rather than producing text or images on a screen. According to news reports, the aim is to respond to the construction industry's labor shortage and to frequent natural disasters, and the results will be tested on Obayashi's sites on the way to practical use.",
-              "Experts from a wide range of fields will take part, including physical AI, civil engineering and architecture, human-robot collaboration, 3D concrete printing, urban planning, law and ethics, and disaster science and recovery. The lab is set up for five years, until the end of October 2031."
-            ],
-            "commentary": "A robot in a factory and a robot on a construction site. They may both be robots, but their surroundings could not be more different. In a factory, the floor is flat and parts always arrive at the same spot. A construction site changes shape every day. Where there was a floor yesterday, there's a hole today. When it rains, the ground turns to mud, and the place where materials are stacked changes from day to day. At home, it would be like running a robot vacuum in a room where the furniture gets rearranged every morning. I read the word “tough” in the lab's name as a goal: machines that keep working in rough conditions like that, and at disaster sites too. The other thing that stands out is that law and ethics are on the list of fields. When a heavy machine makes its own decisions and moves near people, who is responsible if there's an accident? We've reached the stage where the rules have to be written as fast as the technology. Five years from now, I wonder how close we'll be to seeing robots on every site as a normal sight.",
-            "briefing": [
-              "Tohoku University's co-creation lab program is an industry-academia scheme in which a company sets up a research base inside the university and works with university researchers on research, development and training.",
-              "The lab's stated goals are to carry out research and development of tough physical AI, train highly skilled people and create new technologies, all as one effort.",
-              "Energy is also among the participating fields. Specific research themes and the size of the budget have not been made public, as far as could be confirmed in searches."
-            ],
-            "hojosen": [
-              {
-                "title": "Contractors and site robots",
-                "body": "Japan's major general contractors are competing to use robots on site as they face labor shortages. In October 2026, Shimizu Corporation announced an investment in a US humanoid robot startup. Obayashi itself has built 3dpod, a building made with a 3D printer that meets Japan's Building Standards Act."
-              },
-              {
-                "title": "Why Tohoku University",
-                "body": "As a university in the region hit by the 2011 Great East Japan Earthquake, Tohoku University has put particular weight on disaster science and recovery research. Disaster science and recovery being among the lab's fields follows from that. Machines that can work in place of people at disaster sites are as important a theme for construction companies as everyday building work."
-              }
-            ]
-          },
-          "namesEn": {
-            "デジタル建設ニュース": "Digital Construction News",
-            "大林組（公式）": "Obayashi Corporation (official)",
-            "日本経済新聞": "Nikkei"
           }
         }
       ]
