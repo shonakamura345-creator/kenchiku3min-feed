@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "大和ハウス工業（公式）",
           "sourceURL": "https://www.daiwahouse.co.jp/about/release/house/20261204162308.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Osaka's Marubiru rebuild breaks ground as a 42-story cylinder, bringing Park Hyatt to Osaka for the first time",
+            "summary": "Daiwa House Industry has started work on rebuilding the Osaka Marubiru, a landmark tower in the Umeda district. The new 42-story building keeps the cylindrical form, and a Park Hyatt Osaka will open inside it in 2032.",
+            "body": [
+              "Daiwa House Industry held a groundbreaking ceremony on Dec 8 for the rebuilding of the Osaka Marubiru, a long-loved landmark in Umeda, the business and shopping district around Osaka Station, and started construction on Dec 9. The new mixed-use building will have three basement levels and 42 floors above ground, rising about 190 m (620 ft), with completion planned for 2031. It keeps the name Osaka Marubiru and carries over the cylindrical shape of the original tower.",
+              "The company also announced that Park Hyatt, the top brand of US hotel group Hyatt Hotels, will open its first hotel in Osaka. Park Hyatt Osaka will occupy floors 25 to 38, with about 130 guest rooms plus restaurants, banquet rooms and a spa, and is scheduled to open in 2032. The lower and middle floors will hold a concert hall, a museum, offices and other uses.",
+              "The original Marubiru, completed in 1976, was Japan's first cylindrical high-rise. Daiwa House decided to rebuild it in May 2022 and demolished it after the building closed. The company says the plans announced now reflect its current thinking and may change as studies continue."
+            ],
+            "commentary": "The old Marubiru, built in 1976, was Japan's first cylindrical high-rise. Round buildings actually take more work to design. On a boxy tower you can repeat the same window glass and wall panels all the way around, but a circle needs parts that follow the curve. You can't push furniture flat against the walls, either. So why choose a circle? Because it shows the same face from every direction. Picture a utility pole standing at the center of an intersection. Whichever street you walk in from, it looks the same, right? In front of Umeda's stations, people could tell \"that's the Marubiru\" from any direction. I think that shape is a big reason it was such a popular place to meet. The new tower will be 42 stories and about 190 m (620 ft) tall, much taller than before. Even so, the name and the round form are staying. The building gets replaced, but the map in people's heads doesn't get redrawn. Completion is planned for 2031.",
+            "briefing": [
+              "The hotel space will total about 210 rooms, of which about 130 will be Park Hyatt Osaka. Park Hyatt sits at the top of Hyatt's brand lineup.",
+              "When the rebuild was announced in May 2022, the plan called for 40 floors above ground, a height of about 192 m (630 ft) and an opening in 2030. The latest announcement changes this to 42 floors, about 190 m (620 ft), and completion in 2031.",
+              "According to news reports, the new building will also have a large circular video screen. The roof of the old building carried a rotating electronic sign that wrapped around the tower and became one of the city's symbols."
+            ],
+            "hojosen": [
+              {
+                "title": "Rebuilding under the same name",
+                "body": "When an aging landmark is rebuilt, it is not unusual for the new building to keep the old name or part of the old shape. In Nagoya's Sakae district, the Chunichi Building reopened under the same name after its rebuild. A name people have known for decades works as a wayfinding mark and a meeting point all on its own."
+              },
+              {
+                "title": "Umeda's luxury hotel race",
+                "body": "Around Osaka Station, high-end international hotels have been opening one after another, helped by redevelopment such as Umekita, the former rail yard north of the station. With more overseas visitors after the Osaka Expo, top-tier hotels keep arriving near the city's main stations, and the new Marubiru joins that trend."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-09-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "共同通信（信濃毎日新聞）",
           "sourceURL": "https://www.shinmai.co.jp/news/article/gfkn2026120701001224",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Update: Japan sets up a help desk for the construction labor shortage to keep chip plants and data centers on track",
+            "summary": "On Dec 7, the Japanese government approved a policy package to tackle the construction labor shortage. The state will run a consultation desk and push for more efficient building and higher wages.",
+            "body": [
+              "The Japanese government held a meeting of its task force on securing construction workers on Dec 7 and approved a policy package to protect the industry's capacity to build. As we reported on Nov 9, the cross-ministry task force had aimed to finish this by the end of the year. The package responds to a shortage of construction workers in the growth sectors the government is prioritizing, such as semiconductor plants and data centers, where the lack of builders is holding back investment.",
+              "Its centerpiece is a consultation desk where the national government will advise both the companies ordering construction and the contractors doing the work. The desk will share examples of AI use and efficient building methods, helping projects move forward even with limited crews. To draw more people into the trade, the government will set out appropriate labor-cost levels for job sites to encourage pay raises, and will work with technical high schools around the country on training.",
+              "Behind the package is concern that construction delays caused by the labor shortage could weaken the international competitiveness of Japanese companies. It includes both measures to take right away to keep current projects moving and longer-term steps to prepare for construction demand that is expected to continue."
+            ],
+            "commentary": "I've talked about this on my show before: in construction, every time work passes down from the general contractor to a subcontractor, and then to a sub-subcontractor, another middle margin gets taken out. As a result, the share that reaches the tradespeople actually doing the work gets thin. I think that's one reason people don't come into the industry. When the government says it will show \"appropriate labor-cost levels for job sites,\" it's reaching into exactly that. Think of a conveyor-belt sushi restaurant, where the price depends on the plate color. Now imagine the government, not the restaurant, posting a sign that says \"this plate costs at least this much.\" The aim is to put a brake on competing by making people work for less. The other pillar, the consultation desk, is aimed at the clients too. If a company that wants a factory keeps saying \"just build it faster,\" the site can only respond by adding more people. If you plan the methods and sequencing together from the start, the same crew can get the job done. Chip plants and data centers stay on paper if no one is there to build them. Who should carry how much of that burden? What do you think?",
+            "briefing": [
+              "According to reports, the package also includes a plan to survey market labor costs in trades with especially high demand, such as electrical work. It also lists ways for companies within the industry to share workers with one another.",
+              "The task force was created to support investment in the 17 strategic sectors at the heart of the government's growth strategy. These include the construction of semiconductor plants and data centers.",
+              "As part of the response to the shortage, the national government is to act as a single point of contact and take the lead in coordinating between clients and contractors."
+            ],
+            "hojosen": [
+              {
+                "title": "Layers of subcontracting",
+                "body": "Construction in Japan usually runs through multi-tier subcontracting, with layers of specialist firms stacked beneath the general contractor. This lets each trade be handled by a specialist, but the deeper the layers go, the harder it becomes to see what the workers at the bottom are paid. In recent years the government has been setting labor-cost benchmarks so that fair wages reach the job site."
+              },
+              {
+                "title": "Behind the factory boom",
+                "body": "Large projects such as the semiconductor plant in Kumamoto and data centers across the country are under construction at the same time. These jobs need large numbers of electrical and mechanical tradespeople, so they tend to compete for workers with condominiums and public works in the same region. This is one reason construction costs keep rising."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-09-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "アトレ（公式・PR TIMES）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000390.000070988.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Update: Atre Nakano, a station building above the tracks in Tokyo, opens today with a rooftop plaza and BBQ",
+            "summary": "Atre Nakano, a new station building built above the tracks at Nakano Station in Tokyo, opens on Dec 9. It connects directly to a new ticket gate and has a rooftop plaza open to everyone.",
+            "body": [
+              "Atre Nakano, the new station building at JR Nakano Station, a major stop just west of Shinjuku in Tokyo, opens on Dec 9. As we reported on Dec 4, it was built alongside a new north-south passage and ticket gate on the west side of the station, which began operating earlier, on Dec 6. The building stands above the tracks: the first level is the station platform, and the shops occupy three floors, from the second to the fourth, plus the roof.",
+              "A total of 73 shops are moving in. Of these, 70 will open by the end of the year and the remaining three are scheduled for spring 2027. They include a new concept from a popular local Nakano business and several shops opening in an Atre mall for the first time. The shops inside the ticket gates opened earlier, on Dec 6.",
+              "The roof has a rooftop plaza that anyone can drop into, plus a barbecue area where visitors can come empty-handed or bring their own food. Atre, the station mall operator, describes its concept as \"Blend N,\" aiming for a place that mixes local people, new things and everyday necessities."
+            ],
+            "commentary": "Above the roofs of the trains, and then some. Atre Nakano is a building where the first level is the station platform, with three floors and a roof stacked on top. Building over tracks is actually pretty tough. Trains run every day, so work next to the tracks is usually done bit by bit in the short window between the last train and the first one. Weight is another issue. The load of the shops and people above has to be carried by columns set in the gaps between the tracks and platforms. It's like assembling the top bunk of a bunk bed while someone is sleeping in the bottom one. You can kind of imagine how hard that is, right? The reason to use the space above the tracks is clear, though: you can create floor space on prime land in front of the station without buying any new land. Another interesting choice here is that the very top isn't filled with shops but left as a plaza anyone can enter. A station building's roof is a place that could earn money as retail space. Keeping it open, I think, is about turning the station from a place you just pass through into a place where you stop for a moment. If you ever get off at Nakano Station in Tokyo, go up to the roof and listen to the trains running beneath your feet.",
+            "briefing": [
+              "The building has five floors above ground and is located in Nakano 4-chome, Nakano Ward, Tokyo. From the new ticket gate, you can walk straight into the second through fourth floors.",
+              "The fourth floor will house Hands, a lifestyle goods store, and Yurindo, a bookstore. The rooftop barbecue and beer garden is called Grill Pia.",
+              "Standard hours are 10 a.m. to 9 p.m. for shops and 11 a.m. to 10 p.m. for restaurants, with some exceptions."
+            ],
+            "hojosen": [
+              {
+                "title": "Land above the tracks",
+                "body": "At stations in central Tokyo, building floors over the tracks for station buildings and passageways has become more common. It adds floor space in front of the station without buying new land, but because the trains can't stop, the work has to be done in short nighttime windows, which takes more time and money."
+              },
+              {
+                "title": "Redeveloping around Nakano",
+                "body": "Around Nakano Station, redevelopment is underway on the site of the former Nakano Sunplaza and on both the north and south sides of the station. The new passage and station building also make it easier to move between the north and south sides, which the tracks had divided."
+              }
+            ]
+          }
         }
       ]
     },
