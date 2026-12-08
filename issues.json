@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-09",
+      "date": "2026-12-09",
+      "weekday": "水",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-09-s1",
+          "number": 1,
+          "title": "新「大阪マルビル」が着工 42階・約190mで円筒形を継承、パークハイアット大阪初進出",
+          "summary": "大和ハウス工業が梅田の「大阪マルビル」建て替えに着工しました。42階建ての円筒形ビルで、2032年にパーク ハイアット 大阪が開業します。",
+          "body": [
+            "大和ハウス工業は12月8日、大阪・梅田のランドマークとして親しまれてきた「大阪マルビル」の建て替え工事の起工式を開き、9日に着工しました。新しいビルは地下3階・地上42階、高さ約190メートルの複合施設で、2031年の竣工を予定しています。名称は「大阪マルビル」をそのまま引き継ぎ、外観も旧ビルの円筒形を受け継ぎます。",
+            "同時に、米ハイアット・ホテルズの最上位ブランド「パーク ハイアット」が大阪に初めて進出することも発表されました。「パーク ハイアット 大阪」は25〜38階に入り、約130室の客室のほか、レストランや宴会場、スパを備えて2032年に開業する予定です。低層階と中層階には、コンサートホールやミュージアム、オフィスなどが入ります。",
+            "旧マルビルは1976年に完成した、日本で初めての円筒形の超高層ビルです。大和ハウス工業は2022年5月に建て替えを決め、営業を終えたあとに解体を進めていました。同社は、今回示した内容は現時点の計画で、今後の検討によって変わる可能性があるとしています。"
+          ],
+          "commentary": "1976年に建った旧マルビルは、日本で初めての円筒形の超高層ビルでした。丸い建物って、実は設計の手間がかかるんです。窓ガラスも外壁も、四角いビルなら同じ部品を並べればすみますが、円だと曲面に合わせる工夫が要ります。家具も壁にぴったり付けられません。それでも丸を選ぶ理由は、どこから見ても同じ顔をしていることにあります。交差点の真ん中に立つ電柱を思い浮かべてみてください。どの道から歩いてきても、同じ姿で目に入りますよね。梅田の駅前で、どの方向からでも「あ、マルビルだ」と分かる。待ち合わせの目印として長く親しまれたのは、この形の力が大きかったと僕は思います。新しいビルは42階、高さ約190メートルと、ぐっと背が高くなります。それでも名前と丸い形はそのまま残すことになりました。建物は建て替えても、街の人の頭の中にある地図は書き換えない。完成は2031年の予定です。",
+          "briefing": [
+            "ホテル部分は全体で約210室の計画で、そのうち約130室がパーク ハイアット 大阪になります。パーク ハイアットは、ハイアットのブランドの中で最上位に位置づけられています。",
+            "2022年5月に建て替えが発表された時点では、地上40階・高さ約192メートル、2030年の開業を目指すとしていました。今回の発表では、地上42階・高さ約190メートル、竣工は2031年に改められています。",
+            "報道によると、新しいビルには円形の大型ビジョンも設けられる計画です。旧ビルの屋上には、ぐるりと回る電光掲示板があり、街のシンボルの一つになっていました。"
+          ],
+          "sources": [
+            {
+              "name": "大和ハウス工業（公式）",
+              "url": "https://www.daiwahouse.co.jp/about/release/house/20261204162308.html"
+            },
+            {
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/29ac0864771ba5273c824ad90245316e9d0935f5"
+            },
+            {
+              "name": "AMP",
+              "url": "https://ampmedia.jp/2026/12/08/park-hyatt-osaka"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "名前を継ぐ建て替え",
+              "body": "老朽化したランドマークを建て替える際、名前や形の一部を新しいビルに引き継ぐ例は少なくありません。名古屋・栄の「中日ビル」も、建て替え後に同じ名前で再オープンしました。長く親しまれた名前は、それだけで道案内や待ち合わせの目印として機能するからです。"
+            },
+            {
+              "title": "梅田の高級ホテル競争",
+              "body": "大阪駅周辺では、うめきたの再開発などで外資系の高級ホテルの開業が相次いでいます。万博を経て海外からの来訪者が増えるなか、最上位クラスのホテルを都心の駅前に置く動きが続いており、新マルビルもその流れに加わる形です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "大和ハウス工業（公式）",
+          "sourceURL": "https://www.daiwahouse.co.jp/about/release/house/20261204162308.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-09-s2",
+          "number": 2,
+          "title": "続報：政府、建設の人手不足に相談窓口 半導体工場やデータセンター建設を支える政策パッケージ",
+          "summary": "政府が12月7日、建設業の人手不足対策の政策パッケージを決めました。国が相談窓口を設け、工事の効率化と賃上げを後押しします。",
+          "body": [
+            "政府は12月7日、建設分野の人材確保に向けたタスクフォースの会合を開き、建設業の供給力を確保するための政策パッケージを決めました。11月9日号でお伝えした、政府横断のタスクフォースが年内のとりまとめを目指していたものです。半導体工場やデータセンターなど、成長戦略の重点分野で建設工事の担い手が足りず、投資の妨げになっていることへの対応です。",
+            "柱となるのは、工事を発注する企業と受注する建設会社の双方に、国が助言する相談窓口です。窓口では、AIの活用例や効率的な工法の事例を紹介し、限られた人数でも工事を着実に進められるよう支援します。働き手を増やすため、国が工事現場の適正な人件費の水準を示して賃上げを促すほか、各地の工業高校と連携した人材育成にも取り組みます。",
+            "人手不足で工事が遅れれば、国内企業の国際競争力が落ちるという懸念が背景にあります。パッケージには、足元の工事を進めるためにすぐ取り組む施策と、今後も続く建設需要に中長期で備える施策の両方が盛り込まれました。"
+          ],
+          "commentary": "放送でも話したんですが、建設の仕事は、元請けから下請け、さらに孫請けへと流れるたびに中間のマージンが引かれていきます。その結果、実際に手を動かす職人さんの取り分が薄くなる。人が集まらない理由の一つは、ここにあると僕は考えています。今回、国が「現場の適正な人件費の水準」を示すと決めたのは、そこに手を入れる話なんです。たとえるなら、回転寿司の皿の色ごとの値段を、お店ではなく国が「この皿は最低これくらい」と貼り出すようなもの。安く握らせる競争に、歯止めをかける狙いがあります。もう一つの柱の相談窓口は、発注する企業の側にも向いています。工場を建てたい会社が「とにかく早く」と言い続ければ、現場は人を増やすしかありません。工法や段取りを最初から一緒に考えれば、同じ人数でも工事は進められる。半導体工場もデータセンターも、建てる人がいなければ計画は紙の上のままです。そのしわ寄せを誰がどこまで引き受けるのか、皆さんはどう考えますか。",
+          "briefing": [
+            "報道によると、需要が特に高い電気工事などの工種で、労務費の相場を調べる方針も盛り込まれました。業界の中で人材を融通し合う方策も挙げられています。",
+            "タスクフォースは、成長戦略で重点を置く17の戦略分野への投資を支えることを目的に設けられたものです。対象には半導体工場やデータセンターの建設が含まれます。",
+            "人手不足への対応として、国が一元的な相談窓口となり、発注者と受注者の間の調整にも率先してあたるとされています。"
+          ],
+          "sources": [
+            {
+              "name": "共同通信（信濃毎日新聞）",
+              "url": "https://www.shinmai.co.jp/news/article/gfkn2026120701001224"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=190386"
+            },
+            {
+              "name": "日本工業経済新聞",
+              "url": "https://www.nikoukei.co.jp/news/detail/566487"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "重層下請けの構造",
+              "body": "日本の建設工事は、元請けの下に専門工事会社が何層にも連なる「重層下請け」で進むのが一般的です。工種ごとに専門の会社が分担できる利点がある一方、層が深くなるほど末端の賃金が見えにくくなります。国は近年、労務費の目安を示して、適正な賃金が現場まで届く仕組みづくりを進めています。"
+            },
+            {
+              "title": "工場ラッシュの裏側",
+              "body": "熊本の半導体工場や各地のデータセンターなど、大型の施設建設が全国で同時に進んでいます。こうした工事は電気や設備の職人を大量に必要とするため、同じ地域のマンションや公共工事と人の取り合いになりやすいとされています。建設費の上昇が続く理由の一つでもあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "共同通信（信濃毎日新聞）",
+          "sourceURL": "https://www.shinmai.co.jp/news/article/gfkn2026120701001224",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-09-s3",
+          "number": 3,
+          "title": "続報：線路の上の駅ビル「アトレ中野」がきょう開業 屋上に広場とBBQ、全73店",
+          "summary": "中野駅の線路の上に建つ駅ビル「アトレ中野」が12月9日に開業します。新しい改札に直結し、屋上には誰でも入れる広場を設けました。",
+          "body": [
+            "JR中野駅の新しい駅ビル「アトレ中野」が12月9日に開業します。12月4日号でお伝えした、中野駅西側の南北通路と新しい改札の整備に合わせて建てられたもので、通路と改札は6日に先行して使われ始めていました。建物は線路の上に建ち、1階が駅のホーム、2〜4階の3フロアと屋上が商業施設になっています。",
+            "入るのは全73店です。このうち70店が年内に開店し、残る3店は2027年春に開業する予定です。地元・中野の人気店の新しい業態の店や、アトレへの初出店となる店が複数並びます。改札の内側にあるエキナカの店は、6日に先に営業を始めています。",
+            "屋上には、誰でも立ち寄れる「屋上広場」と、手ぶらでも食材を持ち込んでも利用できるバーベキュー施設が設けられました。アトレは「Blend N（ブレンド・エヌ）」をコンセプトに掲げ、地域の人や新しいもの、暮らしに必要なものを混ぜ合わせる場所を目指すとしています。"
+          ],
+          "commentary": "電車の屋根の、さらに上。アトレ中野は、1階が駅のホームで、その上に3つのフロアと屋上を重ねた建物です。線路の上に建てるのは、実はかなり大変なんです。電車は毎日走り続けているので、線路のそばの作業は、終電から始発までの短い時間に少しずつ進めるのが基本です。重さも問題です。上に載るお店と人の重さを、線路やホームのすき間に立てた柱で受け止める必要があります。2段ベッドの下の段で人が寝ている間に、上の段を組み立てるようなもの。その大変さ、なんとなく想像できますよね。それでも線路の上を使う理由ははっきりしていて、駅前の一等地に、新しく土地を買わずに床をつくれるからです。今回もう一つ面白いのは、いちばん上を店で埋めず、誰でも入れる広場にしたことです。駅ビルの屋上は、売り場にすればお金を生む場所です。そこをあえて開いておくのは、駅を通り過ぎるだけの場所から、少し立ち止まる場所に変えたいからだと思います。中野駅で降りる機会があったら、屋上まで上がって、足もとを走る電車の音を聞いてみてください。",
+          "briefing": [
+            "建物は地上5階建てで、所在地は東京都中野区中野4丁目です。新しい改札から2〜4階にそのまま入れる構成になっています。",
+            "4階には、生活雑貨のハンズと書店の有隣堂が入ります。屋上のバーベキュー・ビアガーデン施設の名前は「グリルピア」です。",
+            "営業時間は、物販などの店が10時〜21時、レストランが11時〜22時が基本で、一部の店は異なります。"
+          ],
+          "sources": [
+            {
+              "name": "アトレ（公式・PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000390.000070988.html"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2135292.html"
+            },
+            {
+              "name": "nakaNow",
+              "url": "https://nakanow.tokyo/articles/16-atre-nakano-open/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "線路上空という土地",
+              "body": "都心の駅では、線路の上に床をつくって駅ビルや通路を設ける「線路上空利用」が広がっています。新たに土地を買わずに駅前の床を増やせる一方、電車を止めずに工事するため、夜間の短い時間に作業を重ねる必要があり、工期も費用もかかります。"
+            },
+            {
+              "title": "中野駅周辺の再開発",
+              "body": "中野駅の周辺では、中野サンプラザの跡地や駅の南北で再開発が進んでいます。今回の新しい通路と駅ビルは、線路で分断されていた駅の北側と南側を行き来しやすくする役割も担っています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "アトレ（公式・PR TIMES）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000390.000070988.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-08",
       "date": "2026-12-08",
       "weekday": "火",
@@ -7065,231 +7211,6 @@
             "PR TIMES（大林組プレスリリース）": "PR TIMES (Obayashi Corporation press release)",
             "大林組（公式）": "Obayashi Corporation (official)",
             "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-09",
-      "date": "2026-11-09",
-      "weekday": "月",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-09-s1",
-          "number": 1,
-          "title": "坂茂さんの能登支援をたどる企画展が金沢建築館で開幕 紙管の間仕切りから仮設住宅まで",
-          "summary": "建築家・坂茂さんの奥能登での災害支援を紹介する企画展が、11月7日に金沢市の谷口吉郎・吉生記念金沢建築館で始まりました。",
-          "body": [
-            "金沢市の谷口吉郎・吉生記念金沢建築館で11月7日、第14回企画展「坂 茂と奥能登 災害支援の歩み」が始まりました。会期は2027年5月9日までです。能登半島地震から間もなく3年になるのに合わせ、母方のルーツが金沢にある建築家・坂茂さんの活動を取り上げます。",
-            "展示の中心は、坂さんと、坂さんが代表を務めるNPO法人ボランタリー・アーキテクツ・ネットワーク（VAN）が奥能登で続けてきた支援です。避難所で使われた紙管の間仕切り、木材を重ねた構造材を使い長く住み続けられる仮設住宅、輪島塗などの伝統産業を支える仮設の工房、瓦や古材を再利用した復興の建物などが紹介されます。",
-            "会場では、1994年のルワンダ難民の支援から、阪神・淡路大震災、東日本大震災、ウクライナでの活動までもふり返ります。これまでの歩みと並べることで、奥能登の復興で建築が果たす役割を考える構成になっています。"
-          ],
-          "commentary": "避難所の体育館に、紙の筒で組んだ枠が並び、布が下がる。坂茂さんと聞いて、この光景を思い浮かべる人は多いですよね。紙管は、トイレットペーパーやラップの芯と同じ筒状の紙です。軽くて、誰でも組み立てられて、使い終わればリサイクルできる。体育館の床に、プライバシーという壁をすぐ立てられる素材なんです。今回の展示で注目したいのは、その先まで並んでいることです。避難所の間仕切り、仮設住宅、伝統産業の仮設工房。人が避難して、住んで、仕事を取り戻すまで、建築が順番に関わる流れが一つの会場で見えます。以前坂さんを紹介したときにも、「建築は誰のためにあるのか」という話をしました。建築は命や暮らしを支えているのに、その実感を持ちにくい仕事でもあるんです。建築が人を直接助ける場面を、半年かけて見られる。そういう展示なんだと思います。",
-          "briefing": [
-            "金沢建築館は金沢市寺町5丁目にあり、開館時間は9時30分から17時（入館は16時30分まで）です。月曜日が休館日で、祝日の場合は翌平日が休みになります。",
-            "館は10月19日から11月6日まで展示替えのため休館しており、今回の企画展はその明けに始まりました。会期は半年あまりと長めに取られています。",
-            "坂さんの事務所は能登半島地震の後、珠洲市の見附島の近くに建つ木造2階建ての仮設集合住宅を設計しました。仮設として使った後は、災害公営住宅に転用する予定とされていました。"
-          ],
-          "sources": [
-            {
-              "name": "谷口吉郎・吉生記念 金沢建築館（公式）",
-              "url": "https://www.kanazawa-museum.jp/architecture/"
-            },
-            {
-              "name": "ABC0120（展覧会情報）",
-              "url": "https://abc0120.net/2026/10/22/232091/"
-            },
-            {
-              "name": "日経クロステック",
-              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/02149/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "仮設から恒久へ",
-              "body": "能登半島地震の後、坂さんの事務所が珠洲市で設計した木造の仮設住宅は、仮設として使い終えた後に災害公営住宅へ転用する前提で計画されました。プレハブの仮設住宅は数年で撤去されるのが一般的で、建て直しの手間と費用が二重にかかります。最初から長く使える建物にしておく考え方は、被災地の住まいづくりの選択肢として注目されています。"
-            },
-            {
-              "title": "紙管の始まり",
-              "body": "坂さんが紙管を建築に使い始めたのは1980年代で、予算の限られた展示の会場構成で木の代わりに試したのがきっかけとされます。その後、難民キャンプや国内外の被災地の支援に広がり、2014年のプリツカー賞受賞では、こうした社会的な活動も評価されました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "谷口吉郎・吉生記念 金沢建築館（公式）",
-          "sourceURL": "https://www.kanazawa-museum.jp/architecture/",
-          "shoComment": "",
-          "en": {
-            "title": "Exhibition on Shigeru Ban's disaster relief in Japan's Noto Peninsula opens in Kanazawa",
-            "summary": "An exhibition on architect Shigeru Ban's disaster relief work in Oku-Noto, the northern tip of the Noto Peninsula on the Sea of Japan coast, opened on November 7 at the Yoshiro and Yoshio Taniguchi Museum of Architecture in Kanazawa.",
-            "body": [
-              "The 14th special exhibition at the Yoshiro and Yoshio Taniguchi Museum of Architecture, Kanazawa, titled \"Shigeru Ban and Oku-Noto: Years of Disaster Relief,\" opened on November 7 and runs until May 9, 2027. Kanazawa is the capital of Ishikawa Prefecture, the prefecture hit by the Noto Peninsula earthquake on New Year's Day 2024. Timed for the approach of the quake's third anniversary, the show features Ban, an architect whose mother's family comes from Kanazawa.",
-              "At its center is the relief work Ban and the Voluntary Architects' Network (VAN), the nonprofit he leads, have carried out in Oku-Noto. On display are the paper-tube partitions used in evacuation shelters, temporary housing built with stacked timber structural members so that people can keep living in it for the long term, temporary workshops that support traditional crafts such as Wajima lacquerware, and reconstruction buildings that reuse roof tiles and old timber.",
-              "The exhibition also looks back over Ban's path, from aid for Rwandan refugees in 1994 to the Great Hanshin-Awaji Earthquake of 1995 in Kobe, the Great East Japan Earthquake of 2011 and his work in Ukraine. Placing that history alongside Oku-Noto, it asks what role architecture plays in the region's recovery."
-            ],
-            "commentary": "Frames made of paper tubes line a school gym used as a shelter, with fabric hanging from them. Mention Shigeru Ban and a lot of people picture exactly that, right? Paper tubes are the same cardboard cylinders you find inside a roll of toilet paper or plastic wrap. They're light, anyone can put them together, and they can be recycled when you're done. On a gym floor, they let you put up a wall of privacy right away. What I want to point out in this exhibition is that it goes beyond that stage. Shelter partitions, temporary housing, temporary workshops for traditional crafts. You can see, in a single venue, how architecture steps in one stage after another, as people evacuate, settle into a home, and get their work back. When I introduced Ban before, I talked about the question of who architecture is really for. Architecture supports lives and livelihoods, yet it's a job where that's hard to feel firsthand. Here you get half a year to see architecture helping people directly. That's the kind of exhibition this is, I think.",
-            "briefing": [
-              "The museum is in Teramachi 5-chome, Kanazawa, and is open from 9:30 a.m. to 5 p.m. (last entry 4:30 p.m.). It is closed on Mondays, or on the next weekday when Monday is a national holiday.",
-              "The museum was closed from October 19 to November 6 to change exhibitions, and this show opened as it reopened. The run is set fairly long, at just over half a year.",
-              "After the Noto Peninsula earthquake, Ban's office designed two-story wooden temporary apartment buildings near Mitsukejima, a rock island off the coast of Suzu, a city at the tip of the peninsula. The plan was to convert them into public housing for disaster victims after their use as temporary housing."
-            ],
-            "hojosen": [
-              {
-                "title": "From temporary to permanent",
-                "body": "The wooden temporary housing Ban's office designed in Suzu after the Noto Peninsula earthquake was planned on the assumption that it would become public housing for disaster victims once its temporary use ended. Prefabricated temporary housing is usually removed after a few years, which doubles the work and cost of rebuilding. Making buildings that can last from the start is drawing attention as an option for housing in disaster areas."
-              },
-              {
-                "title": "How paper tubes began",
-                "body": "Ban began using paper tubes in architecture in the 1980s, reportedly after trying them in place of wood for an exhibition design with a tight budget. The approach later spread to refugee camps and disaster areas in Japan and abroad, and when he won the Pritzker Prize in 2014, this social work was part of what was recognized."
-              }
-            ]
-          },
-          "namesEn": {
-            "ABC0120（展覧会情報）": "ABC0120 (Exhibition Information)",
-            "日経クロステック": "Nikkei XTECH",
-            "谷口吉郎・吉生記念 金沢建築館（公式）": "Yoshio & Yoshiro Taniguchi Museum of Architecture, Kanazawa (Official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-09-s2",
-          "number": 2,
-          "title": "建設人材の不足に政府横断のタスクフォース AI・半導体工場の建設を支える政策を年内に",
-          "summary": "工場やデータセンターの建設を担う人手の不足を受け、政府が省庁横断のタスクフォースを立ち上げました。年内に政策パッケージをまとめます。",
-          "body": [
-            "政府は10月30日、「建設分野の人材確保等に向けたタスクフォース」の初会合を開きました。議長は尾﨑正直官房副長官で、内閣官房の日本成長戦略本部事務局、厚生労働省、経済産業省、国土交通省が参加します。高市首相が10月1日の日本成長戦略会議で、建設分野の人手不足に向けた政府横断の検討体制づくりと、年末までの政策パッケージ策定を指示していました。",
-            "背景にあるのは、AIや半導体など17の戦略分野で見込まれる工場やデータセンターの建設需要です。発注する側からは、建設の担い手が足りないことで費用が膨らみ、工期も延びて、投資の妨げになっているという声が出ています。初会合では、経済産業省が発注者側の、国土交通省が受注者側の課題を説明しました。",
-            "検討の柱は、いま動いている工事を着実に進めるための施策、建設人材を育てる施策、業務の効率化の3つです。個別のプロジェクトの相談に応じる体制づくりに加え、学び直しの支援や教育訓練給付の対象拡充、建設業退職金共済制度の見直しなどを盛り込んだパッケージを年内にまとめる方針です。"
-          ],
-          "commentary": "半導体工場の建設現場には、毎日たくさんの職人さんが通います。今回のタスクフォースは、その「人」が足りないことを、国の成長戦略の問題として扱い始めたということなんです。特に効いてくるのが設備工事です。電気、空調、給排水。建物を人の体にたとえると、骨組みが骨格なら、設備は血管や神経にあたります。半導体工場やデータセンターは、この血管と神経がとびきり太くて複雑な建物なんですよね。政府の資料でも、工種ごとに見ると設備工事で人手のひっ迫を訴える声が多いとされています。気になるのは、こうした大型の工場に人が集まると、街のマンションや学校、病院の工事はどうなるのかということです。担い手の数は急には増えません。限られた人を、どの工事に、どんな順番で振り向けるのか。それを決めるのは、市場なのか、国なのか。年末のパッケージは、そこにどこまで踏み込むんでしょうね。",
-          "briefing": [
-            "タスクフォースは、戦略分野や社会インフラ関連分野の人材の育成・確保を進める関係府省庁連絡会議の下に置かれ、その設置は10月16日の連絡会議で決まっていました。",
-            "初会合の政府資料では、建築工事の現況を工種別に比べると、設備工事で「ややひっ迫・ひっ迫」と答える割合が高いと示されました。半導体工場やデータセンターの工事では、設備工事会社（サブコン）の供給力が限られているとの声が多いとしています。",
-            "パッケージに入る項目の候補として、変形労働時間制の活用や、AIやデジタル技術による業務の効率化も挙がっています。"
-          ],
-          "sources": [
-            {
-              "name": "内閣官房（初会合資料・公式）",
-              "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kensetsu/dai1/shiryou3.pdf"
-            },
-            {
-              "name": "日本工業経済新聞",
-              "url": "https://www.nikoukei.co.jp/news/detail/564131"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=188956"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "国交省の議論と2本立て",
-              "body": "建設業の担い手をめぐっては、国土交通省の建設業ビジョンの検討会でも、技能者の月給制への転換などが議論されています。こちらは業界全体の働き方を変える中長期の話で、今回のタスクフォースは、目の前の大型投資を止めないための政府横断の対応という位置づけです。"
-            },
-            {
-              "title": "工事を引き受けない現場",
-              "body": "都市部では、工事費の高騰や人手不足で施工者が決まらず、再開発の着工が遅れる例が相次いでいます。大型工場の建設需要が重なると、限られた職人や設備会社の取り合いがさらに強まる可能性があります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "内閣官房（初会合資料・公式）",
-          "sourceURL": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kensetsu/dai1/shiryou3.pdf",
-          "shoComment": "",
-          "en": {
-            "title": "Japan sets up cross-government task force on construction labor shortage to keep AI and chip plants on track",
-            "summary": "With too few workers to build factories and data centers, the Japanese government has launched a task force spanning several ministries. It will put together a policy package by the end of the year.",
-            "body": [
-              "The government held the first meeting of its \"task force on securing construction workers\" on October 30. It is chaired by Deputy Chief Cabinet Secretary Masanao Ozaki, and its members include the secretariat of the Japan Growth Strategy Headquarters in the Cabinet Secretariat, the Ministry of Health, Labour and Welfare, the Ministry of Economy, Trade and Industry (METI) and the Ministry of Land, Infrastructure, Transport and Tourism (MLIT). At the Japan Growth Strategy Council on October 1, Prime Minister Takaichi had ordered a cross-government setup to tackle the construction labor shortage and a policy package by the end of the year.",
-              "Behind the move is the construction demand expected for factories and data centers in 17 strategic sectors, including AI and semiconductors. Clients who commission these projects say the shortage of construction workers is driving up costs and stretching schedules, holding back investment. At the first meeting, METI explained the issues on the client side and MLIT those on the contractor side.",
-              "The task force will work on three areas: measures to keep projects already underway moving, measures to train construction workers, and measures to make the work more efficient. Besides setting up a way to take consultations on individual projects, it plans to assemble a package by year-end that includes support for reskilling, wider eligibility for education and training benefits, and a review of the construction industry's retirement allowance mutual aid system."
-            ],
-            "commentary": "Every day, lots of tradespeople head to the construction site of a semiconductor plant. This task force means the government has started treating the shortage of those people as a problem for the country's growth strategy. Where it really bites is building services: electrical, air conditioning, water supply and drainage. If you compare a building to a human body, the structure is the skeleton and the services are the blood vessels and nerves. Chip plants and data centers are buildings where those vessels and nerves are exceptionally thick and complex, right? The government's own materials say that, by trade, complaints of tight labor are most common in building services work. What I keep wondering is what happens to the condos, schools and hospitals in our towns when workers gather at these big factories. The number of workers can't grow overnight. Who gets the limited people, for which jobs, and in what order? Is that decided by the market, or by the state? I wonder how far the year-end package will go into that.",
-            "briefing": [
-              "The task force sits under a liaison council of ministries and agencies that promotes training and securing workers in strategic sectors and fields related to social infrastructure. Its creation was decided at that council's meeting on October 16.",
-              "Government materials for the first meeting showed that, comparing the current state of building work by trade, the share of respondents calling conditions \"somewhat tight\" or \"tight\" was high in building services work. They added that many say the capacity of building services subcontractors is limited on semiconductor plant and data center projects.",
-              "Other items being considered for the package include wider use of flexible working-hour systems and making the work more efficient through AI and digital technology."
-            ],
-            "hojosen": [
-              {
-                "title": "Two tracks of debate",
-                "body": "On construction workers, MLIT's study group on a vision for the construction industry is also discussing changes such as moving skilled workers to monthly salaries. That is a medium- to long-term effort to change how the whole industry works, while this task force is a cross-government response aimed at keeping large investments in front of us from stalling."
-              },
-              {
-                "title": "No one to take the job",
-                "body": "In Japan's big cities, a growing number of redevelopment projects are seeing their start delayed because no contractor can be found, with soaring construction costs and labor shortages to blame. If demand for large factory construction piles on top, competition for the limited pool of tradespeople and building services firms could get even fiercer."
-              }
-            ]
-          },
-          "namesEn": {
-            "内閣官房（初会合資料・公式）": "Cabinet Secretariat (first meeting material · official)",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shinbun",
-            "日本工業経済新聞": "Nihon Kogyo Keizai Shinbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-09-s3",
-          "number": 3,
-          "title": "ドイツ・エッセンの旧百貨店が中央図書館に MVRDVが6フロアを「街の居間」に改修",
-          "summary": "ドイツ西部エッセンで、かつての百貨店の建物を改修した中央図書館が10月24日に開館しました。設計はオランダのMVRDVなどです。",
-          "body": [
-            "ドイツ西部の都市エッセンで10月24日、新しい中央図書館が開館しました。場所は中心部のケネディ広場に面した「ベッカーハウス」と呼ばれる元百貨店の建物で、地上6階のすべてのフロアを図書館に改修しました。内装の設計はオランダの設計事務所MVRDVとincludiが担当し、地元のマイヤー・アーキテクテンが協力しました。",
-            "設計の考え方の土台にあるのは、社会学者レイ・オルデンバーグが唱えた「サードプレイス」です。家でも職場でもない、誰もが気軽に立ち寄れる居場所という意味で、図書館を街の居間のような場所にすることを目指しています。本棚を積み木のように使って広いフロアを区切り、利用者ごとに過ごし方の違うゾーンをつくっています。"
-          ],
-          "commentary": "閉店した百貨店を、壊さずに図書館にする。エッセンの新しい図書館は、建物の外側を残して中身だけ入れ替えています。実は百貨店の建物は、図書館と相性がいいんです。広いフロアが何層も重なり、大勢が上り下りする前提でエスカレーターや階段が通っている。しかも駅前や中心街の、いちばん人が集まる場所に建っているじゃないですか。いわば、人が集まるための箱が最初から用意されているわけです。今回の設計では、その広いフロアを本棚で区切って、静かに読む場所とにぎやかに過ごす場所を分けています。日本でも地方都市の百貨店が閉店し、大きな空きビルが駅前や中心街に残る例が増えています。壊して建て直すか、中身を入れ替えて使い続けるか。その選択肢の一つが、ドイツの街の真ん中で、6フロアぶんの本棚になりました。",
-          "briefing": [
-            "図書館の延べ面積は、報道では約1万平方メートル、MVRDVの公式ページでは約1万1000平方メートルとされており、資料によって数字に幅があります。",
-            "ベッカーハウスには2017年まで書店のマイヤーシェが入っており、本と縁の深い建物でもあります。",
-            "図書館はこれまで駅の近くにありましたが、今回の開館で中心部のケネディ広場に移りました。"
-          ],
-          "sources": [
-            {
-              "name": "MVRDV（公式）",
-              "url": "https://www.mvrdv.com/projects/1022/essen-central-library"
-            },
-            {
-              "name": "Dezeen",
-              "url": "https://www.dezeen.com/2026/10/27/mvrdv-essen-central-library/"
-            },
-            {
-              "name": "アーキテクチャーフォト",
-              "url": "https://architecturephoto.net/259670/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "百貨店跡の使い道",
-              "body": "日本では地方都市を中心に百貨店の閉店が続き、中心市街地に大きな空きビルが残る例が目立っています。解体して再開発する例が多い一方、行政の窓口や図書館、学びの場などを入れて使い続ける例も出ています。床が広く、人の流れを前提にした建物は、公共施設への転用と相性がよいとされます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "MVRDV（公式）",
-          "sourceURL": "https://www.mvrdv.com/projects/1022/essen-central-library",
-          "shoComment": "",
-          "en": {
-            "title": "Former department store in Essen, Germany, becomes central library as MVRDV turns six floors into a city living room",
-            "summary": "In Essen, in western Germany, a new central library created by converting a former department store opened on October 24. It was designed by the Dutch firm MVRDV and others.",
-            "body": [
-              "Essen, a city in western Germany, opened its new central library on October 24. It occupies the Boeckerhaus, a former department store facing Kennedyplatz in the city center, and all six of its floors were converted into the library. The interior was designed by the Dutch firm MVRDV and includi, with the local firm Meyer Architekten collaborating.",
-              "The design is rooted in the idea of the \"third place\" put forward by sociologist Ray Oldenburg: somewhere that is neither home nor work, where anyone can drop by. The goal is to make the library something like the city's living room. Bookshelves are used like building blocks to divide the large floors into zones where different users spend their time in different ways."
-            ],
-            "commentary": "Turn a closed department store into a library without tearing it down. Essen's new library keeps the building's outside and swaps out only what's inside. Here's the thing: department store buildings actually suit libraries well. Large floors stack up level after level, and escalators and stairs run through them on the assumption that crowds will move up and down. And they stand by the station or in the center of town, right where the most people gather, don't they? In other words, a box built for bringing people together is there from the start. In this design, those big floors are divided with bookshelves into places for quiet reading and places for livelier time. In Japan, too, more department stores in regional cities are closing and leaving large empty buildings in front of stations and in town centers. Tear it down and rebuild, or swap the contents and keep using it? One of those options has become six floors of bookshelves in the middle of a German city.",
-            "briefing": [
-              "The library's floor area is given as about 10,000 m² (108,000 sq ft) in press reports and about 11,000 m² (118,000 sq ft) on MVRDV's official page, so the figure varies by source.",
-              "Until 2017 the Boeckerhaus housed the bookstore Mayersche, so it is a building with close ties to books.",
-              "The library used to be near the train station, and with this opening it has moved to Kennedyplatz in the city center."
-            ],
-            "hojosen": [
-              {
-                "title": "Second lives for department stores",
-                "body": "In Japan, department stores keep closing, especially in regional cities, and more large empty buildings are being left in town centers. Many are demolished for redevelopment, but some are kept in use with government service counters, libraries or places of learning. Buildings with large floors designed around the flow of people are considered a good fit for conversion to public facilities."
-              }
-            ]
-          },
-          "namesEn": {
-            "MVRDV（公式）": "MVRDV (official)",
-            "アーキテクチャーフォト": "architecturephoto"
           }
         }
       ]
