@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "東京商工リサーチ（公式）",
           "sourceURL": "https://www.tsr-net.co.jp/news/status/detail/1203568_1610.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's corporate bankruptcies hit 892 in November, with construction up 26% and wooden-house builders nearly doubling",
+            "summary": "Tokyo Shoko Research, a major Japanese credit research firm, counted 892 corporate bankruptcies in November, the most for the month in 14 years. Construction accounted for 185, and wooden-building contractors nearly doubled to 23.",
+            "body": [
+              "Tokyo Shoko Research announced on Dec 8 that 892 companies went bankrupt across Japan in November, counting cases with liabilities of ¥10 million or more. That is 14.6% more than in the same month a year earlier, and the first year-on-year increase in three months. It is the highest November figure since 2012, when there were 964.",
+              "By industry, construction saw a sharp rise, with 185 cases, up 25.8% from a year earlier. Within that, wooden-building contractors, the firms that mainly build wooden houses, nearly doubled to 23, and civil engineering contractors rose by more than 70% to 26. The firm says chronic shortages of skilled tradespeople and rising material prices keep squeezing companies' cash flow.",
+              "The total for January through November reached 9,861, which makes it all but certain that annual bankruptcies will top 10,000 for the third year in a row. Across all industries, 53 companies went under because of labor shortages, such as being unable to hire enough staff, a figure that remains high."
+            ],
+            "commentary": "Twenty-three. That's how many wooden-building contractors went bankrupt in November, nearly double the number a year ago. Put simply, these are the local builders that put up wooden houses. You've probably seen a sign reading \"So-and-so Komuten\" somewhere in your neighborhood in Japan, right? Many of those companies are run by the owner and a handful of carpenters. Building a house takes several months from contract to handover. If lumber and equipment prices rise in the meantime, the contract price can't easily change. And if there aren't enough carpenters, the schedule slips, and the payment arrives that much later. The bills for materials come first, while the money coming in keeps getting pushed back. The smaller the company, the harder it is to bridge that gap. For construction as a whole, the count was 185. From January through November, corporate bankruptcies in Japan have already reached 9,861.",
+            "briefing": [
+              "Total liabilities came to ¥100.696 billion, about 20% more than a year earlier. While the number of cases is rising, most of the failures are small and very small businesses with modest debts.",
+              "The 26 civil engineering contractors marked a 73.3% increase from a year earlier, and the 23 wooden-building contractors a 91.6% increase. Construction's 185 cases far exceeded retail, at 115.",
+              "The 53 labor-shortage bankruptcies across all industries are the second-highest level in Tokyo Shoko Research's records. The Nikkei, Japan's main business newspaper, reports that failures at very small businesses that cannot find a successor are also a serious problem."
+            ],
+            "hojosen": [
+              {
+                "title": "Tradespeople as a lifeline",
+                "body": "In a separate analysis, Tokyo Shoko Research pointed out that among construction bankruptcies, specialty trade firms such as carpenters and plasterers now outnumber the general contractors that hire them. Having tradespeople on staff has itself become a company's strength, and larger firms have started bringing builders in-house. Asahi Kasei Homes' acquisition of the contractor Morigumi, which we reported on Nov 14, was also announced as a way to prepare for the labor shortage."
+              },
+              {
+                "title": "The impact on homeowners",
+                "body": "On Nov 25, we also reported that bankruptcies of renovation companies had already set a record for a full year by the end of October. If a builder fails while your house is under construction, the work stops, and money paid in advance may not come back. It has become important to check, when signing a contract, whether there is a guarantee that another company will take over and finish the work."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-10-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "日本工業経済新聞",
           "sourceURL": "https://www.nikoukei.co.jp/news/detail/566234",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Chiba weighs two ¥125 billion plans for its government offices: build on a park or keep it",
+            "summary": "Chiba Prefecture, east of Tokyo, has presented a draft master plan for rebuilding its government offices. Both options are estimated at about ¥125 billion, and the choice comes down to how a park is used and how long construction takes.",
+            "body": [
+              "On Dec 3, Chiba Prefecture presented a draft basic concept and basic plan at a meeting of its expert panel on redeveloping the prefectural government buildings. The draft sets the required total floor area at about 100,000 m² (1.1 million sq ft) and lays out two site plans that combine new construction with renovation. The rough project cost is about ¥125 billion under either plan.",
+              "Plan A would build a new administration building of up to 19 stories on the site of Hagoromo Park, near the prefectural offices, and a new assembly building on the site of the demolished South Building. A major renovation of the Main Building would proceed in parallel, and a new Hagoromo Park would be created at the end. Plan B would keep Hagoromo Park and build an administration building of up to 21 stories where the South Building now stands, with the assembly building placed between it and the Main Building. Construction is expected to take about 11 years under Plan A and about 14 years under Plan B.",
+              "The prefecture aims to begin design work in fiscal 2027 and start construction of the new administration building in fiscal 2032. It will hold a public comment period starting in mid-December and plans to review a final draft at a meeting in March 2027."
+            ],
+            "commentary": "Whichever plan is chosen, the cost is estimated at about ¥125 billion. What differs is time and what happens to the park. A moving analogy makes this easier to see. Plan A is like setting up your new home in the empty room next door and moving in all at once. The catch is that the room, in this case Hagoromo Park, is tied up during construction. Plan B is like staying in your current place and rebuilding it one room at a time. You get to keep the park, but you live with construction noise for three more years. A prefectural government building is also where disaster response is directed. You want to get out of the old offices quickly. But you'd also rather not give up green space in the middle of the city. Both are reasonable, and that's what makes it hard. A public comment period opens in mid-December. Close the park for a while and finish in 11 years, or keep the park and take 14? If you lived in Chiba, which would you choose?",
+            "briefing": [
+              "The draft lists four candidate delivery methods: the conventional method, early contractor involvement (ECI), design-build and private finance initiative (PFI). The choice will change how the designers and the builders work together.",
+              "The Main Building will not be replaced but will stay in use after a major renovation. The new construction consists of the administration building and the assembly building, which together with the renovated Main Building will provide the required floor area.",
+              "The next meeting, where the final draft will be reviewed, is scheduled for March 19, 2027. The plan is then to be formally adopted as the basic concept and basic plan."
+            ],
+            "hojosen": [
+              {
+                "title": "Narrowed to two in August",
+                "body": "In August this year, Chiba Prefecture had already narrowed the layout options to two: building on Hagoromo Park or keeping it. The new draft adds concrete figures for each option, including cost, construction period and number of stories, so the two can be compared side by side."
+              },
+              {
+                "title": "What ECI means",
+                "body": "Early contractor involvement, or ECI, brings a construction company into a project at an early stage of design so that its input on methods and costs can shape the design. With construction costs rising and skilled labor in short supply, it is increasingly used on large public projects as a way to avoid failed bids."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-10-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "建設通信新聞",
           "sourceURL": "https://www.kensetsunews.com/web-kan/1318403",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kobe's Shiawase no Mura plans a large roof over its lawn and hands its hot spring and lodging to private operators",
+            "summary": "Kobe has released a draft renewal policy for Shiawase no Mura, a large welfare and recreation complex. A large roof would go up in the center of the lawn, and private companies would run the hot spring and lodging from fiscal 2028.",
+            "body": [
+              "In December, the city of Kobe released a draft renewal policy for Shiawase no Mura (literally \"Happiness Village\"), a comprehensive welfare complex in the city's Kita Ward, and began accepting public comments. Thirty-eight years after it opened, its facilities are aging, and some of them have not returned to the number of users they had before the COVID-19 pandemic.",
+              "The highlight is a large roof to be built in the center of the lawn. Underneath, the city plans power outlets, lighting and space for food trucks, aiming to ease the midsummer heat and reduce the risk of events being canceled because of rain. Some facilities in the village would also be transferred or leased to private companies, and the Jungle Onsen hot spring and the lodging facilities would be run by private operators from fiscal 2028. The pool and gymnasium would remain city facilities and keep their current fees.",
+              "The renewal would take place in two phases, with the first from fiscal 2028 to 2032 and the second from fiscal 2033 onward. Public comments will be accepted until Jan 12, 2027, and the city plans to formally adopt the policy in February 2027."
+            ],
+            "commentary": "A lawn in midsummer is actually hard to use. Without shade, you can't stay out there long in the middle of the day, can you? And when it rains, events get canceled. Shiawase no Mura is considering a large roof in the middle of its lawn to fix both weaknesses at once. A big roof like this is basically a building with no walls, like a giant umbrella. Think of how people naturally gather under the shelter at a bus stop, even on a rainy day. A single roof is enough to turn a spot into a place to be. If you add power and lighting, it can host an evening market or a rainy-day event. The other pillar is reorganizing who runs what. The hot spring and lodging go to private operators, while the city keeps the pool and gym at today's fees. Instead of rebuilding everything, you add one roof and rethink the division of roles. As a way to carry a 38-year-old public facility into the next generation, I think we'll see more of this kind of intervention.",
+            "briefing": [
+              "The city is also considering building residential-type paid nursing homes within the village, including serviced housing for older people. The idea is that older residents could keep living there while taking part in village activities day to day.",
+              "Fees for outdoor facilities such as the campground, rental rooms and parking are being considered for revision from fiscal 2028 onward to reflect rising prices.",
+              "In the first half of 2027, the city plans to seek applicants for the designated facility manager, private operators and the designer and builder of the large roof. The completion date of the roof, the operator of the hot spring and its admission fee have not been decided."
+            ],
+            "hojosen": [
+              {
+                "title": "Handing operations to the private sector",
+                "body": "Across Japan, it is becoming more common for public hot springs, lodging and sports facilities to be run by private operators. Local governments can lighten the cost of maintaining and running the buildings, while private companies try to attract visitors through better services and pricing. Each time, though, the question is how far the fees and offerings can still serve the public role."
+              },
+              {
+                "title": "Plazas with a roof",
+                "body": "Putting a large roof over an outdoor plaza has become a common approach in redeveloping parks and station squares as extreme heat and sudden downpours become more frequent. With a roof, events can be planned regardless of the weather, which makes it easier to increase the number of days the plaza is in use."
+              }
+            ]
+          }
         }
       ]
     },
