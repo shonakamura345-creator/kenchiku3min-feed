@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-11",
+      "date": "2026-12-11",
+      "weekday": "金",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-11-s1",
+          "number": 1,
+          "title": "淀屋橋の「大阪朝日生命館」を建て替え 21階の複合ビルに、368席の朝日生命ホールは継承",
+          "summary": "朝日生命保険が大阪・淀屋橋の大阪朝日生命館の建て替えを発表。27年3月末に一時閉館し、32年5月に21階建てで完成。368席のホールは同規模で残します。",
+          "body": [
+            "朝日生命保険は12月8日、大阪・淀屋橋にある大阪朝日生命館を建て替えると発表しました。今の建物は2027年3月末でいったん閉館します。新しいビルは地下2階・地上21階建てで、賃貸オフィスを中心とした複合ビルになる計画です。完成は2032年5月の予定です。",
+            "館内にある「朝日生命ホール」は、固定席368席の中規模ホールです。「淀屋橋あがったとこ」の呼び名で親しまれ、落語会や漫才コンテスト『M-1グランプリ』の予選などにも使われてきました。朝日生命は、新しいビルにも同じくらいの規模でホールを設けると明らかにしています。",
+            "ホールでは1月29日に「さらば！朝日生命ホール落語会」が予定されており、米朝事務所、吉本興業、松竹芸能の3社が協力します。上方の芸能事務所がそろって一つの会を開くのは、このホールが長く大阪の演芸を支えてきたことの表れといえます。"
+          ],
+          "commentary": "落語会には、ちょうどいい大きさというものがあるんです。朝日生命ホールの客席は368席。後ろの席からでも、噺家さんの表情や扇子の動きまでよく見える。ところが、こういう中くらいのホールは、建て替えのときに真っ先に消えやすいんですよね。オフィスなら、床を貸せば毎月の賃料が入ります。ホールはそうはいきません。天井を高くとり、柱のない広い空間をビルの途中に用意する必要があります。積み木の塔の真ん中に、大きな空き箱を一つ挟むようなものです。そのぶん、貸せる床は減ってしまいます。それでも朝日生命は、新しい21階のビルに同じ規模のホールを残すと決めました。建物の価値を、貸せる床の広さだけで測らない。そういう建て替えが、もっと増えていいと思います。",
+          "briefing": [
+            "建物の一時閉館は2027年3月末ですが、ホールについては来年1月31日で一時閉館と伝える報道もあり、日付は報道によって差があります。正式な日程は朝日生命の案内で確かめる必要があります。",
+            "ホールの最後の公演をめぐっては、上方落語の噺家さんたちが新ホールへの要望を次々に口にしたと、スポーツ紙が報じています。ホールの具体的な設計内容はまだ公表されていません。",
+            "大阪では、数千人から1万人規模のアリーナ計画がいくつも進む一方で、300〜500人規模のホールは減っていると、オリコンが伝えています。"
+          ],
+          "sources": [
+            {
+              "name": "新日本保険新聞",
+              "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261209-5/"
+            },
+            {
+              "name": "山陽新聞デジタル（共同通信）",
+              "url": "https://www.sanyonews.jp/article/2035100"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://daily.co.jp/gossip/2026/12/09/0021119578.shtml"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "中規模ホールの行方",
+              "body": "建物の建て替えでは、収益を生みにくいホールや劇場が縮小・廃止されることが少なくありません。12月3日号では、吉祥寺の武蔵野公会堂が改修をやめて解体し、小さめの暫定施設に置き換わる方針をお伝えしました。大阪では、12月9日号でお伝えした新「大阪マルビル」もコンサートホールを計画しており、建て替えの中で文化施設をどう組み込むかが各地で問われています。"
+            },
+            {
+              "title": "御堂筋のビル更新",
+              "body": "淀屋橋や本町など御堂筋沿いには古いオフィスビルが多く、ここ数年は建て替えが相次いでいます。オフィスの床を増やすだけでなく、人が集まる場所を低層部にどう組み込むかが、建て替えの評価を左右するようになっています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "新日本保険新聞",
+          "sourceURL": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261209-5/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-11-s2",
+          "number": 2,
+          "title": "続報：1級建築士試験の見直し、29年度から本格実施へ 一部は27年度の試験から反映",
+          "summary": "国交省の小委員会が12月7日に2回目の会合を開催。学科の科目別合否などの見直しは29年度試験から本格実施し、一部は27年度から反映する方針です。",
+          "body": [
+            "国土交通省は12月7日、中央建築士審査会の「一級建築士試験制度の見直しに関する小委員会」の第2回会合を開きました。議題は、試験制度の見直しと、小委員会としての中間とりまとめです。報道によると、新しい仕組みは2029年度の試験からの本格実施をめざし、一部は2027年度の試験から反映する方針が確認されました。",
+            "11月11日号でお伝えした素案では、学科試験で科目ごとに合否を判定し、合格した科目は一定期間、受け直しを免除する案が示されていました。今回の会合では、委員から、合格者の質を保つことを前提に問題数を減らす案や、かつての4科目制に戻す案、科目別に受験できるようにする案などが出たと報じられています。",
+            "設計製図試験については、受験者が自分の改善点をつかめるよう、失格や減点の基準を前もって示すべきだという意見が出ました。小委員会は年度内にあと2回の会合を予定しており、中間とりまとめに向けて議論を続けます。"
+          ],
+          "commentary": "今の1級建築士の学科試験は、5つの科目を1日でまとめて受けます。総合点が足りていても、1科目でも基準点に届かなければ不合格。翌年はまた5科目すべてやり直しです。ジェンガで最後の1本を抜き損ねたら、塔を一から積み直すような感覚なんです。今回の見直しでは、受かった科目はしばらく持ち越せる案が軸になっています。7月に成立した改正建築士法で、大学に在学中でも受験できるようになりました。授業や卒業設計と並行して勉強する学生にとって、科目ごとに積み上げられる仕組みは大きいと思うんです。一方で、委員からは「合格者の質を保つことが前提」という声も出ています。実施は2029年度から、一部は2027年度から。合格のハードルを下げずに、受け方だけを柔らかくできるのか。皆さんはどう思いますか。",
+          "briefing": [
+            "会合は12月7日午前9時から、東京・霞が関の中央合同庁舎3号館で開かれました。一般の傍聴はなく、報道関係者は冒頭のカメラ撮影のみ認められました。",
+            "免除の対象となる期間や開始時期、科目ごとの合格基準は、まだ決まっていません。これらは中間とりまとめ以降の議論で詰められる見通しです。",
+            "背景には、7月に成立した改正建築士法で、大学に在学中でも1級建築士試験を受けられるようになったことがあります。小委員会は2029年度以降の中長期的な見直しの方向性もあわせて議論するとされています。"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省（公式）",
+              "url": "https://www.mlit.go.jp/report/press/house05_hh_001168.html"
+            },
+            {
+              "name": "日本工業経済新聞社",
+              "url": "https://www.nikoukei.co.jp/news/detail/566488"
+            },
+            {
+              "name": "日経クロステック",
+              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/02982/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "5科目になった経緯",
+              "body": "1級建築士の学科試験は、2009年の制度見直しで「計画」から「環境・設備」が独立し、現在の5科目になりました。耐震偽装事件をきっかけに、建築士の知識を幅広く確かめる方向で試験が厚くなった経緯があります。今回の「4科目制への回帰」案は、その流れを一部見直す議論でもあります。"
+            },
+            {
+              "title": "製図試験も変わり始め",
+              "body": "12月4日号では、設計製図試験を手描きではなくCADで受ける試行が、来年3月に7都市で行われることをお伝えしました。学科の科目合格、製図の基準の明示、CADの導入と、試験のあちこちで同時に見直しが進んでいます。来年の受験を考えている人は、国交省と建築技術教育普及センターの発表をこまめに確かめる必要があります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "国土交通省（公式）",
+          "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001168.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-11-s3",
+          "number": 3,
+          "title": "六本木の「ロアビル」、21日から解体 1973年築の13階建て、跡地には66階建ての超高層",
+          "summary": "六本木交差点近くのロアビルの解体が12月21日に始まります。耐震診断で倒壊の危険を指摘された1973年築のビルで、跡地は再開発で超高層ビルに。",
+          "body": [
+            "東京・六本木のロアビル（正式名称・六本木共同ビル）の解体工事が、12月21日に始まります。1973年に完成した地上13階建てのビルで、ディスコやクラブが入る六本木の夜の街の象徴として長く知られてきました。工事は2028年6月までかかる見込みです。",
+            "ロアビルは、東京都が公表した耐震診断の結果で、大きな地震で倒壊する危険性が高いと評価され、テナントの退去が進んでいました。解体は、所有者たちが建物の取り壊しを決めたことを受けたものです。",
+            "跡地を含む一帯では、森ビルと住友不動産による「六本木五丁目西地区第一種市街地再開発事業」が計画されています。地上66階・高さ約327mのメインタワーなどを建て、オフィスやホテル、店舗を配置する予定で、全体の完成は2032年度をめざしています。"
+          ],
+          "commentary": "耐震診断の結果は、建物の名前つきで公表されることがあります。健康診断の結果を、町の掲示板に貼り出されるようなものです。ロアビルは、その中でいちばん厳しい評価を受けました。震度6強クラスの地震で、倒れたり崩れたりする危険性が高いという判定です。1973年築ということは、今の耐震基準ができた1981年より前の設計なんです。古い基準の建物でも、補強すれば使い続けられる場合はあります。ただ、テナントが営業しながら柱や壁を補強するのは簡単ではありません。所有者が何人もいるビルなら、費用の分け方を決めるだけでも時間がかかります。結局ロアビルは、補強ではなく取り壊しを選び、周りの街区と一緒に建て直す道に進みました。工事が終わるのは2028年6月。そのあとに建つのは、地上66階、高さ約327mのタワーです。",
+          "briefing": [
+            "工事の名前は「六本木共同ビル（ロアビル）既存建物除却等工事」です。建物の名前どおり、複数の所有者がいる共同ビルでした。",
+            "再開発の区域は、六本木交差点から芋洗坂の飲食店街、麻布十番寄りの国際文化会館のあたりまでの広い範囲に及びます。",
+            "港区が2026年9月に示した工程では、2026年度に再開発組合の設立認可、2027年度に権利変換計画の認可と着工、2032年度に工事完了を予定しています。当初は2030年度の完成をめざしていました。"
+          ],
+          "sources": [
+            {
+              "name": "TBS NEWS DIG（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/82247733f70bc3e838817124a557c2150e41bd55"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/archives/1317539"
+            },
+            {
+              "name": "健美家",
+              "url": "https://www.kenbiya.com/ar/ns/region/tokyo/10608.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "名前つきの耐震診断",
+              "body": "東京都は、災害時に救急車や物資の車が通る「緊急輸送道路」沿いの古い建物に耐震診断を義務づけ、2018年から結果を建物名つきで公表してきました。倒れた建物が道をふさぐと、救助や物資輸送が止まってしまうためです。名前が出たことで、所有者が補強や建て替えに動くきっかけにもなっています。"
+            },
+            {
+              "title": "六本木ヒルズより高く",
+              "body": "約327mのメインタワーは、2003年開業の六本木ヒルズ森タワーを上回る高さになります。六本木五丁目西地区の再開発は、当初の2030年度完成から2032年度に後ろ倒しされており、ロアビルの解体はその本格化を告げる一歩になります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "TBS NEWS DIG（Yahoo!ニュース）",
+          "sourceURL": "https://news.yahoo.co.jp/articles/82247733f70bc3e838817124a557c2150e41bd55",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-10",
       "date": "2026-12-10",
       "weekday": "木",
@@ -7056,227 +7202,6 @@
             "NHKニュース": "NHK News",
             "沖縄タイムス": "Okinawa Times",
             "琉球新報": "Ryukyu Shimpo"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-11",
-      "date": "2026-11-11",
-      "weekday": "水",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-11-s1",
-          "number": 1,
-          "title": "内水氾濫に「1時間100ミリ」の新基準 国交省が住宅地のくぼ地などで対策強化へ",
-          "summary": "雨水が街にあふれる「内水氾濫」で国交省が対応方針を公表。住宅地のくぼ地などで1時間100ミリ規模を想定した新基準を設けます。",
-          "body": [
-            "国土交通省は11月10日、雨水が下水道や水路で流しきれずに市街地にあふれる「内水氾濫」について、被害を減らすための対応方針を公表しました。8月に千葉県で起きた豪雨など、各地で車の水没や床上浸水といった被害が相次いだことを受けたものです。",
-            "現在、国は自治体向けの指針で、浸水対策が必要な一般の地区は1時間50ミリ程度、都市の機能が集まるエリアは1時間60〜70ミリ程度の雨に耐えられるよう、排水設備の整備を促しています。今回の方針では、住宅地のくぼ地のように水が集まりやすい危険な場所について、1時間100ミリ規模の雨を想定した新しい基準を設けます。自治体に危険な場所を洗い出してもらい、雨水を流したりためたりする施設の整備を求めます。",
-            "あわせて、内水氾濫でどこがどのくらい浸水するかを示す「内水浸水想定区域図」を、自治体が速やかに作って公表するよう促します。国も、区域図の前提となる雨の強さや降り続く時間が妥当かどうかを検証し、作成の手引きに反映させるとしています。"
-          ],
-          "commentary": "同じ大雨でも、水のあふれ方には2種類あるんです。川の堤防を越えてくる水と、街に降った雨が流れきれずにたまる水。後者が内水氾濫です。お風呂の排水口を思い浮かべてください。シャワーの勢いが排水口の吸い込みを上回ると、床に水がたまっていきますよね。街でも同じことが起きます。いまの排水設備は、多くの地区で1時間50ミリ程度の雨が前提です。今回の方針は、水が集まりやすいくぼ地などで、その2倍にあたる100ミリ規模まで想定を引き上げるものです。建物の側から見て気をつけたいのは、地下や半地下です。地下の駐車場や電気室、道路より低い玄関は、くぼ地と同じで水の行き先になります。川から離れているから安心、とは言い切れないのが内水なんです。今度、自分の街のハザードマップを開いたら、川の洪水の地図とは別に、内水の地図が用意されているか確かめてみてください。",
-          "briefing": [
-            "方針は井林国交相が記者会見で示しました。財源については、通常の予算に加えて国土強靱化の予算も活用し、自治体を財政面で支援する考えです。",
-            "10月下旬には、国交省が100ミリ級の豪雨に備えて排水整備の強化を促す方向で検討していることが報じられていました。今回の公表で、その方向性が正式な方針になりました。",
-            "対策は、排水・貯留施設の整備というハード面と、浸水リスクの情報発信の強化というソフト面の両方で進めるとしています。"
-          ],
-          "sources": [
-            {
-              "name": "東京新聞（共同通信）",
-              "url": "https://www.tokyo-np.co.jp/article/527141"
-            },
-            {
-              "name": "テレビ朝日系ANN（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/b5bc53ac4ea904ea191ed5165dd9855bca97d76b"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "洪水と内水の地図",
-              "body": "ハザードマップには、川の氾濫による浸水を示す洪水の地図と、街にあふれた雨水による浸水を示す内水の地図があり、別々に作られています。洪水の地図で色が付いていない場所でも、内水では浸水が想定されていることがあります。今回の方針は、この内水の地図を速やかに作って公表するよう自治体に促すものです。"
-            },
-            {
-              "title": "住まい選びと浸水",
-              "body": "2020年8月からは、不動産の売買や賃貸の契約前に行う重要事項説明で、水害ハザードマップ上の物件の位置を示すことが義務づけられています。内水の地図の整備が進めば、家を選ぶ段階で、川の洪水だけでなく内水のリスクも確かめやすくなります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東京新聞（共同通信）",
-          "sourceURL": "https://www.tokyo-np.co.jp/article/527141",
-          "shoComment": "",
-          "en": {
-            "title": "Japan sets a new 100 mm-an-hour standard for urban flooding in low-lying residential areas",
-            "summary": "Japan's infrastructure ministry has published a policy on pluvial flooding, when rain overwhelms city drains. Low-lying spots in residential areas will get a new standard that assumes rainfall of about 100 mm (3.9 in) an hour.",
-            "body": [
-              "On November 10, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) published a policy to reduce damage from what Japan calls naisui hanran, or inland flooding: rain that the sewers and drainage channels cannot carry away, so it spills into the streets. The move follows a string of cases, including heavy rain in Chiba Prefecture, east of Tokyo, in August, in which cars were submerged and water flooded homes above floor level.",
-              "Under current national guidelines for local governments, ordinary districts that need flood measures are encouraged to build drainage that can handle about 50 mm (2.0 in) of rain an hour, and areas where key city functions are concentrated about 60 to 70 mm (2.4 to 2.8 in) an hour. The new policy adds a standard that assumes rainfall of about 100 mm (3.9 in) an hour for high-risk spots where water collects, such as hollows in residential neighborhoods. Local governments will be asked to identify those spots and build facilities that drain or store rainwater.",
-              "The ministry will also urge local governments to quickly prepare and publish inland flood inundation maps, which show where such flooding would occur and how deep it would be. The national government will check whether the rainfall intensity and duration assumed in those maps are appropriate, and reflect the results in its guide for making them."
-            ],
-            "commentary": "Even in the same heavy rain, water overflows in two different ways. There's water that comes over a river levee, and there's rain that falls on the city and can't drain away fast enough. The second kind is inland flooding. Picture the drain in your bathroom. When the shower runs harder than the drain can swallow, water starts pooling on the floor, right? The same thing happens across a city. Today's drainage in many districts assumes about 50 mm of rain an hour. The new policy raises that assumption to about 100 mm, twice as much, in places like hollows where water gathers. Looking at it from the building side, the spots to watch are basements and half-basements. An underground parking garage, an electrical room below ground, an entrance that sits lower than the street: like a hollow, each one is where the water ends up. Living far from a river doesn't mean you're safe from inland flooding. Next time you open the hazard map for your area, check whether there's a separate inland flooding map alongside the river flood map.",
-            "briefing": [
-              "Infrastructure minister Ibayashi announced the policy at a press conference. For funding, the ministry plans to use national resilience budgets on top of its regular budget to help local governments pay for the work.",
-              "In late October, media reported that the ministry was considering pushing for stronger drainage to prepare for downpours of around 100 mm an hour. With this announcement, that direction has become official policy.",
-              "The measures cover both hardware, such as drainage and storage facilities, and software, such as better communication of flood risk."
-            ],
-            "hojosen": [
-              {
-                "title": "River maps and rain maps",
-                "body": "Japanese hazard maps come in separate versions: one shows flooding from rivers overflowing, and another shows inland flooding from rainwater pooling in the city. A place that is not shaded on the river flood map can still be expected to flood on the inland map. The new policy urges local governments to prepare and publish the inland maps quickly."
-              },
-              {
-                "title": "Flood risk and choosing a home",
-                "body": "Since August 2020, Japanese real estate agents have been required to show where a property sits on the flood hazard map during the mandatory explanation of key terms before a sale or lease is signed. As inland flooding maps are filled in, it will become easier to check that risk too, not just river flooding, when choosing a home."
-              }
-            ]
-          },
-          "namesEn": {
-            "テレビ朝日系ANN（Yahoo!ニュース）": "TV Asahi Network ANN (Yahoo! News)",
-            "東京新聞（共同通信）": "Tokyo Shimbun (Kyodo News)"
-          }
-        },
-        {
-          "id": "issue-2026-11-11-s2",
-          "number": 2,
-          "title": "続報：1級建築士の学科に「科目合格」案 国交省が素案、在学中受験の負担を軽く",
-          "summary": "国交省が一級建築士試験の見直し素案をまとめました。学科は科目ごとに合否を判断し、合格した科目を一定期間免除する仕組みを検討します。",
-          "body": [
-            "国土交通省は、一級建築士試験の見直しの方向性について素案をまとめました。10月21日号でお伝えした、中央建築士審査会の小委員会での議論を受けたものです。改正建築士法で大学在学中から受験できるようになることを踏まえ、受験する人の負担を軽くすることを柱にしています。",
-            "学科試験では、科目ごとに合否を判断し、合格した科目は一定期間、試験を免除する仕組みの導入を検討します。いまの学科試験は、総得点と科目ごとの得点の両方で基準を満たす必要があり、一つの科目でも基準に届かなければ不合格です。現行でも学科に合格すれば、合格した年を含む5年間のうち最大3回は学科が免除されますが、この期間のあり方も受験者の実情に合わせて見直す方針です。",
-            "設計製図試験では、失格や減点となる事項をあらかじめ開示して透明性を高めることや、特殊な用途や条件での出題を避けることを検討します。在学中受験については、卒業見込みであることに加え、3年生までに受験に必要な指定科目を修めていることなどを条件に、4年生で受けられるようにする案が示されています。"
-          ],
-          "commentary": "一つの科目でも基準点に届かなければ、翌年はまた全科目を受け直す。いまの学科試験は、そういう一発勝負なんです。素案が検討する「科目合格」は、受かった科目を手元に残せる仕組みです。ゲームでいえば、ステージごとにセーブできるようになる感じですよね。僕は放送やnoteで、勉強を続けるには「前に進んでいる実感」が欠かせないと話してきました。僕自身、資格学校の毎週の確認テストで9割を取ることを目標にして、小さな成功を積み上げていたんです。科目合格は、その実感を制度の側で用意する仕組みだと思います。特に学生は、授業や課題と並行して勉強することになります。全科目を同じ年にそろえるのは、かなりの負担です。製図試験の失格・減点事項を先に示す案も、何を避ければいいのかを受験者に見えるようにする話です。新しい試験の細かい形が固まるのは、2027年の夏ごろです。",
-          "briefing": [
-            "見直しの内容は、在学中受験が可能になる2029年度の試験から反映される見通しです。一部は2027年度の試験から先に取り入れる考えで、詳細は2027年夏ごろまでに固めるとしています。",
-            "コンピューターで解答するCBT方式や、CAD・BIMを使った製図試験は、将来の検討課題と位置づけられました。",
-            "報道によると、見直しの背景には、学生が受験準備に追われて大学の学びがおろそかになる「大学の空洞化」を心配する教育現場への配慮もあります。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/policy/shingikai/content/002044711.pdf"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189240"
-            },
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/sokuho/1305861"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "科目合格の先例",
-              "body": "資格試験の科目合格制は珍しくありません。税理士試験は合格した科目がその後も有効で、働きながら数年かけて必要な科目をそろえる人が多い試験です。中小企業診断士の1次試験にも、合格した科目を一定期間持ち越せる仕組みがあります。"
-            },
-            {
-              "title": "学科免除のいま",
-              "body": "現在も、学科試験に合格した人は、製図試験に落ちても一定の回数は学科を受けずに製図に挑めます。2020年からの制度で、免除は合格した年を含む5年間のうち最大3回です。素案は、この学科ひとまとまりの免除を、科目単位に細かくする方向です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/policy/shingikai/content/002044711.pdf",
-          "shoComment": "",
-          "en": {
-            "title": "Update: Japan proposes letting candidates pass the architect exam one subject at a time",
-            "summary": "Japan's infrastructure ministry has drafted a revision of the first-class kenchikushi exam, the country's top architect license. The written exam would judge each subject separately, and subjects already passed would be exempt for a set period.",
-            "body": [
-              "The Ministry of Land, Infrastructure, Transport and Tourism (MLIT) has drawn up a draft outlining how it plans to revise the exam for first-class kenchikushi, Japan's top architect license, which covers buildings of any size. The draft follows discussions in a subcommittee of the Central Architects Examination Board, as we reported on Oct 21. Because the amended Architects Act will let students take the exam while still at university, the central aim is to lighten the burden on candidates.",
-              "For the written exam, the ministry will consider judging pass or fail for each subject and exempting candidates from subjects they have passed for a certain period. Today, candidates must clear both a total score threshold and a minimum score in every subject, so falling short in a single subject means failing. Even now, someone who passes the written exam is exempt from it up to three times within five years, counting the year they passed, and the ministry also plans to review that period to fit candidates' circumstances.",
-              "For the design and drafting exam, the ministry will consider disclosing in advance what leads to disqualification or point deductions, to make grading more transparent, and avoiding questions based on unusual building types or conditions. For students, the draft proposes allowing them to sit the exam in their fourth year, on condition that they are expected to graduate and have completed the required designated courses by the end of their third year."
-            ],
-            "commentary": "If you miss the minimum score in even one subject, you sit every subject again the next year. That's how the written exam works today: all or nothing. The subject-by-subject passing system in the draft lets you keep the subjects you've passed. In game terms, it's like being able to save after each stage, right? On my podcast and on note, I've said that to keep studying, you need the feeling that you're moving forward. I set myself a goal of scoring 90% on the weekly review tests at my exam prep school, and built up small wins that way. Subject-by-subject passing builds that feeling into the system itself. Students in particular will be studying alongside their classes and assignments. Getting every subject over the line in the same year is a heavy load. The proposal to publish the drafting exam's disqualification and deduction rules in advance is about the same thing: showing candidates what they need to avoid. The finer details of the new exam are due to be settled around summer 2027.",
-            "briefing": [
-              "The changes are expected to apply from the fiscal 2029 exam, when students become eligible. Some will be introduced earlier, from the fiscal 2027 exam, and the details are to be finalized by around summer 2027.",
-              "Computer-based testing (CBT) and drafting exams using CAD or BIM were positioned as issues for future consideration.",
-              "According to media reports, the revision also responds to concerns among educators about a hollowing-out of university education, with students so busy preparing for the exam that their studies suffer."
-            ],
-            "hojosen": [
-              {
-                "title": "Subject passes elsewhere",
-                "body": "Passing an exam one subject at a time is not unusual. In Japan's certified tax accountant exam, subjects you pass stay valid, and many people collect the required subjects over several years while working. The first-stage exam for Japan's certified SME management consultants also lets candidates carry passed subjects forward for a set period."
-              },
-              {
-                "title": "How the exemption works now",
-                "body": "Today, someone who passes the written exam but fails the drafting exam can retry the drafting exam a set number of times without retaking the written part. Under the rules in place since 2020, the exemption covers up to three attempts within five years, counting the year of passing. The draft would break that single block of the written exam down into individual subjects."
-              }
-            ]
-          },
-          "namesEn": {
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "建設通信新聞": "Kensetsu Tsushin Shimbun",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-11-s3",
-          "number": 3,
-          "title": "高松競輪場の余剰地に星野リゾートのホテル 香川県初進出、78室で2028年秋開業へ",
-          "summary": "高松市の競輪場再整備で、余剰地に建つホテルの運営者が星野リゾートに決まりました。地上4階・78室で、11月16日に起工式です。",
-          "body": [
-            "高松市の大西秀人市長は11月6日の定例記者会見で、高松競輪場の再整備にあわせて余剰地に建てるホテルの運営事業者が、星野リゾートに決まったと発表しました。星野リゾートが香川県に進出するのは初めてで、四国では「OMO7高知 by 星野リゾート」に続く2軒目になります。",
-            "ホテルは地上4階建てで、客室は78室の予定です。余剰地と施設はチャリ・ロトが整備し、星野リゾートが運営を受託します。11月16日に余剰地の起工式を行い、2028年秋の開業をめざします。ホテルのブランド名や施設の詳細は、決まりしだい発表するとしています。",
-            "余剰地にはホテルのほか、自転車のコースをモチーフにした広場や飲食店、温浴施設、ドーム型の遊具なども整備されます。高松市は施設の老朽化を受けて2024年度から競輪場の再整備事業を進めており、自転車を中心にしたまちづくりをめざすとしています。"
-          ],
-          "commentary": "レースのない日の競輪場って、すり鉢のようなバンクと広い駐車場が静かに広がっている場所ですよね。昔は大勢の観客を迎えるために、とにかく大きくつくられました。いまは車券をネットで買う人が増え、スタンドが満員になる日はめったにありません。高松の再整備では、そうして余った土地を民間に任せ、ホテルと広場と温浴施設に生まれ変わらせます。レースのない日にも人が来る場所にしよう、という発想です。設計の目線で面白いのは、78室という規模です。大型のリゾートホテルではなく、4階建ての小さめの宿。広場や遊具とセットで見ると、街の公園の一角に宿がある絵に近いと思います。自転車のコースをかたどった広場で子どもが遊び、その横で泊まった人が朝ごはんを食べる。競輪場が「レースを見る場所」から「週末に過ごす場所」に変わったとき、皆さんならそこで何をしたいですか。",
-          "briefing": [
-            "大西市長は会見で、星野リゾートについて「個性的で話題性があり、大いに期待している」と述べ、地域の活性化や観光振興に協力していく考えを示しました。",
-            "星野リゾートは、整備を担うチャリ・ロトとともに、余剰地でのホテル新築の着工を決めたと発表しています。起工式は11月16日で、開業までは約2年の工事期間になります。"
-          ],
-          "sources": [
-            {
-              "name": "星野リゾート（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000002694.000033064.html"
-            },
-            {
-              "name": "KSB瀬戸内海放送",
-              "url": "https://news.ksb.co.jp/article/17029356"
-            },
-            {
-              "name": "RSK山陽放送（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/e2ee9fdd8af060e3847445faae7076d5c8a58e72"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "公営競技場の転機",
-              "body": "競輪場や競艇場などの公営競技場は、ネット投票の広がりで来場者が減り、大きなスタンドや駐車場をもて余すようになりました。施設の建て替えにあわせて、空いた敷地に商業施設や公園を呼び込み、レースのない日にも人が集まる場所にしようとする動きが各地で出ています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "星野リゾート（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000002694.000033064.html",
-          "shoComment": "",
-          "en": {
-            "title": "Hoshino Resorts to open a 78-room hotel on spare land at the Takamatsu velodrome in 2028",
-            "summary": "Takamatsu, a city on Shikoku, has picked Hoshino Resorts to run a hotel on surplus land at its keirin velodrome, which is being redeveloped. The four-story, 78-room hotel breaks ground on November 16.",
-            "body": [
-              "At a regular press conference on November 6, Takamatsu Mayor Hideto Onishi announced that Hoshino Resorts, one of Japan's best-known hotel operators, will run a hotel to be built on surplus land as part of the redevelopment of the Takamatsu keirin velodrome. Keirin is Japan's track cycling race, on which betting is legal. It is Hoshino Resorts' first property in Kagawa Prefecture, and its second on the island of Shikoku after OMO7 Kochi by Hoshino Resorts.",
-              "The hotel is planned as a four-story building with 78 rooms. Chari-Loto will develop the land and facilities, and Hoshino Resorts will operate the hotel under contract. A groundbreaking ceremony is set for November 16, with the aim of opening in fall 2028. The hotel's brand and other details will be announced once they are decided.",
-              "Besides the hotel, the surplus land will get a plaza modeled on a cycling track, restaurants, a hot bath facility and dome-shaped play equipment. The city has been redeveloping the velodrome since fiscal 2024 because its facilities had aged, and aims to build its town planning around the bicycle."
-            ],
-            "commentary": "A velodrome on a day with no races is a quiet place: a banked track shaped like a mortar bowl and a huge empty parking lot, right? These venues were originally built big, to take in crowds of spectators. Today more people buy their betting tickets online, and the stands are rarely full. In Takamatsu's redevelopment, that leftover land goes to private operators and becomes a hotel, a plaza and a hot bath facility. The idea is to make it a place people come to even when there's no racing. From a design point of view, the interesting part is the size: 78 rooms. Not a big resort hotel, but a smaller four-story inn. Seen together with the plaza and the play equipment, it's close to the picture of an inn sitting in the corner of a town park. Kids play on a plaza shaped like a cycling track, and right next to them, hotel guests eat breakfast. When a velodrome changes from a place to watch races into a place to spend the weekend, what would you want to do there?",
-            "briefing": [
-              "At the press conference, Mayor Onishi described Hoshino Resorts as “distinctive and newsworthy” and said he had high hopes, adding that the city would cooperate on revitalizing the area and promoting tourism.",
-              "Hoshino Resorts has announced that it and Chari-Loto, which handles the development, decided to start construction of the new hotel on the surplus land. The groundbreaking ceremony is on November 16, leaving about two years of construction before the opening."
-            ],
-            "hojosen": [
-              {
-                "title": "Betting venues at a turning point",
-                "body": "Japan's public betting venues, such as keirin velodromes and boat racing stadiums, have seen fewer visitors as online betting spread, leaving them with oversized stands and parking lots. In various places, operators are using rebuilding work to bring shops or parks onto the vacant land and turn the sites into places where people gather even on days without races."
-              }
-            ]
-          },
-          "namesEn": {
-            "KSB瀬戸内海放送": "KSB Setonaikai Broadcasting",
-            "RSK山陽放送（Yahoo!ニュース）": "RSK Sanyo Broadcasting (Yahoo! News)",
-            "星野リゾート（公式）": "Hoshino Resorts (Official)"
           }
         }
       ]
