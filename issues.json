@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "新日本保険新聞",
           "sourceURL": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261209-5/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Osaka's Asahi Seimei building near Yodoyabashi to be rebuilt as a 21-story tower, keeping its 368-seat hall",
+            "summary": "Asahi Mutual Life Insurance will rebuild the Osaka Asahi Seimei Building in Yodoyabashi, a business district in central Osaka. The building closes temporarily at the end of March 2027, and a 21-story replacement is due in May 2032 with a hall of the same size as the current one.",
+            "body": [
+              "On Dec 8, Asahi Mutual Life Insurance announced that it will rebuild the Osaka Asahi Seimei Building in Yodoyabashi, an office district along Midosuji, Osaka's main boulevard. The current building will close temporarily at the end of March 2027. The new building is planned as a mixed-use tower with two basement levels and 21 stories above ground, centered on rental offices. Completion is scheduled for May 2032.",
+              "Inside is the Asahi Seimei Hall, a midsize hall with 368 fixed seats. Known locally by the nickname \"just up from Yodoyabashi,\" it has hosted rakugo (traditional comic storytelling) shows and preliminary rounds of the M-1 Grand Prix, Japan's best-known stand-up comedy contest. The company has said the new building will include a hall of about the same size.",
+              "A farewell rakugo show is scheduled at the hall for Jan 29, with three Osaka-based entertainment agencies, Beicho Jimusho, Yoshimoto Kogyo and Shochiku Geino, working together on it. Having the region's entertainment agencies join forces for one show reflects how long this hall has supported live comedy in Osaka."
+            ],
+            "commentary": "There really is such a thing as the right size for a rakugo show. The Asahi Seimei Hall has 368 seats. Even from the back rows, you can see the storyteller's expressions and every flick of the folding fan. But midsize halls like this are usually the first thing to disappear when a building is rebuilt, right? Office space earns rent every month once you lease it out. A hall doesn't work that way. You need a high ceiling and a large column-free space partway up the building. It's like slipping a big empty box into the middle of a tower of building blocks. That means less floor you can rent out. Even so, Asahi Mutual Life decided to keep a hall of the same size in the new 21-story building. Not measuring a building's value only by how much floor it can lease. I think we could use more rebuilds like that.",
+            "briefing": [
+              "The building as a whole closes temporarily at the end of March 2027, but some reports say the hall itself will close temporarily on Jan 31 next year, so the dates differ between reports. The official schedule should be checked in Asahi Mutual Life's announcements.",
+              "Around the hall's final shows, a sports paper reported that Osaka rakugo storytellers have been lining up with requests for the new hall. The detailed design of the hall has not been released.",
+              "Oricon has reported that while several arena projects for thousands to 10,000 people are moving ahead in Osaka, halls with 300 to 500 seats are becoming fewer."
+            ],
+            "hojosen": [
+              {
+                "title": "Where midsize halls go",
+                "body": "When buildings are rebuilt, halls and theaters, which earn little revenue, are often shrunk or dropped. On Dec 3 we reported that the Musashino Public Hall in Kichijoji, Tokyo, will be demolished instead of renovated and replaced by a smaller temporary facility. In Osaka, the new Osaka Maru Building we reported on Dec 9 also plans a concert hall, and places across Japan are facing the question of how to fit cultural venues into rebuilds."
+              },
+              {
+                "title": "Renewing Midosuji's offices",
+                "body": "The Midosuji corridor, including Yodoyabashi and Honmachi, has many older office buildings, and rebuilds have come one after another in recent years. Beyond adding office floor area, how a project brings places where people gather into its lower floors increasingly shapes how the rebuild is judged."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-11-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "国土交通省（公式）",
           "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001168.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Update: Japan's first-class architect exam overhaul to take full effect in fiscal 2029, with some changes from 2027",
+            "summary": "A subcommittee of Japan's infrastructure ministry held its second meeting on Dec 7. Changes such as pass-or-fail decisions by subject on the written exam are to take full effect with the fiscal 2029 exam, and some will be reflected from fiscal 2027.",
+            "body": [
+              "On Dec 7, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) held the second meeting of the subcommittee on reviewing the first-class kenchikushi exam, under the Central Architects Examination Council. First-class kenchikushi is Japan's top architect license, which covers buildings of any size. The agenda covered the exam review and the subcommittee's interim summary. According to reports, the meeting confirmed a plan to bring in the new system in full with the fiscal 2029 exam, with some elements reflected from the fiscal 2027 exam.",
+              "The draft we reported on Nov 11 proposed judging pass or fail for each subject of the written exam and exempting passed subjects from retesting for a set period. At this meeting, members reportedly raised ideas such as cutting the number of questions on the premise of maintaining the quality of those who pass, returning to the former four-subject format, and allowing candidates to take subjects separately.",
+              "On the design drafting exam, members said the criteria for disqualification and point deductions should be published in advance so candidates can understand what they need to improve. The subcommittee plans two more meetings this fiscal year and will continue discussions toward the interim summary."
+            ],
+            "commentary": "Right now, the written part of the first-class architect exam covers five subjects in a single day. Even if your total score is high enough, missing the minimum on just one subject means you fail. The next year, you sit all five again. It feels like pulling the last Jenga block wrong and having to rebuild the whole tower from scratch. The core of this review is a proposal to let you carry passed subjects forward for a while. Under the revised Architects Act passed in July, students can now take the exam while still at university. For students studying alongside classes and graduation design projects, being able to build up passes subject by subject would make a big difference, I think. On the other hand, members have also stressed that maintaining the quality of those who pass comes first. Full implementation from fiscal 2029, some parts from 2027. Can the way you take the exam become more flexible without lowering the bar to pass? What do you think?",
+            "briefing": [
+              "The meeting was held from 9 a.m. on Dec 7 at the Central Government Building No. 3 in Kasumigaseki, Tokyo's government district. It was closed to the public, and the press was allowed only to film the opening.",
+              "The length of the exemption, when it would start and the passing standard for each subject have not been decided. These are expected to be worked out in discussions after the interim summary.",
+              "The background is the revised Architects Act passed in July, which allows university students to take the first-class exam while still enrolled. The subcommittee is also expected to discuss the direction of a longer-term review beyond fiscal 2029."
+            ],
+            "hojosen": [
+              {
+                "title": "How it became five subjects",
+                "body": "The written exam took its current five-subject form in a 2009 overhaul, when environment and building services was split off from planning. Following the falsified structural calculations scandal, the exam was expanded to test a wider range of an architect's knowledge. The idea of returning to four subjects partly revisits that change."
+              },
+              {
+                "title": "Drafting exam is changing too",
+                "body": "On Dec 4 we reported that a trial of taking the design drafting exam on CAD rather than by hand will be held in seven cities next March. A subject-by-subject written exam, published grading criteria for drafting and the introduction of CAD are all being reviewed at the same time. Anyone planning to sit the exam next year will need to keep checking announcements from MLIT and the Japan Architectural Education and Information Center, which runs the exam."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-11-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "TBS NEWS DIG（Yahoo!ニュース）",
           "sourceURL": "https://news.yahoo.co.jp/articles/82247733f70bc3e838817124a557c2150e41bd55",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo's Roppongi Roa Building, a 13-story landmark from 1973, to be demolished from Dec 21 for a 66-story tower",
+            "summary": "Demolition of the Roa Building near Roppongi Crossing in Tokyo begins on Dec 21. The 1973 building was rated at high risk of collapse in a seismic assessment, and the site will become part of a redevelopment with a supertall tower.",
+            "body": [
+              "Demolition of the Roa Building (officially the Roppongi Kyodo Building) in Tokyo's Roppongi nightlife district begins on Dec 21. Completed in 1973, the 13-story building was long known as a symbol of Roppongi's nightlife, home to discos and clubs. The work is expected to last until June 2028.",
+              "In seismic assessment results published by the Tokyo Metropolitan Government, the Roa Building was rated at high risk of collapsing in a major earthquake, and tenants had been moving out. The demolition follows the owners' decision to tear the building down.",
+              "The area including the site is planned for the Roppongi 5-chome West urban redevelopment project by Mori Building and Sumitomo Realty & Development. An urban redevelopment project is a Japanese scheme in which landowners pool their plots to build a larger complex. The plan includes a 66-story main tower about 327 m (1,070 ft) tall with offices, a hotel and shops, and the whole project aims for completion in fiscal 2032."
+            ],
+            "commentary": "Seismic assessment results are sometimes published with the building's name attached. It's like having your health checkup results pinned to the neighborhood notice board. The Roa Building got the harshest rating on that list. The verdict was a high risk of toppling or collapsing in an earthquake of upper 6 on Japan's seismic intensity scale, near the top of the scale. Built in 1973, it was designed before the 1981 seismic code, the line that separates older and newer buildings in Japan. Older buildings can sometimes stay in use if they're retrofitted. But strengthening columns and walls while tenants keep their businesses open is not easy. When a building has many owners, just deciding how to split the cost takes time. In the end, the Roa Building chose demolition over retrofitting, and a path to being rebuilt together with the surrounding blocks. The work finishes in June 2028. After that comes a tower of 66 stories, about 327 m (1,070 ft) tall.",
+            "briefing": [
+              "The project is officially named the demolition of the existing Roppongi Kyodo Building (Roa Building). As the name suggests, it was a shared building with multiple owners.",
+              "The redevelopment area covers a wide stretch from Roppongi Crossing through the restaurant street on Imoarai-zaka slope to the area around the International House of Japan toward Azabu-Juban.",
+              "In a schedule presented by Minato Ward in September 2026, the redevelopment association is to be approved in fiscal 2026, the rights conversion plan approved and construction started in fiscal 2027, and the work completed in fiscal 2032. Completion was originally targeted for fiscal 2030."
+            ],
+            "hojosen": [
+              {
+                "title": "Named seismic assessments",
+                "body": "The Tokyo Metropolitan Government requires seismic assessments for older buildings along emergency transport roads, the routes used by ambulances and supply vehicles in a disaster, and since 2018 it has published the results with building names. A collapsed building blocking the road would halt rescue work and deliveries. Being named has also pushed owners to move toward retrofitting or rebuilding."
+              },
+              {
+                "title": "Taller than Roppongi Hills",
+                "body": "The main tower of about 327 m (1,070 ft) will be taller than the Roppongi Hills Mori Tower, which opened in 2003. Completion of the Roppongi 5-chome West redevelopment has been pushed back from the original fiscal 2030 to fiscal 2032, and the Roa Building's demolition marks a step toward the project getting fully underway."
+              }
+            ]
+          }
         }
       ]
     },
