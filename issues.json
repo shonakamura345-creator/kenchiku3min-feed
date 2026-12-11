@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-12",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-12-s1",
+          "number": 1,
+          "title": "藤本壮介氏設計の仙台の音楽ホール、総事業費786億円に 市が基本設計の見直しも検討",
+          "summary": "仙台市が音楽ホールと震災メモリアル拠点の複合施設で、基本設計の見直しも含めて検討すると市議会で表明。総事業費は基本設計時から140億円増えています。",
+          "body": [
+            "仙台市は12月9日の市議会で、青葉区に整備を計画している音楽ホールと「中心部震災メモリアル拠点」の複合施設について、基本設計の見直しも含めて施設のあり方を検討する考えを示しました。設計は建築家の藤本壮介氏の事務所が担当し、市は2031年度中の開館を目指しています。",
+            "市は11月30日、施工予定者の提案をもとにした総事業費が786億円になると発表していました。今年3月にまとまった基本設計の時点では646億円で、140億円の増加です。施工予定者からは仕様を変えて費用を減らす提案もありましたが、それを差し引いてもこの金額になりました。報道によると、地下を掘る工事や建築単価の上昇が主な要因とされています。",
+            "9日の代表質問では、市議から「いったん立ち止まり、基本設計を抜本的に見直すべきだ」との主張が出ました。郡和子市長は、来年2月の定例会までに、事業費を含めた見直しの方向性を示す考えを明らかにしています。"
+          ],
+          "commentary": "森美術館の藤本壮介展で、僕もこの建物の巨大な模型を見ました。床が宙に浮かんでいるような、迫力のある模型でした。その建物の見込み額が、構想段階の約340億円から786億円まで膨らんでいます。さすがに高いと、皆さんも感じますよね。放送でも話したんですが、徳島のホールでは、計画を見直して規模を縮めても、整備費は下がりませんでした。見直しにも時間がかかり、そのあいだも資材や人件費は上がり続けるからなんです。家の設計を削って描き直しているうちに、材木の値段が上がって、結局同じ金額に戻ってしまう。そんな感覚に近いと思います。だから「削るか、続けるか」の二択ではなく、何を残して何を手放すのかを、市民が比べられる材料が必要です。786億円の使い道を最後に決めるのは誰なんでしょうね。",
+          "briefing": [
+            "計画の中心は、生の音の響きを重視した2,000席規模の大ホールです。東日本大震災の記憶を伝える拠点と、一つの建物にまとめる計画です。",
+            "2023年7月の基本構想の段階では、整備費は約340億〜350億円と試算されていました。構想から3年あまりで、見込み額は2倍を超えたことになります。",
+            "郡市長は11月30日の会見で、基本理念や目指す施設像は保ちながら、市・設計者・施工予定者の3者で協議して工事費を減らす考えを示していました。",
+            "市は、整備費の見通しが立った段階で、市長自らが市民に説明する場を設けるとしています。"
+          ],
+          "sources": [
+            {
+              "name": "仙台市（公式）",
+              "url": "https://www.city.sendai.jp/sesakukoho/gaiyo/shichoshitsu/kaiken/2026/11/30aobayama1.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89059"
+            },
+            {
+              "name": "河北新報",
+              "url": "https://kahoku.news/articles/JY73GNIGCPKHN.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "徳島のホール計画",
+              "body": "徳島県では、建築家の石上純也氏のチームが実施設計まで終えたホール計画が、2023年の知事交代をきっかけに見直されました。大ホールを縮小し、小ホールをやめる方向の新しい計画でも、資材や人件費の上昇で整備費は200億円規模に達しうるとされています。計画を変えるあいだにも費用は動き続けることを示す例です。"
+            },
+            {
+              "title": "設計中に施工者が入る",
+              "body": "仙台市は、設計の途中で施工予定者を選び、工事費の見積もりを早めにつかむやり方をとっています。従来は設計が終わってから入札で建設会社を決めるのが一般的で、入札で初めて金額が跳ね上がり、応札者が出ない例が各地で相次いでいました。今回は、そのずれが着工前に表に出た形です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "仙台市（公式）",
+          "sourceURL": "https://www.city.sendai.jp/sesakukoho/gaiyo/shichoshitsu/kaiken/2026/11/30aobayama1.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-12-s2",
+          "number": 2,
+          "title": "岐阜信金が新本店ビルの概要を発表 1階に美術館とカフェ、2030年3月完成へ",
+          "summary": "岐阜信用金庫が岐阜市神田町の本店ビル建て替えの概要を発表。地上4階建てで、1階に美術館とカフェが入ります。28年4月着工、30年3月完成の予定です。",
+          "body": [
+            "岐阜信用金庫は12月11日、岐阜市神田町にある本店ビルの建て替え計画の概要を発表しました。新しいビルは地上4階建てで、2028年4月に着工し、2030年3月の完成を予定しています。",
+            "新ビルには本店営業部のほか、美術館、カフェスペース、ホール、研修センターを設けます。このうち美術館とカフェは1階に入る計画です。金融機関の本店のいちばん人目につくフロアを、誰でも立ち寄れる場所にあてる構成です。",
+            "今の本店ビルは1965年に完成し、60年以上がたって老朽化が進んでいました。本店営業部は建て替えに伴って仮店舗に移って営業しており、旧ビルでは解体工事が進んでいます。"
+          ],
+          "commentary": "銀行の1階というと、番号札の発券機と、静かに並んだソファを思い浮かべる人が多いと思います。用がなければ、皆さんもまず入らない場所ですよね。岐阜信金の新しい本店は、その1階を美術館とカフェにあてます。実は、ビルの1階はいちばん価値の高い階なんです。通りに面していて、歩く人の目に必ず入る。商店街で言えば、角の一等地のお店です。そこを窓口ではなく、ふらっと入れる場所にする。銀行が閉まる土日、シャッターの下りた建物の前は通りが暗くなりがちです。美術館やカフェが休日も開いていれば、そこに明かりと人の出入りが生まれます。建物は4階建てと控えめですが、街との接し方は大きく変わりそうです。新しい本店の完成は、2030年3月です。",
+          "briefing": [
+            "旧本店ビルの解体工事は、建設リサイクル法に基づく届け出で、2028年1月31日までの工期とされています。解体を終えたあと、新本店の建設に入る流れです。",
+            "同金庫は2025年8月、本店営業部の建て替えに伴って仮店舗で営業することを、お客さま向けに案内していました。",
+            "建て替えの方針は2025年に報じられていましたが、その時点では新ビルの詳細や完成時期は決まっていませんでした。今回、完成時期と施設の中身が初めて示されました。"
+          ],
+          "sources": [
+            {
+              "name": "中日BIZナビ",
+              "url": "https://biz.chunichi.co.jp/news/article/10/134985"
+            },
+            {
+              "name": "Yahoo!ニュース（中部経済新聞）",
+              "url": "https://news.yahoo.co.jp/articles/69b6bc984a907de228b4658ab60369cf3de12b73"
+            },
+            {
+              "name": "岐阜信用金庫（公式）",
+              "url": "https://www.gifushin.co.jp/assets/pdf/info/20250801.pdf"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "本店を街に開く",
+              "body": "築60年前後の金融機関の本店は、全国で建て替えの時期を迎えています。11月19日号では、広島信用金庫が築60年の本店を現在地で建て替える計画をお伝えしました。窓口に足を運ぶ人が減るなかで、建て替えを機に低層部を地域に開く動きが目立っています。"
+            },
+            {
+              "title": "1階の使い方",
+              "body": "ビルの1階は、通りを歩く人に最も近い階で、街のにぎわいを左右します。12月11日号でお伝えした大阪朝日生命館の建て替えでも、ホールを残すかどうかが注目されました。収益だけでなく、街にどんな場所を差し出すかが、建て替えの評価軸になりつつあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "中日BIZナビ",
+          "sourceURL": "https://biz.chunichi.co.jp/news/article/10/134985",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-12-s3",
+          "number": 3,
+          "title": "続報：計画と違う生コン、福岡県内193カ所に 天神ビッグバンのビルでも使用",
+          "summary": "麻生コンクリート工業の生コン問題で、出荷先が福岡県内193カ所と判明。天神ビッグバンの「天神ビジネスセンターII」でも使われていました。",
+          "body": [
+            "福岡県の麻生コンクリート工業が、計画と異なる種類のセメントで生コンクリートを製造・出荷していた問題で、同社は、11月30日までに確認した出荷先が福岡県内の193カ所にのぼると明らかにしました。12月6日号では福岡空港の工事での使用をお伝えしましたが、民間のビルにも広がっていることがわかりました。",
+            "福岡市の再開発促進策「天神ビッグバン」の対象となった「天神ビジネスセンターII」では、開発した福岡地所が、使用があったと発表しました。施工会社は、施工時の強度試験で設計の基準を上回る強度が確認されており、使った量も工事全体の1%未満だとして、安全性に問題はないとしています。博多駅前の「西日本シティビル」についても、施工会社から使用の可能性があると連絡があったと、西日本シティ銀行が明らかにしています。",
+            "福岡県と福岡市は、県や市が発注した工事のうち少なくとも18件で使われていたと発表しており、小中学校の工事も含まれています。同社の社長は報道機関の取材に謝罪したうえで、具体的な経緯や原因は調査中だと答えています。"
+          ],
+          "commentary": "天神ビジネスセンターIIは、天神ビッグバンで建った新しいビルの一つです。そこにも、計画と違うセメントの生コンが使われていました。施工会社は、強度試験は基準を上回り、使った量も全体の1%未満だと説明しています。ここで考えたいのは、建物の安心がどう組み立てられているかなんです。皆さん、完成したビルの柱を、あとから全部割って調べるわけにはいきませんよね。だから現場は、工場から届く配合の記録と、打ち込むときの試験を頼りに工事を進めます。テストの答案で言えば、答えは合っていても、途中の式が書き換えられていたとわかったら、先生はほかの問題の採点まで不安になる。いまはそれに近い状態です。193カ所の一つ一つで、使った場所と量を確かめる作業が続きます。記録を信じて建てる仕組みを、業界全体で点検し直す時期なんだと思います。",
+          "briefing": [
+            "福岡市は、施工時の強度試験の結果から、天神ビジネスセンターIIの強度は基準を満たし、構造上の安全性に問題はないとの立場です。一方で、専門家からは、直ちに安全性に影響するかどうかはわからないという声も出ていると報じられています。",
+            "193カ所という数字は、会社側が11月30日までに確認した分です。原因や経緯とあわせて、調査が続いています。",
+            "西日本シティビルについては、施工会社が詳しく調べているところで、使われた場所や量はまだ明らかになっていません。"
+          ],
+          "sources": [
+            {
+              "name": "TNCテレビ西日本",
+              "url": "https://news.tnc.co.jp/news/articles/NID2026121133205"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOJC0751C0X01C26A2000000/"
+            },
+            {
+              "name": "Yahoo!ニュース（RKB毎日放送）",
+              "url": "https://news.yahoo.co.jp/articles/a94175d4b7b735809dcfec663ad9284d100ea528"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "強度試験でわかること",
+              "body": "現場の強度試験は、打ち込む生コンから試験体をとり、決まった日数がたってから押しつぶして強さを確かめる検査です。ただ、ひび割れのしにくさや鉄筋をさびから守る力など、長く使ううちに効いてくる性質は、この試験だけではつかみきれません。配合の記録が重く見られるのはそのためです。"
+            },
+            {
+              "title": "天神ビッグバン",
+              "body": "天神ビッグバンは、福岡市が2015年から進めている、規制の緩和などで天神地区の古いビルの建て替えを促す施策です。ここ数年で新しいオフィスビルが次々に完成し、福岡の都心の顔が入れ替わってきました。今回の問題は、その新しいビル群にも調査の対象が広がった形です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "TNCテレビ西日本",
+          "sourceURL": "https://news.tnc.co.jp/news/articles/NID2026121133205",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-11",
       "date": "2026-12-11",
       "weekday": "金",
@@ -7082,240 +7229,6 @@
           },
           "namesEn": {
             "ブラチスラバ市（公式）": "City of Bratislava (official)"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-12",
-      "date": "2026-11-12",
-      "weekday": "木",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-12-s1",
-          "number": 1,
-          "title": "麻生コンクリート工業の生コン、JIS認証取り消し 約190現場に計画と違う配合で出荷",
-          "summary": "福岡の生コン会社が、計画と異なるセメントを使い記録も改ざんしたとしてJIS認証を取り消されました。約5年で約190現場に納入されています。",
-          "body": [
-            "生コンクリートを製造する麻生コンクリート工業（福岡県）について、JISの登録認証機関である日本建築総合試験所が11月9日付で、生コンクリート（JIS A 5308）の認証を取り消しました。経済産業省も同じ日に、認証機関から取り消しの報告があったと公表しています。",
-            "報道によると、同社は計画書と異なるセメントを使って生コンを製造・出荷し、その記録を改ざんしていました。試験所は、品質管理体制が基準を満たしておらず、不適合の内容が重大だと判断しました。同社は9月12日から出荷を止めています。",
-            "福岡地区生コンクリート協同組合の報告では、不適合の生コンは2021年から約5年間で約1万6800立方メートル、約190の現場に納入されました。建築基準法に抵触するかどうかは、現在も調査が続いています。"
-          ],
-          "commentary": "生コンクリートは、工場で混ぜてから現場に届く「レシピ通りの料理」のようなものです。セメント、水、砂、砂利。その配合をあらかじめ計画書に書き、その通りに練って出荷します。JISのマークは、レシピ通りに作れる体制が工場にあるという、いわばお墨付きなんです。今回問題になったのは、計画と違うセメントが使われ、記録まで書き換えられていたことでした。厄介なのは、固まったコンクリートは見た目では区別がつかないことなんですよね。だから現場では、届いた生コンの受け入れ試験と、工場から届く書類を頼りに工事を進めます。書類が揺らぐと、その信頼の土台ごと揺らいでしまいます。いま確かめられているのは、すでに建った建物が必要な強さを満たしているかどうかです。対象は、約190の現場です。",
-          "briefing": [
-            "不適合の生コンを受け取った需要家は約142社にのぼると、福岡地区生コンクリート協同組合が報告しています。具体的な現場名や、強度試験の結果は公表されていません。",
-            "認証の取り消しで、同社はJISマークを表示できなくなりました。建物の主要な構造部分などに使う「指定建築材料」として出荷するには、JIS適合に代えて国土交通大臣の認定を新たに受ける必要があります。",
-            "取り消しの理由として、認証機関は「品質管理体制の基準を満たしていない」ことと「不適合の内容が重大」であることの2点を挙げています。"
-          ],
-          "sources": [
-            {
-              "name": "経済産業省（公式）",
-              "url": "https://www.meti.go.jp/press/2026/11/20261109002.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOJC097VA0Z01C26A1000000/"
-            },
-            {
-              "name": "NetIB-News",
-              "url": "https://www.data-max.co.jp/article/87873"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "JISと建築基準法",
-              "body": "建築基準法では、柱や梁などの主要な部分に使うコンクリートは、JISに適合するか、国土交通大臣の認定を受けたものでなければなりません。設計者や施工者は、工場のJIS認証を前提に材料を選んでいます。認証が外れることは、その前提が崩れることを意味します。"
-            },
-            {
-              "title": "相次ぐ品質データ問題",
-              "body": "建築資材の品質データをめぐる問題は、過去にも起きています。2017年には神戸製鋼所のアルミ・銅製品などのデータ改ざんが、2018年にはKYBの免震・制振ダンパーの検査データ改ざんが明らかになりました。いずれも、使われた建物の特定と安全確認に長い時間がかかりました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "経済産業省（公式）",
-          "sourceURL": "https://www.meti.go.jp/press/2026/11/20261109002.html",
-          "shoComment": "",
-          "en": {
-            "title": "Fukuoka ready-mix maker Aso Concrete loses JIS certification after shipping off-spec concrete to about 190 sites",
-            "summary": "Aso Concrete Industry, a ready-mix concrete maker in Fukuoka Prefecture in southern Japan, has had its JIS certification revoked for using a different cement than planned and falsifying records. The concrete went to about 190 construction sites over roughly five years.",
-            "body": [
-              "The Japan Testing Center for Construction Materials (GBRC), a registered certification body for JIS, the Japanese Industrial Standards, revoked the JIS certification for ready-mixed concrete (JIS A 5308) held by Aso Concrete Industry, based in Fukuoka Prefecture, effective November 9. The Ministry of Economy, Trade and Industry announced the same day that it had received a report of the revocation from the certification body.",
-              "According to news reports, the company produced and shipped ready-mixed concrete made with a different cement than the one specified in its plans, and falsified the records. The testing center concluded that the company's quality control system did not meet the standard and that the nonconformity was serious. The company has halted shipments since September 12.",
-              "According to a report by the Fukuoka District Ready-Mixed Concrete Cooperative, about 16,800 cubic meters of the nonconforming concrete was delivered to about 190 sites over roughly five years starting in 2021. Whether this violates the Building Standards Act, Japan's national building code, is still under investigation."
-            ],
-            "commentary": "Ready-mixed concrete is a bit like a dish cooked to a recipe at a factory and then delivered to the site. Cement, water, sand and gravel. The mix is written into a plan in advance, and the plant mixes and ships it exactly that way. The JIS mark is, in effect, a seal of approval saying the plant has a system that can follow that recipe. The problem here is that a different cement than planned was used, and even the records were rewritten. What makes it tricky is that once concrete hardens, you can't tell the difference by looking at it, right? That's why on site, crews rely on acceptance tests of the delivered concrete and the paperwork from the plant to keep building. When the paperwork wobbles, the whole foundation of trust wobbles with it. What is being checked now is whether the buildings already standing meet the strength they need. The number of sites involved is about 190.",
-            "briefing": [
-              "The Fukuoka District Ready-Mixed Concrete Cooperative reports that about 142 customers received the nonconforming concrete. The names of specific sites and the results of strength tests have not been made public.",
-              "With the revocation, the company can no longer display the JIS mark. To ship concrete as a designated building material, used for main structural parts of buildings, it will now need a new certification from the Minister of Land, Infrastructure, Transport and Tourism in place of JIS conformity.",
-              "The certification body gave two reasons for the revocation: the quality control system did not meet the standard, and the nonconformity was serious."
-            ],
-            "hojosen": [
-              {
-                "title": "JIS and the building code",
-                "body": "Under the Building Standards Act, concrete used for main parts such as columns and beams must either conform to JIS or be certified by the Minister of Land, Infrastructure, Transport and Tourism. Designers and builders choose materials on the assumption that the plant holds JIS certification. Losing that certification means that assumption falls apart."
-              },
-              {
-                "title": "A string of data scandals",
-                "body": "Problems with quality data for building materials have happened before. In 2017, data falsification came to light at Kobe Steel for products including aluminum and copper, and in 2018 at KYB for inspection data on seismic isolation and damping dampers. In both cases, identifying the affected buildings and confirming their safety took a long time."
-              }
-            ]
-          },
-          "namesEn": {
-            "日本経済新聞": "Nikkei (formerly The Japan Economic Journal)",
-            "経済産業省（公式）": "Ministry of Economy, Trade and Industry (METI) (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-12-s2",
-          "number": 2,
-          "title": "竹中工務店、金属3Dプリンター製の接合部を構造部材に 花博の展示施設「くるくるく」で採用",
-          "summary": "竹中工務店が、型を使わず金属3Dプリンターで造った接合部を花博の展示施設の屋根に使います。公的許可を受けた建物の構造部材では世界初としています。",
-          "body": [
-            "竹中工務店は11月10日、2027年に横浜で開かれる国際園芸博覧会（GREEN×EXPO 2027）の展示施設「竹中グループ くるくるく」に、金属3Dプリンターで造った接合部を構造部材として使うと発表しました。同社の調べでは、公的な建設許可を受けた建築物の構造部材に使うのは世界で初めてです。",
-            "接合部は、曲線を描く屋根を支える束材と斜材をつなぐ部分に使います。高温で溶かした金属を少しずつ積み重ねて形をつくる「WAAM」という方式で造形し、1個あたり幅18cm、高さ20cm、重さ2kgです。",
-            "型や治具を使わずに、形の違う接合部を同じ工程で造れるのが特徴です。安全性については、第三者機関と指定確認検査機関の審査を受け、材料試験や実物大の部材による実験も行ったとしています。"
-          ],
-          "commentary": "建物の骨組みで手間がかかるのは、実は「つなぎ目」なんです。柱と梁、梁と斜めの材。角度が一つ違えば、つなぐ部品の形も変わります。これまでは、たい焼きの型のような鋳型を用意したり、鉄板を切って溶接したりして、一つずつ作るのが普通でした。形の違う部品が増えるほど、型も手間も増えていきます。今回の接合部は、金属を少しずつ溶かして積み上げ、型なしで形をつくります。曲線の屋根のように、部品ごとに角度が違う建物ほど効いてくる技術です。しかも確認検査機関の審査を通った、人が入る本物の建物の構造に使われます。展示用のオブジェとは、背負う責任がまったく違いますよね。重さ2kgの小さな部品ですが、屋根を支える役目を担います。来年の春に花博の会場で「くるくるく」を訪れたら、屋根を支えるつなぎ目の形に目を向けてみてください。",
-          "briefing": [
-            "GREEN×EXPO 2027の会期は、2027年3月19日から9月26日までの予定です。「竹中グループ くるくるく」は、同社グループの展示施設として出展されます。",
-            "接合部の内部には照明が組み込まれています。構造部材としての役割に加えて、照明器具の一部も兼ねる設計です。",
-            "「世界初」は、2026年10月時点での竹中工務店の自社調査によるものです。同社は2025年に、鉄道の廃レールを一部に使った金属3Dプリンター製のベンチも手がけており、その知見を建築の構造部材に広げた形です。"
-          ],
-          "sources": [
-            {
-              "name": "BUILT",
-              "url": "https://built.itmedia.co.jp/bt/articles/2611/11/news083.html"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189232"
-            },
-            {
-              "name": "デジタル建設",
-              "url": "https://digital-construction.jp/news/4196"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "3Dプリンターと建築",
-              "body": "建設分野の3Dプリンターは、これまでコンクリートを積み上げて小屋や住宅の壁をつくる用途が先行してきました。金属の3Dプリンターは、部品一つひとつの形を自由に変えられる点が強みです。複雑な曲面の建物で、手作業の加工を減らす手段として注目されています。"
-            },
-            {
-              "title": "「審査」という壁",
-              "body": "新しい材料や製法を建物の構造に使うには、強さやばらつきを試験で示し、審査を通す必要があります。技術ができても、実際の建物に使えるまでに時間がかかるのはこのためです。今回の採用は、その手続きを一つ越えた事例といえます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "BUILT",
-          "sourceURL": "https://built.itmedia.co.jp/bt/articles/2611/11/news083.html",
-          "shoComment": "",
-          "en": {
-            "title": "Takenaka uses metal 3D-printed joints as structural members in its pavilion for Yokohama's 2027 horticultural expo",
-            "summary": "Takenaka Corporation will use joints made by metal 3D printing, without molds, in the roof of its pavilion Kurukuruku at the GREEN x EXPO 2027 horticultural expo in Yokohama. The company says it is the world's first use in structural members of a building with official construction approval.",
-            "body": [
-              "Takenaka Corporation, one of Japan's five largest general contractors, announced on November 10 that it will use joints made by a metal 3D printer as structural members in its pavilion, Takenaka Group Kurukuruku, at GREEN x EXPO 2027, the international horticultural exhibition to be held in Yokohama, near Tokyo, in 2027. According to the company's own research, it is the first time in the world that such parts have been used in structural members of a building with official construction approval.",
-              "The joints connect the struts and diagonal members that support the pavilion's curved roof. They are formed with a method called WAAM, which builds up shapes by melting metal at high temperature and stacking it layer by layer. Each joint is 18 cm (7 in) wide and 20 cm (8 in) tall, and weighs 2 kg (4.4 lb).",
-              "The key feature is that joints of different shapes can be made in the same process, without molds or jigs. On safety, the company says the joints were reviewed by a third-party body and a designated building confirmation agency, and that it also carried out material tests and experiments on full-size members."
-            ],
-            "commentary": "In a building's frame, the part that takes the most work is actually the joints. Column to beam, beam to diagonal. Change one angle and the shape of the connecting part changes too. Until now, the usual way was to prepare a mold, like the one used for taiyaki, the fish-shaped Japanese pastry, or to cut steel plates and weld them, making each piece one at a time. The more differently shaped parts you have, the more molds and labor you need. These joints are shaped without a mold, by melting metal little by little and stacking it up. It's a technique that pays off most in buildings where every part has a different angle, like a curved roof. And these will be used in the structure of a real building that people walk into, one that passed review by a building confirmation agency. That's a completely different level of responsibility from an exhibition object, isn't it? Each part weighs just 2 kg, but its job is to hold up the roof. If you visit Kurukuruku at the expo next spring, take a look at the shape of the joints holding up the roof.",
-            "briefing": [
-              "GREEN x EXPO 2027 is scheduled to run from March 19 to September 26, 2027. Takenaka Group Kurukuruku is the exhibition pavilion of the Takenaka group.",
-              "Lighting is built into the inside of the joints. Besides working as structural members, they are designed to double as part of the light fixtures.",
-              "The world-first claim is based on Takenaka's own research as of October 2026. In 2025, the company also made a metal 3D-printed bench that partly used discarded railway rails, and this project extends that know-how to structural members of buildings."
-            ],
-            "hojosen": [
-              {
-                "title": "3D printing in architecture",
-                "body": "In construction, 3D printing has so far been used mostly to build up concrete into the walls of sheds and houses. The strength of metal 3D printing is that the shape of each individual part can be changed freely. It is drawing attention as a way to cut manual fabrication on buildings with complex curved surfaces."
-              },
-              {
-                "title": "The hurdle of review",
-                "body": "To use a new material or production method in a building's structure, you have to show its strength and consistency through testing and pass a review. That is why it takes time for a new technology to reach real buildings. This adoption is an example of clearing one of those procedural hurdles."
-              }
-            ]
-          },
-          "namesEn": {
-            "デジタル建設": "Digital Kensetsu",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shinbun"
-          }
-        },
-        {
-          "id": "issue-2026-11-12-s3",
-          "number": 3,
-          "title": "浦添市の新体育館で市民団体が住民監査請求 「設計の完了前に委託料を支払った」",
-          "summary": "建築確認前の契約で市の負担が膨らんだ沖縄・浦添市の新体育館を巡り、市民団体が11日、設計未完了での委託料支払いは違法・不当と監査を求めました。",
-          "body": [
-            "沖縄県浦添市の新しい市民体育館（多目的運動施設）の建設を巡り、市民団体「新体育館建設問題の真相究明を求める市民（県民）有志会」が11月11日、住民監査請求を行いました。設計が終わっていないのに業務完了の検収を行い、設計事務所に委託料を支払ったのは違法・不当だとして、松本哲治市長らを対象にしています。",
-            "この体育館を巡っては、2024年12月、市が構造計算や建築確認の申請を終えないまま入札や契約を進めていたことが明らかになりました。工事費の再積算で8億5千万円近く増え、市議会は市長への問責決議を可決しています。市は当時、設計会社の積算ミスと市の確認漏れが原因だと説明していました。",
-            "増えた費用は市の単独負担となり、その額は報道で10億円を超えるとされています。市議会は百条委員会を設けて経緯を調べており、市民団体は事実関係を明らかにするよう求めています。"
-          ],
-          "commentary": "建築確認は、工事を始める前に、図面が法律に合っているかを役所や検査機関に確かめてもらう手続きです。その前提になるのが構造計算。建物が地震や自分の重さに耐えられるかを、数字で確かめる作業です。家づくりでいえば、設計図の完成版がまだないのに、工事の契約書にはんこを押してしまうような順番です。浦添市では、それが2024年に明らかになりました。後から計算や積算をやり直せば、金額が動くのは自然なことなんです。今回の請求が問うているのは、設計が終わっていない段階で「業務完了」として委託料が払われたのではないか、という点です。完了の確認、つまり検収は、発注者が成果物を受け取る最後の関門です。ここが形だけになると、設計の遅れがそのまま工事費に跳ね返ります。設計が本当に終わったかを確かめる役目を、どの段階で誰が担うべきなんでしょうね。",
-          "briefing": [
-            "請求したのは「新体育館建設問題の真相究明を求める市民（県民）有志会」です。設計の未完了と委託料の支払いを巡る事実関係の解明を求めています。",
-            "市の追加負担額は、報道によって約12億2千万円、約14億円などと示されています。市が開いた住民説明会では、起債に伴う利息も含めると市民負担は13億円を超えると報じられました。",
-            "2024年12月には、市議会が説明を求める決議と市長への問責決議を全会一致で可決しています。"
-          ],
-          "sources": [
-            {
-              "name": "沖縄タイムス",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1964287"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261111de74319"
-            },
-            {
-              "name": "琉球新報",
-              "url": "https://ryukyushimpo.jp/national/entry-5597814.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "住民監査請求とは",
-              "body": "住民監査請求は、自治体のお金の使い方が違法・不当だと考える住民が、監査委員に調べるよう求める制度です。監査委員は原則60日以内に結果を出し、その結果に不服があれば住民訴訟に進むこともできます。"
-            },
-            {
-              "title": "設計→積算→入札",
-              "body": "公共工事では、設計を終えてから工事費を積算し、その金額をもとに入札するのが基本の順番です。設計が固まらないうちに契約すると、後から工事費が大きく変わるおそれがあります。各地で工期や予算に追われる中、この順番をどう守るかが改めて問われています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "沖縄タイムス",
-          "sourceURL": "https://www.okinawatimes.co.jp/articles/-/1964287",
-          "shoComment": "",
-          "en": {
-            "title": "Citizens' group seeks audit over Urasoe, Okinawa gym, saying design fees were paid before design was finished",
-            "summary": "In Urasoe, a city in Okinawa Prefecture whose new gym saw its costs balloon after contracts were signed before building confirmation, a citizens' group on Nov 11 requested an audit, calling payment of design fees before the design was complete illegal and improper.",
-            "body": [
-              "A citizens' group seeking the truth about the construction of a new municipal gym (a multipurpose sports facility) in Urasoe, a city in Okinawa Prefecture, filed a resident audit request on November 11. The group argues that it was illegal and improper for the city to sign off on the design work as complete and pay the design firm its fees when the design had not been finished, and the request targets officials including Mayor Tetsuji Matsumoto.",
-              "In December 2024, it came to light that the city had gone ahead with bidding and contracts for the gym before finishing the structural calculations and the application for building confirmation, Japan's pre-construction check that a design complies with the Building Standards Act. Recalculating the construction cost raised it by close to ¥850 million, and the city assembly passed a censure resolution against the mayor. At the time, the city attributed the problem to a cost estimating error by the design firm and a failure by the city to check it.",
-              "The added cost is being borne by the city alone, and news reports put the amount at over ¥1 billion. The city assembly has set up a special investigative committee to look into what happened, and the citizens' group is calling for the facts to be made clear."
-            ],
-            "commentary": "Building confirmation is the process of having the government or an inspection agency check, before construction starts, that the drawings comply with the law. The basis for it is the structural calculation. That's the work of confirming, in numbers, that a building can withstand earthquakes and its own weight. In terms of building a house, it's like stamping the construction contract before the finished version of the design drawings even exists. In Urasoe, that came to light in 2024. If you redo the calculations and cost estimates afterward, it's natural for the price to move. What this audit request questions is whether the design fees were paid as work completed at a stage when the design wasn't actually finished. Confirming completion, in other words the acceptance inspection, is the final checkpoint where the client receives the work. If that becomes a formality, delays in design feed straight into construction costs. So at what stage, and by whom, should the job of confirming that a design is truly finished be done?",
-            "briefing": [
-              "The request was filed by a group whose name translates roughly as the Citizens' (and Okinawa Residents') Group Seeking the Truth About the New Gym Construction Problem. It is calling for the facts about the unfinished design and the payment of fees to be made clear.",
-              "News reports give the city's added cost as about ¥1.22 billion or about ¥1.4 billion, among other figures. At residents' briefings held by the city, it was reported that the burden on residents would exceed ¥1.3 billion including interest on the bonds issued to cover it.",
-              "In December 2024, the city assembly unanimously passed a resolution demanding an explanation and a censure resolution against the mayor."
-            ],
-            "hojosen": [
-              {
-                "title": "What a resident audit is",
-                "body": "A resident audit request is a system that lets residents who believe a local government's spending is illegal or improper ask its audit commissioners to investigate. The commissioners in principle deliver their findings within 60 days, and residents who disagree with the result can go on to file a resident lawsuit."
-              },
-              {
-                "title": "Design, estimate, then bid",
-                "body": "In public works, the basic order is to finish the design, then estimate the construction cost, then put the project out to bid based on that amount. Signing a contract before the design is settled risks large changes to construction costs later. With schedules and budgets under pressure across Japan, how to keep to this order is once again being questioned."
-              }
-            ]
-          },
-          "namesEn": {
-            "NHKニュース": "NHK News",
-            "沖縄タイムス": "Okinawa Times",
-            "琉球新報": "Ryukyu Shimpo"
           }
         }
       ]
