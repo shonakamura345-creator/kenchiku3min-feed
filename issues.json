@@ -1,6 +1,151 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-13",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-13-s1",
+          "number": 1,
+          "title": "長崎の世界遺産クレーン、117年で初めて上部を地上へ 老朽化で構造調査、保全方法を探る",
+          "summary": "三菱重工長崎造船所の「ジャイアント・カンチレバークレーン」が稼働を止め、12日に上部構造を地上へ。内部の構造や劣化を詳しく調べます。",
+          "body": [
+            "三菱重工業は12月12日、長崎市の長崎造船所にある「ジャイアント・カンチレバークレーン」の上部構造を、海上クレーンを使って地上に降ろしました。1909年（明治42年）の建造から117年間、点検を続けながら現役で使われてきたクレーンで、上の部分を降ろすのは初めてです。クレーンはすでに稼働を止めています。",
+            "このクレーンは、2015年に世界文化遺産に登録された「明治日本の産業革命遺産」の構成資産の一つです。三菱重工は9月、近年老朽化が進んでいることから、工場で働く人の安全を確保するため、上部構造を地上に降ろして詳しい構造調査を行うと発表していました。",
+            "調査では、古い図面や外観からは確かめられない内部の構造、各部材に使われている材料、劣化の状況などを調べます。調査にかかる期間は劣化の状況しだいで未定とされ、保全が終わる時期も決まっていません。"
+          ],
+          "commentary": "117年。このクレーンが長崎港で働き続けてきた年数です。明治の終わりに造られた鉄の機械が、つい最近まで現役だったんです。鉄の構造物は、錆と、くり返しかかる力による「疲れ」で弱っていきます。針金を何度も曲げ伸ばしすると、ある日ぽきっと折れますよね。あれが金属疲労です。外側の塗装は塗り直せても、部材の内側や継ぎ目の奥までは見えません。だから一度降ろして、中を開けて調べる。人間ドックでいえば、外から見る健診をやめて、精密検査に切り替えた段階です。動かしながら守ってきた文化財を、この先どう残すのか。その答えは調査の結果しだいです。港の空に張り出していた長い腕は、今は地上にあります。",
+          "briefing": [
+            "三菱重工が9月に出した告知では、上部構造を降ろす工事の時期は「2026年12月上旬」とされていました。この期間には、足場の設置などの準備工事は含まれていません。",
+            "三菱重工は、建造以来メンテナンスを続けながら大切に維持・活用してきたとしています。調査の結果は国内外の関係機関と共有し、今後の保全方法の検討に使うとしています。"
+          ],
+          "sources": [
+            {
+              "name": "三菱重工業（公式）",
+              "url": "https://www.mhi.com/jp/notice/notice_260918.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90631"
+            },
+            {
+              "name": "朝日新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/6021319d03462bf818971bf5a5423ebb194b0c85"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "使いながら守る遺産",
+              "body": "文化財の多くは、使うのをやめて形を残すことで守られます。このクレーンは、世界遺産に登録されたあとも工場の設備として動き続けてきた、珍しい例でした。使い続けることは、部材に負担をかけ続けることでもあります。"
+            },
+            {
+              "title": "見えない劣化",
+              "body": "鉄骨の構造物は、表面の塗装で錆を防ぎます。ただ、部材が重なる継ぎ目や内部の腐食は、外から見ただけでは分かりにくいものです。古い建物や橋の保全でも、部材を外して調べてから補修方法を決める手順がとられます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "三菱重工業（公式）",
+          "sourceURL": "https://www.mhi.com/jp/notice/notice_260918.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-13-s2",
+          "number": 2,
+          "title": "工藤会本部の跡地に福祉施設「希望のまち」 北九州で開所式、来週から利用者を受け入れ",
+          "summary": "暴力団・工藤会の本部事務所跡に、NPO法人抱樸が整備した3階建ての福祉施設。救護施設の認可を受け、12日に開所式が開かれました。",
+          "body": [
+            "北九州市小倉北区で12月12日、福祉施設「希望のまち」の開所式が開かれました。特定危険指定暴力団・工藤会の本部事務所があった土地を、生活に困っている人の支援を続けてきたNPO法人「抱樸（ほうぼく）」が購入し、整備した施設です。",
+            "建物は3階建てです。10月には交流スペースやレストランなどが先に開業していました。その後、救護施設としての認可を受けて本格的な運用に移り、来週以降、利用者を受け入れる予定です。",
+            "北九州市の資料では、子ども食堂や学習支援、よろず相談の窓口、災害時の避難所としての機能なども施設の役割に挙げられています。地域の人が集まる場と、暮らしを支える福祉の場を、一つの建物にまとめた形です。"
+          ],
+          "commentary": "建物の1階をどう使うかで、街からの見え方はまるで変わります。シャッターが下りた1階と、ガラス越しに人が食事をしている1階。前を通るときの気持ちが違うのは、皆さんも分かると思うんです。希望のまちは、まず交流スペースとレストランを開けて、そこから救護施設としての運用に進みました。かつて暴力団の本部があった土地です。そこに、誰でも入れる場所ができる。建物の用途が変わるだけでなく、近所の人にとっての土地の意味が変わっていくはずです。福祉施設は、利用者のプライバシーを守るために閉じた造りになりがちです。それでも地域に開く場をあわせ持つことで、施設と街の距離が縮まります。土地の記憶とどう向き合うのか、ここから気長に見ていきたいです。",
+          "briefing": [
+            "施設は当初4階建てで計画されていましたが、物価高騰を受けて3階建てに変更されました。北九州市の以前の資料では、救護施設は3・4階に入る計画でした。",
+            "建設費の上昇で計画は難航し、抱樸は2024年9月、寄付を募るクラウドファンディングを始めていました。",
+            "北九州市の案内文書では、10月31日（土）に地域向けの内覧会とプレオープン記念講演会が開かれ、1階部分がプレオープンするとされていました。",
+            "施設の発案者は、抱樸の理事長・奥田知志氏です。目的として「助けてと言えるまち」「まちを大きな家族に」「まちが子どもを育てる」の3つを掲げています。"
+          ],
+          "sources": [
+            {
+              "name": "希望のまち（公式）",
+              "url": "https://kibounomachi.net/"
+            },
+            {
+              "name": "共同通信（山陽新聞デジタル）",
+              "url": "https://www.sanyonews.jp/article/2037149?rct=global_syakai_c&kw=8"
+            },
+            {
+              "name": "KBC九州朝日放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/ac6b1f289f4ea76eb64a0b092aa05a1073f77191"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "救護施設とは",
+              "body": "救護施設は、生活保護法にもとづく保護施設の一つです。体や心の障害などで、ひとりでの日常生活が難しい人が入所して暮らします。住まいと生活の支えを同時に担う施設です。"
+            },
+            {
+              "title": "地域に開く福祉施設",
+              "body": "福祉施設は、防犯やプライバシーへの配慮から、外に対して閉じた造りになりやすい建物です。近年は、1階に食堂やカフェ、地域の居場所を設けて、近所の人が日常的に出入りできるようにする施設が各地で増えています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "希望のまち（公式）",
+          "sourceURL": "https://kibounomachi.net/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-13-s3",
+          "number": 3,
+          "title": "JR西日本、3Dプリンターで駅のホームづくりへ 柱と基礎を一体で造形、詳細検討に着手",
+          "summary": "初島駅で3Dプリンター製の駅舎を実現した3社が、次はホームの柱と基礎に挑みます。転落時の待避スペースも検討し、建設場所は未定です。",
+          "body": [
+            "JR西日本とJR西日本イノベーションズ、建設用3Dプリンターを手がけるセレンディクスの3社は12月10日、3Dプリンターを使った駅のプラットホームの実現に向けて、詳細な検討を始めたと発表しました。3社は2025年、和歌山県有田市のJR紀勢本線・初島駅で、3Dプリンターで造った駅舎を完成させています。",
+            "計画では、ホームの床を下から支える柱と基礎を、建設用3Dプリンターで一体の形に造ります。乗り降りや地震のときにかかる力に合わせた形にするほか、線路に転落した人が逃げ込める待避スペースの確保や、ホームの下の点検・保守、ケーブルの配管に使えるかどうかも検討します。",
+            "線路沿いの工事は、列車が走らない夜間の限られた時間に行う必要があります。そのため、部材を工場でつくって現場の作業を減らす方法も、詳細設計の対象にします。今後は実物大の試験と詳細設計を進める予定で、建設する駅や時期は決まっていません。"
+          ],
+          "commentary": "約2時間。初島駅の駅舎を、現地で組み上げるのにかかった時間です。建設用の3Dプリンターは、ケーキにクリームを絞り出すように、材料を一層ずつ積み上げて形をつくります。ふつうのコンクリートは、型枠という「お菓子の型」に流し込んで固めるじゃないですか。3Dプリンターなら型がいらないので、曲面や中が空いた形も造りやすいんです。今回の狙いは、ホームの床を支える柱と基礎です。ふだん僕たちの目に入る場所ではありません。でも、線路に落ちた人が逃げ込むすき間は、まさにその足元にあります。力の流れに合った形と、人が身を守れる空間を、ひとつの部材で両立できるか。そこが試されるんだと思います。目立つ駅舎の次に、見えないホームの下へ。この技術の広げ方を、皆さんはどう思いますか。",
+          "briefing": [
+            "初島駅の駅舎は、部材を工場で3Dプリントし、夜間の限られた時間に現地で組み上げました。建設は2025年3月に完了し、組み上げ作業は約2時間で終わったと報じられています。",
+            "初島駅の新しい駅舎は、2025年7月に利用が始まりました。今回の発表は、その成果を受けて対象を駅舎からホームに広げたものです。"
+          ],
+          "sources": [
+            {
+              "name": "JR西日本（公式）",
+              "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_3Dprinter.pdf"
+            },
+            {
+              "name": "TRAICY",
+              "url": "https://www.traicy.com/posts/20261210395767/"
+            },
+            {
+              "name": "MONOist",
+              "url": "https://monoist.itmedia.co.jp/mn/spv/2508/05/news010.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "終電後の数時間",
+              "body": "営業中の線路での工事は、終電から始発までの数時間に集中して行われるのが一般的です。限られた時間で確実に終えるため、工場で部材をつくって現場では組み立てるだけにする工法が、鉄道の工事では広く使われてきました。"
+            },
+            {
+              "title": "ホーム下の空間",
+              "body": "駅のホームの下には、線路に転落した人が身を寄せられる待避スペースを設けている駅があります。ホームドアの設置が進む一方で、ホームの下の空間は、安全と保守の両面で役割を持ち続けています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "JR西日本（公式）",
+          "sourceURL": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_3Dprinter.pdf",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-12",
       "date": "2026-12-12",
       "weekday": "土",
@@ -7115,241 +7260,24 @@
           }
         }
       ]
-    },
-    {
-      "id": "issue-2026-11-13",
-      "date": "2026-11-13",
-      "weekday": "金",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-13-s1",
-          "number": 1,
-          "title": "函館駅前・棒二森屋跡の再開発、規模を約3割縮小 開業目標は32年2月ごろに4度目の延期",
-          "summary": "函館駅前の旧百貨店跡の再開発で、組合が規模を縮小した新計画を市に出しました。延べ床は約3割減り、開業目標は4度目の延期です。",
-          "body": [
-            "北海道函館市は11月12日、JR函館駅前の旧百貨店「棒二森屋」跡地で進む再開発について、再開発組合から規模を縮小した新しい事業概要書が提出されたと発表しました。完成・開業の目標は2032年2月ごろとなり、開業時期の延期は4度目です。",
-            "新しい計画では、延べ床面積を2024年8月時点の約3万8240平方メートルから約2万6660平方メートルへ減らします。住宅などの規模を小さくし、総事業費は約176億円から約134億円に圧縮する見通しです。",
-            "この再開発は、建設資材の高騰で事業費が膨らみ、たびたび計画の見直しを迫られてきました。前回の延期では、2029年5月としていた開業目標を2030年5月以降に改めていました。今回の変更は、事業計画の変更手続きを経て正式に固まる見込みです。"
-          ],
-          "commentary": "延べ床面積で約1万1600平方メートル。今回の計画から消える床の広さです。全体のおよそ3割にあたります。工事費が上がり続けると、再開発では「同じものを高く建てる」か「小さく建てる」かの二択を迫られます。函館は後者を選びました。家づくりでいえば、見積もりが予算を大きく超えたので、2階建てを平屋に描き直すような判断です。再開発の事業費は、つくった床を売ったり貸したりして回収するのが基本なんです。だから床を減らせば、回収できるお金も減ります。それでも縮めるのは、売れ残るリスクより、建たないまま時間が過ぎるリスクの方が重いからだと思います。駅前の一等地で、閉店した百貨店の建物が使われないまま年月が過ぎるのは、街にとっても痛いですよね。小さくても早く建てるのと、大きくても待つのと、駅前に必要なのはどちらなんでしょうね。",
-          "briefing": [
-            "事業概要書は函館市に提出され、市が11月12日に内容を公表しました。延べ床の縮小は住宅などが中心で、北海道建設新聞は新施設を4棟構成とし、2029年度の着工を目指すと報じています。",
-            "完成時期については、市の発表を伝えた日本経済新聞が「2032年2月ごろの完成・開業」としています。最終的な日程と事業費は、今後の事業計画の変更認可で確定する見込みです。",
-            "前回、3度目の延期が明らかになったのは2025年8月です。このときは資材高騰で総事業費176億7000万円の大幅な増額が見込まれ、組合がスケジュールと金額の精査に時間をかけると判断していました。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFC1299V0S6A111C2000000/"
-            },
-            {
-              "name": "北海道建設新聞",
-              "url": "https://e-kensin.net/n/n32f0215417a6?gs=3a22e50b6915c1074b5d2974ce2d5c44"
-            },
-            {
-              "name": "北海道新聞",
-              "url": "https://www.hokkaido-np.co.jp/article/1201376/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "床で払う再開発",
-              "body": "市街地再開発事業は、土地を高度に使って床を増やし、増えた床（保留床）を売って工事費の多くをまかなう仕組みです。工事費が上がっても、地方都市では床の売値を同じように上げにくいのが悩みどころです。そのため、計画の縮小や延期が全国で相次いでいます。"
-            },
-            {
-              "title": "地方の駅前で続く見直し",
-              "body": "資材と人件費の高騰を受けて、地方都市の再開発では計画の縮小が続いています。10月27日号でお伝えした前橋市の中心街の再開発も、事業費の増加を受けて規模を大きく縮める方向になりました。函館もその流れの中にあります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOFC1299V0S6A111C2000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Hakodate shrinks its station-front redevelopment by 30% and delays the opening a fourth time",
-            "summary": "The redevelopment association for the former Bojini Moriya department store site in front of Hakodate Station has submitted a smaller plan to the city. Floor area shrinks by about 30%, and the target opening has been pushed back for the fourth time.",
-            "body": [
-              "The city of Hakodate in Hokkaido, Japan's northernmost main island, announced on November 12 that the redevelopment association working on the site of the former Bojini Moriya department store, in front of JR Hakodate Station, has submitted a new, smaller project outline. The target for completion and opening is now around February 2032, the fourth time the opening has been delayed.",
-              "Under the new plan, total floor area will drop from about 38,240 m² (412,000 sq ft), the figure as of August 2024, to about 26,660 m² (287,000 sq ft). The housing and other parts of the scheme will be made smaller, and the total project cost is expected to be cut from about ¥17.6 billion to about ¥13.4 billion.",
-              "Rising construction material prices have pushed up the project's cost and forced repeated revisions. At the previous delay, the target opening was moved from May 2029 to May 2030 or later. The latest change is expected to become official once the formal procedure to amend the project plan is completed."
-            ],
-            "commentary": "About 11,600 m² (125,000 sq ft) of floor area. That's how much disappears from the plan this time, roughly 30% of the whole. When construction costs keep rising, a redevelopment is forced into a choice: build the same thing at a higher price, or build smaller. Hakodate chose the second. In house-building terms, it's like getting a quote far over budget and redrawing a two-story house as a one-story one. The basic way a redevelopment pays for itself is by selling or leasing the floor space it creates. So if you cut floor space, you also cut the money you can recover. I think they shrink anyway because the risk of years passing with nothing built weighs more than the risk of unsold space. On a prime site right in front of the station, a closed department store building sitting unused year after year hurts the town too, doesn't it? Build smaller but sooner, or bigger but later: which one does a station front really need?",
-            "briefing": [
-              "The project outline was submitted to the city of Hakodate, which made its contents public on November 12. The cut in floor area falls mainly on the housing and similar parts. Hokkaido Kensetsu Shimbun, a regional construction trade paper, reports that the new facility will consist of four buildings and that construction is targeted to start in fiscal 2029.",
-              "On timing, the Nikkei, reporting the city's announcement, gives the target as completion and opening around February 2032. The final schedule and project cost are expected to be settled when the amended project plan is approved.",
-              "The previous, third delay came to light in August 2025. At that time, soaring material prices were expected to push the total project cost of ¥17.67 billion up sharply, and the association decided to take time to review both the schedule and the budget."
-            ],
-            "hojosen": [
-              {
-                "title": "Paying with floor space",
-                "body": "In a Japanese urban redevelopment project, landowners pool their plots so the site can be used more intensively, and the extra floor space created (called reserved floor space) is sold to cover much of the construction cost. When construction costs rise, it is hard in regional cities to raise the selling price of that space by the same amount. That is why scaled-back and delayed plans are appearing across the country."
-              },
-              {
-                "title": "Rethinks at regional stations",
-                "body": "With materials and labor costs climbing, redevelopments in regional cities keep getting scaled back. The redevelopment of central Maebashi, which we reported on Oct 27, is also heading toward a much smaller plan after its costs rose. Hakodate is part of the same trend."
-              }
-            ]
-          },
-          "namesEn": {
-            "北海道建設新聞": "Hokkaido Construction News",
-            "北海道新聞": "Hokkaido Shimbun (official English name: The Hokkaido Shimbun Press)",
-            "日本経済新聞": "Nikkei (official English name: Nikkei Inc. (parent company), Nikkei Asia (English-language news outlet))"
-          }
-        },
-        {
-          "id": "issue-2026-11-13-s2",
-          "number": 2,
-          "title": "東急・桜新町駅のリニューアルが完成 地下駅の出入口を全国初の木造に、12月に新店舗",
-          "summary": "田園都市線・桜新町駅の改修が完成しました。地上の出入口の屋根は柱や梁まで木でつくり、地下駅の出入口として全国初の木造です。",
-          "body": [
-            "東急と東急電鉄は11月11日、田園都市線の桜新町駅（東京都世田谷区）のリニューアル工事が9月30日に竣工したと発表しました。駅の構内には12月9日から4店舗が順次開業し、そのうち3店舗は桜新町エリアへの初出店です。",
-            "改修で目を引くのは、地上に出る北口と西口の出入口の屋根（上家）です。構造部材をすべて木材とし、勾配屋根を木造のトラスで支えています。地下駅から地上への出入口の上家を、すべて木の構造でつくったのは全国で初めてだといいます。",
-            "今回の改修は、田園都市線の地下区間にある5駅を順に改修するプロジェクト「Green UNDER GROUND」の第2弾です。2023年5月に着工しました。第1弾として、2021年7月から駒沢大学駅の改修が進められています。"
-          ],
-          "commentary": "地下鉄の出入口って、ふだん意識して見る人は少ないと思うんです。階段の上にかかる小さな屋根で、たいていは鉄骨にガラスか金属の板。雨を防ぐための、いわば駅の傘です。桜新町は、その傘の骨まで木でつくりました。トラスは、三角形を組み合わせて細い材でも重さを支える骨組みのこと。神社の屋根裏や、古い体育館の天井に見える、あの斜めの材の連なりです。鉄でつくるのが当たり前の場所で木を使うと、雨や火への備えを一から考えることになります。だから「全国初」なんですよね。東急はこれを、地下区間の5駅を改修するプロジェクトの一部として進めています。駅の出入口は、街の人が毎日くぐる建物です。小さな屋根でも、木の構造が街角に一つ増える意味は大きいと思います。今度桜新町で地上に出るとき、階段の上の天井を見上げて、三角形の組み方を確かめてみてください。",
-          "briefing": [
-            "使った木材の一部は青森県産です。桜新町の商店街が青森の「ねぶた祭り」と交流してきた歴史を受け継ぐ意味を込めたと、東急は説明しています。",
-            "12月9日以降に開業するのは計4店舗です。3店舗は桜新町エリアに初めて出店し、営業時間は店舗ごとに異なります。",
-            "「Green UNDER GROUND」は、田園都市線の地下区間にある5駅を対象に、駅を「サステナブルな地下駅」へと改修するプロジェクトです。"
-          ],
-          "sources": [
-            {
-              "name": "東急・東急電鉄（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000001409.000010686.html"
-            },
-            {
-              "name": "マイナビニュース",
-              "url": "https://news.mynavi.jp/article/20261111-5302538/"
-            },
-            {
-              "name": "流通ニュース",
-              "url": "https://www.ryutsuu.biz/store/s111275.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "木材と防火の壁",
-              "body": "駅のように不特定多数が使う場所では、燃えにくさへの要求が厳しく、構造に木を使う例はまだ多くありません。近年は、耐火性能を高めた木材や燃えしろ設計の普及で、駅舎やオフィスなどにも木造が広がりつつあります。"
-            },
-            {
-              "title": "駅を順番に改修",
-              "body": "開業から年月がたった地下駅では、設備の更新に合わせて内装やデザインを見直す例が増えています。東急は一つの路線の5駅をまとめて一つのプロジェクトとして名前を付け、テーマをそろえて改修しています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東急・東急電鉄（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000001409.000010686.html",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo's Sakura-shinmachi Station renewal done, with Japan's first all-timber subway entrances",
-            "summary": "The renovation of Sakura-shinmachi Station on Tokyo's Den-en-toshi Line is complete. The roofs over its street entrances are built entirely of wood down to the structure, a first in Japan for an underground station's entrance, and new shops open in December.",
-            "body": [
-              "Tokyu Corporation and its rail arm Tokyu Railways announced on November 11 that the renewal of Sakura-shinmachi Station on the Den-en-toshi Line, in Tokyo's Setagaya Ward, a residential area in the city's southwest, was completed on September 30. Four shops will open in the station in stages from December 9, three of them the first of their kind in the Sakura-shinmachi area.",
-              "The highlight of the renovation is the canopies over the North and West entrances where passengers come up to street level. All of their structural members are wood, with a pitched roof carried on timber trusses. According to the companies, it is the first time in Japan that the canopy over an entrance leading from an underground station to street level has been built with an entirely wooden structure.",
-              "The work is the second phase of Green UNDER GROUND, a project to renovate, one by one, the five stations on the underground section of the Den-en-toshi Line. Construction began in May 2023. As the first phase, renovation of Komazawa-daigaku Station has been under way since July 2021."
-            ],
-            "commentary": "I don't think many people really look at subway entrances. It's a small roof over the stairs, usually steel with glass or metal panels. A kind of umbrella for the station, there to keep the rain off. Sakura-shinmachi built that umbrella with wooden ribs, all the way down to the frame. A truss is a frame made by combining triangles, so that even slender members can carry weight. Think of the row of diagonal pieces you see in the roof space of a shrine or on the ceiling of an old gym. Use wood in a place where steel is the norm, and you have to rethink protection from rain and fire from scratch. That's why it's a first in Japan, right? Tokyu is doing this as part of a project to renovate five stations on the underground section of the line. A station entrance is a building people in the neighborhood pass through every day. Even if the roof is small, I think having one more timber structure on a street corner means a lot. If you're ever in Tokyo and come up the stairs at Sakura-shinmachi, look up at the ceiling and check how the triangles are put together.",
-            "briefing": [
-              "Part of the timber comes from Aomori Prefecture in northern Japan. Tokyu explains that this carries on the history of exchange between the Sakura-shinmachi shopping streets and Aomori's Nebuta festival, known for its giant illuminated floats.",
-              "A total of four shops will open from December 9 onward. Three are opening in the Sakura-shinmachi area for the first time, and opening hours vary by shop.",
-              "Green UNDER GROUND covers the five stations on the underground section of the Den-en-toshi Line, with the aim of turning them into sustainable underground stations."
-            ],
-            "hojosen": [
-              {
-                "title": "Timber and fire rules",
-                "body": "In places used by large numbers of the public, such as stations, the requirements for fire resistance are strict, and wooden structures are still uncommon. In recent years, with the spread of timber with improved fire performance and char-layer design, which sizes members so enough wood remains after the surface burns, timber construction has been expanding into station buildings and offices."
-              },
-              {
-                "title": "Renewing stations in turn",
-                "body": "At underground stations that have been in service for many years, more operators are rethinking interiors and design when they replace equipment. Tokyu has given the five stations on one line a single project name and is renovating them with a shared theme."
-              }
-            ]
-          },
-          "namesEn": {
-            "マイナビニュース": "Mynavi News",
-            "東急・東急電鉄（公式）": "Tokyu Corporation / Tokyu Railways (official)",
-            "流通ニュース": "Ryutsu News"
-          }
-        },
-        {
-          "id": "issue-2026-11-13-s3",
-          "number": 3,
-          "title": "ブラチスラバの港湾跡65haの再生コンペ、ホソヤ・シェーファーが最優秀に 123案から",
-          "summary": "スロバキアの首都ブラチスラバで、ドナウ川沿いの港「冬の港」を街に開く国際コンペの結果が発表され、スイスの事務所の案が選ばれました。",
-          "body": [
-            "スロバキアの首都ブラチスラバで、ドナウ川沿いの港湾地区「ジムニー・プリスタウ（冬の港）」を再生する国際的な都市計画コンペの結果が発表されました。最優秀に選ばれたのは、スイス・チューリッヒのホソヤ・シェーファー・アーキテクツを中心とするチームの案です。結果は11月9日に公表されました。",
-            "コンペには33か国から123案が寄せられ、第2段階に進んだ7チームの中から、審査員の全員一致で選ばれました。チームには英国のランドスケープ事務所ギレスピーズ、ドイツのARGUS studio、ケルティング・インジニュアなどが加わっています。",
-            "対象は水面を含む約65ヘクタールです。勝利案は、性格の異なる三つの公園と、港をぐるりと結ぶ遊歩道を軸に、住まいや仕事場、港の産業遺産を組み合わせて、これまで閉ざされていた港を街に開く構想です。"
-          ],
-          "commentary": "ドナウ川のほとりにありながら、工業地帯として使われ、街から切り離されてきた港。それがブラチスラバの「冬の港」です。広さは約65ヘクタール、東京ドームがおよそ14個入るほどです。勝利案が軸に据えたのは、建物ではなく公園と遊歩道でした。水辺を誰もが歩ける場所にすることが、計画の真ん中にあります。港の再生というと、日本では横浜のみなとみらいを思い浮かべる人も多いですよね。あちらは大きなビルが街の顔になりました。ブラチスラバは、川辺を歩く時間そのものを街の顔にしようとしています。チームを率いるホソヤ・シェーファーは、ホソヤ・ヒロミさんとマルクス・シェーファーさんが2003年にチューリッヒで立ち上げた事務所です。選んだのは、123案を見比べた審査員の全員でした。",
-          "briefing": [
-            "コンペを主催したのは、国営の港湾会社とブラチスラバ市で、運営はブラチスラバ首都圏研究所（Metropolitan Institute of Bratislava）が担いました。結果発表はブラチスラバ城の「冬の乗馬ホール」で行われました。",
-            "勝利チームは今後、提案を最終的なマスタープランにまとめます。マスタープランは地区開発のルールを決める枠組みとなり、実現には市の土地利用計画の変更も必要になります。再生には数年単位の時間がかかる見込みです。"
-          ],
-          "sources": [
-            {
-              "name": "ブラチスラバ市（公式）",
-              "url": "https://www.bratislava.sk/spravy/zimny-pristav-sa-otvori-mestu-pozname-vitazny-navrh-jeho-premeny"
-            },
-            {
-              "name": "SME",
-              "url": "https://www.sme.sk/bratislava/c/v-sutazi-pre-zimny-pristav-zvitazilo-konzorcium-s-atelierom-z-zurichu"
-            },
-            {
-              "name": "Archi & Interiors",
-              "url": "https://www.archieinteriors.com/winter-harbour-bratislava-masterplan/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "水辺を街に返す流れ",
-              "body": "使われなくなった港や工場地帯の水辺を、公園や住まいに変える再開発は、ハンブルクのハーフェンシティなどヨーロッパ各地で進んできました。近年は大きな建物より先に、歩ける水辺や緑をつくる計画が増えています。"
-            },
-            {
-              "title": "コンペで決める街",
-              "body": "ヨーロッパでは、大規模な地区の将来像を国際コンペで選ぶ方法が広く使われています。案を公開で比べることで、市民も議論に加わりやすくなります。日本でも再開発の設計者選びにコンペやプロポーザルが使われますが、地区全体の計画を国際コンペで決める例はまだ多くありません。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "ブラチスラバ市（公式）",
-          "sourceURL": "https://www.bratislava.sk/spravy/zimny-pristav-sa-otvori-mestu-pozname-vitazny-navrh-jeho-premeny",
-          "shoComment": "",
-          "en": {
-            "title": "Hosoya Schaefer wins Bratislava's competition to remake a 65-hectare Danube harbor, chosen from 123 entries",
-            "summary": "In Bratislava, the capital of Slovakia, results were announced for an international competition to open up Zimny pristav, the Winter Harbor on the Danube, to the city. A team led by a Swiss firm won.",
-            "body": [
-              "In Bratislava, the capital of Slovakia, results have been announced for an international urban planning competition to regenerate Zimny pristav (the Winter Harbor), a port district on the Danube River. The winning proposal came from a team led by Hosoya Schaefer Architects of Zurich, Switzerland. The results were made public on November 9.",
-              "The competition drew 123 entries from 33 countries, and the winner was chosen unanimously by the jury from the seven teams that advanced to the second stage. The team also includes the British landscape firm Gillespies, ARGUS studio of Germany, and Korting Ingenieure.",
-              "The site covers about 65 hectares (160 acres), including water. The winning plan is built around three parks with different characters and a promenade that loops around the harbor, combining housing, workplaces and the port's industrial heritage to open up a harbor that has long been closed off to the city."
-            ],
-            "commentary": "A harbor on the banks of the Danube, yet used as an industrial zone and cut off from the city. That's Bratislava's Winter Harbor. It covers about 65 hectares (160 acres), enough to hold roughly 14 Tokyo Domes, the baseball stadium Japanese people use as a yardstick for big areas. What the winning plan puts at its core is not buildings but parks and promenades. Making the waterfront a place anyone can walk is at the center of the plan. When people in Japan hear about harbor regeneration, many think of Minato Mirai in Yokohama, right? There, big towers became the face of the district. Bratislava is trying to make the time spent walking along the river the face of the city itself. Hosoya Schaefer, which leads the team, is the firm Hiromi Hosoya and Markus Schaefer founded in Zurich in 2003. The ones who chose it were every member of the jury, after comparing 123 entries.",
-            "briefing": [
-              "The competition was launched by the state-owned port company and the city of Bratislava, and run by the Metropolitan Institute of Bratislava. The results were announced at the Winter Riding Hall of Bratislava Castle.",
-              "The winning team will now develop its proposal into a final masterplan. The masterplan will be the framework that sets the rules for developing the district, and carrying it out will also require changes to the city's land-use plan. The regeneration is expected to take years."
-            ],
-            "hojosen": [
-              {
-                "title": "Giving waterfronts back",
-                "body": "Redevelopments that turn disused harbor and factory waterfronts into parks and homes have spread across Europe, as in Hamburg's HafenCity. In recent years, more plans create walkable waterfronts and greenery first, before large buildings."
-              },
-              {
-                "title": "Cities chosen by competition",
-                "body": "In Europe, choosing the future shape of a large district through an international competition is a widely used approach. Comparing proposals in public makes it easier for residents to join the debate. In Japan, competitions and proposal-based selections are used to choose designers for redevelopments, but it is still rare for an entire district plan to be decided by international competition."
-              }
-            ]
-          },
-          "namesEn": {
-            "ブラチスラバ市（公式）": "City of Bratislava (official)"
-          }
-        }
-      ]
     }
   ],
   "weeklyFeatures": [
+    {
+      "id": "feature-2026-w50",
+      "title": "今週の建築ニュースまとめ",
+      "dateRangeText": "12/7-12/13",
+      "heroTitle": "仙台の音楽ホールが総事業費786億円に膨らみ、新「大阪マルビル」が着工し、11月の建設業の倒産が26%増えた一週間 リーガロイヤルホテル大阪の取得、千葉県庁舎再整備の2案、アトレ中野の開業、1級建築士試験見直しの本格実施時期、ロアビルの解体、生コン問題の続報、長崎の世界遺産クレーンの構造調査",
+      "issueIds": [
+        "issue-2026-12-13",
+        "issue-2026-12-12",
+        "issue-2026-12-11",
+        "issue-2026-12-10",
+        "issue-2026-12-09",
+        "issue-2026-12-08",
+        "issue-2026-12-07"
+      ]
+    },
     {
       "id": "feature-2026-w49",
       "title": "今週の建築ニュースまとめ",
