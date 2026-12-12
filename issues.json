@@ -51,7 +51,31 @@
           "reliability": "高",
           "sourceName": "三菱重工業（公式）",
           "sourceURL": "https://www.mhi.com/jp/notice/notice_260918.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Nagasaki's World Heritage crane has its upper structure lowered for the first time in 117 years for a structural survey",
+            "summary": "The Giant Cantilever Crane at Mitsubishi Heavy Industries' Nagasaki Shipyard has stopped operating, and its upper structure was lowered to the ground on Dec 12. The company will examine its internal structure and deterioration in detail.",
+            "body": [
+              "On Dec 12, Mitsubishi Heavy Industries (MHI) used a floating crane to lower the upper structure of the Giant Cantilever Crane at its Nagasaki Shipyard in Nagasaki, a port city in southwestern Japan. Built in 1909, the crane has stayed in service for 117 years with regular inspections, and this is the first time its upper section has been taken down. The crane has already stopped operating.",
+              "The crane is one of the component parts of the Sites of Japan's Meiji Industrial Revolution, which were inscribed as a UNESCO World Cultural Heritage site in 2015. In September, MHI announced that because the crane had been aging in recent years, it would lower the upper structure to the ground and carry out a detailed structural survey to keep people working at the shipyard safe.",
+              "The survey will look at the internal structure that cannot be confirmed from old drawings or from the outside, the materials used in each member, and how far they have deteriorated. How long the survey will take depends on the condition of the crane and has not been set, and there is no date yet for when conservation work will be finished."
+            ],
+            "commentary": "117 years. That's how long this crane kept working in Nagasaki's harbor. A steel machine built at the end of the Meiji era, Japan's period of rapid modernization, was in service until just recently. Steel structures weaken through rust and through the \"fatigue\" caused by forces applied over and over. If you bend a piece of wire back and forth enough times, one day it just snaps, right? That's metal fatigue. You can repaint the outside, but you can't see inside the members or deep into the joints. So you take it down once, open it up and look. In terms of a medical checkup, it's the stage where you stop at the routine exam from the outside and switch to a detailed examination. How do you preserve a cultural asset that has been protected while it kept working? The answer depends on what the survey finds. The long arm that once reached out over the harbor sky is now on the ground.",
+            "briefing": [
+              "In the notice MHI issued in September, the work to lower the upper structure was scheduled for early December 2026. That period did not include preparatory work such as putting up scaffolding.",
+              "MHI says it has carefully maintained and used the crane since it was built. The company says it will share the survey results with relevant organizations in Japan and abroad and use them to consider how to conserve the crane going forward."
+            ],
+            "hojosen": [
+              {
+                "title": "Preserved while in use",
+                "body": "Most cultural properties are protected by taking them out of use and keeping their form. This crane was a rare case that kept running as factory equipment even after it became part of a World Heritage site. Keeping it in use also meant continually putting loads on its members."
+              },
+              {
+                "title": "Deterioration you can't see",
+                "body": "Steel structures are protected from rust by the paint on their surface. But corrosion inside the members or at joints where they overlap is hard to spot just by looking from the outside. In conserving old buildings and bridges too, the usual step is to remove members and examine them before deciding how to repair them."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-13-s2",
@@ -97,7 +121,33 @@
           "reliability": "高",
           "sourceName": "希望のまち（公式）",
           "sourceURL": "https://kibounomachi.net/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Welfare facility Kibou no Machi opens on the former headquarters site of the Kudo-kai crime syndicate in Kitakyushu",
+            "summary": "Kibou no Machi, or Town of Hope, is a three-story welfare facility built by the nonprofit Hoboku on the site of the Kudo-kai crime group's former headquarters. It has been approved as a relief facility, and an opening ceremony was held on Dec 12.",
+            "body": [
+              "An opening ceremony for the welfare facility Kibou no Machi was held on Dec 12 in Kokurakita Ward, Kitakyushu, a city in Fukuoka Prefecture in northern Kyushu. The nonprofit Hoboku, which has long supported people struggling to get by, bought the land where the headquarters office of the Kudo-kai, a crime syndicate designated by the authorities as particularly dangerous, once stood, and built the facility there.",
+              "The building is three stories tall. In October, a community space and a restaurant opened ahead of the rest. The facility has since been approved as a relief facility and has moved into full operation, and it plans to start accepting residents next week or later.",
+              "Materials from the city of Kitakyushu also list a children's cafeteria, study support, a walk-in consultation desk and a role as an evacuation shelter in disasters among the facility's functions. It brings a place where local people gather and a place that supports people's daily lives together in one building."
+            ],
+            "commentary": "How a building uses its ground floor completely changes how it looks from the street. A ground floor with its shutters down, and a ground floor where you can see people eating through the glass. I think you can tell the feeling is different when you walk past each one. Kibou no Machi first opened its community space and restaurant, and then moved on to operating as a relief facility. This is land where a crime syndicate's headquarters once stood. Now there's a place there that anyone can walk into. It's not just that the building's use changes. What the land means to the people nearby should change too. Welfare facilities tend to be designed closed off, to protect the privacy of the people who use them. Even so, by also having a space that's open to the neighborhood, the distance between the facility and the town gets shorter. How a place deals with the memory of its land is something I want to keep watching, patiently, from here.",
+            "briefing": [
+              "The facility was originally planned as a four-story building, but it was changed to three stories because of rising prices. In earlier materials from the city of Kitakyushu, the relief facility was planned for the third and fourth floors.",
+              "Rising construction costs made the project difficult, and in September 2024 Hoboku launched a crowdfunding campaign to raise donations.",
+              "A guidance document from the city of Kitakyushu said that on Saturday, Oct 31, a local open house and a pre-opening lecture would be held and the first floor would have a soft opening.",
+              "The idea for the facility came from Tomoshi Okuda, the head of Hoboku. It lists three goals: a town where people can say \"help me,\" turning the town into one big family, and a town that raises its children."
+            ],
+            "hojosen": [
+              {
+                "title": "What a relief facility is",
+                "body": "A relief facility is one of the protective facilities set up under Japan's Public Assistance Act, the country's welfare law. People who find it hard to manage daily life on their own because of physical or mental disabilities live there. It provides both housing and support for daily living."
+              },
+              {
+                "title": "Welfare facilities that open up",
+                "body": "Out of concern for security and privacy, welfare facilities are often designed to be closed off from the outside. In recent years, more facilities around Japan have been adding a cafeteria, a cafe or a community space on the ground floor so that neighbors can come and go as part of their daily routine."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-13-s3",
@@ -141,7 +191,31 @@
           "reliability": "高",
           "sourceName": "JR西日本（公式）",
           "sourceURL": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_3Dprinter.pdf",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "JR West begins detailed study of 3D-printed train platforms, printing columns and foundations as one piece",
+            "summary": "The three companies that built a 3D-printed station building at Hatsushima Station are now taking on the columns and foundations of platforms. They will also study space for people to take refuge if they fall onto the tracks, and no site has been chosen.",
+            "body": [
+              "On Dec 10, West Japan Railway Company (JR West), JR West Innovations and Serendix, a company that makes construction 3D printers, announced that they have started a detailed study toward building train platforms with 3D printers. In 2025, the three companies completed a 3D-printed station building at Hatsushima Station on the JR Kisei Line in Arida, a city in Wakayama Prefecture south of Osaka.",
+              "Under the plan, the columns and foundations that support the platform floor from below would be printed as one piece with a construction 3D printer. Their shapes would be matched to the forces from passengers getting on and off and from earthquakes. The companies will also study securing refuge space for people who fall onto the tracks, and whether the space under the platform can be used for inspection and maintenance and for running cable conduits.",
+              "Construction along the tracks has to be done in a limited window at night when no trains are running. For that reason, ways to make the parts in a factory and reduce work on site will also be part of the detailed design. The companies plan to move ahead with full-scale testing and detailed design, and the station and timing for construction have not been decided."
+            ],
+            "commentary": "About two hours. That's how long it took to assemble the Hatsushima Station building on site. A construction 3D printer builds up a shape one layer at a time, like piping cream onto a cake. Normal concrete is poured into formwork, a kind of baking mold, and left to harden, right? With a 3D printer you don't need the mold, so curved shapes and hollow shapes are easier to make. This time the target is the columns and foundations that hold up the platform floor. It's not a place we usually see. But the gap where someone who falls onto the tracks takes refuge is right there at their feet. Can one part give you a shape that follows the flow of forces and a space where people can protect themselves? I think that's what will be tested. First an eye-catching station building, and next the hidden space under the platform. What do you think of this way of spreading the technology?",
+            "briefing": [
+              "For the Hatsushima Station building, the parts were 3D printed in a factory and assembled on site in a limited window at night. Construction was completed in March 2025, and the assembly work reportedly took about two hours.",
+              "The new Hatsushima Station building went into use in July 2025. This announcement builds on that result and widens the target from station buildings to platforms."
+            ],
+            "hojosen": [
+              {
+                "title": "A few hours after the last train",
+                "body": "Work on active rail lines is usually concentrated into the few hours between the last train at night and the first train in the morning. To be sure the work is finished in that limited time, rail projects have long relied on methods where parts are made in a factory and only assembled on site."
+              },
+              {
+                "title": "The space under the platform",
+                "body": "Some stations have refuge spaces under the platform where people who fall onto the tracks can take shelter. Even as platform screen doors are being installed, the space under the platform continues to play a role in both safety and maintenance."
+              }
+            ]
+          }
         }
       ]
     },
@@ -7276,7 +7350,12 @@
         "issue-2026-12-09",
         "issue-2026-12-08",
         "issue-2026-12-07"
-      ]
+      ],
+      "en": {
+        "title": "This week in Japanese architecture",
+        "dateRangeText": "Dec 7 – Dec 13",
+        "heroTitle": "The week the projected cost of Sendai's concert hall complex swelled to ¥78.6 billion, construction began on the new Osaka Maru Building, and construction-industry bankruptcies in November rose 26%. Plus the acquisition of the RIHGA Royal Hotel Osaka, two options for rebuilding Chiba's prefectural government offices, the opening of atre Nakano, the timing for full implementation of the overhaul of the first-class architect exam, the demolition of the Roi Building, an update on the off-spec ready-mix concrete, and the structural survey of Nagasaki's World Heritage crane"
+      }
     },
     {
       "id": "feature-2026-w49",
