@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "日本経済新聞",
           "sourceURL": "https://www.nikkei.com/article/DGXZQOUF118XD0R11C26A2000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "New 12-story building planned for the former Studio Alta site in Shinjuku, Tokyo, keeping the giant screen",
+            "summary": "Daibiru Corporation plans a retail and office building on the site of Shinjuku Alta, a landmark that closed in 2025 beside Shinjuku Station's east exit. The famous giant screen will return on the middle floors, with construction set to start in 2028 and finish in 2031.",
+            "body": [
+              "On Dec 11, real estate company Daibiru Corporation released plans for a mixed-use building with shops and offices on the site of Shinjuku Alta, by the east exit of Shinjuku Station in Tokyo, one of the busiest train stations in the world. The plans were submitted to Shinjuku Ward's townscape advisory council. The building will have 12 floors above ground and three below, stand about 70 m (230 ft) tall and have a total floor area of about 14,900 m² (160,000 sq ft). Construction is scheduled to begin in 2028, with completion targeted for 2031.",
+              "Shops will occupy the lower floors and offices the upper floors. The giant video screen that was Alta's signature feature will carry over to the new building, installed on its middle floors. The project cost has not been disclosed, but the Nikkei, Japan's main business newspaper, estimates it will exceed ¥30 billion.",
+              "Shinjuku Alta closed in February 2025, and the building was then demolished. Its big screen facing the station plaza had long served as a landmark for people meeting up, so much so that \"in front of Alta\" became a standard meeting spot in Tokyo."
+            ],
+            "commentary": "\"Let's meet in front of Alta.\" If you've spent time in Shinjuku, you've probably said that at least once, haven't you? The landmark wasn't really the building itself. It was the big screen facing the station plaza. In the new building, that giant screen carries over to the middle floors. The hard part of a rebuild isn't adding floor space. It's how much of the neighborhood's memory you can bring along. Think of a classroom seat change. If someone also moved the blackboard, you'd all feel unsettled, right? Even if the whole exterior changes, as long as there's a screen doing the same job when you look up from the plaza, the meeting phrase will probably survive. On the west side of the station, a 48-story skyscraper is planned. Compared with that, this east-side project is about 70 m (230 ft) tall. It's a rebuild that chose to protect the face of the station plaza rather than grow taller. Completion is scheduled for 2031.",
+            "briefing": [
+              "The design is by Toda Corporation, a Japanese general contractor. According to the Daily Engineering and Construction News, a construction trade paper, basic design and detailed design will proceed in 2026 and 2027, with construction starting in 2028.",
+              "The old Alta building had eight floors above ground and three below. The new building keeps the same number of basement levels, rises to 12 floors and expands the total floor area to about 14,900 m² (160,000 sq ft).",
+              "The giant screen will be installed on the facade facing the plaza at Shinjuku Station's east exit. The project is named Shinjuku Daibiru (Shinjuku Alta Site Redevelopment Project)."
+            ],
+            "hojosen": [
+              {
+                "title": "Rebuilds that keep the icon",
+                "body": "This month has seen a run of rebuilding plans that carry over the signature features of the old buildings. The new Osaka Maru Building keeps the original's cylindrical form, and the Osaka Asahi Seimei-kan in Yodoyabashi, Osaka's financial district, will keep its 368-seat hall. Preserving what the public remembers, not just maximizing floor space, is becoming a selling point."
+              },
+              {
+                "title": "East exit versus west exit",
+                "body": "On the west side of Shinjuku Station, the railway company Odakyu Electric Railway and Tokyo Metro are planning a 48-story skyscraper. The east exit, by contrast, is lined with small and mid-sized buildings, and this plan stops at 12 floors. The same station is renewing itself in very different ways on its two sides."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-14-s2",
@@ -96,7 +121,31 @@
           "reliability": "高",
           "sourceName": "リノベーション協議会（公式・PR TIMES）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000110.000008586.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Renovation of the Year 2026 grand prize goes to a downsized family home with a clear sheet under the roof",
+            "summary": "Japan's Renovation Council announced its 2026 grand prize on Dec 10. The winner, by paak design, partly reduced a family home's floor area and added a detail that keeps future roof work out of the living space.",
+            "body": [
+              "On Dec 10, the Renovation Council, a Japanese industry group for home renovation businesses, held the awards ceremony and jury review for Renovation of the Year 2026 at the University of Tokyo's Hongo campus. The grand prize went to a project by paak design titled \"Downsizing that detaches from the roof: the best answer for renovating the family home.\"",
+              "The winning project renovated a home that a family is passing down through generations, using genzoku, or downsizing, which means reducing a building's floor area. The architects created a semi-outdoor inner terrace where the timber roof framing that supports the tiled roof is left exposed instead of hidden behind a ceiling, and inserted a sheet of clear corrugated polycarbonate between the roof and the living space. The idea is that when the roof needs re-tiling in the future, the work will not spill much into the rooms below.",
+              "In his review, the jury chair praised the project's overall strength in tying together four issues, passing on the family home, caring for family members, improving performance and preparing for future renewal, rather than solving each one separately. The renovation improved the home's performance against both heat and cold and earthquakes, and it also made use of government subsidies."
+            ],
+            "commentary": "One sheet of clear corrugated plastic. The part of this house that earned the most praise is a surprisingly plain material. The roof is one of the first parts of a house that needs maintenance. Someday the tiles will have to be replaced. If the bedroom sat right under the roof, every round of work would mean moving furniture and putting up with dust and noise. This house leaves a gap between the roof and daily life, divided by a clear sheet. Picture holding an umbrella and stretching one more sheet of plastic underneath it. Work up top stays up top. And because the framing is exposed, you can still look up at the old house's beams. When you hear downsizing, you might think it just means a smaller home. But if you see it as tidying up the family home to hand it to the next generation, it starts to look different. When you go back to your family home for the holidays at the end of the year, try counting how many rooms nobody actually uses.",
+            "briefing": [
+              "This was the 14th edition of the awards. The council revised the construction-cost categories for the housing division to reflect soaring building costs and, for the first time, opened entries to businesses that are not council members.",
+              "A total of 278 projects from 122 companies across Japan were entered, and 72 projects from 54 companies won awards. According to Jutaku Shimpo, a housing industry newspaper, roughly a quarter of the winning projects came from non-members."
+            ],
+            "hojosen": [
+              {
+                "title": "Renovating by subtracting",
+                "body": "In a house where the family has gotten smaller, unused rooms still need cleaning, heating and cooling, and repairs. Downsizing reduces floor area on purpose to lighten the work and cost of upkeep. With more vacant houses and more family homes being inherited in Japan, it is drawing attention as one option."
+              },
+              {
+                "title": "Parts that age differently",
+                "body": "The parts of a house don't all last the same length of time. Roofs, exterior walls and building services need attention sooner than columns and beams. Making each part easy to replace on its own has long been valued in designing homes meant to be lived in for generations."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-14-s3",
@@ -140,7 +189,31 @@
           "reliability": "高",
           "sourceName": "ArchDaily",
           "sourceURL": "https://www.archdaily.com/1190010/oman-botanic-garden-designed-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Oman Botanic Garden by Grimshaw opens to the public with two crescent-shaped glasshouses",
+            "summary": "The Oman Botanic Garden near Muscat opened to the public on Dec 10. Designed by the British firm Grimshaw and partners, it recreates eight of Oman's natural habitats across a site of about 496 hectares.",
+            "body": [
+              "The Oman Botanic Garden, on the outskirts of Muscat, the capital of Oman in the Middle East, opened to the public on Dec 10. Sultan Haitham held an inauguration ceremony on Nov 30. The design is by the British architecture firm Grimshaw, working with the engineering firm Arup and the exhibition designer Haley Sharpe Design.",
+              "The site covers about 496 hectares. It divides Oman's natural environment into eight habitats, six outdoors and two inside glass biomes. The two crescent-shaped glasshouses recreate the climates of the northern mountains and the wetter mountains of the south.",
+              "The garden brings together about 1,500 plant species native to Oman. It has been carried out as a national project conceived by the late Sultan Qaboos."
+            ],
+            "commentary": "496 hectares. That's more than 100 Tokyo Domes, the baseball stadium Japanese people use as a unit of size, packed with one country's nature. When people think of Oman, a lot of them picture desert. In reality, there are rocky mountains in the north and rainy mountains in the south, and the climates are completely different. This botanic garden shows that difference by splitting it into two glasshouses. In Japan, a greenhouse is a place that protects plants from the winter cold, right? In a hot country, the role shifts a little. It becomes a container for climate, keeping the air inside in a different state from the air outside. It's close to the way the vegetable drawer in your fridge creates its own humidity inside the same box. The next time you look at a greenhouse, try imagining the temperature difference between inside and out. I think glass buildings will start to look different to you. Architecture taking on the role of a textbook that explains a country's nature. I think that's one possible shape for public architecture too.",
+            "briefing": [
+              "The garden is in the Al Khoudh area of Wilayat A'Seeb in Muscat Governorate. Muscat Municipality announced the public opening date.",
+              "During the initial opening period, visitors are required to book online in advance through the official website."
+            ],
+            "hojosen": [
+              {
+                "title": "Masters of the glasshouse",
+                "body": "Grimshaw is the firm behind the Eden Project in Cornwall, England, where it designed huge greenhouses made of linked domes. Buildings that show off plants and climates have long been one of its specialties."
+              },
+              {
+                "title": "Glasshouses in hot climates",
+                "body": "As with the glasshouses at Gardens by the Bay in Singapore, greenhouses in hot regions sometimes serve to create conditions cooler than outside. That can be the opposite purpose of a Japanese greenhouse, which protects plants from the cold."
+              }
+            ]
+          }
         }
       ]
     },
