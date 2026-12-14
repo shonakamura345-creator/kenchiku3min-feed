@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "三井不動産（公式）",
           "sourceURL": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "HOTEL THE MITSUI HAKONE opens in a 14-hectare forest in Hakone, keeping its 126-room building to three stories",
+            "summary": "Mitsui Fudosan's top-tier luxury hotel opens on Dec 15 in Kowakudani, Hakone, a hot-spring area west of Tokyo where Mitsui family villas once stood. The building rises only three stories in a forest of about 14 hectares, and all 126 rooms have hot-spring baths.",
+            "body": [
+              "The Mitsui Fudosan group opens HOTEL THE MITSUI HAKONE, a luxury hotel in Kowakudani in the town of Hakone, Kanagawa Prefecture, on Dec 15. It is the second hotel under the HOTEL THE MITSUI brand, after the one in Kyoto. The site lies inside Fuji-Hakone-Izu National Park, on land where villas of the Mitsui family, the founding family of the Mitsui business group, were once scattered. It is about a two-minute walk from Kowakudani Station on the Hakone Tozan Railway.",
+              "The site is large, at about 135,500 m² (1,460,000 sq ft), or about 14 hectares, but the building is kept to three stories above ground and two below, with a total floor area of about 23,600 m² (254,000 sq ft). The structure is reinforced concrete, combined in part with steel and timber. Takenaka Corporation handled design and construction, Nikken Sekkei served as project manager, and Yabu Pushelberg designed the interiors.",
+              "All 126 guest rooms have natural hot-spring water piped in. The site has a height difference of about 45 m (150 ft), and old-growth forest has been kept on the side facing Mount Sengen. Mitsui Fudosan describes the project as an environmentally conscious development that preserves the old-growth forest and also makes use of heat from the hot springs."
+            ],
+            "commentary": "About 14 hectares. In all that forest, the building shows itself only up to three stories above ground. That's despite a total floor area of about 23,600 m² (254,000 sq ft). The trick is the two basement levels and the roughly 45 m (150 ft) height difference across the site. You know those houses on a hillside that look like a single story from the street, and then turn out to be two stories when you walk around the back, right? It's that idea, on a bigger scale. The lower a building stays, the more easily it hides behind the trees. What I find interesting is that at a resort hotel, looking modest from the outside is worth as much as the view from the rooms. If you're walking through a forest and a huge wall suddenly appears, the mood is gone. The old-growth forest on the Mount Sengen side was kept, and hot-spring water reaches all 126 rooms. A hotel that chose to sink its building into the forest instead of clearing it opens today.",
+            "briefing": [
+              "Room bookings opened on Jul 15, 2026. The Dec 15 opening date had been given in Mitsui Fudosan's announcement on Jul 13.",
+              "When the plan was announced in November 2024, the opening was given only as 2026. Materials at the time put the area actually developed at about 50,500 m² (544,000 sq ft), a little under 40% of the whole site.",
+              "The hotel joins Marriott International's Luxury Collection, and its official name is HOTEL THE MITSUI HAKONE, a Luxury Collection Hotel & Spa."
+            ],
+            "hojosen": [
+              {
+                "title": "Sinking into the slope",
+                "body": "When building inside a national park in Japan, limits on height, size, color and more can apply under the Natural Parks Act. On a sloping site, putting part of a building underground secures floor space while reducing how much of it shows above ground."
+              },
+              {
+                "title": "Design-build plus a PM",
+                "body": "Design-build, where the same company handles both design and construction, is a common approach at Japan's large general contractors. Here, Nikken Sekkei joined as project manager, managing schedule, quality and cost on the client's side."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-15-s2",
@@ -92,7 +117,31 @@
           "reliability": "高",
           "sourceName": "日刊建設工業新聞",
           "sourceURL": "https://www.decn.co.jp/?p=191075",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "A 39-story, roughly 400-unit residential tower is planned in Tokyo's Nishi-Shinjuku 6-chome",
+            "summary": "A plan has emerged for a 39-story redevelopment tower about 150 m (490 ft) tall on a site of about 2,900 m² (31,000 sq ft) in Nishi-Shinjuku 6-chome, Tokyo. It would hold about 400 homes, with completion targeted for fiscal 2033.",
+            "body": [
+              "In Nishi-Shinjuku 6-chome, in Tokyo's Shinjuku Ward, a preparatory association of landowners has drawn up a plan for a redevelopment tower with 39 floors above ground and one below, about 150 m (490 ft) tall. Construction trade papers Nikkan Kensetsu Kogyo Shimbun and Kensetsu Tsushin Shimbun reported the plan. The total floor area would be about 43,000 m² (463,000 sq ft), with about 400 homes.",
+              "The site covers about 2,900 m² (31,000 sq ft) at 6-26 Nishi-Shinjuku and neighboring lots. The working name is the Nishi-Shinjuku 6-chome West District 8 Type 1 Urban Redevelopment Project, an urban redevelopment project, a Japanese scheme in which landowners pool their plots to build a larger complex. Hankyu Hanshin Properties is taking part as a cooperating developer, and the design is by RIA and E.D.L.",
+              "The schedule aims for a city planning decision in fiscal 2027, the formation of a redevelopment association in fiscal 2028, and approval of the rights conversion plan in fiscal 2029. Demolition of the existing buildings and construction of the new tower would start in fiscal 2030, with completion planned for fiscal 2033."
+            ],
+            "commentary": "About 2,900 m² (31,000 sq ft). On a plot that could hold about 11 tennis courts, the plan is for a tower about 150 m (490 ft) tall. The total floor area is about 43,000 m² (463,000 sq ft). That means stacking up roughly 15 times the site's area in floors, higher and higher. There's a cap on how much floor space a building can hold, called the floor area ratio. Think of it as a limit on how much water you can pour into a cup. In redevelopment, a common arrangement is that the project gives the city a plaza or wider sidewalks, and in return it gets a bigger cup. When people hear Nishi-Shinjuku, many picture the office district around the Tokyo Metropolitan Government Building. But around 6-chome, one residential high-rise after another is being planned. From a district where people gather during the day to one where windows light up at night too. I think what matters is whether the plan can picture, from the start, the everyday shopping and the places for kids of the people who will live there. An office district turning into a place to live: how do you see this shift?",
+            "briefing": [
+              "About 120 parking spaces are planned. That is around 30% of the roughly 400 homes.",
+              "Nearby, a separate redevelopment called the Nishi-Shinjuku 6-chome West / Shinjuku Chuo Park Northwest District, with Tokyu Land taking part, is also moving forward. It is also a 39-story tower, with a total floor area of about 60,000 m² (650,000 sq ft), and construction of its building is planned to start in fiscal 2031."
+            ],
+            "hojosen": [
+              {
+                "title": "How rights conversion works",
+                "body": "In this type of urban redevelopment project, landowners exchange their rights to land and buildings for floor space in the finished building, a step called rights conversion. The key feature is that they can receive homes or shops in the new building without having to sell their land and leave. Part of the added floor space is sold as reserved floor space to pay for the project."
+              },
+              {
+                "title": "Nishi-Shinjuku as a place to live",
+                "body": "Nishi-Shinjuku has been lined with high-rise office towers and hotels since the 1970s. While the core on the west side of Shinjuku Station holds the Tokyo Metropolitan Government Building, the area around 5-chome and 6-chome near Shinjuku Central Park has seen a run of high-rise redevelopments that are mainly residential."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-15-s3",
@@ -137,7 +186,32 @@
           "reliability": "高",
           "sourceName": "Hong Kong Free Press",
           "sourceURL": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "New Hong Kong station has 24 columns short of the ceiling; 14 arrested over alleged foam cover-up",
+            "summary": "At Tung Chung West station, under construction in Hong Kong, 24 of the 32 columns on the platform level are not connected to the ceiling. Hong Kong's anti-corruption agency has arrested 14 employees of the main contractor.",
+            "body": [
+              "Hong Kong's anti-corruption agency, the Independent Commission Against Corruption (ICAC), announced on Dec 11 that it had arrested 14 employees of the main contractor's joint venture over construction work at Tung Chung West, a railway station being built in Hong Kong. The arrests were made on Dec 9 and 10 and include site managers and workers. They are suspected of conspiring to deceive the client, the MTR Corporation, the city's rail operator, with false documents, and of conspiring to offer bribes, among other offenses.",
+              "According to the ICAC, 24 of the 32 reinforced-concrete columns on the platform level had tops that were not connected to the ceiling, with gaps ranging from 0.5 cm to more than 20 cm (0.2 in to more than 8 in). The suspects allegedly hid the defects by stuffing the gaps with polystyrene foam, sand and gravel, and submitted false documents to MTR stating that the columns had been finished as designed.",
+              "The main contractor is the Bouygues-Dragages joint venture. Hong Kong's building authority says the station structure is now held up by temporary supports and there is no immediate danger. The authority in charge of roads and railways says the 2029 opening target is not affected."
+            ],
+            "commentary": "24 out of 32. At a new station in Hong Kong, three in every four columns on the platform level didn't reach the ceiling. A column is the part that takes the weight of the floor above and carries it down. If one leg of a table were floating off the floor, the other legs would have to carry the tabletop's weight alone, right? When there's a gap between the top of a column and the ceiling, the same thing happens in a building. Filling the gap with polystyrene foam only tidies up the look. The path the weight travels along stays broken. What is suspected here is less the defect itself than hiding it, paperwork and all. In general, when rework comes up on a construction site, responsibility for schedule and cost weighs heavily. I think an atmosphere where problems are hard to report can arise in any country. In Japan, too, problems over ready-mixed concrete records have been coming out this month. The parts that disappear from view once a building is finished are exactly where we need systems that let people report early and honestly, I think.",
+            "briefing": [
+              "The ICAC says its inquiries so far have found no involvement by government officers or MTR staff. The investigation is continuing, and it has not ruled out further arrests.",
+              "The problem came to light in November when the Hong Kong outlet HK01 reported suspicions that concrete did not reach the top of about half the columns on the station's concourse level. MTR then halted repair work that had been carried out without approval.",
+              "Hong Kong's roads and railways authority had asked MTR to submit a detailed investigation report within two weeks."
+            ],
+            "hojosen": [
+              {
+                "title": "The parts you can't see",
+                "body": "In Japan, too, it emerged that ready-mixed concrete made with a different cement than planned had been used at 193 sites in Fukuoka Prefecture, as we reported on Dec 12. In both cases, records and reality diverged in parts that can no longer be checked by eye once construction is finished."
+              },
+              {
+                "title": "The joint at a column's top",
+                "body": "In reinforced-concrete buildings, columns and the beams or floors above are sometimes cast on different days, and that joint needs careful work and inspection. If a gap is left there, the column cannot take the weight coming from above."
+              }
+            ]
+          }
         }
       ]
     },
