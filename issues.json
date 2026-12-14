@@ -1,6 +1,147 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-15",
+      "date": "2026-12-15",
+      "weekday": "火",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-15-s1",
+          "number": 1,
+          "title": "「HOTEL THE MITSUI HAKONE」きょう開業 箱根の14haの森に126室",
+          "summary": "三井家の別荘が点在した箱根・小涌谷に、三井不動産の最高級ホテルが15日開業。約14haの森に地上3階の建物を置き、全126室に温泉を備えます。",
+          "body": [
+            "三井不動産グループは12月15日、神奈川県箱根町の小涌谷に、ラグジュアリーホテル「HOTEL THE MITSUI HAKONE」を開業します。京都に続く「HOTEL THE MITSUI」ブランドの2軒目です。敷地は富士箱根伊豆国立公園の中にあり、かつて三井家の別荘が点在していた場所です。箱根登山鉄道の小涌谷駅から歩いて2分ほどです。",
+            "敷地は約13万5500㎡（約14ha）と広い一方、建物は地上3階・地下2階に抑えられ、延べ床面積は約2万3600㎡です。構造は鉄筋コンクリート造で、一部に鉄骨造と木造を組み合わせています。設計・施工は竹中工務店、プロジェクトマネジメントは日建設計、インテリアデザインはYabu Pushelbergが担当しました。",
+            "客室は全126室で、すべての部屋に天然温泉が引かれています。敷地には約45mの高低差があり、浅間山側には原生林が残されています。三井不動産は、原生林を保全し、温泉の熱も活用する環境に配慮した開発だとしています。"
+          ],
+          "commentary": "約14ha。それだけの森の中で、建物は地上3階までしか顔を出していません。延べ床面積は約2万3600㎡もあるのに、です。種明かしは、地下2階と、敷地にある約45mの高低差です。坂道に建つ家で、道路側から見ると平屋なのに、裏に回ると2階建てだった、という家がありますよね。あれを大きくしたような考え方なんです。背を低く抑えるほど、建物は木々の向こうに隠れやすくなります。僕が面白いと思うのは、リゾートホテルでは客室からの眺めと同じくらい、外から見たときの控えめさが価値になる点です。森の中を歩いていて、急に大きな壁が現れたら興ざめしますから。浅間山側の原生林は残され、126室すべてに温泉が引かれました。森を切り開くより、森に建物を沈める方を選んだホテルが、きょう開業します。",
+          "briefing": [
+            "宿泊予約は2026年7月15日に受け付けが始まりました。開業日の12月15日は、7月13日の三井不動産の発表で示されていました。",
+            "2024年11月の計画発表の段階では、開業時期は「2026年」とだけ示されていました。そのときの資料では、敷地のうち実際に開発する面積は約5万500㎡で、敷地全体の4割弱にあたります。",
+            "ホテルはマリオット・インターナショナルの「ラグジュアリーコレクション」に加わり、正式名称は「HOTEL THE MITSUI HAKONE, a Luxury Collection Hotel & Spa」です。"
+          ],
+          "sources": [
+            {
+              "name": "三井不動産（公式）",
+              "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/"
+            },
+            {
+              "name": "MICE TIMES ONLINE",
+              "url": "https://micetimes.jp/hotel-the-mitsui-hakone/"
+            },
+            {
+              "name": "BAMBOO MEDIA",
+              "url": "https://www.bamboo-media.jp/archives/56181/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "斜面に沈める",
+              "body": "国立公園の中で建物を建てるときは、自然公園法にもとづいて、高さや規模、色などに制限がかかる場合があります。高低差のある斜面では、建物の一部を地中に収めることで、床の広さを確保しながら地上に見える量を減らせます。"
+            },
+            {
+              "title": "設計施工とPM",
+              "body": "設計と施工を同じ会社が担う「設計施工一括」は、日本の大手ゼネコンでよく見られる進め方です。今回はそこに日建設計がプロジェクトマネジメントとして加わり、発注者の側に立って工程や品質、コストを管理する形をとっています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "三井不動産（公式）",
+          "sourceURL": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-15-s2",
+          "number": 2,
+          "title": "西新宿6丁目に39階・約400戸のタワマン計画 準備組合が概要、阪急阪神不動産が事業協力",
+          "summary": "東京・西新宿6丁目の約2900㎡で、地上39階・高さ約150mの再開発計画が明らかに。住宅約400戸を設け、2033年度の完成を目指します。",
+          "body": [
+            "東京都新宿区の西新宿6丁目で、地権者でつくる準備組合が、地上39階・地下1階、高さ約150mの再開発ビルを建てる計画をまとめました。日刊建設工業新聞や建設通信新聞が報じました。延べ床面積は約4万3000㎡で、約400戸の住宅を設けます。",
+            "計画地は西新宿6丁目26番ほかの約2900㎡です。事業の名前は「（仮称）西新宿六丁目西第8地区第一種市街地再開発事業」で、阪急阪神不動産が事業協力者として参画しています。設計はアール・アイ・エーとE.D.L.一級建築士事務所が担当します。",
+            "スケジュールは、2027年度に都市計画決定、28年度に再開発組合の設立、29年度に権利変換計画の認可を目指します。30年度に既存の建物の解体と新しいビルの工事に着手し、33年度の完成を予定しています。"
+          ],
+          "commentary": "約2900㎡。テニスコートなら11面ほどの土地に、高さ約150mの塔が立つ計画です。延べ床面積は約4万3000㎡。敷地のおよそ15倍の床を、上へ上へと積み重ねることになります。建物に入れられる床の量には、容積率という上限があります。コップに注げる水の量が決まっているようなものです。再開発では、広場や歩道を街に差し出す代わりに、このコップを大きくしてもらう仕組みがよく使われます。西新宿というと、都庁のまわりのオフィス街を思い浮かべる人が多いと思います。でも、6丁目のあたりでは、住むための超高層が次々に計画されているんです。昼に人が集まる街から、夜も窓に明かりがともる街へ。僕は、そこで暮らす人の日常の買い物や子どもの居場所まで、計画の段階で描けるかが大事だと思うんです。オフィス街が住む街に変わっていくこの流れ、皆さんはどう見ますか。",
+          "briefing": [
+            "駐車場は約120台を計画しています。住宅約400戸に対して3割ほどの台数です。",
+            "近くでは、東急不動産が参画する「西新宿六丁目西・新宿中央公園北西地区」の再開発も別に進んでいます。こちらも地上39階建てで、延べ床面積は約6万㎡、2031年度にビルの工事に着手する計画です。"
+          ],
+          "sources": [
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=191075"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/sokuho/1321455"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "権利変換のしくみ",
+              "body": "第一種市街地再開発事業では、地権者が持っている土地や建物の権利を、完成したビルの床と交換する「権利変換」を行います。土地を売って出ていかなくても、新しいビルの住戸や店舗を受け取れるのが特徴です。増えた床の一部は「保留床」として売り、事業費にあてます。"
+            },
+            {
+              "title": "住む街へ変わる西新宿",
+              "body": "西新宿は、1970年代から超高層のオフィスビルやホテルが建ち並んできた街です。都庁のある新宿駅西口側の中心部に対し、新宿中央公園に近い5丁目・6丁目の周辺では、住宅を主とする超高層の再開発が続いています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日刊建設工業新聞",
+          "sourceURL": "https://www.decn.co.jp/?p=191075",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-15-s3",
+          "number": 3,
+          "title": "香港の新駅、柱24本が天井に届かず 元請けの14人逮捕、発泡材で隙間を隠した疑い",
+          "summary": "香港で建設中の東涌西駅で、ホーム階の柱32本のうち24本が天井とつながっていない欠陥。汚職捜査機関が元請けの社員14人を逮捕しました。",
+          "body": [
+            "香港の汚職捜査機関・廉政公署（ICAC）は12月11日、建設中の鉄道駅「東涌西駅」の工事をめぐり、元請けの共同企業体の社員14人を逮捕したと発表しました。逮捕は9日と10日に行われ、現場の責任者や作業員が含まれます。虚偽の書類で発注者の香港鉄路（MTR）をだまそうと共謀した疑いや、贈賄を共謀した疑いなどが持たれています。",
+            "ICACによると、ホーム階にある鉄筋コンクリートの柱32本のうち24本で、柱の頭が天井とつながっておらず、0.5cmから20cmを超える隙間がありました。容疑者らは、この隙間に発泡スチロールや砂、砂利を詰めて欠陥を隠し、柱が設計どおりに仕上がっているとする虚偽の書類をMTRに出した疑いがあります。",
+            "元請けは、ブイグ・ドラガージュの共同企業体です。香港の建築当局は、現在は仮設の支えで駅の構造を支えており、差し迫った危険はないとしています。道路・鉄道を所管する当局は、2029年の開業目標に影響はないとしています。"
+          ],
+          "commentary": "32本のうち24本。香港の新しい駅で、ホーム階の柱の4本に3本が、天井に届いていませんでした。柱は、上にのる床の重さを受け止めて、下へ運ぶ部材です。テーブルの脚が1本だけ床から浮いていたら、天板の重さはほかの脚が背負うしかないですよね。柱の頭と天井のあいだに隙間があると、建物でも同じことが起きます。発泡スチロールで隙間をふさいでも、見た目が整うだけで、重さの通り道はつながりません。疑われているのは、欠陥そのものより、それを書類ごと隠したことです。一般に、工事の現場で手戻りが出ると、工期と費用の責任が重くのしかかります。報告しにくい空気は、国を問わず生まれうるものだと僕は思うんです。日本でも今月、生コンの記録をめぐる問題が続いています。完成すると見えなくなる部分ほど、早く正直に報告できる仕組みが要るんだと思います。",
+          "briefing": [
+            "ICACは、これまでの調べでは政府の職員やMTRの社員の関与は見つかっていないとしています。捜査は続いており、さらに逮捕者が出る可能性も否定していません。",
+            "問題は11月、香港メディアのHK01が、駅のコンコース階の柱の約半数でコンクリートが上まで届いていない疑いがあると報じて表面化しました。MTRはその後、承認を得ないまま進められていた補修工事を止めさせています。",
+            "香港の道路・鉄道当局は、MTRに対して2週間以内に詳しい調査報告を出すよう求めていました。"
+          ],
+          "sources": [
+            {
+              "name": "Hong Kong Free Press",
+              "url": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377690/hong-kongs-icac-arrests-14-over-defective-pillars-tung-chung-west-mtr-station"
+            },
+            {
+              "name": "星島頭條",
+              "url": "https://www.stheadline.com/society/3646795/14--3224"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "見えなくなる部分",
+              "body": "日本でも、計画と違うセメントの生コンが福岡県内193カ所で使われていたことが分かり、12月12日号でお伝えしました。どちらも、完成すると目で確かめられなくなる部分で、記録と実物がずれていた問題です。"
+            },
+            {
+              "title": "柱の頭のつなぎ目",
+              "body": "鉄筋コンクリートの建物では、柱と上の梁や床を別々の日に打つことがあり、そのつなぎ目は丁寧な施工と確認が欠かせない部分です。隙間が残ったままだと、その柱は上からの重さを受け止められません。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "Hong Kong Free Press",
+          "sourceURL": "https://hongkongfp.com/2026/12/11/hong-kong-anti-graft-watchdog-arrests-14-over-defective-pillars-at-new-tung-chung-west-mtr-station/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-14",
       "date": "2026-12-14",
       "weekday": "月",
@@ -7148,241 +7289,6 @@
             "竹中工務店（公式）": "Takenaka Corporation (official)"
           },
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-16-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-15",
-      "date": "2026-11-15",
-      "weekday": "日",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-15-s1",
-          "number": 1,
-          "title": "北九州で初の「北九州建築祭」が開幕 門司港駅や磯崎新の美術館など約40件を公開",
-          "summary": "北九州市の5つの区で、名建築を公開する「北九州建築祭」が11月14日に初めて開幕しました。特別公開の多くは無料・予約不要で、会期はきょう15日までです。",
-          "body": [
-            "福岡県北九州市で11月14日、市内の建物を巡りながら街の歴史や魅力に触れるイベント「北九州建築祭2026」が始まりました。北九州市で建築祭が開かれるのは今回が初めてです。会期は15日までの2日間で、門司区、小倉北区、戸畑区、八幡東区、八幡西区の5つの区が会場になっています。",
-            "公開されるのは約40件の建物です。JR門司港駅のような歴史的建造物から、建築家・磯崎新が設計した美術館や図書館などの現代建築まで幅広くそろいます。ふだんは入れない建物の特別公開や特別展示は原則として無料で、申し込みも要りません。専門家や建物の関係者が案内するガイドツアーは有料・事前申し込み制で、受け付けは11月1日で締め切られています。",
-            "主催は北九州建築祭実行委員会で、北九州市や北九州商工会議所などが後援しています。実行委員長は、北九州市出身で小倉に設計事務所を構える建築家の古森弘一さんです。初めて訪れる人には門司港エリアから回ることを勧めています。"
-          ],
-          "commentary": "門司港駅の木造の駅舎、磯崎新さんの美術館、製鉄の街として育った八幡。北九州は、明治から戦後まで、時代ごとの建物が地層のように積み重なった街です。建築祭は、その地層を、ふだん閉まっている扉の内側から見せてくれる催しなんです。皆さんも、前を通るだけだった建物の中が気になったこと、ありませんか。ポイントは、特別公開の多くが無料で、予約もいらないこと。美術館と違って、事務所や住宅は持ち主が「どうぞ」と言わない限り入れません。だから建築祭の本当の価値は、建物そのものより、持ち主の協力を一軒ずつ取り付けた手間にあると思うんです。大阪や京都では、回を重ねるたびに参加する建物が増えてきました。地元の人が自分の街の建物に驚く。その積み重ねが、古い建物を壊さずに使い続ける理由になっていくんですよね。今回は5つの区に約40件が並びました。会期は、きょう15日までです。",
-          "briefing": [
-            "一部のプログラムは会期前後の11月13日と16日にも行われます。特別公開・特別展示の多くは申し込み不要のため、当日思い立って訪れる人も受け入れられるよう準備したと実行委員長は話しています。",
-            "門司港エリアでは、JR門司港駅や磯崎新が設計した美術館・図書館を巡るバスツアーが組まれています。戸畑では重要文化財の旧松本家住宅を使ったツアーや、TOTOミュージアムでの設計者トークも予定されています。",
-            "八幡東区では、村野藤吾が設計した旧八幡市民会館を巡るツアーも用意されています。会場は門司・小倉・戸畑・八幡の各エリアに分かれ、エリアごとに時代も用途も違う建物を見比べられる構成です。"
-          ],
-          "sources": [
-            {
-              "name": "北九州建築祭（公式）",
-              "url": "https://www.ktq-kenchikusai.com/"
-            },
-            {
-              "name": "SUUMOジャーナル",
-              "url": "https://suumo.jp/journal/2026/11/12/222280"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261114de75956"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "全国に広がる建築祭",
-              "body": "建物の扉を一斉に開くイベントは、大阪の「イケフェス大阪」や「京都モダン建築祭」、「東京建築祭」などが先行し、各地に広がっています。10月24日号では、イケフェス大阪2026が過去最多の224件で開幕したことをお伝えしました。"
-            },
-            {
-              "title": "国も建築祭に注目",
-              "body": "文化庁は11月21日から23日まで、全国の建築祭を紹介する「LinkArchiScape 2026」を東京・銀座で開く予定です。建物を公開して多くの人に知ってもらうことを、建築の保存や継承につなげようという狙いがあります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "北九州建築祭（公式）",
-          "sourceURL": "https://www.ktq-kenchikusai.com/",
-          "shoComment": "",
-          "en": {
-            "title": "Kitakyushu holds its first architecture festival, opening about 40 buildings",
-            "summary": "The first Kitakyushu Architecture Festival opened on November 14 across five wards of Kitakyushu, an industrial city in northern Kyushu. Most special openings are free with no reservation needed, and the festival runs through today, November 15.",
-            "body": [
-              "The Kitakyushu Architecture Festival 2026, an event that invites people to tour buildings across the city and discover its history and appeal, began on November 14 in Kitakyushu, Fukuoka Prefecture, a former steel and port city at the northern tip of Japan's Kyushu island. It is the first time the city has held an architecture festival. The festival runs for two days through November 15, with venues in five wards: Moji, Kokurakita, Tobata, Yahatahigashi and Yahatanishi.",
-              "About 40 buildings are taking part. They range from historic structures such as JR Mojiko Station to contemporary works such as an art museum and a library designed by architect Arata Isozaki. Special openings of buildings that are normally closed to the public, along with special exhibitions, are free in principle and require no sign-up. Guided tours led by experts and people connected to the buildings are paid and required advance booking; registration closed on November 1.",
-              "The festival is organized by the Kitakyushu Architecture Festival executive committee, with support from the City of Kitakyushu and the Kitakyushu Chamber of Commerce and Industry, among others. The committee chair is architect Koichi Furumori, a Kitakyushu native who runs a design office in Kokura. The organizers recommend that first-time visitors start with the Mojiko area."
-            ],
-            "commentary": "The wooden station building at Mojiko, Arata Isozaki's art museum, and Yahata, the district that grew up as a steel town. Kitakyushu is a city where buildings from each era, from the Meiji period through the postwar years, are stacked up like layers of rock. The architecture festival is an event that shows you those layers from the inside of doors that are usually shut. Have you ever been curious about what's inside a building you only ever walk past? The key point is that most of the special openings are free and need no booking. Unlike a museum, an office or a home is off limits unless the owner says, \"Come on in.\" So I think the real value of an architecture festival lies less in the buildings themselves than in the effort of winning over the owners, one building at a time. In Osaka and Kyoto, the number of participating buildings has grown with each edition. Local people get surprised by the buildings in their own city. That accumulation becomes a reason to keep old buildings in use instead of tearing them down, right? This time, about 40 buildings lined up across five wards. The festival runs through today, the 15th.",
-            "briefing": [
-              "Some programs also take place on November 13 and 16, just before and after the main dates. Because most special openings and exhibitions need no sign-up, the committee chair says the festival was prepared so that people who decide to come on the day can also take part.",
-              "In the Mojiko area, a bus tour visits JR Mojiko Station and the art museum and library designed by Arata Isozaki. In Tobata, a tour uses the former Matsumoto Residence, an Important Cultural Property (Japan's main national heritage designation for buildings and objects), and a talk by the designer is planned at the TOTO Museum.",
-              "In Yahatahigashi Ward, a tour also covers the former Yahata Civic Hall designed by Togo Murano. The venues are split into the Moji, Kokura, Tobata and Yahata areas, a layout that lets visitors compare buildings from different eras and with different uses in each area."
-            ],
-            "hojosen": [
-              {
-                "title": "Architecture festivals spread nationwide",
-                "body": "Events that open the doors of many buildings at once were pioneered by Ikifes Osaka, the Kyoto Modern Architecture Festival and the Tokyo Architecture Festival, among others, and have spread to other regions. As we reported on Oct 24, Ikifes Osaka 2026 opened with a record 224 buildings."
-              },
-              {
-                "title": "The national government takes note",
-                "body": "From November 21 to 23, Japan's Agency for Cultural Affairs plans to hold LinkArchiScape 2026 in Tokyo's Ginza district, an event introducing architecture festivals from across the country. The aim is to use public openings that let many people get to know buildings as a way to support preserving and passing on architecture."
-              }
-            ]
-          },
-          "namesEn": {
-            "SUUMOジャーナル": "SUUMO Journal",
-            "北九州建築祭（公式）": "Kitakyushu Architecture Festival (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-15-s2",
-          "number": 2,
-          "title": "ゼネコン大手4社が利益予想をそろって上方修正 赤字工事の引当金はピークから半減",
-          "summary": "鹿島、大林組、大成建設、清水建設の4〜9月期決算が13日に出そろい、4社とも通期の利益予想を引き上げました。採算の良い工事を選べるようになったことが背景です。",
-          "body": [
-            "上場するゼネコン大手4社（鹿島、大林組、大成建設、清水建設）の2026年4〜9月期の連結決算が11月13日に出そろいました。4社はいずれも、2027年3月期の通期の利益予想を上方修正しました。",
-            "最後に発表した大林組は、2027年3月期の連結営業利益の見通しを、従来予想から250億円引き上げて2050億円としました。前期と比べて5%の増加です。あわせて、2000万株を上限とする自社株買いも発表しました。清水建設は11月9日に、通期の営業利益予想を25.5%引き上げて1920億円にしています。",
-            "背景にあるのは、国内の建設需要の高まりです。人手が限られる中で、各社は採算の良い工事を選んで受注できるようになっています。赤字が見込まれる工事に備えて積む引当金は、ピーク時から半分に減りました。"
-          ],
-          "commentary": "2050億円。大林組が今年度の営業利益の見通しを、250億円上乗せした数字です。13日に出そろった大手4社の決算では、4社とも利益の予想を上に直しました。数年前、ゼネコンは資材の値上がりに苦しみました。契約した金額で建てるのに、鉄やコンクリートがどんどん高くなる。引っ越しの見積もりを決めた後に、トラックの燃料代が倍になったようなものです。この赤字に備えて積んでおくお金が「工事損失引当金」で、それがピークの半分まで減ったといいます。理由は、仕事を選べるようになったからなんです。人手が足りない中で、採算の合う工事を優先して受ける。会社としては健全な判断です。ただ皆さんの街に目を向けると、工事費が上がり、計画を小さく描き直す再開発も出ています。今週の函館駅前がそうでしたよね。建てる側が仕事を選ぶ時代に、選ばれにくい街の計画は、どう生き残ればいいんでしょうね。",
-          "briefing": [
-            "大林組の4〜9月期の連結経常利益は前年同期比21.1%増の1023億円でした。通期の経常利益予想も1830億円から2100億円に引き上げ、売上高の予想は2兆9450億円から3兆1150億円に修正しています。",
-            "清水建設の4〜9月期の連結営業利益は前年同期比126.3%増の880億円でした。完成工事高の増加と工事採算の改善が主な理由で、年間配当の予想も77円から89円に増やしています。",
-            "鹿島は11月11日、土木・建築の両事業で売上総利益率の向上を見込むとして、通期の営業利益と経常利益の予想を引き上げました。大成建設も同日、通期の利益予想を上方修正し、配当を増やすと発表しています。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUB29C6F0Z21C26A0000000/"
-            },
-            {
-              "name": "株探",
-              "url": "https://kabutan.jp/news/marketnews/?b=k202611130039"
-            },
-            {
-              "name": "清水建設 決算短信（公式）",
-              "url": "https://pdf.irpocket.com/C1803/xoA3/DnNg/B4Lc/q09A.pdf"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "選ぶ側と選ばれる側",
-              "body": "ゼネコンが受注を選べるようになった一方で、発注する側では計画の見直しが相次いでいます。11月13日号の函館駅前や10月27日号の前橋中心街のように、工事費の高騰で再開発の規模を縮める例が続いています。"
-            },
-            {
-              "title": "受注は減っても利益は増",
-              "body": "10月31日号でお伝えしたとおり、国内の建設受注は2026年4〜9月に6年ぶりの減少となりました。受注の量が減る中で利益が伸びているのは、一件ごとの採算が良くなっていることを示しています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOUB29C6F0Z21C26A0000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's big four general contractors all raise profit forecasts as loss provisions halve",
-            "summary": "Kajima, Obayashi, Taisei and Shimizu had all reported April-September results by November 13, and all four raised their full-year profit forecasts. Behind it: they can now choose more profitable projects.",
-            "body": [
-              "Consolidated results for April-September 2026 from the four big listed general contractors, Kajima Corporation, Obayashi Corporation, Taisei Corporation and Shimizu Corporation, were all out by November 13. All four raised their full-year profit forecasts for the fiscal year ending March 2027.",
-              "Obayashi, the last to report, raised its consolidated operating profit forecast for the year ending March 2027 by ¥25 billion from its previous projection, to ¥205 billion. That is up 5% from the previous year. It also announced a share buyback of up to 20 million shares. On November 9, Shimizu raised its full-year operating profit forecast by 25.5%, to ¥192 billion.",
-              "The backdrop is strong domestic construction demand. With labor in limited supply, the companies are now able to pick and choose profitable projects. Provisions set aside for projects expected to lose money have fallen to half of their peak."
-            ],
-            "commentary": "¥205 billion. That's Obayashi's operating profit outlook for this fiscal year, after adding ¥25 billion to it. In the results from the big four that were all out by the 13th, every one of them revised its profit forecast upward. A few years ago, general contractors were struggling with rising material prices. You build at the price in the contract, but steel and concrete keep getting more expensive. It's like agreeing on a moving quote and then seeing the truck's fuel cost double. The money set aside for those losses is called a provision for construction losses, and it has reportedly fallen to half of its peak. The reason is that they can now choose their work. With not enough people to go around, they take the projects that pay first. For a company, that's a sound decision. But look at your own town, and you'll find redevelopment projects being redrawn smaller as construction costs rise. Hakodate's station area this week was one of them, right? In an era when builders choose their work, how are the town plans that are less likely to be chosen supposed to survive?",
-            "briefing": [
-              "Obayashi's consolidated ordinary profit for April-September rose 21.1% from a year earlier to ¥102.3 billion. It also raised its full-year ordinary profit forecast from ¥183 billion to ¥210 billion, and revised its revenue forecast from ¥2.945 trillion to ¥3.115 trillion.",
-              "Shimizu's consolidated operating profit for April-September rose 126.3% from a year earlier to ¥88 billion. The main reasons were higher completed construction revenue and better project margins, and it also raised its annual dividend forecast from ¥77 to ¥89.",
-              "On November 11, Kajima raised its full-year operating and ordinary profit forecasts, saying it expects gross margins to improve in both its civil engineering and building businesses. Taisei also announced the same day that it was raising its full-year profit forecast and increasing its dividend."
-            ],
-            "hojosen": [
-              {
-                "title": "Choosers and the chosen",
-                "body": "While general contractors can now be choosy about orders, clients are revising their plans one after another. As with the Hakodate station area in our Nov 13 issue and central Maebashi in our Oct 27 issue, redevelopment projects keep being scaled back as construction costs soar."
-              },
-              {
-                "title": "Fewer orders, more profit",
-                "body": "As we reported on Oct 31, Japan's domestic construction orders fell in April-September 2026 for the first time in six years. That profits are growing while order volume shrinks shows that each project has become more profitable."
-              }
-            ]
-          },
-          "namesEn": {
-            "日本経済新聞": "Nikkei (official: Nihon Keizai Shimbun)",
-            "株探": "Kabutan",
-            "清水建設 決算短信（公式）": "Shimizu Corporation Financial Results (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-15-s3",
-          "number": 3,
-          "title": "ウッドデザイン賞2026、新設の文部科学大臣賞に武庫川女子大学の木造校舎",
-          "summary": "木の良さを生かした建物や製品を表彰する「ウッドデザイン賞2026」の上位賞が決まり、新設の文部科学大臣賞に武庫川女子大学の木造2階建ての校舎が選ばれました。",
-          "body": [
-            "日本ウッドデザイン協会は、木を使って社会の課題を解決する建物や製品、取り組みを表彰する「ウッドデザイン賞2026」の最優秀賞をはじめとする上位賞を発表しました。今年は従来の4つの大臣賞に加え、最優秀賞として新たに「文部科学大臣賞」が設けられました。",
-            "その文部科学大臣賞に選ばれたのが、武庫川女子大学の「環境共生学部 プロジェクト棟」です。設計・監理は東畑建築事務所、施工は大林ファシリティーズが担当した木造2階建ての建物で、学生のグループワークの拠点として授業で使われています。地域の木材や、海洋プラスチックの再生材を使い、建物全体を資源の循環を学ぶ教材に仕立てた発想が評価されました。",
-            "このほか、農林水産大臣賞には協和木材の事務所が選ばれました。分散していた事務所を1棟にまとめ、木の価値を働く場から発信する姿勢が評価されています。上位賞の表彰式と展示は、12月2日から4日に東京ビッグサイトで開かれる「エコプロ」の会場で行われる予定です。"
-          ],
-          "commentary": "木の建物というと、皆さんはログハウスや神社を思い浮かべるかもしれません。今回、新しい最優秀賞に選ばれたのは、大学の木造2階建ての校舎でした。評価されたのは、建物そのものを教材にしたことです。柱や梁には地域の木を使い、海から回収したプラスチックの再生材も取り入れています。この材料はどこから来て、使い終わったらどこへ行くのか。授業を受けながら、それを毎日目で確かめられるわけです。理科室の人体模型を、建物まるごとでやっているようなものですよね。今年から最優秀賞に文部科学大臣賞が加わりました。木の使い方を、デザインや環境だけでなく「学び」の面からも評価しようという流れです。日本の国土は、およそ3分の2が森林です。なぜ木を使うのかを、使う人自身が説明できる。そういう建物が増えるほど、木造はもう一段広がっていくと思います。",
-          "briefing": [
-            "ウッドデザイン賞は2015年に始まり、今回で12回目です。2026年の作品募集は6月22日から7月31日まで行われ、10月9日に受賞作品235点が先に発表されていました。上位賞はこの中から最終審査で選ばれています。",
-            "協和木材の事務所は、AUMや建築鈴木と共同での受賞です。製材の際に出る廃液を再利用した外装の技術なども評価の対象になりました。",
-            "受賞作品の中には、東京・秋葉原の木造9階建てビル「KiGi AKIHABARA」など、都市部の中高層木造も含まれています。住友林業は関わった9点が受賞したと発表しました。"
-          ],
-          "sources": [
-            {
-              "name": "日本ウッドデザイン協会（プレスリリース）",
-              "url": "https://koubo.jp/press-release/prtimes/c103496_r48"
-            },
-            {
-              "name": "武庫川女子大学（公式）",
-              "url": "https://info.mukogawa-u.ac.jp/publicity/newsdetail?id=5123"
-            },
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/archives/1125292"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "学校の木造化",
-              "body": "国は公共建築物での木材利用を進めており、校舎や体育館を木造にする例が増えています。木の温かみや調湿性が子どもや学生の過ごす環境に合うことに加え、地域の林業を支える役割も期待されています。"
-            },
-            {
-              "title": "増える大臣賞",
-              "body": "ウッドデザイン賞の最優秀賞は、2022年に農林水産・経済産業・国土交通・環境の4大臣賞の体制になりました。今回の文部科学大臣賞の新設で、木材利用を教育の側からも後押しする形が加わりました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本ウッドデザイン協会（プレスリリース）",
-          "sourceURL": "https://koubo.jp/press-release/prtimes/c103496_r48",
-          "shoComment": "",
-          "en": {
-            "title": "Wood Design Award 2026 gives its new education minister's prize to a timber building at Mukogawa Women's University",
-            "summary": "The top prizes of the Wood Design Award 2026, which honors buildings and products that make good use of wood, have been decided. The newly created Minister of Education Award went to a two-story timber building at Mukogawa Women's University.",
-            "body": [
-              "The Japan Wood Design Association has announced the top prizes, including the grand prizes, of the Wood Design Award 2026, which honors buildings, products and initiatives that use wood to solve social problems. This year, a new grand prize, the Minister of Education, Culture, Sports, Science and Technology Award, was added to the four existing minister's awards.",
-              "That new award went to the Project Building of the School of Environmental Symbiosis at Mukogawa Women's University. The two-story timber building, designed and supervised by Tohata Architects & Engineers and built by Obayashi Facilities, serves as a base for students' group work in classes. The jury praised the idea of using local timber and recycled ocean plastic to turn the whole building into a teaching tool for learning about resource circulation.",
-              "In addition, the Minister of Agriculture, Forestry and Fisheries Award went to the office of Kyowa Mokuzai. The jury praised its approach of consolidating scattered offices into a single building and promoting the value of wood from the workplace. The award ceremony and exhibition for the top prizes are scheduled at Eco-Pro, to be held at Tokyo Big Sight from December 2 to 4."
-            ],
-            "commentary": "When you think of a wooden building, you might picture a log cabin or a shrine. This time, the new grand prize went to a two-story timber university building. What won praise was turning the building itself into a teaching tool. The columns and beams use local wood, and it also takes in recycled plastic recovered from the ocean. Where does this material come from, and where does it go once it's used up? Students can check that with their own eyes every day while sitting in class. It's like the anatomical model in a school science room, only done with an entire building, right? Starting this year, the Minister of Education Award has joined the grand prizes. It reflects a move to judge how wood is used not only on design and environment but also on learning. About two-thirds of Japan's land is forest. The people using a building can explain for themselves why it uses wood. I think the more buildings like that there are, the further timber construction will spread.",
-            "briefing": [
-              "The Wood Design Award began in 2015, and this is its 12th edition. Entries for 2026 were accepted from June 22 to July 31, and the 235 winning entries were announced first, on October 9. The top prizes were chosen from among them in a final review.",
-              "Kyowa Mokuzai's office won jointly with AUM and Kenchiku Suzuki. Technologies such as an exterior finish that reuses wastewater from sawmilling were also part of what the jury assessed.",
-              "The winners also include mid- and high-rise timber in cities, such as KiGi AKIHABARA, a nine-story timber building in Tokyo's Akihabara district. Sumitomo Forestry announced that nine entries it was involved in won awards."
-            ],
-            "hojosen": [
-              {
-                "title": "Timber schools",
-                "body": "Japan's national government is promoting the use of wood in public buildings, and more school buildings and gyms are being built in timber. Beyond wood's warmth and its ability to regulate humidity suiting the places where children and students spend their days, it is also expected to help support local forestry."
-              },
-              {
-                "title": "More minister's awards",
-                "body": "In 2022, the Wood Design Award's grand prizes became a set of four minister's awards: agriculture, forestry and fisheries; economy, trade and industry; land, infrastructure, transport and tourism; and environment. The new education minister's award adds support for wood use from the education side as well."
-              }
-            ]
-          },
-          "namesEn": {
-            "建設通信新聞": "Kensetsu Tsushin Shimbun",
-            "日本ウッドデザイン協会（プレスリリース）": "Japan Wood Design Association (press release)",
-            "武庫川女子大学（公式）": "Mukogawa Women's University (official)"
-          }
         }
       ]
     }
