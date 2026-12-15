@@ -1,6 +1,145 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-16",
+      "date": "2026-12-16",
+      "weekday": "水",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-16-s1",
+          "number": 1,
+          "title": "長野の新合同庁舎A棟が完成し開庁式 気象台と総合通信局が入る「防災庁舎」に",
+          "summary": "長野市で国の9機関を一つの敷地に集める合同庁舎の建て替えで、A棟が完成し15日に開庁式。気象台と総合通信局が入り、災害対応の拠点になります。",
+          "body": [
+            "国土交通省関東地方整備局が長野市で建て替えを進めてきた「長野第1地方合同庁舎」のうち、A棟が完成し、12月15日に開庁式が開かれました。市内に分かれていた国の9つの機関を、同じ敷地に集める事業の一部です。前の合同庁舎は1966年に建てられ、老朽化が進んでいました。",
+            "A棟に入るのは、長野地方気象台と信越総合通信局です。気象台は1月、総合通信局は5月に引っ越す予定です。A棟は災害対応の拠点となる「防災庁舎」と位置づけられ、耐震性を高めたほか、停電に備えて地下に燃料タンクを備えています。",
+            "建物は鉄筋コンクリート造の地上6階建てで、延べ床面積は約5200㎡です。設計は東畑建築事務所、建築工事の施工は安藤ハザマが担当しました。敷地では今後、B棟と検察棟の整備が続きます。"
+          ],
+          "commentary": "大雨の夜、テレビの画面の端に出る「警報」の文字。見たことがありますよね。あの情報を出し続けるのが気象台です。だから気象台が入る建物は、大きな地震で揺れたあとも、街が停電したあとも、ふだん通り動いていなければいけません。今回のA棟が「防災庁舎」と呼ばれるのは、そのためなんです。耐震性を高めるのは、家でいえば柱や壁をひとまわり太く、強くしておくこと。地下の燃料タンクは、停電したときに自家発電を回すための、いわば非常食の備蓄です。もうひとつ僕が注目しているのは、電波の環境を守る総合通信局が同じ建物に入る点です。災害のときに情報を出す側と、その情報を届ける電波を見守る側が、同じ屋根の下にそろいます。古い庁舎が建ったのは1966年。60年ぶりの建て替えで、長野の防災の拠点が新しくなりました。",
+          "briefing": [
+            "関東地方整備局は、同じ敷地にA棟・B棟・検察棟の3棟を建て、長野市内の9つの官署を集約する計画で事業を進めてきました。今回完成したのは、その最初の1棟です。",
+            "2019年の事業評価の資料では、A棟は地上5階・延べ約5300㎡の計画でした。2024年の再評価の資料では、地上6階・延べ約5200㎡に変わっています。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91898"
+            },
+            {
+              "name": "SBC信越放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/6a27c76ec0883e29cf5489d467c9e0589c7c9add"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=190002"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "庁舎の耐震の格付け",
+              "body": "国の庁舎は、災害時に果たす役割に応じて、構造の耐震性能の目標がⅠ類・Ⅱ類・Ⅲ類に分けられています。災害対策の拠点となる施設が多いⅠ類では、建築基準法が求める強さの1.5倍を目安にします。同じ「役所の建物」でも、求められる強さは中身によって違うのです。"
+            },
+            {
+              "title": "合同庁舎という仕組み",
+              "body": "複数の国の出先機関を一つの建物や敷地に集める合同庁舎は、建て替えや維持管理の費用を抑え、窓口を一か所にまとめる狙いで全国に整備されてきました。高度成長期に建てられた庁舎の多くが、いま建て替えの時期を迎えています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261215de91898",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-16-s2",
+          "number": 2,
+          "title": "明治村の「帝国ホテル中央玄関」修理へクラファン ライト設計、10年で約7億円の計画",
+          "summary": "博物館明治村が、ライト設計の帝国ホテル中央玄関の修理費を募るクラウドファンディングを8日に開始。目標は2000万円で、来年2月末まで募集します。",
+          "body": [
+            "愛知県犬山市の博物館明治村は12月8日、フランク・ロイド・ライトが設計した「帝国ホテル中央玄関」の修理に向けたクラウドファンディングを、READYFORで始めました。目標額は2000万円で、募集は2027年2月28日までです。",
+            "帝国ホテル中央玄関は、東京・日比谷にあった旧帝国ホテル本館（通称ライト館）の玄関部分を、明治村に移築・復原したものです。移築から50年がたち、雨水がしみ込むことで部材の傷みが進んでいます。地上から見えない屋根や高い場所では、下地の劣化によって外壁の部材がはがれ落ちることも起きているといいます。",
+            "修理は2025年から10年間で総額約7億円を見込む計画で、今回の募集はその第一歩です。防水や板金などの雨水対策を2029年まで、外壁や擬石の左官補修を2027年まで、順に進める予定です。"
+          ],
+          "commentary": "皆さん、雨漏りというと、天井にしみが出るくらいのイメージじゃないですか。でも建物にとっての水は、もっと静かで手ごわい相手なんです。壁のすき間から入った水は、表面のタイルの裏側で、それを支える下地を少しずつ傷めます。表から見るときれいなのに、裏ではタイルをつなぎとめる力が弱っている。今回の明治村の説明でも、高い場所で外壁の部材がはがれ落ちる事態が起きているとしています。だから修理の計画は、見た目を整える前に、まず水を止めるところから始まります。防水と板金の工事が2029年まで続くのは、そのためです。10年で約7億円。名建築を残すというのは、一度直して終わりではなく、雨と付き合い続けることなんだと思います。",
+          "briefing": [
+            "集まったお金は、屋根や外壁、建具などの修理工事費と、手数料や返礼品の制作費などの諸経費に充てられます。",
+            "返礼品には、移築時の図面をデザインしたクリアファイルやトートバッグ、修理技術者による特別ガイドツアーなどがあります。貼り替えるスクラッチタイルに、寄付した人の名前を墨で書く返礼も用意されています。"
+          ],
+          "sources": [
+            {
+              "name": "博物館明治村（公式）",
+              "url": "https://www.meijimura.com/information/p22818/"
+            },
+            {
+              "name": "READYFOR",
+              "url": "https://readyfor.jp/projects/meijimura2026"
+            },
+            {
+              "name": "アーキテクチャーフォト",
+              "url": "https://architecturephoto.net/261384/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "震災を越えた玄関",
+              "body": "旧帝国ホテル本館は1923年に完成し、同じ年の関東大震災でも大きな被害を免れたことで知られます。その後、老朽化などを理由に1960年代末に取り壊され、玄関部分だけが明治村に移されました。"
+            },
+            {
+              "title": "寄付で守る名建築",
+              "body": "歴史的な建物の修理費を、クラウドファンディングで集める例は近年増えています。持ち主の負担だけでは賄いきれない費用を、建物のファンから少しずつ集める方法で、寄付をきっかけに実際に足を運ぶ人が増える効果も期待されています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "博物館明治村（公式）",
+          "sourceURL": "https://www.meijimura.com/information/p22818/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-16-s3",
+          "number": 3,
+          "title": "高知・仁淀川町の町道工事で予定価格漏えいの疑い 町職員ら2人を書類送検",
+          "summary": "災害復旧の町道工事の入札で、町職員が予定価格に当たる情報を業者側に漏らした疑い。高知県警が15日、官製談合防止法違反などの疑いで書類送検しました。",
+          "body": [
+            "高知県警は12月15日、仁淀川町が2025年に行った町道の災害復旧工事の入札をめぐり、町の職員と地元建設会社の社員の計2人を、官製談合防止法違反と公競売入札妨害の疑いで書類送検しました。職員が、予定価格に当たる工事価格の情報を、入札に参加した3社のうち1社の関係者に事前に漏らした疑いが持たれています。",
+            "報道によると、この社員の会社が代表を務める共同企業体（JV）が、最低制限価格と同じ額で落札しました。その後、町の積算に誤りが見つかり、落札は取り消されています。この入札については、町議会が県警に告発していました。",
+            "県警は、当時の町長は情報の漏えいに関わっていないと判断しています。2人の認否や処分についての意見は明らかにしていません。片岡信博町長は住民に謝罪し、入札の体制を見直す考えを示しました。"
+          ],
+          "commentary": "公共工事の入札では、役所が「この工事にはここまで払える」という上限の額を決めます。これが予定価格です。さらに、安すぎる値段で受注して品質が落ちないよう、下限となる「最低制限価格」も置かれます。入札する会社は、自分たちの積算と経験をもとに、その間のどこかに札を入れます。テストでいえば、正解の範囲を知らされないまま答えを書く状態です。今回は、その範囲につながる情報が、1社にだけ渡った疑いが持たれています。落札額は、最低制限価格と同じ額でした。小さな町では、工事を担当する職員が少なく、地元の業者とも顔見知り、ということが珍しくありません。だからこそ、情報に触れる人を限り、記録を残す仕組みが要るんだと思います。小さな自治体の入札を、誰がどうやって見守るのか。皆さんはどう考えますか。",
+          "briefing": [
+            "容疑の対象となったのは、2025年8月に行われた入札です。参加したのは3社でした。",
+            "書類送検は、警察が捜査の結果を検察に送る手続きです。起訴するかどうかは、これから検察が判断します。"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞（共同通信）",
+              "url": "https://www.tokyo-np.co.jp/article/535020"
+            },
+            {
+              "name": "RKC高知放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/ed35525a08dab4ccaabf332bf923542422603c70"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "官製談合防止法",
+              "body": "発注する役所の職員が入札談合に関わることを防ぐための法律で、2003年に施行されました。2007年に施行された改正で、職員が予定価格などの秘密を漏らして入札の公正を害した場合にも、刑事罰が科されるようになりました。"
+            },
+            {
+              "title": "小さな町の入札",
+              "body": "人口の少ない町村では、技術系の職員が数人しかいないことも珍しくありません。積算から入札の管理までを少人数で担うため、電子入札の導入や予定価格の事後公表など、情報が漏れにくい仕組みづくりが各地で進められています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東京新聞（共同通信）",
+          "sourceURL": "https://www.tokyo-np.co.jp/article/535020",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-15",
       "date": "2026-12-15",
       "weekday": "火",
@@ -7140,257 +7279,6 @@
           "imageLicenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-17-s3",
           "imageCaption": "名護市庁舎（2009年撮影）"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-16",
-      "date": "2026-11-16",
-      "weekday": "月",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-16-s1",
-          "number": 1,
-          "title": "輪島「朝市通り」に地震後初の建物が完成 焼け跡に木造2階建ての店舗兼住宅",
-          "summary": "能登半島地震の大火で焼けた輪島市の朝市通りで11月13日、地震後初めて建物が完成しました。輪島塗の店の店舗兼住宅で、来春の営業再開をめざします。",
-          "body": [
-            "2024年1月の能登半島地震のあとに起きた大規模な火災で、一帯が焼失した石川県輪島市の「朝市通り」で11月13日、地震後初めてとなる建物が完成しました。施工業者から店主に鍵が引き渡され、更地が続いていた一帯に、ようやく1棟目の建物が立ち上がりました。",
-            "完成したのは、輪島塗を販売する店の店舗兼住宅です。木造2階建てで、焼失前に店があったのと同じ場所に建てられました。店は来年春ごろの営業再開をめざして準備を進めるということです。",
-            "朝市通りの周辺では、輪島市が土地区画整理事業を進めており、道路などを整えながら建物を再建できる区域を広げてきました。今回の完成は、焼け跡の街が建物の再建という段階に入ったことを示す一歩になります。"
-          ],
-          "commentary": "焼け跡に、木の柱が立ち、屋根がかかり、玄関に鍵が付く。家を建てるときには当たり前の順番ですが、朝市通りでは地震から2年10か月あまり、この順番が一度も最後まで進みませんでした。なぜこんなに時間がかかるのか、と思う人も多いですよね。理由の一つが区画整理なんです。燃えた街をそのまま建て直すと、狭い道や行き止まりも元通りになってしまう。そこで先に道路と敷地の線を引き直す。将棋で言えば、駒を並べる前に盤のマス目を描き直すような作業です。マス目が決まらないと、誰も駒を置けません。実は、その間に土地を手放した人もいると報じられています。だからこそ、1軒目が建つことには数字以上の意味があると思うんです。隣に誰も戻ってこない場所に店を開くのは勇気が要りますから。今回、更地の通りに建った建物は、まだ1棟です。",
-          "briefing": [
-            "火災では朝市通り周辺の約240棟が焼けたと報じられています。今回の建物は、更地になっていた一帯で初めて完成した建物です。",
-            "輪島市が進める土地区画整理事業の区域は約5ヘクタールです。一部の区域から順に建物を再建できる状態にしてきました。",
-            "近くの本町通りでは、フードコートなどが入る平屋の商業施設が来年春の開業に向けて工事を進めていると報じられています。店舗兼住宅の営業再開も、この時期に合わせる考えです。"
-          ],
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261113de75628"
-            },
-            {
-              "name": "東京新聞（共同通信）",
-              "url": "https://www.tokyo-np.co.jp/article/527973"
-            },
-            {
-              "name": "石川テレビ（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/46792150f90b471193de3a17e397fdd778f7798b"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "区画整理という選択",
-              "body": "大火のあと、元の敷地に元の形で建て直すと、狭い道や消防車の入りにくい路地も残ってしまいます。区画整理は道路を広げ、敷地の形を整えてから再建に進む手法で、時間はかかる代わりに燃えにくく逃げやすい街をつくれます。阪神・淡路大震災の被災地でも各地で使われました。"
-            },
-            {
-              "title": "再建の担い手の問題",
-              "body": "区画整理を待つ間に、再建をあきらめて土地を手放す地権者も出ています。器となる街が整っても、そこで商売を続ける人がいなければ通りはにぎわいを取り戻せません。最初の1軒が建つことは、ほかの地権者が再建を判断する材料にもなります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "NHK",
-          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261113de75628",
-          "shoComment": "",
-          "en": {
-            "title": "First building since the 2024 Noto earthquake is completed on Wajima's fire-razed morning market street",
-            "summary": "On November 13, the first building since the earthquake was completed on the Asaichi-dori morning market street in Wajima, Ishikawa Prefecture, which burned in a huge fire after the 2024 Noto Peninsula earthquake. The two-story timber shop-house belongs to a Wajima lacquerware shop that aims to reopen next spring.",
-            "body": [
-              "On November 13, the first building since the earthquake was completed on Asaichi-dori, the morning market street of Wajima, a city in Ishikawa Prefecture on the Sea of Japan coast. The whole area burned in a large fire that broke out after the Noto Peninsula earthquake in January 2024. The builder handed the keys to the owner, and the first building now stands in a district that had been left as vacant lots.",
-              "The new building is a shop-house for a store that sells Wajima-nuri, the lacquerware the city is famous for. It is a two-story timber building, built on the same spot where the store stood before the fire. The store is preparing to reopen around next spring.",
-              "Around the market street, the city of Wajima is carrying out a land readjustment project, a Japanese method of redrawing roads and plot boundaries before rebuilding, and has been expanding the areas where buildings can go up as roads and other infrastructure are put in place. The completion marks a step showing that the burned-out district has entered the stage of rebuilding."
-            ],
-            "commentary": "On the burned ground, timber columns go up, a roof goes on, and a lock goes on the front door. That's the ordinary order of building a house. But on Asaichi-dori, in the two years and ten-plus months since the earthquake, that order never once ran all the way to the end. Plenty of people must wonder why it takes so long, right? One reason is land readjustment. If you rebuild a burned district exactly as it was, the narrow streets and dead ends come back too. So first you redraw the lines of the roads and the plots. In shogi, Japanese chess, it's like redrawing the squares on the board before setting out the pieces. Until the squares are fixed, nobody can place a piece. In fact, it's been reported that some people sold their land during that wait. That's why I think the first building means more than the number suggests. Opening a shop in a place where no neighbor has come back takes courage. For now, on this street of empty lots, there is still just one building.",
-            "briefing": [
-              "About 240 buildings around the market street were reported burned in the fire. This is the first building completed in the area that had become vacant lots.",
-              "The land readjustment project the city is running covers about 5 hectares (12 acres). The city has been making the area ready for rebuilding one section at a time.",
-              "On nearby Honmachi-dori, construction is reportedly underway on single-story commercial buildings with a food court and more, set to open next spring. The shop-house plans to time its reopening to match."
-            ],
-            "hojosen": [
-              {
-                "title": "Choosing land readjustment",
-                "body": "After a big fire, rebuilding the same shapes on the same plots would also bring back narrow streets and alleys that fire engines struggle to enter. Land readjustment widens roads and reshapes plots before rebuilding begins. It takes longer, but it produces a district that burns less easily and is easier to escape from. It was used in many areas hit by the Great Hanshin-Awaji earthquake around Kobe."
-              },
-              {
-                "title": "Who will rebuild",
-                "body": "While waiting for land readjustment, some landowners have given up on rebuilding and sold their land. Even once the district is laid out, the street won't regain its bustle without people who keep doing business there. The first building going up also gives other landowners something to weigh when deciding whether to rebuild."
-              }
-            ]
-          },
-          "imagePrompt": "A newly built two-story wooden shop-house with fresh cedar siding standing on a street in a quiet Japanese coastal town, surrounded by cleared empty lots where buildings used to be, gravel ground, overcast autumn sky, a few utility poles.",
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-16/s1.jpg",
-          "imageCredit": "写真：Hurohukidaikon／CC BY 4.0・切り抜き",
-          "imageKind": "commons",
-          "namesEn": {
-            "東京新聞（共同通信）": "Tokyo Shimbun (Kyodo News)",
-            "石川テレビ（Yahoo!ニュース）": "Ishikawa TV (Yahoo! News)"
-          },
-          "imageCreditEn": "Photo: Hurohukidaikon / CC BY 4.0 (Wikimedia Commons, cropped)",
-          "imageSource": "Hurohukidaikon",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:R6_noto_earthquake_wajima_burned-out-asaichi-area_2024-02-17_13.jpg",
-          "imageLicense": "CC BY 4.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by/4.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-16-s1",
-          "imageCaption": "輪島朝市通り（2024年撮影）"
-        },
-        {
-          "id": "issue-2026-11-16-s2",
-          "number": 2,
-          "title": "米ニューヨークで3階建ての建物が隣の工事現場に崩落 子ども2人を含む8人が死亡",
-          "summary": "ニューヨーク市ブルックリンで11月11日、3階建ての建物が崩れ、子ども2人を含む8人が亡くなりました。隣の敷地では地面を掘る工事が行われていました。",
-          "body": [
-            "アメリカ・ニューヨーク市ブルックリンのフラットブッシュ地区で11月11日、3階建ての建物が崩れ落ちました。建物は通りに沿って壁を接して並ぶ建物の一つで、隣の敷地で行われていた工事の掘削穴に向かって崩れたと報じられています。",
-            "米メディアによると、子ども2人を含む8人が死亡し、17人以上がけがをしました。生存者の捜索は翌12日に終わり、その後は重機によるがれきの撤去が始まっています。",
-            "崩落の原因はまだ特定されていません。ニューヨーク市は、隣の工事現場での掘削や、掘削の際に周りの地盤や建物を支える工事が崩落に関係したかどうかを中心に調べています。近隣の住民からは、事故の前から工事の振動を感じていたという声も出ています。"
-          ],
-          "commentary": "壁を接して建物が並ぶ通りで、隣の土地に大きな穴が掘られていた。今回の崩落は、その状況で起きました。原因は調査中で、断定できることはまだありません。ただ、建築の世界には、穴を掘る工事ならではの怖さがあるんです。地面を掘ると、隣の建物を横から支えていた土がなくなります。砂場で山の横を掘ると、山が穴のほうへ崩れてくるのと同じ理屈です。それを防ぐために、掘る前に鉄の板や杭で壁をつくり、周りの土が動かないように押さえる。これを山留めと呼びます。日本の都市部でも、隣の建物と数十センチしか離れていない敷地で地下を掘る工事は珍しくありません。だから山留めの計画と、工事中に周りの建物が傾いていないかを測り続ける管理が欠かせないんです。亡くなった8人のうち2人は子どもでした。見えない地面の下の安全が、すぐ隣で暮らす人の命を支えている。そのことを改めて考えさせられる事故だと思います。",
-          "briefing": [
-            "ニューヨーク市建築局は、崩れた建物の隣の工事現場に工事の全面停止を命じました。市長は、市の調査を徹底的で包括的なものにすると述べています。",
-            "隣の工事現場では今年3月にも、市が解体工事の中止を命じていたと米メディアが報じています。市は、その際の違反は是正され、命令は解除されていたと説明しています。",
-            "崩れた建物はフラットブッシュ・アベニュー1321番地にありました。隣の敷地では、掘削と基礎工事の許可を得て工事が進められていたと報じられています。"
-          ],
-          "sources": [
-            {
-              "name": "ENR",
-              "url": "https://www.enr.com/articles/64269-eight-dead-18-injured-in-brooklyn-building-collapse-next-to-construction-site"
-            },
-            {
-              "name": "CBS New York",
-              "url": "https://www.cbsnews.com/newyork/news/building-collapse-nyc-brooklyn-flatbush-rescue-operation/"
-            },
-            {
-              "name": "Brooklyn Paper",
-              "url": "https://www.brooklynpaper.com/bk-building-collapse-construction-site-investigation/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "日本の山留めルール",
-              "body": "日本では建築基準法の施行令で、地面を掘る工事では山留めを設けるなどして、周りの地盤の崩れや隣の建物への危害を防ぐよう定めています。深い掘削では、工事中に周辺の地盤や建物の動きを計測しながら進めるのが一般的です。"
-            },
-            {
-              "title": "密集市街地の工事",
-              "body": "建物が壁を接して並ぶ街では、1棟の建て替えが両隣の建物に直接影響します。古い建物ほど基礎が浅かったり、隣の建物にもたれ合うように建っていたりするため、隣地の掘削に弱いとされます。東京や大阪の下町でも同じ構図の現場は少なくありません。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "ENR",
-          "sourceURL": "https://www.enr.com/articles/64269-eight-dead-18-injured-in-brooklyn-building-collapse-next-to-construction-site",
-          "shoComment": "",
-          "en": {
-            "title": "Three-story building in New York collapses into a neighboring construction site, killing eight including two children",
-            "summary": "On November 11, a three-story building in Brooklyn, New York City, collapsed, killing eight people including two children. Excavation work was underway on the lot next door.",
-            "body": [
-              "On November 11, a three-story building collapsed in the Flatbush neighborhood of Brooklyn, New York City. The building was one of a row of buildings standing wall to wall along the street, and it was reported to have fallen toward the excavation pit of a construction project on the neighboring lot.",
-              "According to U.S. media, eight people died, including two children, and 17 or more were injured. The search for survivors ended the next day, November 12, and the removal of debris with heavy machinery has since begun.",
-              "The cause of the collapse has not yet been determined. New York City is focusing its investigation on whether the excavation at the neighboring site, and the work to support the surrounding ground and buildings during the excavation, played a role. Neighbors have also said they felt vibrations from the construction even before the collapse."
-            ],
-            "commentary": "On a street of buildings standing wall to wall, a big hole had been dug on the lot next door. That is the situation in which this collapse happened. The cause is still under investigation, and nothing can be stated for certain yet. But in building, there is a particular danger that comes with digging. When you dig into the ground, you remove the soil that was holding up the building next door from the side. It's the same logic as a sandbox: dig beside a mound of sand, and the mound slides into the hole. To prevent this, before digging you build a wall of steel sheets or piles to keep the surrounding soil from moving. That's called earth retention, or shoring. In Japanese cities too, digging a basement on a lot just tens of centimeters from the neighboring building is not unusual. That's why a shoring plan, and constant monitoring during construction to check that surrounding buildings aren't tilting, are essential. Two of the eight people who died were children. The unseen safety below the ground supports the lives of the people living right next door. I think this accident makes us think about that again.",
-            "briefing": [
-              "The New York City Department of Buildings ordered a full stop to work at the construction site next to the collapsed building. The mayor said the city's investigation will be thorough and comprehensive.",
-              "U.S. media report that in March this year the city had also ordered a halt to demolition work at the neighboring site. The city says the violations at that time were corrected and the order was lifted.",
-              "The collapsed building stood at 1321 Flatbush Avenue. Work on the neighboring lot was reportedly proceeding under permits for excavation and foundation work."
-            ],
-            "hojosen": [
-              {
-                "title": "Japan's shoring rules",
-                "body": "In Japan, the enforcement order of the Building Standards Act requires that excavation work include measures such as earth retention to prevent the surrounding ground from collapsing and to keep neighboring buildings from harm. For deep excavations, it is standard practice to keep measuring movement in the surrounding ground and buildings while work proceeds."
-              },
-              {
-                "title": "Building in dense districts",
-                "body": "In neighborhoods where buildings stand wall to wall, rebuilding one building directly affects the buildings on either side. Older buildings in particular often have shallow foundations or lean on their neighbors, which is said to make them vulnerable to excavation next door. Plenty of sites in the older districts of Tokyo and Osaka share the same setup."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/sky/overcast.jpg",
-          "imageCredit": "画像はイメージ",
-          "imageKind": "sky",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-16-s2"
-        },
-        {
-          "id": "issue-2026-11-16-s3",
-          "number": 3,
-          "title": "竹中工務店ら、環境にやさしい建材を探せる検索システム 1万点超の環境データを公開",
-          "summary": "竹中工務店とDesignFuture Japanが、循環型・低炭素の建材を探せる検索システム「CLCS」を共同開発。1万点超の建材の環境データを公開しました。",
-          "body": [
-            "竹中工務店と、建材選びのプラットフォーム「Material Bank Japan」を運営するDesignFuture Japanは、環境に配慮した建材を設計者が検索できる「サーキュラー・低炭素建材利活用システム（CLCS）」を共同開発したと11月13日に発表しました。",
-            "CLCSは、建材メーカーがこれまで一般に公開してこなかった環境性能の情報を集めて、Material Bank Japanに載せる仕組みです。資源をどれだけ循環させているか（サーキュラー性）や、製品をつくって現場に届けるまでに出るCO2（アップフロントカーボン）などを比べられ、設計者が施主や開発事業者に環境配慮型の建材を提案しやすくなります。集めた情報は1万点を超えました。",
-            "開発の背景には、建物が一生のうちに出すCO2を評価する国の制度が2028年に始まる予定であることがあります。設計の早い段階から、建材ごとの環境性能を数字で比べられる環境を整えるのが狙いです。"
-          ],
-          "commentary": "1万点。CLCSに環境データが集まった建材の数です。床材、壁材、天井材。設計者は1つの建物で何百もの建材を選びます。ところが、その建材が何からできていて、つくるときにどれだけCO2を出したのかは、これまでほとんど比べようがなかったんです。スーパーの食品なら、裏の成分表示を見れば中身がわかりますよね。建材には、その裏ラベルにあたる情報がそろっていなかった。CLCSは、メーカーに一つずつ聞き取って、その裏ラベルを集めた仕組みだと考えるとわかりやすいと思います。背景にあるのは2028年に始まる予定の制度です。建物が建ってから壊されるまでに出すCO2を数える時代になると、建材の選び方そのものが設計の腕の見せどころになります。ただ、データがそろっても、少し高い環境配慮型の建材を選ぶかどうかは施主のお財布次第です。その差額を誰が払うのか、皆さんはどう思いますか。",
-          "briefing": [
-            "評価のものさしは、竹中工務店とDesignFuture Japanが2025年に策定した「サーキュラー建材」の共通評価基準がもとになっています。建材をつくるときの循環型資源の使用率と、廃棄するときの資源の再利用率という2つの指標で評価します。",
-            "CLCSのプロジェクトは、11月18日から20日まで東京で開かれるインテリア見本市「JAPANTEX2026」に出展します。会場ではゼネコンや設計事務所、省庁の関係者が登壇するプログラムも予定されています。",
-            "システムはMaterial Bank Japanの会員であれば無料で使えると報じられています。"
-          ],
-          "sources": [
-            {
-              "name": "竹中工務店（公式）",
-              "url": "https://www.takenaka.co.jp/"
-            },
-            {
-              "name": "DesignFuture Japan（PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000029.000107872.html"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189338"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "運用時から建設時へ",
-              "body": "建物のCO2削減は、これまで断熱や省エネ設備など、建ったあとに使うエネルギーを減らす取り組みが中心でした。省エネが進むほど、建材の製造や運搬、工事で出るCO2の割合が目立つようになり、欧州では建設時のCO2を規制する国も出ています。"
-            },
-            {
-              "title": "データ整備が出発点",
-              "body": "建物全体のCO2を計算するには、建材ごとの排出量のデータが欠かせません。日本では製品ごとのデータがまだ少なく、平均的な値で計算せざるを得ない場面が多いとされます。メーカーが自社製品の数値を出すかどうかが、制度の実効性を左右します。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "竹中工務店（公式）",
-          "sourceURL": "https://www.takenaka.co.jp/",
-          "shoComment": "",
-          "en": {
-            "title": "Takenaka and partners launch a green building materials search tool with data on 10,000+ products",
-            "summary": "Takenaka Corporation and DesignFuture Japan have jointly developed CLCS, a search system that lets designers find circular and low-carbon building materials. Environmental data on more than 10,000 building products has been made public.",
-            "body": [
-              "Takenaka Corporation, one of Japan's five largest general contractors, and DesignFuture Japan, which runs Material Bank Japan, a platform for choosing building materials, announced on November 13 that they have jointly developed the Circular and Low-Carbon Building Materials Utilization System (CLCS), which lets designers search for environmentally friendly building materials.",
-              "CLCS gathers environmental performance information that building material makers had not previously made public and posts it on Material Bank Japan. It lets users compare how much a product keeps resources in circulation (circularity) and the CO2 emitted in making a product and delivering it to the site (upfront carbon), making it easier for designers to propose environmentally friendly materials to clients and developers. The information collected has passed 10,000 products.",
-              "Behind the development is a national system for assessing the CO2 a building emits over its entire life, which is scheduled to start in 2028. The aim is to let designers compare the environmental performance of each material in numbers from the early stages of design."
-            ],
-            "commentary": "10,000. That's the number of building products whose environmental data has been gathered in CLCS. Flooring, wall materials, ceiling materials. A designer chooses hundreds of materials for a single building. Yet what a material is made of, and how much CO2 was emitted in making it, has until now been almost impossible to compare. With food at the supermarket, you can flip it over and read the label on the back to see what's inside, right? Building materials didn't have the equivalent of that back label. I think the easiest way to understand CLCS is as a system that gathered those back labels by asking the makers one by one. Behind it is a system scheduled to start in 2028. Once we're in an era of counting the CO2 a building emits from construction to demolition, the way you choose materials becomes a real chance for designers to show their skill. But even with the data in place, whether a client picks the slightly pricier green material comes down to the client's wallet. Who should pay that difference? What do you think?",
-            "briefing": [
-              "The yardstick is based on a common evaluation standard for circular building materials that Takenaka and DesignFuture Japan drew up in 2025. It rates materials on two indicators: the share of circular resources used in manufacturing and the rate at which resources are reused at disposal.",
-              "The CLCS project will exhibit at JAPANTEX2026, an interior trade fair held in Tokyo from November 18 to 20. Programs with speakers from general contractors, design firms and government ministries are also planned at the venue.",
-              "The system is reported to be free to use for members of Material Bank Japan."
-            ],
-            "hojosen": [
-              {
-                "title": "From operation to construction",
-                "body": "Cutting CO2 from buildings has mostly meant reducing the energy used after a building is finished, through insulation and energy-saving equipment. The further energy efficiency improves, the larger the share of CO2 from making and transporting materials and from construction becomes, and some countries in Europe now regulate construction-stage CO2."
-              },
-              {
-                "title": "Data comes first",
-                "body": "Calculating a whole building's CO2 requires emissions data for each material. In Japan, product-specific data is still scarce, and calculations often have to rely on average values. Whether makers publish figures for their own products will decide how effective the system can be."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-16/s3.jpg",
-          "imageCredit": "画像：DesignFuture Japan株式会社（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "DesignFuture Japan株式会社",
-          "namesEn": {
-            "DesignFuture Japan株式会社": "DesignFuture Japan Inc.",
-            "DesignFuture Japan（PR TIMES）": "DesignFuture Japan (PR TIMES)",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun",
-            "竹中工務店（公式）": "Takenaka Corporation (official)"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-16-s3"
         }
       ]
     }
