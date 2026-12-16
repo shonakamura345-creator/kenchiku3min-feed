@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-17",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-17-s1",
+          "number": 1,
+          "title": "善光寺、国宝の本堂で「令和の大修理」へ 約3600㎡の檜皮ぶき屋根をふき替え",
+          "summary": "長野市の善光寺が、国宝の本堂の屋根をふき替える「令和の大修理」を始めると発表。来年の御開帳のあとに調査を始め、費用や工期を決めていきます。",
+          "body": [
+            "長野市の善光寺は12月16日、国宝の本堂で「令和の大修理」に取り組むと発表しました。屋根の傷みが進み、このままでは建物本体にも被害が及ぶおそれがあるためです。同じ日、寺の幹部が長野県の阿部守一知事と長野市の荻原健司市長を訪ね、事業への協力を求めました。",
+            "修理の中心は、本堂の屋根のふき替えです。本堂の屋根はヒノキの樹皮を重ねた檜皮（ひわだ）ぶきで、広さは約3600㎡と国内最大級です。あわせて耐震のための設備を新しくするなど、防災対策も強めます。",
+            "本格的な修理は、1984〜89年の「昭和の大修理」以来です。寺は2027年春の御開帳が終わったあとに、予算の規模や工期を見極めるための調査を始めます。費用はまだ決まっていませんが、前回を大きく上回る見通しです。"
+          ],
+          "commentary": "約3600㎡。善光寺本堂の屋根の広さです。テニスコートにすると、およそ14面分。これが全部、ヒノキの木の皮でできています。檜皮ぶきは、薄くはいだ皮を少しずつずらして重ね、竹の釘で留めていく屋根なんです。瓦や金属と違って植物なので、雨と日差しを受けるうちに、少しずつやせていきます。屋根は、建物にとっての傘です。傘が傷めば、濡れるのは中の柱や梁。木でできた本堂にとっては、骨組みが湿っていくのと同じことなんです。だから寺は、傷みが建物本体に届く前に動くことを選びました。前回の昭和の大修理は6年がかりで、費用は約14億円。今回はまず、来年の御開帳のあとに調査から入ります。前回の大修理が終わったのは1989年。ちょうど平成が始まった年でした。",
+          "briefing": [
+            "現在の本堂は1707年に再建された建物で、国宝に指定されています。檜皮ぶきの屋根としては国内最大級の広さです。",
+            "前回の「昭和の大修理」は1984年から89年までの6年間にわたって行われ、事業費は約14億円でした。今回の費用は未定ですが、これを大きく上回る見通しと報じられています。",
+            "今後の流れとして、2027年の御開帳のあとに予算規模や工期を決めるための調査に着手し、2028〜29年度にかけて工期や総工費などの詳細を固めていく見通しです。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92493"
+            },
+            {
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/d39faeb208daeef4c28186a4bddd01dd8349fddb"
+            },
+            {
+              "name": "テレビ信州（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/17a5187b8d14161082cb6c2182dd6cf2874ffe2d"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "檜皮ぶきと職人",
+              "body": "檜皮ぶきは、生きているヒノキの木から樹皮だけをはいで材料にする、日本独自の屋根のつくり方です。木を切らずに皮を採るため、採取にも、ふく作業にも専門の職人が要ります。大きな文化財の修理が重なると、材料と職人の確保そのものが課題になります。"
+            },
+            {
+              "title": "費用が膨らむ文化財修理",
+              "body": "文化財の修理は、足場をかけて解体してみて初めて傷みの全体が分かることが多く、途中で費用や工期が増えがちです。12月16日には鳥取市も、修理中の重要文化財・仁風閣で想定外の損傷が見つかったとして、事業費を大幅に増やす方針を示しました。調査に時間をかけてから本工事に入る善光寺の進め方には、こうした事情があります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261216de92493",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-17-s2",
+          "number": 2,
+          "title": "石綿労災の事業所、過去最多の1330カ所を公表 認定は1396人、建設業が6割超",
+          "summary": "厚生労働省が、アスベストで労災認定を受けた人が働いていた事業所1330カ所を公表しました。年度ごとの集計を始めて以来最多で、建設業が多くを占めます。",
+          "body": [
+            "厚生労働省は12月16日、2025年度にアスベスト（石綿）による病気で労災認定などを受けた人が働いていた事業所を公表しました。対象は全国1330の事業所で、このうち1046カ所は初めて名前が載りました。年度ごとの集計を始めて以来、最も多い数です。",
+            "2025年度に石綿による病気で労災認定を受けた人は、石綿肺を含めて1396人でした。前の年度より増え、1000人を超えるのは15年連続です。業種別では建設業が最も多く、認定の6割を超えています。",
+            "公表の目的は、かつてその事業所で働いていた人に、自分も石綿を吸ったかもしれないと気づいてもらい、健康診断などにつなげることです。厚労省の担当者は、石綿を吸ってから長い年月を経て発症する人が多かったことが、増加につながったとみています。"
+          ],
+          "commentary": "1330。厚生労働省がきのう名前を公表した事業所の数です。石綿は、天然の鉱物からとれるとても細い繊維です。燃えにくく安かったので、昔の建物の吹き付けや天井の板、床材などに広く使われました。やっかいなのは、吸い込んでもその場では何も起きないことなんです。煙を吸えばすぐ咳が出ますよね。石綿はそうではなく、数十年たってから中皮腫や肺がんとして現れます。いま認定されている人の多くは、ずっと前の現場で吸い込んだ人たちです。では過去の話かというと、そうでもありません。石綿を使った建物は今も各地に残っていて、これから次々に解体や改修の時期を迎えます。認定の6割超が建設業という数字は、そのまま現場の重さです。古い建物を壊すときの安全のコストを、誰がどこまで負担するのか。皆さんはどう考えますか。",
+          "briefing": [
+            "2025年度に新たに名前が公表された事業所は1046カ所で、残りは過去に公表済みの事業所です。対象には、労災認定に加えて、時効で労災保険の請求権がなくなった遺族向けの「特別遺族給付金」の支給が決まったケースも含まれ、その支給決定は133件でした。",
+            "石綿肺を除く労災認定は1346人で、前の年度より18.1%増えました。病気別の速報値では、中皮腫と肺がんが大半を占めています。",
+            "業種別では建設業が最も多く、労災認定と特別遺族給付金のいずれでも6割を超えました。"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省（公式）",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77975.html"
+            },
+            {
+              "name": "朝日新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/66d496a4538919ba7461a8696e4631c638d3959a"
+            },
+            {
+              "name": "東奥日報",
+              "url": "https://www.toonippo.co.jp/articles/-/2425668"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "使用禁止と解体のピーク",
+              "body": "日本では石綿の製造や使用が段階的に禁止され、2006年にほぼ全面的に禁止されました。ただ、それより前に建てられた建物には今も石綿を含む建材が残っています。そうした建物の解体は、これから本格化するとみられています。"
+            },
+            {
+              "title": "規制は解体現場へ",
+              "body": "近年の法改正で、一定規模以上の解体や改修では、工事の前に石綿の有無を調べ、結果を行政に報告することが義務づけられました。調査を行う人にも資格が求められるようになり、病気を「出さない」ための対策の主役は、建物を壊す現場に移っています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "厚生労働省（公式）",
+          "sourceURL": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-17-s3",
+          "number": 3,
+          "title": "原宿駅の旧駅舎を再現した商業施設、27年4月開業へ 風見鶏や時計も復活、平田晃久氏が監修",
+          "summary": "JR東日本が、原宿駅の旧駅舎跡地に建てている商業施設を2027年4月に開業すると発表。大正時代の駅舎の外観を再現し、ルミネが運営します。",
+          "body": [
+            "JR東日本は12月15日、原宿駅の旧駅舎があった場所に建設中の商業施設を、2027年4月に開業すると発表しました。運営はルミネで、5店舗が入る予定です。当初は2026年冬の開業を見込んでいましたが、来春にずれ込みました。",
+            "建物は地下1階・地上4階建てで、延べ床面積は約1170㎡です。1924年に建てられた旧駅舎の外観をできる限り再現し、かつての駅舎にあった風見鶏や駅名標、時計も再び取り付けます。外壁の意匠の復元には、神社仏閣を手がける宮大工の技術支援を受けています。",
+            "設計はJR東日本建築設計、デザイン監修は平田晃久建築設計事務所、施工は東急建設が担当しています。施設名はまだ発表されていません。"
+          ],
+          "commentary": "原宿駅といえば、三角屋根と尖塔のある、絵本に出てきそうな駅舎を思い浮かべる人も多いんじゃないですか。あの駅舎は、柱や梁を外に見せて、そのすき間を壁で埋めるハーフティンバーという様式に倣ったデザインでした。白いケーキに、チョコの線で模様を描いたような見た目です。今回の建物は新しく建てるもので、地下1階・地上4階。中身は今の商業施設ですが、外側の姿を大正の駅舎に寄せます。風見鶏、駅名標、時計まで戻ってくるんです。面白いのは、外壁の再現に宮大工の技術を借りている点です。お寺や神社を直してきた職人さんの手わざを、駅舎の顔づくりに生かす。写真で覚えている姿と、目の前の建物のズレを小さくするための工夫だと思います。古い建物をそのまま残すことはできなくても、街の目印は残せる。そういう選択肢が増えてきたんだと思います。",
+          "briefing": [
+            "旧駅舎跡地の開発は、当初2026年冬の開業を予定していました。今回の発表で、開業は2027年4月に変わりました。",
+            "施設には5店舗が入る予定ですが、具体的な出店店舗や施設名は今後発表されます。",
+            "デザイン監修の平田晃久建築設計事務所は、2024年の計画公表の段階から、旧駅舎の外観再現を含む施設のデザインに関わっています。"
+          ],
+          "sources": [
+            {
+              "name": "シブヤ経済新聞",
+              "url": "https://www.shibukei.com/headline/20363"
+            },
+            {
+              "name": "流通ニュース",
+              "url": "https://www.ryutsuu.biz/store/s121673.html"
+            },
+            {
+              "name": "鉄道コム",
+              "url": "https://www.tetsudo.com/news/4339/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "「再現」という選択",
+              "body": "歴史ある建物の跡地で、外観だけを新しい建物で再現する手法は各地で見られます。東京駅丸の内駅舎のように元の建物を保存・復原する例とは違い、新築なので耐震や防火の基準を今のルールで満たしやすい一方、「本物ではない」という声も上がりやすい手法です。"
+            },
+            {
+              "title": "駅前の記憶をどう継ぐか",
+              "body": "駅舎は毎日多くの人が目にするため、街の顔として記憶に残りやすい建物です。建て替えのたびに、どこまで昔の姿を引き継ぐかが議論になります。新宿アルタ跡地の計画で大型ビジョンを継承するように、建物ではなく「目印の役割」を引き継ぐ例も増えています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "シブヤ経済新聞",
+          "sourceURL": "https://www.shibukei.com/headline/20363",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-16",
       "date": "2026-12-16",
       "weekday": "水",
@@ -7131,262 +7277,6 @@
             "株式会社Staple": "Staple, Inc."
           },
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-18-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-17",
-      "date": "2026-11-17",
-      "weekday": "火",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-17-s1",
-          "number": 1,
-          "title": "首里城正殿の復元が完成、内部を報道公開 焼失から7年、23日正午から一般公開へ",
-          "summary": "2019年の火災で焼失した那覇市の首里城正殿の復元が完成し、内部が報道陣に公開されました。22日の完成式を経て、23日正午から一般公開されます。",
-          "body": [
-            "2019年10月の火災で焼失した那覇市の首里城正殿について、復元工事を終えた内部が16日までに報道関係者に公開されました。国が進めてきた「令和の復元」で、22日に政府主催の完成式が開かれたあと、23日の正午から一般公開が始まります。",
-            "今回の復元では、前回の焼失の教訓を踏まえて防火対策が強化されました。正殿にはスプリンクラーや炎を感知する機器が新たに設けられ、公園の外から水を送り込める連結送水管も正殿の周りに整備されています。",
-            "正殿の内部の観覧は、混雑を避けるため日時を指定した事前予約制になります。有料区域の入場料も、23日の入場分から改定されます。"
-          ],
-          "commentary": "赤い正殿が夜空の下で燃え落ちる映像。2019年の秋、テレビで見た人も多いと思います。あれから7年、同じ場所に同じ姿の正殿が戻ってきました。実は首里城は、琉球王国の時代から何度も焼け、そのたびに建て直されてきた建物なんです。今回の復元で新しく加わったのが、防火の仕組みです。スプリンクラー、炎を見張る感知器、そして連結送水管。連結送水管というのは、消防車のホースをつなげば建物の近くまで一気に水を送れる、地面に埋めた専用の水道管のようなものです。昔の姿をそのまま再現することと、燃えにくくすること。この二つは、どこかでぶつかりそうですよね。見た目を変えずに設備を忍ばせる。その調整を積み重ねたのが「令和の復元」です。正殿の一般公開は、23日の正午からです。",
-          "briefing": [
-            "一般公開に合わせ、23日午前には沖縄県主催のオープニングセレモニーが首里城公園の御庭（うなー）で開かれる予定です。正殿の前に広がる、儀式の舞台にもなってきた広場です。",
-            "復元の設計では、柱や梁などの構造材に国産のヒノキを原則として使い、一部にイヌマキやオキナワウラジロガシを使う方針が示されていました。屋根の赤瓦には沖縄本島産の材料を使い、焼失した正殿の割れた瓦を砕いて一部に再利用する計画でした。",
-            "防火設備は正殿の中だけでなく、正殿前の御庭の下にも整備されたと、国の出先機関である沖縄総合事務局が報道陣に説明しています。"
-          ],
-          "sources": [
-            {
-              "name": "首里城公園（公式）",
-              "url": "https://oki-park.jp/shurijo/"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261116de76402"
-            },
-            {
-              "name": "琉球新報",
-              "url": "https://ryukyushimpo.jp/national/entry-5589490.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "何度も建て直された城",
-              "body": "首里城の正殿は、王国の時代から戦争までに何度も焼失し、そのたびに再建されてきました。沖縄戦で失われた正殿は1992年に復元され、2019年の火災はその「平成の正殿」が失われたものでした。同じ建物を繰り返し建て直すことで、木を組む技術や瓦・漆の職人の技が受け継がれてきた側面もあります。"
-            },
-            {
-              "title": "文化財と防火の両立",
-              "body": "2019年にはパリのノートルダム大聖堂でも大火災があり、木造や歴史的な建物の防火は世界的な課題になりました。見た目を変えずに消火設備を組み込む工夫は、全国の寺社や城の改修でも求められています。首里城の対策は、こうした建物の防火を考えるうえで一つの手本になりそうです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "首里城公園（公式）",
-          "sourceURL": "https://oki-park.jp/shurijo/",
-          "shoComment": "",
-          "imagePrompt": "A vivid red traditional Ryukyuan palace hall with a red-tiled roof and ornate dragon pillars at the entrance, facing a large paved courtyard with striped red and white stone paving, clear autumn sky, Okinawa, Japan.",
-          "en": {
-            "title": "Shuri Castle's main hall in Okinawa is rebuilt seven years after the fire, opening to the public Nov 23",
-            "summary": "The rebuilt Seiden, the main hall of Shuri Castle in Naha, Okinawa, which burned down in 2019, has been shown to the press. After a completion ceremony on Nov 22, it opens to the public at noon on Nov 23.",
-            "body": [
-              "Reconstruction of the Seiden, the main hall of Shuri Castle in Naha, the capital of Okinawa Prefecture, is complete, and its interior was shown to the press by November 16. The hall burned down in a fire in October 2019. Under the national government's reconstruction, known as the Reiwa restoration after Japan's current imperial era, a government-hosted completion ceremony will be held on Nov 22, and the hall opens to the public at noon on Nov 23.",
-              "Learning from the fire, the rebuild strengthens fire protection. Sprinklers and flame detectors have been newly installed in the hall, and standpipes that let water be pumped in from outside the park have been laid around it.",
-              "To avoid crowding, viewing the interior will require an advance reservation for a set date and time. Admission fees for the paid area will also change for entries from Nov 23."
-            ],
-            "commentary": "Footage of the red main hall burning down under the night sky. Many people saw it on TV in the fall of 2019. Seven years later, a hall with the same look is back in the same spot. In fact, Shuri Castle has burned many times since the days of the Ryukyu Kingdom, the independent kingdom that once ruled Okinawa, and it was rebuilt each time. What's new in this rebuild is fire protection. Sprinklers, flame detectors and standpipes. A standpipe is like a dedicated water pipe buried in the ground: once fire trucks hook up their hoses, water can be pushed right up to the building. Recreating the old look exactly, and making the building harder to burn. Those two goals seem bound to clash somewhere, right? Tucking the equipment in without changing how the hall looks. Piling up those adjustments is what the Reiwa restoration is. The main hall opens to the public at noon on Nov 23.",
-            "briefing": [
-              "To mark the public opening, Okinawa Prefecture plans to hold an opening ceremony on the morning of Nov 23 in the Una, the courtyard in front of the main hall that has long served as a stage for ceremonies.",
-              "The reconstruction design called for domestic Japanese cypress (hinoki) as the main structural timber for columns and beams, with some Podocarpus and Okinawan oak. The red roof tiles were to use material from the main island of Okinawa, with some broken tiles from the burned hall crushed and reused.",
-              "Fire protection equipment was installed not only inside the hall but also beneath the Una courtyard in front of it, the Okinawa General Bureau, the national government's regional office in Okinawa, told reporters."
-            ],
-            "hojosen": [
-              {
-                "title": "A castle rebuilt again and again",
-                "body": "Shuri Castle's main hall burned down several times from the days of the kingdom through World War II, and was rebuilt each time. The hall lost in the Battle of Okinawa was restored in 1992, and the 2019 fire destroyed that Heisei-era hall. Rebuilding the same building over and over has also helped pass down the skills of timber framing and of tile and lacquer craftspeople."
-              },
-              {
-                "title": "Heritage and fire safety",
-                "body": "In 2019, Notre-Dame de Paris also suffered a major fire, and fire protection for timber and historic buildings became a global concern. Building in firefighting equipment without changing a building's appearance is also needed in renovations of temples, shrines and castles across Japan. Shuri Castle's measures look set to become a model for thinking about fire protection in such buildings."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-17/s1.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "namesEn": {
-            "琉球新報": "Ryukyu Shimpo",
-            "首里城公園（公式）": "Shurijo Castle Park (official)"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-17-s1"
-        },
-        {
-          "id": "issue-2026-11-17-s2",
-          "number": 2,
-          "title": "羽田空港アクセス線のトンネル掘削が始まる 直径11.8mのシールド機、東京駅と18分",
-          "summary": "JR東日本は16日、東京駅と羽田空港を乗り換えなしで結ぶ「羽田空港アクセス線」のトンネル掘削を始めました。2031年度の開業をめざします。",
-          "body": [
-            "JR東日本は16日、東京駅と羽田空港を乗り換えなしで結ぶ新路線「羽田空港アクセス線（仮称）」のトンネルの掘削を始めました。開業すると、東京駅と羽田空港の間は約18分で結ばれる計画で、2031年度の開業をめざしています。",
-            "掘削には、直径約11.8メートルのシールドマシンを使います。東京貨物ターミナル付近から羽田空港の方向に地下を掘り進めるもので、JR東日本が担うのは約2.3キロメートルの区間です。1年ほどかけて掘り進める予定です。",
-            "JR東日本は掘削開始に先立つ6日、トンネル工事の現場を報道陣に公開していました。いまは浜松町や品川などで乗り換えが必要な都心と空港の間の移動が、大きく変わることになります。"
-          ],
-          "commentary": "東京駅から羽田空港まで、乗り換えなしで18分。その線路を通すために、地下で直径11.8メートルの機械が動き始めました。シールド工法というのは、筒を押し込みながら、その内側にすぐ壁を貼っていく掘り方なんです。先頭の刃で土を削り、すぐ後ろでコンクリートの板を輪の形に組んでいく。トイレットペーパーの芯を、内側から一枚ずつ継ぎ足して伸ばしていくイメージです。掘った穴が崩れる前に、もう壁ができている。だから水を含んだ湾岸の地盤や、海の下でも掘れるんです。直径11.8メートルは、3階建ての家がすっぽり収まるくらいの大きさです。大きなスーツケースを引いて駅の階段を上り下りする、あの乗り換えがなくなる。空港の近くに住む、空港へ通うという選び方も変わってきそうです。開業したら、皆さんはどの駅から空港へ向かいますか。",
-          "briefing": [
-            "報道陣に公開されたのは、新たに線路を敷く「アクセス新線」部分のトンネル工事の現場でした。東京貨物ターミナル付近から羽田空港までの新しく建設する区間のうち、JR東日本は北側の区間を担当しています。",
-            "シールドマシンは外径約11.8メートル。工事の拠点となる東京貨物ターミナル側から地下へと掘り進めます。",
-            "アクセス線はJR東日本が2023年6月に工事に着手した路線です。2031年度の開業を目標にしています。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC05BJN0V01C26A1000000/"
-            },
-            {
-              "name": "毎日新聞（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/mainichi/business/mainichi-20261116k0000m020128000c"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/526520?rct=national"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "空港アクセスの競争",
-              "body": "羽田空港へは現在、東京モノレールと京急線が主なルートで、都心からはどちらも乗り換えを挟むことが多くなります。東京駅から直通の路線ができると、北関東方面からも乗り換えなしで空港へ向かえる見込みで、空港アクセスの勢力図が変わります。"
-            },
-            {
-              "title": "沿線の街への影響",
-              "body": "大きな鉄道の新線は、駅の周りの再開発や住宅・オフィスの立地を動かしてきました。都心と空港の距離が縮まると、出張の多い企業の拠点選びや、空港で働く人の住まい選びにも影響が出てくると考えられます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC05BJN0V01C26A1000000/",
-          "shoComment": "",
-          "imagePrompt": "A huge circular tunnel boring machine cutter head, about 12 meters in diameter, inside a deep concrete launch shaft at a construction site, steel scaffolding and work lights, workers in helmets for scale, Tokyo bay area, Japan.",
-          "en": {
-            "title": "Tunneling begins on Tokyo's Haneda Airport Access Line, an 18-minute direct link from Tokyo Station",
-            "summary": "On Nov 16, JR East began digging the tunnel for the Haneda Airport Access Line, which will link Tokyo Station and Haneda Airport without a transfer. The line aims to open in fiscal 2031.",
-            "body": [
-              "On Nov 16, East Japan Railway Company (JR East) began digging the tunnel for the Haneda Airport Access Line (working name), a new line that will connect Tokyo Station and Haneda Airport without a transfer. Once open, the trip between Tokyo Station and Haneda is planned to take about 18 minutes. The line aims to open in fiscal 2031, Japan's fiscal year that runs from April to March.",
-              "The dig uses a shield tunneling machine about 11.8 m (39 ft) in diameter. It will bore underground from near the Tokyo Freight Terminal toward Haneda Airport, and JR East is responsible for a section of about 2.3 km (1.4 miles). Digging is expected to take about a year.",
-              "Ahead of the start, on Nov 6, JR East showed the tunnel construction site to the press. Travel between central Tokyo and the airport, which now usually requires a transfer at stations such as Hamamatsucho or Shinagawa, is set to change significantly."
-            ],
-            "commentary": "Tokyo Station to Haneda Airport, no transfer, 18 minutes. To lay that track, a machine 11.8 m (39 ft) across has started moving underground. Shield tunneling is a way of digging where you push a tube forward and line the inside with wall right away. The blades at the front cut the soil, and just behind them, concrete panels are assembled into rings. Picture extending a toilet paper roll's cardboard tube by adding one piece at a time from the inside. Before the hole can collapse, the wall is already there. That's why you can dig through waterlogged bayside ground, even under the sea. A diameter of 11.8 m is about big enough to fit a three-story house inside. Dragging a big suitcase up and down station stairs to change trains, that transfer goes away. It could also change how people choose to live near the airport or commute to it. Once it opens, which station will you head to the airport from?",
-            "briefing": [
-              "The site shown to the press was the tunnel construction for the new access line section, where new track will be laid. Of the newly built section from near the Tokyo Freight Terminal to Haneda Airport, JR East is responsible for the northern part.",
-              "The shield machine has an outer diameter of about 11.8 m (39 ft). It bores underground from the Tokyo Freight Terminal side, which serves as the construction base.",
-              "JR East began construction on the access line in June 2023. The target is to open in fiscal 2031."
-            ],
-            "hojosen": [
-              {
-                "title": "Competing airport links",
-                "body": "Today the main routes to Haneda Airport are the Tokyo Monorail and the Keikyu Line, and from central Tokyo both often involve a transfer. A direct line from Tokyo Station is expected to let travelers from the northern Kanto region, north of Tokyo, reach the airport without changing trains, reshaping the balance of airport access."
-              },
-              {
-                "title": "Effects on nearby areas",
-                "body": "Major new rail lines have shifted redevelopment around stations and where homes and offices are located. As central Tokyo and the airport get closer, it could also affect how companies with frequent business travel choose their bases, and where people who work at the airport choose to live."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-17/s2.jpg",
-          "imageCredit": "写真：MaedaAkihiko／CC BY-SA 4.0・切り抜き",
-          "imageKind": "commons",
-          "namesEn": {
-            "日本経済新聞": "Nikkei (official: Nikkei Inc.)",
-            "東京新聞": "Tokyo Shimbun",
-            "毎日新聞（dメニューニュース）": "Mainichi Shimbun (dmenu News)"
-          },
-          "imageCreditEn": "Photo: MaedaAkihiko / CC BY-SA 4.0 (Wikimedia Commons, cropped)",
-          "imageSource": "MaedaAkihiko",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Tokyo-International-Airport_Satellite.jpg",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-17-s2",
-          "imageCaption": "羽田空港（2021年撮影）"
-        },
-        {
-          "id": "issue-2026-11-17-s3",
-          "number": 3,
-          "title": "象設計集団の創設者、建築家の樋口裕康さんが死去 名護市庁舎などを手がける",
-          "summary": "風土に根ざした建築で知られる設計事務所「象設計集団」の創設者で、建築家の樋口裕康さんが11日に亡くなりました。拠点の十勝で惜しむ声が上がっています。",
-          "body": [
-            "建築設計事務所「象設計集団」の創設者で建築家の樋口裕康さんが11日、病気のため亡くなりました。北海道新聞や十勝毎日新聞が伝えました。お別れの会は後日開かれる予定です。",
-            "象設計集団は1971年、樋口さんが富田玲子さんや大竹康市さんらと東京で立ち上げた設計事務所です。沖縄の名護市庁舎で日本建築学会賞を受けるなど、その土地の気候や風土を建物の形に表す設計で知られてきました。",
-            "事務所は1990年に拠点を東京から北海道の十勝地方に移し、いまは音更町に拠点を置いています。地元では、地域の特性を表現した建物を数多く手がけた建築家として、関係者が別れを惜しんでいます。"
-          ],
-          "commentary": "1981年に完成した沖縄の名護市庁舎。コンクリートのブロックを積んだ外観に、日差しをさえぎるテラスがいくつも重なっています。建物の中を風が抜けていく通り道も、設計の段階から組み込まれていました。冷房だけに頼らず、沖縄の強い日差しと海からの風を、建物の形そのもので受け止める考え方なんです。夏の縁側で、すだれ越しに風が通っていく、あの涼しさに近いものです。冷房のない昔の家が意外と過ごしやすかった、という話を聞いたことがありますよね。象設計集団は、こうした「その土地の気候から形を決める」設計を、50年以上続けてきました。1990年には東京を離れ、北海道の十勝に拠点を移しています。都心にいなくても設計事務所は成り立つ。そのことを、かなり早い時期に実践していたことになります。省エネが当たり前に求められるいま、気候を読んで形を決めるやり方は、もう一度見直されていくと思います。",
-          "briefing": [
-            "象設計集団は東京で設立され、1990年に北海道の十勝へ移転しました。現在は十勝、東京、台湾の3拠点で活動しています。",
-            "名護市庁舎は1981年に完成しました。日本建築学会賞のほか、2010年には長く使われ地域に貢献してきた建物に贈られる日本建築家協会の「25年賞」も受けています。",
-            "象設計集団の代表的な作品には、埼玉県宮代町のコミュニティ施設「進修館」（1980年）もあります。完成から40年以上たったいまも、町の施設として使われ続けています。"
-          ],
-          "sources": [
-            {
-              "name": "北海道新聞",
-              "url": "https://www.hokkaido-np.co.jp/article/1408422/"
-            },
-            {
-              "name": "十勝毎日新聞",
-              "url": "http://kachimai.jp/article/index.php?no=2026111400224"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "「地域主義」の建築",
-              "body": "1970〜80年代、日本の建築界では全国どこでも同じような箱型の建物が増えることへの反省から、その土地の気候や素材、暮らし方に根ざした設計を求める動きが広がりました。象設計集団はその代表的な担い手とされ、名護市庁舎はその象徴的な作品として語られてきました。"
-            },
-            {
-              "title": "地方に拠点を置く設計者",
-              "body": "設計事務所の多くはいまも東京や大阪に集まっていますが、オンラインでの打ち合わせが広がり、地方に拠点を置く設計者も増えています。象設計集団の十勝移転は、その30年以上前の動きでした。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "北海道新聞",
-          "sourceURL": "https://www.hokkaido-np.co.jp/article/1408422/",
-          "shoComment": "",
-          "en": {
-            "title": "Architect Hiroyasu Higuchi, founder of Atelier Zo and designer of Nago City Hall in Okinawa, dies",
-            "summary": "Architect Hiroyasu Higuchi, a founder of Atelier Zo (Zo Sekkei Shudan), the design firm known for architecture rooted in local climate, died on Nov 11. People in Tokachi, Hokkaido, where the firm is based, are mourning him.",
-            "body": [
-              "Architect Hiroyasu Higuchi, a founder of the architecture firm Atelier Zo (Zo Sekkei Shudan), died of illness on Nov 11, the Hokkaido Shimbun and the Tokachi Mainichi Shimbun reported. A farewell gathering will be held at a later date.",
-              "Higuchi set up Atelier Zo in Tokyo in 1971 with Reiko Tomita, Koichi Otake and others. The firm became known for designs that express a place's climate and character in the shape of its buildings, winning the Architectural Institute of Japan Prize, one of the country's top architecture awards, for Nago City Hall in Okinawa.",
-              "In 1990 the firm moved its base from Tokyo to the Tokachi region of Hokkaido, Japan's northernmost main island, and is now based in the town of Otofuke. Locally, people who knew him are mourning an architect who designed many buildings that expressed the character of the region."
-            ],
-            "commentary": "Nago City Hall in Okinawa, completed in 1981. Its exterior is built up from concrete blocks, with layer upon layer of terraces that block the sun. Paths for the wind to pass through the building were built in from the design stage. The idea is not to rely on air conditioning alone, but to take in Okinawa's strong sun and sea breeze through the shape of the building itself. It's close to the cool you feel on an engawa, the veranda of a traditional Japanese house, in summer, with the breeze coming through a bamboo blind. You've probably heard that old houses without air conditioning were surprisingly comfortable, right? Atelier Zo has kept up this kind of design, letting the local climate decide the form, for more than 50 years. In 1990 it left Tokyo and moved its base to Tokachi in Hokkaido. A design firm can work without being in the big city. It was putting that into practice quite early. Now that energy efficiency is expected as a matter of course, I think this way of reading the climate to decide the form will be looked at again.",
-            "briefing": [
-              "Atelier Zo was founded in Tokyo and moved to Tokachi in Hokkaido in 1990. It now works from three bases: Tokachi, Tokyo and Taiwan.",
-              "Nago City Hall was completed in 1981. Besides the Architectural Institute of Japan Prize, in 2010 it received the Japan Institute of Architects' 25-Year Award, given to buildings that have been used for a long time and have served their communities.",
-              "Atelier Zo's major works also include Shinshukan (1980), a community center in the town of Miyashiro, Saitama Prefecture. More than 40 years after completion, it is still in use as a town facility."
-            ],
-            "hojosen": [
-              {
-                "title": "Regionalist architecture",
-                "body": "In the 1970s and 1980s, Japan's architecture world saw a growing movement for designs rooted in each place's climate, materials and ways of living, as a reaction against similar box-shaped buildings spreading everywhere. Atelier Zo is seen as a leading figure of that movement, and Nago City Hall has been talked about as one of its emblematic works."
-              },
-              {
-                "title": "Designers based outside cities",
-                "body": "Most design firms are still concentrated in Tokyo and Osaka, but with online meetings spreading, more designers are basing themselves in the regions. Atelier Zo's move to Tokachi came more than 30 years before that shift."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-17/s3.jpg",
-          "imageCredit": "写真：Waei／CC BY-SA 3.0（Commons・切り抜き）",
-          "imageKind": "commons",
-          "namesEn": {
-            "北海道新聞": "Hokkaido Shimbun",
-            "十勝毎日新聞": "Tokachi Mainichi Shimbun"
-          },
-          "imageCreditEn": "Photo: Waei / CC BY-SA 3.0 (Wikimedia Commons, cropped)",
-          "imageSource": "Waei",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Nago_City_Hall_02.jpg",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageLicenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-17-s3",
-          "imageCaption": "名護市庁舎（2009年撮影）"
         }
       ]
     }
