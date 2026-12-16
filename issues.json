@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261216de92493",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Zenkoji temple in Nagano plans major repair of its national treasure main hall and huge bark roof",
+            "summary": "Zenkoji, a major Buddhist temple in Nagano City, announced a \"Reiwa-era major repair\" of its main hall, a National Treasure. Surveys will start after next year's Gokaicho, a rare public showing of a sacred image, to set the budget and schedule.",
+            "body": [
+              "Zenkoji, a large Buddhist temple in Nagano City in central Japan, announced on Dec 16 that it will carry out a major repair of its main hall, which is designated a National Treasure, Japan's highest heritage rank. The roof has deteriorated, and if left as it is, damage could spread to the building itself. The same day, temple officials visited Nagano Prefecture Governor Shuichi Abe and Nagano Mayor Kenji Ogiwara to ask for their cooperation.",
+              "The core of the work is re-roofing the main hall. The roof is covered in hiwada, layers of Japanese cypress (hinoki) bark, and at about 3,600 m² (39,000 sq ft) it is one of the largest roofs of its kind in Japan. The temple will also renew earthquake-related equipment and strengthen other disaster-prevention measures.",
+              "This will be the first major repair since the \"Showa-era major repair\" of 1984 to 1989. The temple will begin surveys to gauge the budget and schedule after its Gokaicho in spring 2027. The cost has not been decided, but it is expected to far exceed the previous repair."
+            ],
+            "commentary": "About 3,600 m² (39,000 sq ft). That's the size of the roof on Zenkoji's main hall. In tennis courts, it's roughly 14 of them. And all of it is made of cypress bark. A hiwada roof is built by peeling the bark into thin sheets, overlapping them bit by bit, and fixing them with bamboo nails. Unlike tile or metal, it's a plant material, so it slowly wears thin under rain and sun. A roof is a building's umbrella. If the umbrella is damaged, what gets wet are the columns and beams inside. For a hall made of wood, that's the same as its skeleton slowly getting damp. That's why the temple chose to act before the damage reaches the structure itself. The previous Showa-era repair took six years and cost about ¥1.4 billion. This time, the first step is a survey after next year's Gokaicho. The last major repair ended in 1989, the very year the Heisei era began.",
+            "briefing": [
+              "The current main hall was rebuilt in 1707 and is designated a National Treasure. It has one of the largest hiwada bark roofs in Japan.",
+              "The previous Showa-era major repair ran for six years, from 1984 to 1989, at a cost of about ¥1.4 billion. The cost of the new repair is undecided, but reports say it is expected to far exceed that figure.",
+              "Going forward, the temple will start surveys to set the budget and schedule after the 2027 Gokaicho, and is expected to settle details such as the schedule and total cost over fiscal years 2028 to 29."
+            ],
+            "hojosen": [
+              {
+                "title": "Bark roofs and craftspeople",
+                "body": "Hiwada roofing is a uniquely Japanese technique that uses only bark peeled from living cypress trees. Because the bark is harvested without cutting the trees, both harvesting and roofing require specialist craftspeople. When repairs of large heritage buildings overlap, securing the material and the workers becomes a challenge in itself."
+              },
+              {
+                "title": "Heritage repairs that grow",
+                "body": "In heritage repairs, the full extent of the damage often only becomes clear once scaffolding goes up and parts are taken apart, so costs and schedules tend to grow along the way. On Dec 16, the city of Tottori also said it plans to sharply increase the budget for Jinpukaku, an Important Cultural Property under repair, after unexpected damage was found. That is the background to Zenkoji's approach of spending time on surveys before the main work begins."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-17-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "厚生労働省（公式）",
           "sourceURL": "https://www.mhlw.go.jp/stf/newpage_77975.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan names a record 1,330 workplaces linked to asbestos illness, with construction over 60% of cases",
+            "summary": "Japan's health ministry published the names of 1,330 workplaces where people later recognized with asbestos-related work illnesses had been employed. It is the highest number since yearly tallies began, and construction accounts for most cases.",
+            "body": [
+              "Japan's Ministry of Health, Labour and Welfare on Dec 16 published a list of workplaces where people had worked before being recognized in fiscal 2025 as having occupational illnesses caused by asbestos. The list covers 1,330 workplaces nationwide, 1,046 of them named for the first time. It is the largest number since the ministry began tallying by year.",
+              "In fiscal 2025, 1,396 people, including those with asbestosis, were recognized as having asbestos-related occupational illnesses. The number rose from the previous year and has topped 1,000 for 15 years in a row. By industry, construction was the largest, accounting for more than 60% of recognitions.",
+              "The aim of publishing the list is to help people who once worked at these sites realize they may have inhaled asbestos, and to encourage health checkups. A ministry official said the increase likely reflects the many people who developed illness long after being exposed."
+            ],
+            "commentary": "1,330. That's the number of workplaces the health ministry named yesterday. Asbestos is a very fine fiber that comes from a natural mineral. It doesn't burn easily and it was cheap, so it was widely used in older buildings, in sprayed coatings, ceiling boards, flooring and more. The tricky part is that nothing happens the moment you breathe it in. If you inhale smoke, you start coughing right away, right? Asbestos isn't like that. It shows up decades later as mesothelioma or lung cancer. Most of the people being recognized now breathed it in on job sites long ago. So is this a problem of the past? Not really. Buildings that used asbestos still stand all over Japan, and one after another they are reaching the time for demolition or renovation. The fact that construction makes up more than 60% of recognitions shows exactly how heavy this is for people on site. When we tear down old buildings, who should bear the cost of keeping people safe, and how much of it? What do you think?",
+            "briefing": [
+              "Of the workplaces, 1,046 were named for the first time this year, and the rest had been listed before. The list also covers cases where the Special Survivors Benefit, a payment for bereaved families whose right to claim workers' compensation has expired, was approved. There were 133 such approvals.",
+              "Excluding asbestosis, 1,346 people were recognized, up 18.1% from the previous year. Preliminary figures by illness show that mesothelioma and lung cancer make up the large majority.",
+              "By industry, construction was the largest, accounting for more than 60% of both work-illness recognitions and Special Survivors Benefit cases."
+            ],
+            "hojosen": [
+              {
+                "title": "A ban, then a demolition peak",
+                "body": "Japan phased in bans on making and using asbestos and effectively banned it almost entirely in 2006. But buildings constructed before then still contain asbestos materials. Demolition of those buildings is expected to pick up in earnest from here."
+              },
+              {
+                "title": "Rules move to demolition sites",
+                "body": "Recent law changes require that, for demolition or renovation above a certain size, sites be checked for asbestos before work begins and the results be reported to the authorities. The people doing these surveys must now hold a qualification, and the front line of preventing illness has shifted to the sites where buildings are torn down."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-17-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "シブヤ経済新聞",
           "sourceURL": "https://www.shibukei.com/headline/20363",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo's Harajuku station building recreated as shops opening April 2027, weathervane and clock included",
+            "summary": "JR East said the shopping facility on the site of Harajuku Station's old station building in Tokyo will open in April 2027. It recreates the exterior of the 1924 station building and will be run by Lumine, a station-mall operator.",
+            "body": [
+              "East Japan Railway Company (JR East) announced on Dec 15 that the commercial facility under construction on the site of the old Harajuku Station building will open in April 2027. Harajuku Station is on Tokyo's Yamanote loop line, next to the Meiji Shrine and the Harajuku youth-fashion district. The facility will be run by Lumine, JR East's station-mall operator, and five stores are planned. The opening was originally expected in winter 2026 but has slipped to next spring.",
+              "The building has one basement level and four floors above ground, with a total floor area of about 1,170 m² (12,600 sq ft). It recreates as closely as possible the exterior of the old station building built in 1924, and the weathervane, station name sign and clock from the old station will be put back. The restoration of the exterior wall details has received technical support from miyadaiku, carpenters who specialize in shrines and temples.",
+              "The building is designed by JR East Architects (JR East Design Corporation), with design supervision by Akihisa Hirata Architecture Office, and Tokyu Construction is the builder. The facility's name has not been announced."
+            ],
+            "commentary": "When you think of Harajuku Station, plenty of you picture that picture-book station building with its triangular roof and spire, don't you? That building followed the half-timber style, where the columns and beams are left visible on the outside and the gaps between them are filled in with wall. It looks like a white cake with lines of chocolate piped across it. The new building is a new build, with one basement level and four floors above ground. Inside it's a modern shopping facility, but the outside is being brought close to the 1924 station. Even the weathervane, the station name sign and the clock are coming back. What's interesting is that the exterior recreation borrows the skills of miyadaiku, the carpenters who repair temples and shrines. Their handiwork is being used to give the station back its face. I think it's a way to shrink the gap between the image people remember from photos and the building standing in front of them. Even when an old building can't be kept as it is, a city's landmark can be. I think we're getting more options like that.",
+            "briefing": [
+              "The development on the old station site was originally scheduled to open in winter 2026. With this announcement, the opening moved to April 2027.",
+              "Five stores are planned, but the specific tenants and the facility's name will be announced later.",
+              "Akihisa Hirata Architecture Office, the design supervisor, has been involved in the facility's design, including the recreation of the old station exterior, since the plan was announced in 2024."
+            ],
+            "hojosen": [
+              {
+                "title": "Choosing to recreate",
+                "body": "Recreating only the exterior of a historic building in a new structure on its former site is a method seen in many places. Unlike projects such as Tokyo Station's Marunouchi building, where the original was preserved and restored, a new build makes it easier to meet today's seismic and fire codes, but it also tends to draw criticism that it is \"not the real thing.\""
+              },
+              {
+                "title": "Carrying on a station's memory",
+                "body": "Station buildings are seen by many people every day, so they stick in memory as the face of a neighborhood. Each time one is rebuilt, there is debate over how much of the old look to carry on. More and more projects carry on a landmark's role rather than the building itself, as with the plan for the former Shinjuku Alta site, which keeps its large video screen."
+              }
+            ]
+          }
         }
       ]
     },
