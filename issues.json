@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261217de92935",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Window-work gondola falls at 29-story Tokyo apartment tower, killing three workers",
+            "summary": "A work gondola being used on the exterior walls of a 29-story apartment tower in Tokyo's Edogawa Ward fell onto the roof of the building's lower section on Dec 17, killing the three workers aboard.",
+            "body": [
+              "At around 10:50 a.m. on Dec 17, a work gondola used for exterior wall work fell at a 29-story residential tower in Minami-Koiwa, Edogawa Ward, on the east side of Tokyo. The gondola landed on the roof of the building's lower section, and the three men working on it died. The site is about 200 m (660 ft) south of JR Koiwa Station.",
+              "The gondola is believed to have been suspended by wire ropes from the roof, and according to reports, the wire holding it may have snapped for some reason. The Metropolitan Police Department is investigating the circumstances, including possible professional negligence resulting in death.",
+              "Reports differ on exactly where the gondola landed, describing it as either the roof above the fifth floor or the roof at the sixth-floor level. Further details, such as the height of the fall and how the work was being carried out, are expected to emerge as the investigation continues."
+            ],
+            "commentary": "A box-like work platform moving slowly up and down outside the wall of a tall building. That's a gondola. A machine on the roof hangs the platform on wire ropes and winds it up or down, so workers can move along the height of the facade. At 29 stories, building scaffolding all the way up from the ground just isn't realistic, right? So exterior work on tall buildings means trusting your body to those wires. It's a bit like working outside the wall while standing in an elevator car. Some gondolas are permanently installed on a building, and others are set up only for a construction job. Either way, everything depends on the machine and the wires that hold it being sound. What happened to the wires or the reel this time is still not known. I hope the cause becomes clear, and that the lessons reach every site that uses the same equipment.",
+            "briefing": [
+              "According to reports from TV Asahi-affiliated media, one side of the reel that winds up the wire had come off its frame. How this relates to the cause of the fall is not yet known.",
+              "At first, one person was reported to be unconscious, but that person's death was later confirmed, bringing the death toll to three.",
+              "The Koiwa police station of the Metropolitan Police Department plans to look into the work conditions and question those involved, with possible professional negligence resulting in death in view."
+            ],
+            "hojosen": [
+              {
+                "title": "What a gondola is",
+                "body": "A gondola is equipment that hangs a work platform on wire ropes from a machine on the roof and moves it up and down for work on exterior walls. Because scaffolding is hard to put up on high-rise facades, gondolas are widely used for window cleaning, repairs and facade work. Japanese regulations require inspections before work starts and regular self-inspections."
+              },
+              {
+                "title": "Accidents at height",
+                "body": "Falls from height are the most common cause of fatal accidents in Japan's construction industry. The government and the industry have repeatedly tightened standards for guardrails and fall-arrest equipment such as safety harnesses. In a gondola accident, where the whole work platform falls, the safety of the equipment that holds it up carries particular weight."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-18-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "大林組（公式）",
           "sourceURL": "https://www.obayashi.co.jp/news/detail/news20261214_1.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Obayashi develops a multi-story damper for skyscrapers, first used in a 51-story Tokyo tower",
+            "summary": "Obayashi, one of Japan's largest general contractors, has developed a new seismic damper for skyscrapers. Long dampers spanning several floors are stacked one floor apart to absorb slow, large swaying.",
+            "body": [
+              "Obayashi Corporation announced on Dec 14 that it has developed the Kasanari Damper (\"overlapping damper\"), a new seismic control device for high-rise buildings. The device absorbs the energy of a building's swaying during an earthquake, and it was first used in TOFROM YAESU TOWER, a 51-story mixed-use skyscraper in front of the Yaesu exit of Tokyo Station.",
+              "Until now, seismic dampers have generally been placed floor by floor. The new device concentrates the building's deformation into long dampers that span several floors, absorbing the energy of the swaying more efficiently. Because the long dampers are stacked with each one offset by a floor, the devices can be grouped into a limited amount of space.",
+              "The company says the device is especially effective against the large swaying caused by long-period ground motion, the slow back-and-forth shaking of a big earthquake. It plans to extend its use beyond new buildings to the seismic retrofit of existing ones."
+            ],
+            "commentary": "3,000 kN. That's the force the new damper can handle, equal to about 300 tons. As I said on my show in August, the taller a building is, the more easily it resonates with slow, long swaying. Picture a swing. If you push someone's back at just the right moment, even a small push makes the swing go higher and higher, right? For a skyscraper, long-period ground motion is that perfectly timed push. Seismic dampers are what soak up the swaying. Like the shock absorbers in a car, they turn the energy of the motion into heat and let it go. The trick this time is that dampers once placed one per floor have been stretched to the height of several floors and stacked with an offset. The longer they are, the more of the whole building's distortion they can take at once. And they don't take up much room. In a skyscraper, the space between columns is precious. The first building to get them is the 51-story tower right in front of Tokyo Station.",
+            "briefing": [
+              "The device is based on the company's Brake Damper (tension-brace type), developed for low- and mid-rise buildings. By using flat steel for the diagonal members (braces), the company raised the load it can handle about tenfold, from the roughly 300 kN class to the 3,000 kN class.",
+              "kN (kilonewton) is a unit of force. 3,000 kN is roughly the force of a 300-ton weight.",
+              "TOFROM YAESU TOWER is a skyscraper created by a redevelopment in front of Tokyo Station led by Tokyo Tatemono and others, and it opened in 2026."
+            ],
+            "hojosen": [
+              {
+                "title": "Three ways to resist quakes",
+                "body": "There are three main approaches to earthquakes: seismic resistance, which makes the building itself stronger; base isolation, which lets the shaking slip by between the building and the ground; and seismic control, which puts devices inside the building to absorb the swaying. In skyscrapers, it has become standard to strengthen the structure and then build in seismic dampers."
+              },
+              {
+                "title": "Long, slow shaking",
+                "body": "Long-period ground motion is slow, large swaying in which one back-and-forth cycle takes several seconds or more. Taller buildings resonate with it more easily, and in the 2011 Great East Japan Earthquake, long-lasting swaying was observed in skyscrapers in Tokyo and Osaka, far from the epicenter. In response, the government began requiring measures against long-period ground motion in the design of high-rise buildings."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-18-s3",
@@ -141,7 +191,31 @@
           "reliability": "高",
           "sourceName": "サンケイビル・長谷工不動産（公式）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000091.000128890.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kyushu's first Hyatt House to open in 2030 near Kumamoto with 200 kitchen-equipped rooms",
+            "summary": "Sankei Building and Haseko Real Estate will bring Hyatt House, an extended-stay hotel brand, to a mixed-use development in Ozu, Kumamoto Prefecture. It will be the first Hyatt in the prefecture.",
+            "body": [
+              "Sankei Building and Haseko Real Estate announced on Dec 17 that they will bring Hyatt House, Hyatt's extended-stay hotel brand, to Grand'X Otsu Kumamoto, a mixed-use development in the town of Ozu in Kumamoto Prefecture on the southern island of Kyushu. The hotel, named Hyatt House Kumamoto Ozu, is scheduled to open in 2030. It will be the first Hyatt House in Kyushu and the first Hyatt-branded hotel in Kumamoto Prefecture.",
+              "The 14-story building will have 200 rooms averaging about 40 m² (430 sq ft). Each room will have a kitchen and a washer-dryer, so guests can work, eat and rest without leaving their room. Shared facilities are planned to include a restaurant, a bar and cafe, a large communal bath and a fitness center.",
+              "The announcement says the hotel expects a wide range of guests, from business travelers staying for extended periods for semiconductor-related work to families and groups visiting for leisure."
+            ],
+            "commentary": "One night versus three weeks. Change how long you stay, and what you need from a room changes completely. For one night, a bed and a shower are plenty, right? But three weeks is a different story. You want to do laundry, cook something simple in the evening, and sit at a desk to work in peace. What you need gets closer and closer to a home. That's why rooms in extended-stay hotels start to look like studio apartments. The average of about 40 m² (430 sq ft) is more than twice the size of a single room in a typical Japanese business hotel. Kitchen ventilation, water supply and drainage, and a place for the washer-dryer all make for a lot of design work for a hotel room. When a factory arrives, people come first, and then there aren't enough places to stay or to live. In Ozu, that order is starting to show up in the shape of buildings. Hotels first, or homes first? Who should decide the order in which a town gets the buildings it needs as it grows?",
+            "briefing": [
+              "Sankei Building and Haseko Real Estate signed a hotel management contract with a Hyatt affiliate. Under this arrangement, common for international hotel brands in Japan, the developers own the building and Hyatt runs the hotel.",
+              "As of the Dec 17 announcement, the project cost, the length of the contract and the specific opening date had not been disclosed."
+            ],
+            "hojosen": [
+              {
+                "title": "Semiconductors and Ozu",
+                "body": "In Kikuyo, the town next to Ozu, a factory of Taiwanese chipmaker TSMC began operating in 2024, and related companies and new residents have continued to arrive in the area. Shortages of housing and places to stay have become an issue, and plans for apartment buildings and hotels keep coming."
+              },
+              {
+                "title": "Hotels for longer stays",
+                "body": "Extended-stay hotels with kitchens and washing machines, aimed at people staying for weeks or months, are on the rise. Somewhere between a hotel and a rental apartment, they tend to find demand near factory start-ups and large construction sites."
+              }
+            ]
+          }
         }
       ]
     },
