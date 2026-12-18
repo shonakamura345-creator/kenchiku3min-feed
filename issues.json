@@ -53,7 +53,33 @@
           "reliability": "高",
           "sourceName": "サンシャインシティ（公式・プレスリリース）",
           "sourceURL": "https://www.zaikei.co.jp/releases/3772996/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Tokyo's Sunshine City will not be rebuilt as Ikebukuro zoning changes to aim for a 100-year building",
+            "summary": "The urban plan around Sunshine City, a large complex in Tokyo's Ikebukuro district that opened 48 years ago, has been changed. Instead of being rebuilt, the buildings will be kept in use for the long term while the neighboring park and walkways are improved together.",
+            "body": [
+              "The Tokyo Metropolitan Government and Toshima Ward announced on Dec 17 a change to the urban plan for the Higashi-Ikebukuro 3- and 4-chome district, which includes Sunshine City and the neighboring Higashi-Ikebukuro Central Park. Sunshine City, the company that runs the complex, made its own announcement the same day. Ikebukuro is one of Tokyo's major hubs, on the northwest side of the city center.",
+              "Until now, the district was governed by a \"specified block\" designation. That designation has been abolished and replaced with a new district plan. The new plan uses a system called a district plan with a redevelopment promotion zone, which is normally used when old buildings are torn down and new ones built. This is said to be the first case in Tokyo of switching to that system on the premise that the buildings will not be rebuilt and the existing ones will be put to use.",
+              "Sunshine City opened in 1978 and will mark its 50th anniversary in 2028. The company says it is aiming for a \"100-year building,\" keeping the buildings in use through proper maintenance while updating their functions. Alongside this, it will redevelop the complex together with the park, make the surrounding area easier to walk, and expand facilities for people who cannot get home during a disaster."
+            ],
+            "commentary": "When people hear \"redevelopment,\" most of them picture an old building being torn down and a taller one going up in its place. But in Ikebukuro this time, it's the opposite. The buildings are left alone, and the urban plan was reworked so that the park and streets around them can change. If it were a house, this wouldn't be a rebuild. It would be a renovation that redoes the garden and the area around the front door. Here's the thing: when you tear down and rebuild a big building, the demolition alone can take years and produces a huge amount of concrete waste. At the Tokyo Metropolitan Assembly in September, too, checking the building's earthquake resistance and safety came up. If you're going to keep using a building for a long time, that's the most important part, right? Until now, Japan's redevelopment systems were designed on the assumption that you build something new. What's new here is using that system to keep something in use. It opened in 1978. Just before turning 50, this neighborhood has decided how it will be used for the next 50 years.",
+            "briefing": [
+              "The area covered by the change includes the Sunshine City buildings and the neighboring Higashi-Ikebukuro Central Park. Tokyo Metropolitan Government documents set out a policy of working with Sunshine City as the park is redeveloped, to grow a hub for people strolling around the area.",
+              "According to Tokyo Metropolitan Government documents, pedestrian passages and an underground passage will be built to link the area with the surrounding neighborhoods through a network of above-ground and underground walkways. The plan also includes repaving ward roads and burying utility lines to remove utility poles.",
+              "The district plan also calls for strengthening the area's ability to respond to disasters, for example by taking in people who cannot get home in cooperation with the nearby Toshima Midori no Bosai Koen, a disaster-prevention park.",
+              "The policy was also taken up at the Tokyo Metropolitan Assembly's urban development committee in September 2026, where there were questions about confirming earthquake resistance and safety on the premise that the buildings will be kept in use rather than rebuilt."
+            ],
+            "hojosen": [
+              {
+                "title": "What a specified block is",
+                "body": "A specified block is an urban planning tool that sets special limits on floor area ratio and height for an individual city block, in exchange for providing open space such as plazas. Since Japan's period of rapid economic growth, it has been widely used to build skyscrapers."
+              },
+              {
+                "title": "Redevelopment without demolition",
+                "body": "With soaring construction costs and labor shortages, large rebuilding plans across Japan keep being postponed or revised. At the same time, more owners are renovating existing buildings to keep using them, and the national government is discussing revising its systems in a direction that makes use of existing buildings."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-19-s2",
@@ -98,7 +124,32 @@
           "reliability": "高",
           "sourceName": "長岡京市（公式）",
           "sourceURL": "https://www.city.nagaokakyo.lg.jp/0000016198.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Nagaokakyo's new city hall in Kyoto Prefecture has its grand opening today, along with a local history museum",
+            "summary": "The new city hall of Nagaokakyo, a city in Kyoto Prefecture, has its grand opening on Dec 19. A museum introducing the city's cultural properties opens on the building's second floor, and a market is being held in the civic plaza.",
+            "body": [
+              "The new city hall of Nagaokakyo, a city in Kyoto Prefecture between Kyoto and Osaka, has its grand opening on Dec 19. The city has been rebuilding its government offices in stages on the same site. Besides the city's service counters, the new building houses the functions of an industry and culture center and a public health center.",
+              "On the building's second floor, Rekishiru Nagaokakyo, a small \"museum in town,\" opens the same day. In addition to a permanent display of objects excavated in the city, it offers projection mapping onto a terrain model and displays that let visitors view 3D images of cultural properties as if they were touching them. Ahead of the opening, the exhibition area was shown to the press on Dec 17.",
+              "On grand opening day, the Tsunagaru Festival (\"connecting festival\") runs from 11 a.m. to 3 p.m. Along with a market in the civic plaza, events to introduce the building are planned, including the Shin-Chosha Quest, a quiz-style tour around the new city hall."
+            ],
+            "commentary": "When was the last time you went to city hall? You go to get a copy of your residence certificate, clutch a numbered ticket, and wait. It's a place you don't go unless you have to, isn't it? Nagaokakyo's new city hall adds reasons to go even when you don't have any business there. A history exhibition on the second floor, a civic plaza under a big roof, market stalls. In architecture, these are called \"activity functions.\" It's like the benches in front of a train station. When there's somewhere to sit, people stop. And when people stop, other people gather too. Recently, one trend in city halls is to build these kinds of spaces in from the start, instead of just lining up rooms of service counters. The highlight of the exhibition is a set of documents from the Kamakura to Nanbokucho periods, roughly the 13th and 14th centuries, found inside Buddhist statues. Objects placed inside the Kannon statue at Otokuni-dera, a local temple, are also being shown to the public for the first time. Next time you go to your own city hall, take a look at the floors other than the one with the service counters.",
+            "briefing": [
+              "Rekishiru Nagaokakyo's opening special exhibition is titled Hotoke ni Komeru (\"Sealed Inside the Buddha\"): The World of Documents Placed Inside Statues. It introduces documents from the Kamakura period to the Nanbokucho period found inside Buddhist statues, and objects placed inside the standing statue of the Eleven-Headed Kannon at Otokuni-dera are shown to the public for the first time.",
+              "The Tsunagaru Festival on opening day is organized by the city's public asset utilization office. Besides a button-badge-making workshop, a workshop on buried cultural properties, called the Maibun Workshop, is held at the industry and culture center.",
+              "The market in the civic plaza uses stalls made from timber grown in the Nishiyama hills, the local mountains to the west of the city. Before the opening, a session was held where residents built the stalls."
+            ],
+            "hojosen": [
+              {
+                "title": "A wave of city hall rebuilds",
+                "body": "City halls built in the 1960s and 1970s are all aging at once, and rebuilds continue across Japan. More and more cases strengthen their role as disaster-response bases, like the joint government building in Nagano we reported on Dec 16, or build in libraries and plazas to make them places where residents gather."
+              },
+              {
+                "title": "Rebuilding while staying open",
+                "body": "City halls cannot close their service counters during a rebuild, so a common approach is to build part of the new building first on the same site, move in, and then demolish the old building. It takes longer, but it keeps down the cost of renting separate temporary offices."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-19-s3",
@@ -143,7 +194,32 @@
           "reliability": "高",
           "sourceName": "日本経済新聞",
           "sourceURL": "https://www.nikkei.com/article/DGXZQOUC170ID0X11C26A2000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Greater Tokyo new condo prices average ¥98.35 million in November, the first rise in four months",
+            "summary": "The average price of new condominiums put on sale in the Tokyo area in November was ¥98.35 million, up for the first time in four months. The research firm expects rising construction costs to keep pushing prices up.",
+            "body": [
+              "The Real Estate Economic Institute announced on Dec 17 the results of its survey of new condominiums put on sale in November in the Tokyo metropolitan area (Tokyo and the three neighboring prefectures). The average price per unit was ¥98.35 million, up 7.1% from the same month a year earlier and the first rise in four months. In Tokyo's 23 central wards, the average was ¥143.85 million, the first rise in two months.",
+              "High-priced properties put on sale in central Tokyo and Kanagawa Prefecture pushed the average up. The number of units put on sale in November was 2,060, up 8% from a year earlier, also the first increase in four months.",
+              "At the same time, reports say some buyers are holding back in response to rising interest rates. The institute said it expects that \"there is no choice but to pass rising construction costs and other expenses on to prices, so the upward trend will continue.\""
+            ],
+            "commentary": "In a condo model room, a salesperson taps away at a calculator. Break that number down, and it splits into the price of the land and the cost of building the building. This time, the one the institute named was the second: construction costs. The price of rebar and concrete, and the wages of the skilled tradespeople working on site. With labor short right now, those don't come down easily. It's the same mechanism that makes a set lunch at a neighborhood diner get a little pricier as rice and wages go up. On top of that, interest rates are rising, so buyers' monthly payments are getting heavier too. More units were put on sale, but they're harder to reach. I think that's where things stand. What concerns me is how this trend bounces back onto the design side. When construction costs rise, the first things that tend to get cut are ceiling height, storage, and the size of shared spaces. Prices go up, and rooms get a little smaller. Who should strike that balance, and where?",
+            "briefing": [
+              "In the previous month, October, the average price in the Tokyo area was ¥93.08 million, down for a third straight month (as we reported on Nov 21). November's figure rose by a little over ¥5 million, moving back toward ¥100 million.",
+              "The Real Estate Economic Institute is a private research firm that compiles monthly figures on the number and prices of new condominiums put on sale in the Tokyo area. It has been running the survey since 1973, and it has become a leading indicator of the condo market.",
+              "The main factor behind November's rise was that high-priced properties went on sale in central Tokyo and Kanagawa Prefecture. Because the average price swings a lot depending on which properties went on sale that month, it needs to be read as a trend over several months, not just a one-month rise or fall."
+            ],
+            "hojosen": [
+              {
+                "title": "Construction costs and labor",
+                "body": "On top of soaring material prices, the construction industry continues to see its skilled workers age and too few young people join, pushing up labor costs. This month the government rolled out measures such as setting up a consultation desk for construction labor shortages, and there is no sign of construction costs coming down."
+              },
+              {
+                "title": "Interest rates and housing",
+                "body": "As we reported this month, the December rate for Flat 35, Japan's government-backed fixed-rate mortgage, hit a record high of 3.85%. When rates rise, the total repayment on a home at the same price goes up, so when rising prices and rising rates overlap, the range of people who can afford to buy narrows."
+              }
+            ]
+          }
         }
       ]
     },
