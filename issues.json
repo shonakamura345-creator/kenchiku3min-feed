@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-19",
+      "date": "2026-12-19",
+      "weekday": "土",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-19-s1",
+          "number": 1,
+          "title": "サンシャインシティ、建て替えずに「100年建築」へ 池袋の都市計画を変更、都内初の手法",
+          "summary": "開業から48年のサンシャインシティ周辺で都市計画が変わりました。建物は建て替えず、隣の公園や歩行者空間と一緒に整えて長く使い続ける方針です。",
+          "body": [
+            "東京都と豊島区は12月17日、池袋のサンシャインシティや隣の東池袋中央公園を含む「東池袋三・四丁目地区」の都市計画の変更を告示しました。運営するサンシャインシティ社が同日に発表しました。",
+            "これまでこの地区には「特定街区」という仕組みが使われていました。今回それを廃止し、新たに地区計画を定めます。使うのは「再開発等促進区を定める地区計画」という制度で、普通は古い建物を壊して新しく建てるときに使われるものです。建物を建て替えず、今ある建物を活かす前提でこの制度に移るのは、都内で初めての例とされています。",
+            "サンシャインシティは1978年に開業し、2028年に50周年を迎えます。会社は、きちんと手入れをして機能を新しくしながら建物を使い続ける「100年建築」を目指すとしています。あわせて、公園と一体での再整備、周辺の歩きやすさの改善、災害時に帰宅できない人を受け入れる施設の拡充を進めます。"
+          ],
+          "commentary": "再開発と聞くと、古いビルを壊してもっと高いビルを建てる。そんな光景が浮かぶ人が多いと思います。でも今回の池袋は逆なんです。建物には手をつけず、まわりの公園や道を変えるために都市計画を組み直しました。家に例えるなら、建て替えではなく、庭と玄関まわりを作り直すリフォームです。実は、大きな建物を壊して建て直すと、解体だけで何年もかかり、大量のコンクリートのごみも出ます。9月の都議会でも、耐震性と安全性の確認が話題になりました。長く使うなら、そこが一番大事なところですよね。これまで再開発の制度は「新しく建てる」ことを前提に作られてきました。その制度を「使い続ける」ために使ったのが今回の新しさです。開業は1978年。50歳の誕生日を前に、この街は次の50年の使い方を決めました。",
+          "briefing": [
+            "今回の変更の区域には、サンシャインシティの建物群に加えて、隣にある東池袋中央公園が含まれます。東京都の資料では、公園の再整備に合わせてサンシャインシティと連携し、まちを歩いて回る人の拠点を育てる方針が示されています。",
+            "東京都の資料によると、周辺のまちと地上・地下の歩行者ネットワークでつなぐため、歩行者通路や地下通路を整備します。区道の舗装の整備や電柱をなくす工事もあわせて行う計画です。",
+            "地区計画では、近くの「としまみどりの防災公園」と連携して帰宅困難者を受け入れるなど、地域の災害への対応力を高めることもうたわれています。",
+            "この方針は、2026年9月の都議会の都市整備委員会でも取り上げられ、建て替えずに使い続ける前提での耐震性と安全性の確認について質疑がありました。"
+          ],
+          "sources": [
+            {
+              "name": "サンシャインシティ（公式・プレスリリース）",
+              "url": "https://www.zaikei.co.jp/releases/3772996/"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2165789.html"
+            },
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/sokuho/1323772"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "特定街区とは",
+              "body": "特定街区は、広場などの空き地を設ける代わりに、容積率や高さの制限を街区ごとに特別に決める都市計画の仕組みです。高度成長期以降、超高層ビルを建てるために多く使われてきました。"
+            },
+            {
+              "title": "壊さない再開発の流れ",
+              "body": "建設費の高騰や人手不足で、大規模な建て替え計画が延期や見直しに追い込まれる例が各地で続いています。その一方で、既存の建物を改修して使い続ける動きも増えており、国も既存の建物を活かす方向での制度の見直しを議論しています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "サンシャインシティ（公式・プレスリリース）",
+          "sourceURL": "https://www.zaikei.co.jp/releases/3772996/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-19-s2",
+          "number": 2,
+          "title": "長岡京市役所の新庁舎がきょうグランドオープン 歴史展示「れきしる長岡京」も開館",
+          "summary": "京都府長岡京市の新しい市役所が12月19日にグランドオープン。庁舎の2階には市の文化財を紹介する展示施設が入り、市民広場でマルシェも開かれます。",
+          "body": [
+            "京都府長岡京市の市役所の新庁舎が、12月19日にグランドオープンします。現在の場所で段階的に建て替えを進めてきたもので、新庁舎には市役所の窓口のほか、産業文化センターや保健センターの機能も入ります。",
+            "庁舎の2階には、まちなかミュージアム「れきしる長岡京」が同じ日に開館します。市内で出土した品々を常設で展示するほか、地形の模型に映像を映すプロジェクションマッピングや、文化財の3D画像を触るように見られる展示を用意しました。開館を前に、17日には展示エリアが報道機関に公開されました。",
+            "グランドオープンの日には「つながるフェスティバル」が午前11時から午後3時まで開かれます。市民広場でのマルシェのほか、庁舎内を回るクイズ形式の「新庁舎クエスト」など、建物を知ってもらう企画も予定されています。"
+          ],
+          "commentary": "皆さん、市役所に最後に行ったのはいつですか。住民票を取りに行って、番号札を握って待つ。用事がなければ行かない場所じゃないですか。長岡京市の新庁舎は、そこに「用事がなくても行く理由」を足しています。2階の歴史展示、大屋根の下の市民広場、マルシェの屋台。これ、建築の世界では「にぎわいの機能」と呼ばれるものです。駅前のベンチと同じで、座れる場所があると人は立ち止まる。立ち止まる人がいると、ほかの人も寄ってくるんです。最近の庁舎は、窓口の部屋を並べるだけでなく、こうした場所を最初から組み込むのが一つの流れになっています。展示の目玉は、仏像の中から見つかった鎌倉〜南北朝時代の文書です。地元の乙訓寺の観音さまの納入品も初めて公開されます。今度、住んでいるまちの市役所に行ったら、窓口の階以外のフロアも一度のぞいてみてください。",
+          "briefing": [
+            "「れきしる長岡京」の開館記念特別展は「仏に、籠める。ー像内納入文書の世界ー」です。仏像の内部から見つかった鎌倉時代から南北朝時代の文書を紹介し、乙訓寺の十一面観音立像の納入品が初めて公開されます。",
+            "オープン当日の「つながるフェスティバル」は市の公共資産活用推進室が主催します。缶バッジ作りのワークショップのほか、産業文化センターでは埋蔵文化財にちなんだ「まいぶんワークショップ」も開かれます。",
+            "市民広場のマルシェでは、地元・西山でとれた木材を使った屋台が使われます。オープン前には、市民が屋台を作る会も開かれました。"
+          ],
+          "sources": [
+            {
+              "name": "長岡京市（公式）",
+              "url": "https://www.city.nagaokakyo.lg.jp/0000016198.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93098"
+            },
+            {
+              "name": "京都新聞",
+              "url": "https://www.kyoto-np.co.jp/articles/-/1836631"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "庁舎建て替えの波",
+              "body": "1960〜70年代に建てられた市役所が一斉に古くなり、各地で建て替えが続いています。12月16日号でお伝えした長野の合同庁舎のように防災拠点としての役割を強める例や、図書館や広場を組み込んで市民が集まる場所にする例が増えています。"
+            },
+            {
+              "title": "使いながら建て替える",
+              "body": "市役所は建て替え中も窓口を閉められないため、同じ敷地で一部を先に建て、移ってから古い建物を壊すという段階的な進め方がよく取られます。工期は長くなりますが、仮の庁舎を別に借りる費用を抑えられます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "長岡京市（公式）",
+          "sourceURL": "https://www.city.nagaokakyo.lg.jp/0000016198.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-19-s3",
+          "number": 3,
+          "title": "首都圏の新築マンション、11月は平均9835万円 4カ月ぶり上昇、23区は1億4385万円",
+          "summary": "11月に首都圏で売り出された新築マンションの平均価格は9835万円で、4カ月ぶりに上がりました。調査会社は建設費の上昇が価格を押し上げ続けるとみています。",
+          "body": [
+            "不動産経済研究所は12月17日、11月に首都圏（1都3県）で売り出された新築マンションの調査結果を発表しました。1戸あたりの平均価格は9835万円で、前の年の同じ月より7.1%高く、4カ月ぶりの上昇となりました。東京23区は1億4385万円で、2カ月ぶりに上がりました。",
+            "東京の都心部や神奈川県で、価格の高い物件が売り出されたことが平均を押し上げました。11月の発売戸数は2060戸で、前の年より8%増え、こちらも4カ月ぶりの増加です。",
+            "一方で、金利の上昇を受けて購入を控える動きも出ていると報じられています。研究所は「建設費の上昇などを価格に転嫁せざるを得ず、上昇基調が続く」との見方を示しています。"
+          ],
+          "commentary": "マンションのモデルルームで、営業の人が電卓をたたく。あの数字の中身を分けると、土地の値段と、建物を建てる値段に分かれます。今回、研究所が名前を挙げたのは後ろのほう、建設費でした。鉄筋やコンクリートの値段、そして現場で働く職人さんの人件費。人手が足りない今、そこはなかなか下がりません。食堂のランチが、お米や人件費の値上がりで少しずつ高くなるのと同じ仕組みなんです。しかも金利が上がっているので、買う側の月々の返済も重くなっています。売り出された数は増えたのに、手を出しにくい。そんな状態だと思うんです。僕が気になるのは、この流れが設計の現場にも跳ね返ることです。建設費が上がると、まず削られやすいのは天井の高さや収納、共用部の広さです。値段が上がって、部屋は少しずつ小さくなる。その折り合いを、誰がどこでつけるべきなんでしょうね。",
+          "briefing": [
+            "前の月の10月は、首都圏の平均価格が9308万円で、3カ月連続で下がっていました（11月21日号でお伝えしました）。11月は500万円あまり上がり、再び1億円に近づいた形です。",
+            "不動産経済研究所は、首都圏の新築マンションの発売戸数や価格を毎月まとめている民間の調査会社です。1973年から調査を続けており、マンション市場の動きを見る代表的な指標になっています。",
+            "11月の上昇の主な要因は、都心部と神奈川県で高額な物件が売り出されたことです。平均価格は、その月にどんな物件が売り出されたかで大きく動くため、1カ月の上下だけでなく数カ月の流れで見る必要があります。"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC170ID0X11C26A2000000/"
+            },
+            {
+              "name": "中日新聞",
+              "url": "https://www.chunichi.co.jp/article/1354590"
+            },
+            {
+              "name": "FNNプライムオンライン（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/a02d28c39414a72b9f014772e8821f606702972e"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "建設費と人手不足",
+              "body": "資材価格の高騰に加え、建設業では職人の高齢化と若手不足が続き、人件費が上がっています。今月は政府が建設の人手不足に相談窓口を設けるなどの対策も打ち出しており、建設費が下がる見通しは立っていません。"
+            },
+            {
+              "title": "金利と住まい",
+              "body": "今月お伝えしたとおり、フラット35の12月の金利は3.85%と過去最高になりました。金利が上がると同じ価格の家でも総返済額が増えるため、価格の上昇と金利の上昇が重なると、買える人の層が狭まります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日本経済新聞",
+          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC170ID0X11C26A2000000/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-18",
       "date": "2026-12-18",
       "weekday": "金",
@@ -7140,254 +7287,6 @@
           "imageLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-20-s3",
           "imageCaption": "伊勢丹新宿本店（2019年撮影）"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-19",
-      "date": "2026-11-19",
-      "weekday": "木",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-19-s1",
-          "number": 1,
-          "title": "日本ERIなど確認検査機関2社に国交省が監督命令 法令に合わない計画に確認済証",
-          "summary": "国土交通省は11月17日、民間の指定確認検査機関2社に監督命令を出しました。建築確認で法令への不適合を見過ごし、確認済証を交付していました。",
-          "body": [
-            "国土交通省は11月17日、建築確認を行う民間の指定確認検査機関のうち、日本ERIと国際確認検査センターの2社に対し、建築基準法に基づく監督命令を出したと発表しました。2社とも、建築計画が法令に適合していない点を審査で見過ごしたまま、工事に着手してよいことを示す確認済証を交付していました。",
-            "日本ERIは横浜市内の計画で、駐車場の出入口と道路の交差点との距離に関する規定への不適合を、国際確認検査センターは東京都内の計画で、敷地が道路に接する長さなどに関する規定への不適合を見過ごしていたとされています。審査を担当した確認検査員2人にも、それぞれ10日間の業務禁止処分が出されました。",
-            "2社には、同じような見過ごしを繰り返さないよう、審査マニュアルの改善や業務体制の整備などを盛り込んだ業務改善計画書の提出が求められています。"
-          ],
-          "commentary": "家を建てる前、役所か民間の検査機関に図面を出して「この計画は法律に合っています」というお墨付きをもらいます。それが確認済証です。テストで言えば、採点者が丸をつけた答案のようなもの。今回は、その採点者が間違いに丸をつけてしまった、という話なんです。見過ごされたのは、駐車場の出入口と交差点の距離、敷地が道路に接する長さ。皆さん、地味に見えますよね。でも、交差点のすぐそばで車が出入りすれば事故が起きやすいし、道路に接する幅が足りなければ消防車や救急車が近づきにくくなる。どれも、まちの安全のために決められたルールです。いまは建築確認の多くを民間の機関が担っています。審査のスピードと正確さを両立させる仕組みが、改めて問われていると思うんです。担当した2人の確認検査員の業務禁止は、12月7日から10日間です。",
-          "briefing": [
-            "監督命令は、建築基準法第77条の30第1項に基づき国土交通大臣が出しました。確認検査員2人への業務禁止処分は関東地方整備局長が11月16日付で行い、期間はいずれも2026年12月7日から16日までの10日間です。",
-            "国際確認検査センターは、業務改善計画書を12月8日までに提出するよう求められています。両社には、改善の実施状況を1年間、四半期ごとに報告することも求められています。",
-            "日本ERIは国土交通大臣指定第5号、国際確認検査センターは同第15号の指定確認検査機関です。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/report/press/house05_hh_001167.html"
-            },
-            {
-              "name": "東京都宅地建物取引業協会",
-              "url": "https://www.tokyo-takken.or.jp/re-port/77681"
-            },
-            {
-              "name": "建築ガイド",
-              "url": "https://kenchiku-guide.com/building-inspection-penalty-2026/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "民間が担う建築確認",
-              "body": "建築確認は、もともと自治体の建築主事だけが行っていました。1998年の建築基準法改正で民間の指定確認検査機関も担えるようになり、いまでは確認件数の多くを民間機関が扱っています。審査の窓口が増えて早くなった一方、審査の質をどう保つかが課題として残っています。"
-            },
-            {
-              "title": "繰り返される処分",
-              "body": "日本ERIは2024年10月にも、長崎県内の建築物2件で必要な許可を受けていないことを見過ごしたとして、国土交通省から監督命令を受けています。2013年には、日本ERIと国際確認検査センターを含む3社が、床面積や高さ制限などの不適合を見過ごしたとして処分されました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001167.html",
-          "shoComment": "",
-          "en": {
-            "title": "Japan orders two private permit reviewers, including Japan ERI, to reform after approving noncompliant plans",
-            "summary": "On Nov 17, Japan's Ministry of Land, Infrastructure, Transport and Tourism issued supervisory orders to two private building inspection bodies. Both had issued building confirmations for plans that did not comply with the law.",
-            "body": [
-              "Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) announced on Nov 17 that it had issued supervisory orders under the Building Standards Act to two designated private inspection bodies, Japan ERI and Kokusai Kakunin Kensa Center. In Japan, these bodies can carry out building confirmation, the pre-construction check that a design complies with the Building Standards Act. Both companies missed points where building plans failed to meet the rules and still issued a certificate of confirmation, the document that allows construction to begin.",
-              "Japan ERI reportedly overlooked a plan in Yokohama that did not meet the rule on the distance between a parking entrance and a road intersection. Kokusai Kakunin Kensa Center reportedly overlooked a plan in Tokyo that did not meet rules including the required length of a site's frontage on a road. The two inspectors who handled the reviews were each banned from inspection work for 10 days.",
-              "Both companies have been told to submit business improvement plans, including revisions to their review manuals and changes to how their work is organized, so that similar oversights do not happen again."
-            ],
-            "commentary": "Before you build a house in Japan, you submit your drawings to the local government or a private inspection body and get an official stamp saying the plan complies with the law. That's the certificate of confirmation. Think of it as an exam paper that the grader has marked correct. This news is about graders who put a check mark next to a wrong answer. What they missed was the distance between a parking entrance and an intersection, and how much of a site touches the road. Sounds minor, right? But cars pulling in and out right next to an intersection make accidents more likely, and if a site doesn't touch the road enough, fire trucks and ambulances have a harder time getting close. These are all rules made to keep the city safe. Today, private bodies handle much of Japan's building confirmation. I think this case is a fresh test of whether the system can deliver reviews that are both fast and accurate. The two inspectors' 10-day work bans start on Dec 7.",
-            "briefing": [
-              "The supervisory orders were issued by the Minister of Land, Infrastructure, Transport and Tourism under Article 77-30, Paragraph 1 of the Building Standards Act. The work bans on the two inspectors were imposed by the director of the Kanto Regional Development Bureau, dated Nov 16, and both run for 10 days, from Dec 7 to Dec 16, 2026.",
-              "Kokusai Kakunin Kensa Center has been told to submit its business improvement plan by Dec 8. Both companies have also been told to report on how the improvements are being carried out every quarter for one year.",
-              "Japan ERI is designated inspection body No. 5 under the minister's designation, and Kokusai Kakunin Kensa Center is No. 15."
-            ],
-            "hojosen": [
-              {
-                "title": "Permit reviews go private",
-                "body": "Building confirmation was originally carried out only by building officials in local governments. A 1998 revision of the Building Standards Act allowed designated private inspection bodies to do the work too, and today private bodies handle much of the volume. Having more review desks has made the process faster, but keeping review quality high remains a challenge."
-              },
-              {
-                "title": "Not the first time",
-                "body": "In October 2024, Japan ERI also received a supervisory order from MLIT for missing that two buildings in Nagasaki Prefecture lacked a required permit. In 2013, three companies, including Japan ERI and Kokusai Kakunin Kensa Center, were sanctioned for overlooking noncompliance with rules such as floor area and height limits."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-19/s1.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "namesEn": {
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "建築ガイド": "Kenchiku Guide",
-            "東京都宅地建物取引業協会": "Tokyo Association of Real Estate Transaction Agents"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-19-s1"
-        },
-        {
-          "id": "issue-2026-11-19-s2",
-          "number": 2,
-          "title": "改正都市再生特措法、11月24日に施行 まちの魅力をつくる建物は解体30日前に届出",
-          "summary": "政府は11月17日、改正都市再生特別措置法を一部を除き11月24日に施行する政令を閣議決定しました。古い建物を生かしたまちづくりを後押しします。",
-          "body": [
-            "政府は11月17日、5月に成立した改正都市再生特別措置法などについて、一部の規定を除き11月24日に施行する政令を閣議決定しました。改正法は、地域ならではの魅力をつくっている建物を生かしながら、都市の再生を進めることをねらいとしています。",
-            "改正法では、市町村が都市再生整備計画の中に、建物のリノベーションや活用を通じて地域固有の魅力を守り高める区域を定められるようになります。その区域で、計画に位置づけられた特定の建物を増築・改築・移転・解体するときは、着手の30日前までに市町村長へ届け出る必要があります。",
-            "対象の建物を売り買いするときには、宅地建物取引業者が契約前に説明する重要事項に、この届出義務が加わります。買い手は購入前に、その建物がまちづくりの計画に組み込まれていることを知ることができるようになります。"
-          ],
-          "commentary": "商店街の角にあった古い洋館が、ある朝、重機で崩されている。地元の人がそれを知るのは、壊され始めてからということが少なくありません。今回の改正は、そこに「30日」という時間をつくる仕組みです。対象になるのは、市町村が計画で「この建物はまちの魅力に欠かせない」と位置づけた建物。持ち主が増改築や解体をするなら、着手の30日前までに市町村へ知らせることになります。禁止ではなく、あくまで届出です。それでも、市町村が持ち主と話し合ったり、活用の手を考えたりする余地が生まれるんですよね。売買のときの重要事項説明にも加わるので、知らずに買って後で困ることも減るはずです。歴史ある建物を残すには、まず「壊される前に知る」ことが出発点だと思うんです。皆さんの街なら、どの建物を候補に挙げますか。",
-          "briefing": [
-            "改正法は2026年5月20日に成立し、同月27日に令和8年法律第23号として公布されました。今回の政令で、一部の規定を除く施行日が11月24日に決まりました。",
-            "届出の対象となる建物は、市町村が定める「固有魅力維持向上区域」の中で、公共公益施設として改修する必要が特に大きいとして計画に位置づけられた「特定固有魅力形成建築物」です。",
-            "改正法には、市街地再開発事業で、一定の要件を満たす既存の建物を取り壊さずに施行区域内に残したり移したりできる制度や、所有者との協定にもとづく建物の改修・活用で景観を再生する制度も盛り込まれています。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/report/press/toshi07_hh_000302.html"
-            },
-            {
-              "name": "JC-NET",
-              "url": "https://n-seikei.jp/2026/11/toshi-saisei-todokede.html"
-            },
-            {
-              "name": "渥美坂井法律事務所 ニューズレター",
-              "url": "https://www.aplawjapan.com/application/files/4617/8961/7391/Newsletter_CTRD_001.pdf"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "壊してから気づく",
-              "body": "近代の洋館や看板建築のような建物は、文化財に指定・登録されていない限り、持ち主の判断で解体できます。地元の人や研究者が保存を求めても、解体の計画が表に出たときには工事の日程が決まっていることが多くありました。届出制度は、その情報の遅れを埋める役割を担います。"
-            },
-            {
-              "title": "再開発でも残す",
-              "body": "これまでの市街地再開発事業は、区域内の建物をいったん取り壊して新しいビルを建てるのが基本でした。今回の改正で、要件を満たす既存の建物を残したまま再開発を進める道が開かれます。新しくつくるだけでなく、今ある建物を生かすまちづくりへと、制度の側も動き始めています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/report/press/toshi07_hh_000302.html",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's revised urban renewal law takes effect Nov 24, requiring 30 days' notice before demolishing key local buildings",
-            "summary": "On Nov 17, Japan's cabinet approved an ordinance putting most of the revised Act on Special Measures concerning Urban Renaissance into effect on Nov 24. The law supports town planning that makes use of older buildings.",
-            "body": [
-              "Japan's cabinet approved an ordinance on Nov 17 that puts the revised Act on Special Measures concerning Urban Renaissance and related laws, passed in May, into effect on Nov 24, except for some provisions. The revision aims to advance urban renewal while making use of the buildings that give a place its distinctive character.",
-              "Under the revised law, municipalities can designate areas in their urban renewal plans where they aim to protect and strengthen local character through the renovation and reuse of buildings. In those areas, owners of specific buildings named in the plan must notify the mayor at least 30 days before starting any extension, rebuilding, relocation or demolition.",
-              "When one of these buildings is sold, the notification requirement will also be added to the important matters that real estate agents must explain before a contract is signed. Buyers will be able to learn before purchase that the building is part of the town's plans."
-            ],
-            "commentary": "An old Western-style house on the corner of a shopping street is being torn down by heavy machinery one morning. Often, local people only find out once the demolition has started. This revision creates a window of 30 days in that moment. The buildings covered are ones a municipality has named in its plan as essential to the town's appeal. If the owner wants to extend or demolish one, they have to tell the municipality at least 30 days before work begins. It's a notification, not a ban. Even so, it gives the municipality room to talk with the owner and think about ways to use the building, right? It's also being added to the explanation given at the time of sale, so fewer people should buy one without knowing and run into trouble later. I think the starting point for keeping historic buildings is learning about them before they're torn down. In your town, which building would you put forward?",
-            "briefing": [
-              "The revised law was passed on May 20, 2026, and promulgated on May 27 as Law No. 23 of 2026. This ordinance set Nov 24 as the effective date for all but some provisions.",
-              "The buildings subject to notification are called specified buildings that shape local character. They are buildings inside a municipality's designated area for maintaining and enhancing local character that the plan identifies as having a particularly strong need to be renovated as public or community facilities.",
-              "The revised law also includes a system that lets certain existing buildings that meet requirements stay in place, or be moved within the project area, instead of being demolished in an urban redevelopment project, and a system for restoring townscapes through renovation and reuse of buildings based on agreements with owners."
-            ],
-            "hojosen": [
-              {
-                "title": "Noticing too late",
-                "body": "Buildings such as early modern Western-style houses or shopfronts with decorative facades can be demolished at the owner's discretion unless they are designated or registered as cultural properties. Even when residents or researchers called for preservation, the construction schedule was often already set by the time demolition plans became public. The notification system is meant to close that information gap."
-              },
-              {
-                "title": "Keeping buildings in redevelopment",
-                "body": "Japan's urban redevelopment projects, in which landowners pool their plots to build a larger complex, have generally cleared the buildings in the area before putting up new ones. This revision opens a path to proceed with redevelopment while keeping existing buildings that meet the requirements. The system itself is starting to move toward town planning that makes use of what already stands, not only what is newly built."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-19/s2.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "namesEn": {
-            "国土交通省（公式）": "Ministry of Land, Infrastructure, Transport and Tourism (official)",
-            "渥美坂井法律事務所 ニューズレター": "Atsumi & Sakai Newsletters"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-19-s2"
-        },
-        {
-          "id": "issue-2026-11-19-s3",
-          "number": 3,
-          "title": "広島信用金庫、築60年の本店を現在地で建て替え 平和大通り沿いで32年秋の営業開始へ",
-          "summary": "広島信用金庫は11月17日、広島市中区富士見町の本店ビルを現在地で建て替える計画を発表しました。新本店での営業開始は2032年秋をめざします。",
-          "body": [
-            "広島信用金庫は11月17日、広島市中区富士見町にある本店ビルを、現在の場所で建て替える計画を発表しました。本店は平和大通り沿いに建ち、1966年の竣工から60年がたって老朽化が進んでいました。新しい本店ビルでの営業開始は2032年秋をめざしています。",
-            "新本店では、災害時にも業務を続けるための防災機能を高めるとともに、従業員が働きやすい環境を整えるとしています。設計は日建設計が担当し、「アドバンス フラッグ」をコンセプトに、曲線を取り入れた特徴的な外観が計画されています。",
-            "建て替えの工事中は、本店営業部と本部がいったん別の場所に移って業務を続ける予定です。"
-          ],
-          "commentary": "広島の平和大通り。幅100メートルの通りに緑が続く、広島を代表する大通りの一つです。その沿道に建つ広島信用金庫の本店が、60年ぶりに建て替わります。建物の60年というのは、人で言えば体のあちこちにガタがくる年齢なんです。配管や電気の設備は古くなり、今の耐震や防災の考え方にも合いにくくなる。だから中身だけ直すより、建て替えを選ぶケースが多いんですよね。面白いのは、設計に「曲線を取り入れた外観」を打ち出していることです。皆さんも、金融機関の本店というと、四角くて重厚な建物を思い浮かべませんか。それをあえて曲線で、と言うあたりに、通りに向けて顔をつくろうという意志を感じます。地方都市の大通りの表情は、こうした地元企業の本店がつくっている。新本店が通りにどんな顔を見せるのか、気長に見ていきたいです。",
-          "briefing": [
-            "現在の本店ビルは1966年の竣工です。建て替えでは、顧客サービスの向上やBCP（災害などが起きても事業を続けるための計画）の強化、環境性能の向上をめざすとしています。",
-            "設計を担う日建設計は、国内最大級の組織設計事務所です。外観のコンセプトとして「アドバンス フラッグ」を掲げ、低層部の開放感や街路樹との調和も意識した計画とされています。",
-            "広島市の中心部では、広島銀行が紙屋町に19階建ての新本店ビルを2021年に完成させるなど、地元金融機関の本店建て替えが続いています。"
-          ],
-          "sources": [
-            {
-              "name": "中国新聞",
-              "url": "https://www.chugoku-np.co.jp/articles/-/925909"
-            },
-            {
-              "name": "アーバンビュー広島（ab-hiroshima）",
-              "url": "https://ab-hiroshima.com/202611hiroshin_release"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "本店ビルの建て替え期",
-              "body": "高度経済成長期の1960年代から70年代に建てられたオフィスビルが、いま一斉に築50〜60年を迎えています。設備の更新に加え、地震や水害のときにも業務を止めない備えが求められ、地方銀行や信用金庫で本店の建て替えが各地で進んでいます。"
-            },
-            {
-              "title": "平和大通りという舞台",
-              "body": "平和大通りは、戦後の復興計画で整えられた幅100メートルの道路で、緑地帯が続く広島の象徴的な通りです。沿道の建物は、通りの景観の一部として見られることになります。曲線の外観や低層部の開放感を打ち出す今回の計画も、この通りとの関係が意識されています。"
-            }
-          ],
-          "reliability": "中",
-          "sourceName": "中国新聞",
-          "sourceURL": "https://www.chugoku-np.co.jp/articles/-/925909",
-          "shoComment": "",
-          "en": {
-            "title": "Hiroshima Shinkin Bank to rebuild its 60-year-old head office on the same site, aiming to open in fall 2032",
-            "summary": "On Nov 17, Hiroshima Shinkin Bank announced plans to rebuild its head office building in Fujimi-cho, Naka Ward, Hiroshima, on its current site. It aims to begin business in the new building in fall 2032.",
-            "body": [
-              "Hiroshima Shinkin Bank, a regional cooperative bank, announced on Nov 17 that it will rebuild its head office building in Fujimi-cho, in Hiroshima's Naka Ward, on the same site. The building stands on Peace Boulevard and has been aging since it was completed in 1966, 60 years ago. The bank aims to start business in the new head office in fall 2032.",
-              "The bank says the new building will have stronger disaster-preparedness features so it can keep operating during emergencies, as well as a better working environment for employees. Nikken Sekkei is handling the design, and the plan calls for a distinctive exterior with curved forms under the concept Advance Flag.",
-              "During construction, the head office sales department and headquarters plan to move temporarily to another location and continue operating."
-            ],
-            "commentary": "Peace Boulevard in Hiroshima. A 100 m (330 ft) wide avenue lined with greenery, it's one of the city's signature streets. Hiroshima Shinkin Bank's head office stands along it, and it's being rebuilt for the first time in 60 years. For a building, 60 years is like the age when a person's body starts creaking all over. Plumbing and electrical systems wear out, and the building fits less and less with today's thinking on earthquakes and disaster preparedness. That's why rebuilding is often chosen over fixing just the inside, right? What's interesting is that the design puts forward an exterior with curves. When you think of a bank's head office, don't you picture a boxy, heavy building? Deliberately choosing curves suggests a will to give the building a face toward the street. In regional cities, the look of the main avenues is shaped by the head offices of local companies like this one. I'll be watching patiently to see what kind of face the new head office shows the street.",
-            "briefing": [
-              "The current head office was completed in 1966. The rebuild aims to improve customer service, strengthen the bank's BCP (business continuity plan, for keeping operations going through disasters and other disruptions) and improve environmental performance.",
-              "Nikken Sekkei, the designer, is one of Japan's largest architecture and engineering firms. The exterior concept is Advance Flag, and the plan is said to pay attention to an open feel on the lower floors and harmony with the street trees.",
-              "In central Hiroshima, local financial institutions have been rebuilding their head offices, with Hiroshima Bank completing a new 19-story head office in the Kamiyacho district in 2021."
-            ],
-            "hojosen": [
-              {
-                "title": "A wave of head office rebuilds",
-                "body": "Office buildings built in Japan's high-growth era of the 1960s and 1970s are now reaching 50 to 60 years old all at once. Along with updating building systems, owners need to be ready to keep working through earthquakes and floods, and regional banks and shinkin banks are rebuilding their head offices across the country."
-              },
-              {
-                "title": "Peace Boulevard as a stage",
-                "body": "Peace Boulevard is a 100 m (330 ft) wide road laid out under Hiroshima's postwar reconstruction plan, and its continuous green belt makes it a symbol of the city. Buildings along it are seen as part of the street's landscape. This plan, with its curved exterior and open lower floors, is also designed with that relationship to the street in mind."
-              }
-            ]
-          },
-          "namesEn": {
-            "アーバンビュー広島（ab-hiroshima）": "Urban View Hiroshima (ab-hiroshima)",
-            "中国新聞": "Chugoku Shimbun"
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-19/s3.jpg",
-          "imageCredit": "写真：Tatp1／CC BY-SA 4.0（Commons・切り抜き）",
-          "imageCreditEn": "Photo: Tatp1 / CC BY-SA 4.0 (Wikimedia Commons, cropped)",
-          "imageKind": "commons",
-          "imageSource": "Tatp1",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:%E5%BA%83%E5%B3%B6%E4%BF%A1%E7%94%A8%E9%87%91%E5%BA%AB_%E6%9C%AC%E5%BA%97.jpg",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-19-s3",
-          "imageCaption": "広島信用金庫 本店（2017年撮影）"
         }
       ]
     }
