@@ -53,7 +53,33 @@
           "reliability": "高",
           "sourceName": "愛知県（公式）",
           "sourceURL": "https://www.pref.aichi.jp/press-release/taikukan-heikan.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Aichi Prefectural Gymnasium in Nagoya closes after 62 years on the grounds of Nagoya Castle, with demolition to follow",
+            "summary": "A closing ceremony was held on Dec 19 at the Aichi Prefectural Gymnasium in Nagoya, opened in 1964 and best known as the home of the Nagoya sumo tournament. The building is set to be demolished.",
+            "body": [
+              "A closing ceremony was held on Dec 19 at the Aichi Prefectural Gymnasium in Naka Ward, Nagoya, the largest city in central Japan. Opened in 1964, the gymnasium served for 62 years as the venue for the Nagoya Grand Sumo Tournament, sports competitions, concerts and more. Because the building has aged, it closes this month.",
+              "Attendees included Aichi Governor Hideaki Omura and stablemaster Oitekaze, the Japan Sumo Association official in charge of the Nagoya tournament. The program featured a commemorative video and a performance by the marching band of Toho High School, which played songs by artists who once held concerts in the gymnasium, including Seiko Matsuda and Queen. The ceremony ended with the lights in the hall being switched off.",
+              "Aichi Prefecture says the gymnasium has fulfilled its role now that the new Aichi International Arena (IG Arena) was completed and opened in 2025. According to the prefecture, the building will be demolished."
+            ],
+            "commentary": "Sixty-two years. That's how long the Aichi Prefectural Gymnasium spent in the middle of Nagoya. It stands in a corner of the Ninomaru, one of the inner enclosures of Nagoya Castle. A big gymnasium inside the grounds of a castle. A little surprising, isn't it?\nA gymnasium is basically one huge room with no columns. Picture your living room with every column pulled out, then stretched dozens of times larger. Only the surrounding walls and the structural frame hold up the roof. That's why you can set up a sumo ring, a table tennis table or a concert stage inside.\nIn fact, being this \"box that can hold anything\" is what shaped its 62 years. The heat of sumo, international table tennis matches, the roar of a rock crowd. The same space showed a completely different face from season to season.\nThat role has now passed to the Aichi International Arena, which opened last year. At the end of the Dec 19 ceremony, the lights in that huge room were switched off.",
+            "briefing": [
+              "The closing ceremony was held on Dec 19 in the main arena, with no public admission; only invited guests attended. The prefecture's announcement had said Governor Omura would give the host's address.",
+              "The gymnasium sits on the site of the former Ninomaru of Nagoya Castle and opened in 1964. From 2018 it went by the naming-rights name \"Dolphins Arena,\" but when the contract expired it returned to its official name in July 2025.",
+              "General public use had ended with the opening of the new arena, but from April to December 2026 the building was used as a practice venue and for other purposes for the Aichi-Nagoya 2026 Asian Games and Asian Para Games.",
+              "Local TV stations also covered the closing, describing the gymnasium as a venue that once played a part in \"ping-pong diplomacy.\""
+            ],
+            "hojosen": [
+              {
+                "title": "Handing over to a new arena",
+                "body": "Its successor, the Aichi International Arena (IG Arena), was built in Meijo Park on the north side of Nagoya Castle, with design by Kengo Kuma. A group led by Maeda Corporation built and operates it under a PFI scheme (a public-private partnership in which a private consortium finances, builds and runs a public facility), and it held its grand opening in July 2025."
+              },
+              {
+                "title": "The lifespan of big spaces",
+                "body": "Around the time of the 1964 Tokyo Olympics, large gymnasiums and halls went up one after another across Japan. Column-free spaces are expensive to maintain because their roofs and building systems need renewal, so as they approach 60 years of age, more and more of them nationwide face a choice between renovation and rebuilding."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-20-s2",
@@ -99,7 +125,33 @@
           "reliability": "高",
           "sourceName": "第一生命経済研究所",
           "sourceURL": "https://www.dlri.co.jp/report/macro/684679.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Bank of Japan raises its policy rate to 1.5%, the highest in about 31 years, with mortgage rates set to follow",
+            "summary": "On Dec 18 the Bank of Japan decided to raise its policy rate from about 1.25% to about 1.5%. It is the third hike this year, and variable-rate home loans are expected to rise through next spring.",
+            "body": [
+              "At its monetary policy meeting on Dec 18, the Bank of Japan (BOJ), the country's central bank, decided to raise its policy interest rate by 0.25 percentage points, from about 1.25% to about 1.5%. The vote was 7 to 2. The new rate takes effect on Dec 21.",
+              "This is the third hike this year, following June and September, and brings the policy rate to its highest level in about 31 years. The BOJ stated more clearly than before that further rate hikes will be needed to keep inflation stable at around 2%.",
+              "Home loans are expected to feel the effect. Many banks are likely to raise the base rate for variable-rate mortgages by the same amount as the hike, and the change is expected to show up in actual repayments from around February 2027 through the spring. The timing and size of the increase vary from bank to bank."
+            ],
+            "commentary": "A mortgage interest rate is a bit like a \"rental fee\" for the money you've borrowed. You keep paying it the whole time you're repaying tens of millions of yen over 30 or 35 years. This hike is 0.25 percentage points. On paper, that's tiny. But even a small rise in the rate makes the total over all those years swell a lot.\nAs an architect, what concerns me is where the squeeze lands. In home building, the total budget is usually fixed. When the amount you can borrow shrinks, floor area gets cut first. Next come window performance and the grade of insulation. The parts that affect you every single day after you move in are exactly the ones that look easiest to cut at the estimate stage, right?\nWhether the spot by the window feels chilly on a winter morning is decided by one line in that estimate. Construction costs are staying high, and interest rates are going up. In the end, what would you protect: the size of the rooms, or the performance of the walls and windows? Which would you keep?",
+            "briefing": [
+              "The two board members who voted against the decision were Asada and Sato. The next meeting at which the BOJ could decide on a hike is scheduled for Jan 21-22, 2027.",
+              "According to reports, the base variable mortgage rate at Japan's three megabanks is currently 3.375% to 3.625% a year and is expected to rise further. The rate borrowers actually pay, however, is the base rate minus a discount.",
+              "Many people with variable-rate loans are covered by the \"five-year rule,\" under which repayments are reviewed only every five years and the size of any increase is capped, even if rates rise. In the meantime, though, a larger share of each payment goes to interest, and the principal shrinks more slowly.",
+              "Fixed rates are not necessarily moving in the same direction. Reports say some banks have lowered fixed rates in response to moves in long-term interest rates, and the gap between variable and fixed rates is narrowing."
+            ],
+            "hojosen": [
+              {
+                "title": "Costs and rates squeeze together",
+                "body": "Construction costs in Japan have stayed high for the past few years as materials and labor have grown more expensive. The average new condo in the Tokyo area is close to ¥100 million, and rising rates affect what buyers can borrow, which in turn shapes their choices of layout, floor area and specifications."
+              },
+              {
+                "title": "Ripple effects on housing",
+                "body": "Rising rates affect not only people building custom homes but also condo sales and orders at local homebuilders. This year has also brought a string of reports of falling housing starts and more bankruptcies among renovation companies and homebuilders, leaving the housing sector under pressure from both demand and costs."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-20-s3",
@@ -144,7 +196,32 @@
           "reliability": "高",
           "sourceName": "川越狭山セコムラガッツ（公式）",
           "sourceURL": "https://www.rugguts.secom.co.jp/2026/12/post-34.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Secom Rugby Stadium completed in Saitama: 2,519 seats, League One's first company-owned rugby-only venue",
+            "summary": "A rugby-only stadium for the Secom Rugguts has been completed in Sayama, a city in Saitama Prefecture northwest of Tokyo. It has 2,519 seats, and its first match is on Dec 27.",
+            "body": [
+              "In Sayama, Saitama Prefecture, the Kawagoe Sayama Secom Rugguts, a team in Japan Rugby League One, the country's top rugby competition, have a new home: Secom Rugby Stadium. Built within the team's training base, Secom Rugby Field, the stadium was completed on Dec 11.",
+              "It has 2,519 seats in total and a large video screen. According to the team, it is the first rugby-only stadium in League One owned by a team's parent company.",
+              "The opening match is on Dec 27, against JR East Green Warriors Tokatsu in round 2 of Division 2 of the 2026-27 League One season. On Dec 19, the public broadcaster NHK also reported on the completion."
+            ],
+            "commentary": "2,519 seats. Compared with a pro baseball ballpark or a J.League soccer stadium, that's a much smaller number. But I think this small size means something.\nMany of Japan's big stadiums have an athletics track running around the field. Between the seats and the pitch, there's a 400 m (1,300 ft) band looping all the way around. It's like looking at the blackboard from the back row of a classroom, right? If you're going to build a stadium for one sport, you don't need an athletics track. That's how I see it.\nRugby- and soccer-only stadiums don't have that band, so the seats can be pulled right up to the edge of the pitch. Close enough to hear players colliding and the breathing in the scrum.\nA company owning a venue built for its own sport, at its own base. Stadiums that choose closeness over size: I hope we see more of them around the country.",
+            "briefing": [
+              "The name \"Secom Rugby Stadium\" was decided in September 2026, and the opening match was announced at the same time.",
+              "The claim that it is \"the first rugby-only stadium in League One owned by a parent company\" is based on the team's own research.",
+              "Secom Rugby Field, where the stadium stands, is the team's training base in Sayama. The new stadium was built on that site."
+            ],
+            "hojosen": [
+              {
+                "title": "The rise of dedicated stadiums",
+                "body": "In Japan, clubs and companies have begun building small and mid-sized stadiums dedicated to ball sports, such as the Asics Satoyama Stadium in Imabari, which opened in 2023. Rather than sharing a track-and-field stadium built by a local government, these designs put spectators close to the action."
+              },
+              {
+                "title": "League One and home grounds",
+                "body": "Japan Rugby League One started in 2022, and each team is required to run matches at a home stadium. Most teams, however, rent stadiums owned by local governments and others, and examples of teams with their own dedicated stadium are still limited."
+              }
+            ]
+          }
         }
       ]
     },
@@ -7297,7 +7374,12 @@
         "issue-2026-12-16",
         "issue-2026-12-15",
         "issue-2026-12-14"
-      ]
+      ],
+      "en": {
+        "title": "This week in Japanese architecture",
+        "dateRangeText": "Dec 14 – Dec 20",
+        "heroTitle": "The week Sunshine City in Ikebukuro chose to become a \"100-year building\" instead of being rebuilt, a gondola fell at a tower condo construction site in Edogawa Ward, and the Aichi Prefectural Gymnasium closed after 62 years. Plus a mixed-use building planned for the former Shinjuku Alta site, the opening of HOTEL THE MITSUI HAKONE, the problem with columns at a new Hong Kong station, the repair of the Imperial Hotel's main entrance at Meiji Mura, a major restoration of Zenkoji's main hall, the naming of workplaces linked to asbestos-related workers' compensation, Obayashi's new seismic damper, the opening of Nagaokakyo's new city hall, the Bank of Japan's rate hike and the completion of Secom Rugby Stadium"
+      }
     },
     {
       "id": "feature-2026-w50",
