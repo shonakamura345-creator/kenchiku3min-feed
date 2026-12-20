@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-21",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-21-s1",
+          "number": 1,
+          "title": "北海道東方沖でM7.4の地震 中標津町役場で天井パネル落下、根室では外壁はがれる",
+          "summary": "18日夜の北海道東方沖の地震で、中標津町役場の天井パネルが落ち、根室市では外壁がはがれる被害が出ました。後発地震注意情報も出ています。",
+          "body": [
+            "12月18日午後9時54分ごろ、北海道東方沖を震源とする地震があり、別海町で震度5強を観測しました。気象庁は地震の規模を当初マグニチュード7.2と発表し、その後7.4に修正しています。",
+            "建物の被害も出ています。中標津町役場では天井のパネルが十数枚落下しましたが、けが人はいなかったと報じられています。根室市では、市内2カ所で建物のモルタルの外壁が崩れたりはがれたりする被害があり、壁が道路をふさいだ現場は立ち入りが規制されました。",
+            "気象庁は19日、「北海道・三陸沖後発地震注意情報」を発表し、さらに大きな地震が続いて起きる可能性に注意するよう呼びかけています。消防庁の速報段階の集計では、人的被害や住家被害の報告はまだありませんが、数値は今後変わる可能性があるとしています。"
+          ],
+          "commentary": "18日の夜9時54分。北海道の東の海で、マグニチュード7.4の地震が起きました。今回、目立った被害は建物の「骨」ではなく「表面」なんです。\n建物を人の体に例えると、柱や梁は骨。天井の板や外壁のモルタルは、その上にかぶせた皮膚や服のようなものです。中標津町役場で落ちた天井パネルは、骨組みから金物でぶら下げた板。揺れでずれれば、骨が無事でも落ちてきます。根室市で道路に崩れたのも、壁の表面に塗られたモルタルでした。\n実は、東日本大震災では、ホールの吊り天井が落ちて人が亡くなる事故も起きています。今回の役場は夜で、人がほとんどいない時間帯でした。\n後発地震注意情報が出ている間は、もう一度大きく揺れる前提で過ごす時期です。今夜寝る前に、ベッドの真上に照明や棚がないか、一度見上げて確かめてみてください。",
+          "briefing": [
+            "気象庁によると、19日0時15分時点の発表で地震の規模はM7.4、モーメントマグニチュードはMw7.1とされています。根室市など道東の各地で震度5弱を観測しました。",
+            "根室市によると、外壁の被害があったのは梅ケ枝町と西浜町の2カ所です。NHKは19日、外壁がはがれた現場で立ち入り規制が行われていると伝えました。",
+            "北方領土の色丹島では、タス通信が19日、集合住宅計17棟などで損傷が確認されたと報じました。学校と文化会館も大きな被害を受けたとされていますが、詳細は分かっていません。"
+          ],
+          "sources": [
+            {
+              "name": "気象庁（公式）",
+              "url": "https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html"
+            },
+            {
+              "name": "HTB北海道ニュース",
+              "url": "https://www.htb.co.jp/news/archives_40999.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94225"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "後発地震注意情報",
+              "body": "日本海溝・千島海溝沿いで大きな地震が起きたとき、続けて巨大地震が起きる可能性に備えるための情報です。2025年12月の青森県東方沖の地震でも発表され、地震発生から約1週間で特別な注意の呼びかけ期間が終わりました。"
+            },
+            {
+              "title": "天井落下の教訓",
+              "body": "2003年の十勝沖地震では、震度5強の釧路市で空港ターミナルビルの広い天井が落下しました。東日本大震災で体育館やホールの吊り天井の落下が相次いだことを受け、2014年からは一定規模以上の吊り天井に落ちにくくする対策が義務づけられています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "気象庁（公式）",
+          "sourceURL": "https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-21-s2",
+          "number": 2,
+          "title": "横浜・山下ふ頭47haの再開発、事業計画を策定 「緑と海辺」を軸に27年末に事業者決定へ",
+          "summary": "横浜市は18日、約47haの山下ふ頭の再開発事業計画を策定しました。「緑と海辺」を軸に、2030年代前半の供用開始を目指します。",
+          "body": [
+            "横浜市は12月18日、山下公園の隣に広がる山下ふ頭（中区）の再開発について「山下ふ頭再開発 事業計画」を策定し、概要版と市民意見募集の結果を公表しました。対象は約47ヘクタールの埋め立て地で、2021年にカジノを含む統合型リゾート（IR）の誘致を取りやめて以降、使い道が検討されてきた場所です。",
+            "計画では、4つのテーマの頭文字をとった「GLOW」を将来像に掲げ、「魅せる『緑と海辺』空間」と「新たな活気と賑わい」などを柱にしています。緑を中心としたオープンスペースの確保に重点を置いているのが特徴です。",
+            "事業は民間が施設をつくって運営する「民設民営」と、市による土地の貸し付けが基本です。市は2026年度末にも事業者の公募を始め、2027年末に事業予定者を決めて、2030年代前半の供用開始を目指すとしています。"
+          ],
+          "commentary": "山下公園を海沿いに東へ歩いていくと、その先に倉庫が並ぶ埠頭が見えてきます。あそこが、今回の山下ふ頭です。広さは約47ヘクタール。東京ドーム10個分ほどの土地が、ほぼ丸ごと市の土地なんです。\nこれだけの広さの海辺が、都心の駅から歩ける距離でまとまって空くことは、そうそうありません。一度は統合型リゾートの候補地になり、市長選を経て白紙に戻った場所でもあります。\n今回の計画は「何を建てるか」より先に「どれだけ空けておくか」を前に出したのが新しいところだと思うんです。緑と海辺のオープンスペースを最大の軸に据えて、建物はそのあとに民間の提案で決まっていく。寄せられた市民の意見は1万7000件を超えました。\n建物で埋めるほどお金は回り、空けるほど海が近くなる。その割合を最後に決めるのは誰なんでしょうね。",
+          "briefing": [
+            "市民からの意見や提案は、2021年のIR不採用の表明以降、累計で1万7000件を超えたとされています。計画はこうした意見をもとに「緑と海辺」を最大の軸に据えました。",
+            "2026年3月に公表された事業計画案の段階でも、2027年末の事業予定者決定と2030年代前半の供用開始という目標は示されていました。今回の正式な計画で、将来像や事業の条件がより具体的になりました。",
+            "導入する機能の方向性としては、イノベーション、にぎわい、クルーズ客船の受け入れなどが挙げられています。具体的な施設の中身は、今後の事業者の提案と選定で決まります。"
+          ],
+          "sources": [
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/sokuho/1324382"
+            },
+            {
+              "name": "横浜市（公式・事業計画案）",
+              "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/keikaku/yamashita/joi/aratanajigyoukeikaku.files/jigyoukeikakuan.pdf"
+            },
+            {
+              "name": "関西散歩",
+              "url": "https://kansai-sanpo.com/yamashita-wharf-redevelopment-plan/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "IR撤回からの5年",
+              "body": "横浜市は2021年にIR誘致の取りやめを表明し、その後、市民からの意見募集や事業者からの将来像の提案、市民検討会での議論を重ねてきました。2025年12月の検討会の最終会合を経て、2026年3月に事業計画案がまとめられていました。"
+            },
+            {
+              "title": "港の跡地の使い方",
+              "body": "港湾機能が移った埠頭や倉庫街を、公園や商業・文化施設に生まれ変わらせる例は国内外で多く見られます。物流の拠点だった岸壁は海に直接面しているため、どこまでを市民が歩ける水辺として開くかが、計画の大きな論点になりやすい場所です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "建設通信新聞",
+          "sourceURL": "https://www.kensetsunews.com/sokuho/1324382",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-21-s3",
+          "number": 3,
+          "title": "新築マンションの「超短期転売」に税率52％ 与党が2027年度税制改正大綱を決定",
+          "summary": "自民党と日本維新の会は18日、税制改正大綱を決めました。住まずに短期で売った新築マンションの売却益に52％の税率をかけます。",
+          "body": [
+            "自民党と日本維新の会は12月18日、2027年度の与党税制改正大綱を決定しました。住宅・不動産の分野では、新築マンションの「超短期転売」への課税強化が盛り込まれました。",
+            "新築マンションを買って自分では住まないまま、取得した年の翌年末までといった短い期間で売った場合、売却益にかかる税率を今の約39％から52％（所得税40％、住民税12％）に引き上げます。価格高騰の一因とされる投機目的の売買を抑えるのが狙いです。",
+            "対象は2028年1月1日から2029年12月31日までの売却で、期間を区切った措置とされています。本人や親族が実際に住んでいた場合などは対象外です。政府は大綱をもとに、年明けの通常国会に関連法案を提出する予定です。"
+          ],
+          "commentary": "皆さん、新築マンションの抽選に外れたことはありますか。何倍もの倍率を勝ち抜いた部屋が、引き渡しのあと誰も住まないまま、すぐ売りに出される。都心のマンションでは、そんな動きが問題視されてきました。\n今回の改正は、その「住まずに売る」売却益への税率を、約39％から52％に上げるものです。もうけの半分以上が税金になる計算なので、短期で値上がり益を狙う買い方は割に合わなくなります。\n建築の側から見ると、マンションは本来、人が住んで初めて完成する建物なんです。カーテンのかかっていない窓が並ぶ夜の外観は、設計した人にとっても寂しい光景だと思います。\nただ、税で抑えられるのは転売のスピードまでで、建築費や土地の値段そのものは下がりません。部屋が住みたい人に届くのか、気長に見ていきたいです。",
+          "briefing": [
+            "現行制度でも、所有期間が5年以下の不動産を売って利益が出た場合は短期譲渡として、所得税・復興特別所得税・住民税を合わせて39.63％の税率がかかります。今回の措置は、その中でも特に短い新築マンションの転売に、さらに重い税率を設けるものです。",
+            "「5年」の判定は、買った日からではなく、売った年の1月1日時点の所有期間で数えるため、実際の保有期間と感覚がずれることがあります。",
+            "大綱では、中小企業向けの減税は対象を絞りつつ継続し、防衛費の財源確保に関する議論は来年に持ち越されました。"
+          ],
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17147027"
+            },
+            {
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/689f18a4fef44b178580e15f1e4ddb61f810d75c"
+            },
+            {
+              "name": "エムアセッツ",
+              "url": "https://m-assets.com/lp/online/blog/shinchiku-mansion-tenbai-zeiritsu-52-2028"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "高騰するマンション",
+              "body": "不動産経済研究所の調べでは、2026年11月の首都圏の新築マンションの平均価格は9835万円で、東京23区では1億4385万円でした（12月19日号でお伝えしました）。建築費と土地代の上昇に加え、投資や転売目的の購入が価格を押し上げているとの指摘があります。"
+            },
+            {
+              "title": "空き部屋への課税",
+              "body": "神戸市は11月、都心のマンションの空き部屋に課税する成立すれば全国初となる「空室税」の条例案を提出しています。住まれない住宅をどう減らすかは、国と自治体の両方で政策の論点になっています。"
+            }
+          ],
+          "reliability": "中",
+          "sourceName": "KSB瀬戸内海放送（ANN）",
+          "sourceURL": "https://news.ksb.co.jp/ann/article/17147027",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-20",
       "date": "2026-12-20",
       "weekday": "日",
@@ -7121,266 +7267,6 @@
           "imageCredit": "画像はイメージ（AI生成）",
           "imageKind": "ai",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-22-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-21",
-      "date": "2026-11-21",
-      "weekday": "土",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-21-s1",
-          "number": 1,
-          "title": "大阪駅前に「うめきたの森」が開園 グラングリーン大阪、滝と池の森と南北結ぶデッキが完成",
-          "summary": "JR大阪駅北側のグラングリーン大阪で11月20日、約8400平方メートルの「うめきたの森」が開園。南北の公園を結ぶ歩行者デッキも全面開通しました。",
-          "body": [
-            "JR大阪駅の北側で進む再開発「グラングリーン大阪」で11月20日正午、うめきた公園ノースパークの一角に「うめきたの森」が開園しました。広さは約8400平方メートル。当初は2027年春ごろの開園を予定していましたが、整備の進み具合を踏まえて前倒しで開くことになりました。",
-            "森には桜やモミジ、カツラなど100種類以上の樹木や植物が植えられ、滝や池といった水辺も設けられました。大阪近郊の在来種も取り入れ、かつて梅田貨物駅があった土地に、生き物にも配慮した自然環境をつくることを目指しています。森を望むカフェレストランも同じ日に営業を始めました。",
-            "同じ日には、南北の公園をつなぐ歩行者デッキ「ひらめきの道」も全面開通しました。道路をはさんだ残りの未開園区域、約2200平方メートルは2027年春ごろに開園する予定です。"
-          ],
-          "commentary": "梅田の北側には、かつて貨物駅がありました。線路とコンテナが並んでいたその場所で、いまは滝が水を落としています。きのう開いた「うめきたの森」は約8400平方メートル。テニスコートにすると30面ほどの広さです。駅前って、どこもにぎやかで落ち着けないじゃないですか。この森は、滝と池で周りを囲むように計画されています。水の音が、人の声や車の音をやわらかく包んでくれるんです。数十歩歩くだけで、まわりの視線も音も遠のく。そういう仕掛けなんですね。植えたのは桜やモミジ、カツラなど100種類以上。春の花と秋の紅葉で、季節ごとに表情が変わります。皆さんも知っているとおり、駅前の一等地はふつうビルで埋まります。そこを森にするのは、土地の使い方として思い切った判断だと思うんです。道路の向こうの残り約2200平方メートルが開くのは、2027年の春です。",
-          "briefing": [
-            "ノースパークの敷地は約1万平方メートルで、今回はそのうち約8400平方メートルを先行して開園しました。開園は正午のオープニングセレモニーのあとでした。",
-            "植栽にはエノキやムクノキなどの落葉樹や、水辺に合う樹種も選ばれています。滝や池に囲まれた配置にすることで、周囲からの視線や音をさえぎり、都心にいながら静けさを感じられる場所を目指したとされています。",
-            "開園を記念して、11月23日までドローンショーなどのイベントが予定されています。"
-          ],
-          "sources": [
-            {
-              "name": "阪急阪神不動産（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000636.000033147.html"
-            },
-            {
-              "name": "大阪府（公式）",
-              "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o140030/prs_51178.html"
-            },
-            {
-              "name": "梅田経済新聞",
-              "url": "https://umeda.keizai.biz/headline/4725"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "貨物駅跡の再開発",
-              "body": "うめきた地区は、JR大阪駅北側の旧梅田貨物駅の跡地です。先に開発された区域には2013年にグランフロント大阪が開業し、その西側の2期区域がグラングリーン大阪として整備されてきました。2期区域は2024年9月に先行してまちびらきしており、大きな公園を計画の中心に置いているのが特徴です。"
-            },
-            {
-              "title": "駅前に公園を置く",
-              "body": "大都市のターミナル駅前は地価が高く、オフィスや商業施設で床を積み上げるのが一般的です。グラングリーン大阪は広い公園をまちの真ん中に置き、その周りにオフィスやホテル、住宅などを配置する構成をとっています。緑の量そのものを、まちの価値として打ち出す開発の代表例といえます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "阪急阪神不動産（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000636.000033147.html",
-          "shoComment": "",
-          "en": {
-            "title": "Umekita Forest opens at Grand Green Osaka, bringing a waterfall and pond to Osaka Station",
-            "summary": "On Nov 20, the Umekita Forest, about 8,400 m² (90,000 sq ft) of woodland, opened at Grand Green Osaka north of JR Osaka Station. A pedestrian deck linking the project's north and south parks also opened in full the same day.",
-            "body": [
-              "At noon on Nov 20, the Umekita Forest opened in part of the Umekita Park North Park at Grand Green Osaka, the redevelopment underway on the north side of JR Osaka Station, the main rail hub of Japan's second-largest city. The forest covers about 8,400 m² (90,000 sq ft). It was originally scheduled to open around spring 2027, but the opening was brought forward based on how construction had progressed.",
-              "More than 100 species of trees and plants have been planted, centered on cherry, maple and katsura, and the forest includes water features such as a waterfall and a pond. Plants native to the Osaka area were also included, with the aim of creating a natural environment that supports wildlife on land that was once the Umeda freight yard. A cafe restaurant overlooking the forest opened the same day.",
-              "Also on Nov 20, the Hirameki no Michi, a pedestrian deck connecting the north and south parks, opened in full. The remaining area of about 2,200 m² (24,000 sq ft), across a road, is scheduled to open around spring 2027."
-            ],
-            "commentary": "North of Umeda, Osaka's main business district, there used to be a freight yard. Where tracks and shipping containers once sat, a waterfall now pours. The Umekita Forest, which opened yesterday, covers about 8,400 m² (90,000 sq ft). That's roughly 30 tennis courts. Station areas are always busy and hard to relax in, right? This forest is planned so that a waterfall and a pond wrap around it. The sound of water softly covers people's voices and traffic noise. Walk a few dozen steps in, and the eyes and noise of the city fall away. That's the trick. The planting includes more than 100 species, such as cherry, maple and katsura. Spring blossoms and autumn leaves will change its look with the seasons. As you know, prime land in front of a station is usually filled with buildings. Turning it into a forest is, I think, a bold call about how to use land. The remaining 2,200 m² (24,000 sq ft) across the road opens in spring 2027.",
-            "briefing": [
-              "The North Park site covers about 10,000 m² (108,000 sq ft), and about 8,400 m² (90,000 sq ft) of it opened ahead of the rest. The forest opened to the public after an opening ceremony at noon.",
-              "The planting includes deciduous trees such as Chinese hackberry and muku trees, along with species suited to waterside settings. Surrounding the forest with the waterfall and pond is meant to block views and noise from outside, creating a quiet place in the middle of the city.",
-              "Events including a drone show are scheduled through Nov 23 to mark the opening."
-            ],
-            "hojosen": [
-              {
-                "title": "Redeveloping a freight yard",
-                "body": "The Umekita district sits on the site of the former Umeda freight yard north of JR Osaka Station. Grand Front Osaka opened in 2013 on the first area to be developed, and the second-phase area to its west has been built out as Grand Green Osaka. The second phase partly opened in September 2024, and it is notable for placing a large park at the center of the plan."
-              },
-              {
-                "title": "A park at the station",
-                "body": "Land in front of big-city terminal stations is expensive, so the usual approach is to stack up floor space for offices and shops. Grand Green Osaka instead puts a large park at the heart of the district and arranges offices, hotels and housing around it. It is a leading example of a development that promotes the amount of green space itself as the value of the neighborhood."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-21/s1.jpg",
-          "imageCredit": "写真：掬茶／CC BY-SA 4.0（Commons・切り抜き）",
-          "imageCreditEn": "Photo: 掬茶 / CC BY-SA 4.0 (Wikimedia Commons, cropped)",
-          "imageKind": "commons",
-          "imageSource": "掬茶",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg",
-          "namesEn": {
-            "大阪府（公式）": "Osaka Prefecture (official)",
-            "掬茶": "Kikucha",
-            "梅田経済新聞": "Umeda Keizai Shimbun",
-            "阪急阪神不動産（公式）": "Hankyu Hanshin Properties (official)"
-          },
-          "imageLicense": "CC BY-SA 4.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-21-s1",
-          "imageCaption": "グラングリーン大阪（2025年撮影）"
-        },
-        {
-          "id": "issue-2026-11-21-s2",
-          "number": 2,
-          "title": "高知の新県民体育館、設計提案の概要を公表 津波に備え駐車場は地下から地上のピロティへ",
-          "summary": "高知県は11月19日、新しい県民体育館の設計提案の概要を公表しました。津波浸水への懸念を受け、駐車場は地下ではなく地上に250台以上を確保します。",
-          "body": [
-            "高知県は11月19日、建て替えを計画している新しい県民体育館について、設計を担う事業者の提案の概要を発表しました。設計は梓設計と高知市のみやび設計の共同企業体が担当し、「まちのリビング」をコンセプトに掲げています。県は2031年度半ばの開館を目指しています。",
-            "大きな変更点は駐車場です。県が6月にまとめた基本計画では、地下に駐車場を設ける選択肢も含まれていましたが、津波による浸水を心配する県民の声を受け、提案では地上に250台以上を確保することにしました。建物を柱で持ち上げるピロティ構造とし、その下を駐車場として使う計画です。",
-            "建物は3階建てで、5000人以上が入る観客席を備えたアリーナや武道館などを設けます。サブアリーナを2階に上げ、武道館などと同じフロアにまとめることで、施設を使いやすくする狙いもあります。今回の内容は設計の段階で変わる可能性があり、設計案は2027年夏ごろに固まる見込みです。"
-          ],
-          "commentary": "建物の1階を柱だけにして、その下を空けておく。これをピロティと言います。高床式の倉庫、社会の教科書で見ましたよね。あれに近いイメージです。高知の新しい県民体育館は、このピロティの下を駐車場にする案になりました。実は最初、地下に駐車場をつくる選択肢もあったんです。でも心配されたのが津波でした。地下は水の通り道のいちばん下にあたります。一度水が入ると、ポンプでくみ出すまで抜けません。だから車は地上に置き、サブアリーナのような大事な床は2階へ上げる。5000人以上が入る大きな建物でも、最初に考えるのは「水が来たらどうなるか」なんです。皆さんの街の体育館も、災害のときは避難の場所になることが多いはずです。住民の声を受けて計画を組み直したのは、海に近い街の公共建築として理にかなった判断だと思います。地下に頼らない設計が、これからの標準になっていくのかもしれません。",
-          "briefing": [
-            "県が4月に公表した基本計画の概要では、延べ床面積を約1万7000〜1万9000平方メートル（ピロティと地下駐車場を除く）と見込んでいました。メインアリーナは観客席5000席以上、サブアリーナは500〜1000席程度を想定しています。",
-            "県の検討会では、委員からリスクとコストの面で地下駐車場は避けるべきだという意見が出ていました。パブリックコメントでも、津波浸水のおそれを理由に地下駐車場に反対する意見が寄せられていました。",
-            "設計者は公募型プロポーザルで選ばれ、県は10月に二次審査の結果を公表しています。県はプロスポーツの試合やコンサート、展示会などにも使える施設を目指しています。"
-          ],
-          "sources": [
-            {
-              "name": "高知県（公式）",
-              "url": "https://www.pref.kochi.lg.jp/doc/2026102100170"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCC195RT0Z11C26A1000000/"
-            },
-            {
-              "name": "テレビ高知（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/4477a371aa332cc2b2a85996ce964f915e3989cf"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "地下は水に弱い",
-              "body": "地下の駐車場や電気室は、浸水すると水がたまりやすく、排水や復旧に時間がかかります。2019年の台風19号では、川崎市・武蔵小杉のタワーマンションで地下の電気設備が浸水し、停電や断水が続きました。この事例以降、電気設備を上の階に置くなど、浸水を前提にした設計への関心が高まっています。"
-            },
-            {
-              "title": "各地で続くアリーナ整備",
-              "body": "全国では、プロスポーツの試合やコンサートを開ける大型アリーナの整備が相次いでいます。観客席5000席以上という規模は、地方都市の体育館としては大きな部類です。ふだんは競技やイベントに使い、災害時には避難所にもなるため、防災と集客の両方を設計で満たすことが求められます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "高知県（公式）",
-          "sourceURL": "https://www.pref.kochi.lg.jp/doc/2026102100170",
-          "shoComment": "",
-          "en": {
-            "title": "Kochi's new prefectural gymnasium design moves parking above ground over tsunami fears",
-            "summary": "On Nov 19, Kochi Prefecture on the island of Shikoku released an outline of the design proposal for its new prefectural gymnasium. Responding to concerns about tsunami flooding, the plan puts at least 250 parking spaces above ground instead of underground.",
-            "body": [
-              "Kochi Prefecture, on the Pacific coast of Shikoku, announced on Nov 19 an outline of the proposal from the designer of its planned new prefectural gymnasium. The design is being handled by a joint venture of Azusa Sekkei and Miyabi Sekkei, a firm based in the city of Kochi, under the concept of a \"living room for the city.\" The prefecture aims to open the facility in the middle of fiscal 2031.",
-              "The biggest change is the parking. The basic plan the prefecture compiled in June included the option of underground parking, but after residents voiced concerns about tsunami flooding, the proposal secures at least 250 spaces above ground. The building will use a pilotis structure, raised on columns, with the space underneath used for parking.",
-              "The three-story building will include an arena with seating for more than 5,000 spectators and a martial arts hall, among other spaces. The sub-arena is being moved up to the second floor and grouped with the martial arts hall and other facilities on the same level, which is also intended to make the building easier to use. The details may change during design, and the design is expected to be finalized around summer 2027."
-            ],
-            "commentary": "Leave the ground floor open, with only columns, and keep the space underneath free. That's called pilotis. Think of the raised-floor storehouses of ancient Japan you may have seen in a textbook, right? It's a similar idea. Kochi's new prefectural gymnasium will put parking under its pilotis. At first, there was actually an option to build the parking underground. But the worry was a tsunami. A basement is the lowest point on the water's path. Once water gets in, it won't drain until it's pumped out. So the cars stay above ground, and important floors like the sub-arena move up to the second floor. Even for a big building seating more than 5,000 people, the first question is: what happens when the water comes? In your town too, the gym is often where people evacuate during a disaster. Reworking the plan in response to residents' voices was, I think, a sensible decision for public architecture in a city near the sea. Designs that don't rely on basements may become the new standard.",
-            "briefing": [
-              "The outline of the basic plan the prefecture released in April estimated a total floor area of about 17,000 to 19,000 m² (183,000 to 205,000 sq ft), excluding the pilotis and underground parking. It assumed more than 5,000 seats in the main arena and about 500 to 1,000 seats in the sub-arena.",
-              "At the prefecture's review committee, members said underground parking should be avoided because of the risk and cost. In the public comment process, residents also opposed underground parking because of the risk of tsunami flooding.",
-              "The designer was chosen through an open design proposal competition, and the prefecture published the results of the second round of review in October. The prefecture wants a facility that can also host professional sports, concerts and exhibitions."
-            ],
-            "hojosen": [
-              {
-                "title": "Basements and flooding",
-                "body": "Underground parking and electrical rooms tend to fill with water when flooded, and draining and repairing them takes time. In 2019, Typhoon Hagibis flooded the basement electrical equipment of a high-rise condominium in Musashi-Kosugi, Kawasaki, causing prolonged power and water outages. Since then, interest has grown in designs that assume flooding, such as placing electrical equipment on upper floors."
-              },
-              {
-                "title": "Arenas across Japan",
-                "body": "Large arenas that can host professional sports and concerts are being built one after another across Japan. Seating for more than 5,000 people is large for a gymnasium in a regional city. Because these buildings host sports and events day to day and serve as evacuation shelters in a disaster, their design has to meet both disaster-preparedness and visitor-drawing goals."
-              }
-            ]
-          },
-          "namesEn": {
-            "テレビ高知（Yahoo!ニュース）": "TV Kochi (Yahoo! News)",
-            "日本経済新聞": "Nikkei",
-            "運動会プロテインパワー": "Undokai Protein Power",
-            "高知県（公式）": "Kochi Prefecture (official)"
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-21/s2.jpg",
-          "imageCredit": "写真：663highland／CC BY 2.5（Commons・切り抜き）",
-          "imageCreditEn": "Photo: 663highland / CC BY 2.5 (Wikimedia Commons, cropped)",
-          "imageKind": "commons",
-          "imageSource": "663highland",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Kochi_Prefectural_Gymnasium01ss3200.jpg",
-          "imageLicense": "CC BY 2.5",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by/2.5",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-21-s2",
-          "imageCaption": "高知県民体育館（2008年撮影）"
-        },
-        {
-          "id": "issue-2026-11-21-s3",
-          "number": 3,
-          "title": "首都圏の新築マンション平均価格、10月は9308万円 3カ月連続下落、23区も下げ",
-          "summary": "不動産経済研究所によると、10月に首都圏で発売された新築マンションの平均価格は9308万円で、前年同月より5.9％下落。3カ月連続の下落です。",
-          "body": [
-            "不動産経済研究所が11月19日に発表した10月の首都圏の新築マンション市場動向によると、1戸あたりの平均価格は9308万円で、前年同月に比べて5.9％下がりました。前年同月を下回るのは3カ月連続です。",
-            "東京23区の平均価格は1億2937万円で、前年同月比15.5％の下落となり、4カ月ぶりに前年を下回りました。都心で高額の大型物件の発売がなかったことに加え、金利の上昇で購入を考える人の動きが鈍り、販売する側も発売する戸数を絞ったことが背景とされています。",
-            "ただし研究所は、今後は金利の上昇などで需要の減少が見込まれる一方、建設費の高騰が続いているため、さらなる下落は考えにくいとしています。"
-          ],
-          "commentary": "9308万円。10月に首都圏で売り出された新築マンションの、1戸あたりの平均です。前の年より5.9％安くなりました。下がったと聞くと「そろそろ買い時かな」と思いますよね。でも中身を見ると、少し話が違うんです。平均価格は、その月にどんな物件が売りに出たかで大きく動きます。今回は都心の高額な大型物件が出ませんでした。回転寿司の平均単価が、大トロが品切れの日だけ下がるのと似ています。一方で、建物をつくるコストは高いままです。研究所も、ここからどんどん下がるとは見ていません。売れ行きが鈍っても、つくる側の原価は下がらない。皆さんが目にするマンションの値段は、いま買う人と建てる人の綱引きの真ん中にあるんです。金利が上がって買う人が慎重になるのか、建設費が落ち着いて売る側に余裕が出るのか。この綱引き、先に力を緩めるのはどちらなんでしょうね。",
-          "briefing": [
-            "この調査の対象は、東京都・神奈川県・埼玉県・千葉県の1都3県です。平均価格はその月に発売された物件の顔ぶれに左右される数字で、同じ部屋の値段が下がったことを示すものではありません。",
-            "住宅ローンの金利も動いています。三菱UFJ銀行は、9月18日に発表した短期プライムレートの引き上げに伴い、12月1日から住宅ローンの変動金利の基準金利を見直すと案内しています。"
-          ],
-          "sources": [
-            {
-              "name": "テレ東BIZ",
-              "url": "https://txbiz.tv-tokyo.co.jp/you/news/post_352829"
-            },
-            {
-              "name": "共同通信（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/72a10177d82e3e8a75b479278ae7417993f81ece"
-            },
-            {
-              "name": "テレビ朝日系（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17064953"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "建設費が値段を支える",
-              "body": "新築マンションの値段は、土地代と建設費、販売にかかる費用などを積み上げて決まります。資材や人件費の上昇で建設費が上がり続けているため、売れ行きが鈍っても大きく値下げしにくい構造です。11月20日号でお伝えした富士駅前の再開発が規模を縮めたのも、同じ建設費の高騰が背景にあります。"
-            },
-            {
-              "title": "金利は月々の返済に効く",
-              "body": "変動金利で住宅ローンを組んだ場合、金利が上がると月々の返済額や総返済額が増えます。借入額が大きくなりがちな都心の物件ほど、金利のわずかな変化が家計に与える影響は大きくなります。買い手が慎重になると、売り手は発売戸数を絞って様子を見る動きを強めることになります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "テレ東BIZ",
-          "sourceURL": "https://txbiz.tv-tokyo.co.jp/you/news/post_352829",
-          "shoComment": "",
-          "en": {
-            "title": "Average price of new Tokyo-area condos falls for a third month to ¥93.08 million in October",
-            "summary": "According to the Real Estate Economic Institute, the average price of new condominiums released in the Tokyo area in October was ¥93.08 million, down 5.9% from a year earlier. It was the third straight monthly decline.",
-            "body": [
-              "According to the October survey of the Tokyo-area new condominium market released on Nov 19 by the Real Estate Economic Institute, a private research firm that tracks housing sales, the average price per unit was ¥93.08 million, down 5.9% from the same month a year earlier. It was the third consecutive month below the previous year's level.",
-              "In Tokyo's 23 wards, the city's urban core, the average price was ¥129.37 million, down 15.5% year on year and the first decline in four months. The reasons cited were the absence of large, high-priced projects in central Tokyo, along with rising interest rates that made prospective buyers more hesitant, which in turn led sellers to cut the number of units released.",
-              "Even so, the institute says that while demand is expected to fall because of rising interest rates and other factors, construction costs continue to soar, making further declines unlikely."
-            ],
-            "commentary": "¥93.08 million. That's the average price per unit of new condos put on sale in the Tokyo area in October. It's 5.9% cheaper than a year earlier. When you hear prices fell, you think, \"Maybe it's time to buy,\" right? But look inside the number, and it's a little different. The average price swings a lot depending on what went on sale that month. This time, no big, high-priced projects in central Tokyo came out. It's like the average spend at a conveyor-belt sushi restaurant dropping on the one day the fatty tuna sells out. Meanwhile, the cost of building stays high. The institute doesn't expect prices to keep sliding from here. Even when sales slow, the builders' costs don't come down. The condo prices you see are sitting in the middle of a tug-of-war between the people buying now and the people building. Will rising rates make buyers more cautious, or will construction costs settle and give sellers some room? In this tug-of-war, which side will ease up first?",
-            "briefing": [
-              "The survey covers Tokyo and the three surrounding prefectures of Kanagawa, Saitama and Chiba. The average price depends on the mix of projects released that month, so it does not mean the price of the same unit went down.",
-              "Mortgage rates are moving too. MUFG Bank says it will revise the base rate for its variable-rate home loans from Dec 1, following the increase in its short-term prime rate announced on Sep 18."
-            ],
-            "hojosen": [
-              {
-                "title": "Costs hold prices up",
-                "body": "The price of a new condo is built up from the land cost, construction cost, sales expenses and so on. Because construction costs keep rising with materials and labor, it is hard to cut prices sharply even when sales slow. As we reported on Nov 20, the scaling-back of the redevelopment in front of Fuji Station also stems from the same surge in construction costs."
-              },
-              {
-                "title": "Rates hit monthly payments",
-                "body": "For a home loan with a variable rate, rising rates increase both the monthly payment and the total amount repaid. The bigger the loan, as is common for central Tokyo properties, the more even a small change in rates affects a household budget. When buyers become cautious, sellers tend to cut the number of units released and wait to see how the market moves."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-21/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "namesEn": {
-            "テレビ朝日系（ANN）": "TV Asahi Network (ANN)",
-            "テレ東BIZ": "TV Tokyo BIZ",
-            "共同通信（Yahoo!ニュース）": "Kyodo News (Yahoo! News)"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-21-s3"
         }
       ]
     }
