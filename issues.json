@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "気象庁（公式）",
           "sourceURL": "https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "M7.4 earthquake off eastern Hokkaido drops ceiling panels at a town hall and strips building walls in Nemuro",
+            "summary": "A magnitude 7.4 earthquake struck off eastern Hokkaido, Japan's northernmost main island, on the night of Dec 18. Ceiling panels fell at Nakashibetsu town hall, and plaster walls peeled off buildings in Nemuro. A follow-up quake advisory is in effect.",
+            "body": [
+              "At about 9:54 p.m. on Dec 18, an earthquake struck off the eastern coast of Hokkaido, registering upper 5 on Japan's seven-level seismic intensity scale in the town of Betsukai. The Japan Meteorological Agency (JMA) first put the magnitude at 7.2 and later revised it to 7.4.",
+              "Buildings were damaged. At the Nakashibetsu town hall, more than ten ceiling panels fell, though no one was reported injured. In the city of Nemuro, mortar walls on buildings collapsed or peeled away at two locations in the city, and access was restricted at a site where a fallen wall blocked a road.",
+              "On Dec 19, the JMA issued a \"Hokkaido and Sanriku Subsequent Earthquake Advisory,\" urging people to stay alert for the possibility of an even larger quake following this one. In its preliminary tally, the Fire and Disaster Management Agency had received no reports of injuries or damage to homes, but noted that the figures could change."
+            ],
+            "commentary": "9:54 p.m. on the 18th. A magnitude 7.4 earthquake hit the sea east of Hokkaido. This time, the visible damage was not to the buildings' \"bones\" but to their \"surface.\"\nIf you compare a building to a human body, the columns and beams are the bones. Ceiling boards and the mortar on exterior walls are more like the skin and clothes on top. The ceiling panels that fell at the Nakashibetsu town hall were boards hung from the structure with metal fittings. If the shaking knocks them out of place, they can fall even when the bones are fine. What crumbled onto the road in Nemuro was also mortar plastered on the surface of a wall.\nIn fact, during the 2011 Great East Japan Earthquake, there were accidents in which suspended ceilings in halls fell and killed people. This time, the town hall was hit at night, at an hour when almost no one was there.\nWhile the follow-up quake advisory is in effect, it's a time to live as if another big shake could come. Tonight before bed, look up once and check that there's no light fixture or shelf right above your bed.",
+            "briefing": [
+              "According to the JMA's announcement as of 12:15 a.m. on Dec 19, the quake's magnitude was 7.4, with a moment magnitude of Mw 7.1. Lower 5 on the seismic intensity scale was recorded in Nemuro and other parts of eastern Hokkaido.",
+              "According to the city of Nemuro, the wall damage occurred at two locations, in the Umegaeda and Nishihama neighborhoods. NHK, Japan's public broadcaster, reported on Dec 19 that access had been restricted at the site where an exterior wall had peeled off.",
+              "On Shikotan, one of the disputed islands northeast of Hokkaido that Japan calls the Northern Territories, Russia's TASS news agency reported on Dec 19 that damage had been found at a total of 17 apartment buildings and other structures. A school and a cultural center were also said to be badly damaged, but details are unknown."
+            ],
+            "hojosen": [
+              {
+                "title": "What the advisory means",
+                "body": "This information is issued when a large earthquake occurs along the Japan Trench or the Kuril Trench, to help people prepare for the possibility of a giant quake following it. It was also issued after the earthquake off eastern Aomori Prefecture in December 2025, and the period of special caution ended about one week after that quake."
+              },
+              {
+                "title": "Lessons from falling ceilings",
+                "body": "In the 2003 Tokachi-oki earthquake, a large ceiling fell in the airport terminal building in Kushiro, a city that recorded upper 5. After a series of suspended-ceiling collapses in gyms and halls during the 2011 Great East Japan Earthquake, measures to keep suspended ceilings above a certain size from falling have been mandatory since 2014."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-21-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "建設通信新聞",
           "sourceURL": "https://www.kensetsunews.com/sokuho/1324382",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Yokohama finalizes a greenery-first plan for its 47-hectare Yamashita Pier",
+            "summary": "On Dec 18 the city of Yokohama finalized its redevelopment plan for Yamashita Pier, about 47 hectares (116 acres) of reclaimed land next to Yamashita Park. The plan centers on greenery and the waterfront and aims to open in the early 2030s.",
+            "body": [
+              "On Dec 18 the city of Yokohama, the port city just south of Tokyo, finalized the \"Yamashita Pier Redevelopment Business Plan\" for the pier in Naka Ward next to Yamashita Park, and released a summary along with the results of a public comment process. The site covers about 47 hectares (116 acres) of reclaimed land. Its future has been under discussion since 2021, when the city dropped its bid to host an integrated resort (IR), a hotel-and-entertainment complex that includes a casino.",
+              "The plan sets out a vision called \"GLOW,\" named for the initials of four themes, with pillars that include \"an attractive green and waterfront space\" and \"new energy and vibrancy.\" A key feature is its emphasis on securing open space centered on greenery.",
+              "The project is basically to be built and operated by private companies, with the city leasing the land. The city plans to start seeking developers as early as the end of fiscal 2026 (which runs through March 2027), choose a prospective developer by the end of 2027, and aim to open the site in the early 2030s."
+            ],
+            "commentary": "If you walk east along the water from Yamashita Park, a pier lined with warehouses comes into view. That's Yamashita Pier. It covers about 47 hectares, roughly the size of 10 Tokyo Domes, the baseball stadium Japanese people use as a yardstick for big areas. And almost all of that land belongs to the city.\nYou rarely get a waterfront this large, within walking distance of downtown stations, opening up all at once. It's also a place that was once a candidate for an integrated resort, until the plan was scrapped after a mayoral election.\nWhat I think is new about this plan is that it puts \"how much to leave open\" ahead of \"what to build.\" Open space with greenery and the waterfront is the main axis, and the buildings will be decided later through proposals from the private sector. More than 17,000 comments and ideas came in from residents.\nThe more you fill it with buildings, the more money flows. The more you leave open, the closer the sea feels. Who gets to decide that balance in the end, I wonder?",
+            "briefing": [
+              "Comments and proposals from residents have reportedly topped 17,000 in total since the city announced in 2021 that it would not pursue the IR. Based on this input, the plan puts greenery and the waterfront at its core.",
+              "Even in the draft plan released in March 2026, the city had already set the goals of choosing a prospective developer by the end of 2027 and opening the site in the early 2030s. The finalized plan makes the vision and project conditions more concrete.",
+              "The functions under consideration include innovation, vibrancy and attractions, and accepting cruise ships. What specific facilities will be built will depend on developers' proposals and the selection process ahead."
+            ],
+            "hojosen": [
+              {
+                "title": "Five years after the IR",
+                "body": "Yokohama announced in 2021 that it would drop its bid for an IR, and since then it has collected public comments, received future-vision proposals from companies, and held discussions in a citizens' review committee. After the committee's final meeting in December 2025, a draft business plan was put together in March 2026."
+              },
+              {
+                "title": "Reusing old port land",
+                "body": "There are many examples in Japan and abroad of piers and warehouse districts, left behind when port functions moved elsewhere, being turned into parks and commercial or cultural facilities. Because old cargo quays face the water directly, how much of the edge to open as a waterfront people can walk along tends to become a major issue in planning."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-21-s3",
@@ -142,7 +192,32 @@
           "reliability": "中",
           "sourceName": "KSB瀬戸内海放送（ANN）",
           "sourceURL": "https://news.ksb.co.jp/ann/article/17147027",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's ruling parties approve a 52% tax rate on ultra-short-term flips of new condos in their 2027 tax reform outline",
+            "summary": "On Dec 18 the Liberal Democratic Party and the Japan Innovation Party approved their tax reform outline. Profits from new condos sold quickly without the owner living in them will be taxed at 52%.",
+            "body": [
+              "On Dec 18 the Liberal Democratic Party (LDP) and the Japan Innovation Party (Ishin), the ruling partners, approved their tax reform outline for fiscal 2027. In housing and real estate, it includes tougher taxes on \"ultra-short-term flipping\" of newly built condominiums.",
+              "If someone buys a new condo and sells it within a short period, such as by the end of the year after purchase, without ever living in it, the tax rate on the profit will rise from about 39% today to 52% (40% national income tax and 12% local residence tax). The aim is to curb speculative buying, which is seen as one cause of soaring prices.",
+              "The measure covers sales made between Jan 1, 2028 and Dec 31, 2029, and is described as a time-limited step. It will not apply in cases such as when the owner or a relative actually lived in the unit. The government plans to submit related bills to the ordinary session of the Diet, Japan's parliament, that opens early next year."
+            ],
+            "commentary": "Have you ever lost a lottery for a new condo? In Japan, popular new units are often allocated by drawing lots. Imagine a unit that beat odds of many applicants per unit, and then, right after handover, goes straight back on the market without anyone ever living there. In central Tokyo condos, that kind of flipping has been seen as a problem.\nThis change raises the tax rate on profits from \"selling without living there\" from about 39% to 52%. Since more than half of the gain would go to tax, buying in order to cash in on a quick price rise stops paying off.\nFrom the architecture side, a condo is really a building that is only complete once people live in it. A night view of a facade lined with windows with no curtains must be a lonely sight, even for the people who designed it.\nStill, a tax can only slow down how fast units are flipped. It doesn't lower construction costs or land prices themselves. Whether these homes will reach people who actually want to live in them is something I'd like to keep watching, patiently.",
+            "briefing": [
+              "Under the current system, profit from selling real estate held for five years or less is already treated as a short-term gain, taxed at a combined 39.63% including income tax, the special reconstruction income tax and resident tax. The new measure sets an even higher rate for flips of new condos held for especially short periods.",
+              "The \"five years\" is counted not from the purchase date but by the holding period as of Jan 1 of the year of sale, so it can differ from how long the owner actually held the property.",
+              "The outline also continues tax breaks for small and medium-sized businesses while narrowing who qualifies, and pushes discussion of how to fund defense spending into next year."
+            ],
+            "hojosen": [
+              {
+                "title": "Soaring condo prices",
+                "body": "According to the Real Estate Economic Institute, the average price of a new condo in the Tokyo metropolitan area in November 2026 was ¥98.35 million, and ¥143.85 million in Tokyo's 23 central wards (as we reported on Dec 19). Besides rising construction and land costs, some point to purchases for investment and resale as a factor pushing prices up."
+              },
+              {
+                "title": "Taxing empty units",
+                "body": "In November, the city of Kobe submitted an ordinance proposal for a \"vacancy tax\" on empty condo units in its city center, which would be the first in Japan if passed. How to reduce homes that no one lives in has become a policy issue at both the national and local levels."
+              }
+            ]
+          }
         }
       ]
     },
