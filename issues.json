@@ -47,7 +47,27 @@
           "reliability": "高",
           "sourceName": "Impress Watch",
           "sourceURL": "https://www.watch.impress.co.jp/docs/news/2166461.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Gatefront Hisaya-odori, a 13-story building on the former Hands site in Nagoya, is completed fully leased",
+            "summary": "A completion ceremony was held on Dec 21 for Gatefront Hisaya-odori, a mixed-use building developed by Mitsubishi Estate in Nagoya's Sakae district. Tenants had been secured for every space by the time it was completed.",
+            "body": [
+              "Mitsubishi Estate has completed Gatefront Hisaya-odori, a mixed-use building in Naka Ward, Nagoya, the main city of central Japan. A completion ceremony was held on Dec 21, and part of the building was shown to the press. It stands on the site of two former buildings: Central Park Annex, which housed a branch of Hands, a Japanese do-it-yourself and lifestyle store chain, until it closed in 2021, and the neighboring Sakuranishiki Building.",
+              "The building has 13 stories above ground and one basement level, with offices on the upper floors and retail on the basement and first floor. It connects directly to Hisaya-odori Station on the city's Meijo subway line and faces the Chubu Electric Power MIRAI TOWER, the city's landmark former TV tower, and Hisaya-odori Park. By the time it was completed, tenants had been secured for every office and retail space.",
+              "In the retail area, the interior store Actus is scheduled to open on Jan 15, 2027, and a flagship store of bedding maker airweave on Jan 21."
+            ],
+            "commentary": "Just north of the TV tower, there's a corner lot facing Hisaya-odori Park. Until five years ago, a building with a Hands store stood here. Now a 13-story building has been completed on that site.\nWhat I want to point out is that every space already had a tenant by the time construction was finished. Office buildings usually fill up gradually after they're completed. It's not unusual for a brand-new building to sit half empty.\nI think one reason is the location. It's directly connected to a subway station, and right in front of it is a park. A workplace where you see greenery and the TV tower out the window sounds pretty nice, doesn't it? Once a park starts drawing people, the buildings around it rise in value too. That kind of chain reaction is happening in the city.\nThe shops on the first floor and basement will sell furniture and bedding. The corner where people once came to buy tools and art supplies becomes, starting next month, a place to choose things for everyday living.",
+            "briefing": [
+              "As of August 2026, the building was reported to be scheduled for completion in December, so it was finished on schedule. At the planning stage, its height was given as about 60 m (200 ft) and its total floor area as about 24,123 m² (260,000 sq ft).",
+              "The retail floors are the basement and first floor. Besides Actus and airweave, retail facilities are set to open in stages from Jan 15. Part of the building was shown to the press on the day of the completion ceremony."
+            ],
+            "hojosen": [
+              {
+                "title": "Parks that move cities",
+                "body": "The northern part of Hisaya-odori Park was redeveloped in 2020 under Park-PFI, a Japanese scheme in which a private company builds shops inside a public park and uses the revenue to also upgrade its plazas and paths. Examples of a revived park changing foot traffic and encouraging the rebuilding of older buildings around it can be seen in other cities as well."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-22-s2",
@@ -92,7 +112,32 @@
           "reliability": "高",
           "sourceName": "京阪ホールディングス（公式）",
           "sourceURL": "https://www.atpress.ne.jp/news/5509907",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Osaka Prefecture and Keihan Holdings sign a pact to develop a backup capital district in Otemae and Tenmabashi",
+            "summary": "On Dec 18 Osaka Prefecture signed a partnership agreement with Keihan Holdings, a major Osaka railway group, aimed at making Osaka a secondary capital. It is the first time the prefecture has signed such an agreement with a private company.",
+            "body": [
+              "Osaka Prefecture and Keihan Holdings (Keihan HD), the parent of one of the private railways serving Osaka, signed a \"partnership agreement for realizing Osaka as a secondary capital\" on Dec 18. Governor Hirofumi Yoshimura and Keihan HD chairman Yoshifumi Kato attended the signing ceremony at the prefectural government offices. It is the first time the prefecture has signed an agreement with a private company over its bid to become a secondary capital.",
+              "The pillars of the partnership are urban development of the Otemae district, west of Osaka Castle, and the Tenmabashi district, along with the construction of a new joint government building for the national and prefectural governments. The prefecture envisions building a \"Secondary Capital Agency Joint Government Building\" (tentative name) and a firefighting base in Otemae, and the area around the prefectural offices is being developed as a backup base that could take over capital functions in a disaster.",
+              "The prefecture proposed the agreement, and Keihan has been building infrastructure on the north side of the area since the company was founded. The agreement is valid for one year and renews every year unless either side says otherwise. Specific projects and timing will be decided through future talks. Osaka has not yet been designated as a secondary capital."
+            ],
+            "commentary": "West of Osaka Castle, just outside the moat, there's a block lined with prefectural government buildings. That's the Otemae district. Walk north and you come out at Keihan's Tenmabashi Station and the waterfront of the Okawa River.\nThis agreement is about connecting those two places into one neighborhood.\nGovernment districts tend to be places where people are only around on weekday daytimes. After evening, there's hardly anyone on the wide sidewalks. If you've ever walked through a neighborhood full of government offices at night, you know that quiet, right?\nBut if the area is going to be a disaster-response base, I think it's better for people to come and go every day, with the streets and plazas well used. In an emergency, it's easier to move people and supplies in a place everyone already knows. That's why I see meaning in bringing in a railway company that has both a station and a waterfront.\nThe specifics are still to come. Will it become a neighborhood with the face of a government complex, or one where people gather? Who gets to draw that line, I wonder?",
+            "briefing": [
+              "The agreement lists three areas of cooperation: urban development of the Otemae and Tenmabashi districts, construction of a new joint government building for the national and prefectural governments, and other matters in line with the agreement's purpose. Besides strengthening government and disaster-response functions, the two sides will also cooperate on creating activity that makes use of the waterfront.",
+              "At the signing ceremony, Governor Yoshimura said it was important for the prefecture and Keihan to team up and develop the two districts as one. Chairman Kato said that building a disaster-response base is \"extremely important for Kansai and for Japan as a whole.\"",
+              "Tenmabashi is described as the birthplace of the Keihan group. Through this agreement, the company says it aims to bring in and concentrate the functions a secondary capital needs."
+            ],
+            "hojosen": [
+              {
+                "title": "Backing up the capital",
+                "body": "Because Japan's government functions are concentrated in Tokyo, how to secure an alternative base in case Tokyo is paralyzed, for example by a major earthquake directly beneath the capital, has long been debated. Osaka Prefecture positions the area around its offices as a base that could take on that role."
+              },
+              {
+                "title": "Railways and cities",
+                "body": "Private railways in the Kansai region, the area around Osaka and Kyoto, have a long history of developing residential areas and station-front districts along their own lines. With a railway company involved in both the station and the waterfront joining a plan centered on government buildings, the key question is whether it becomes urban development that goes beyond government buildings alone."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-22-s3",
@@ -133,7 +178,32 @@
           "reliability": "高",
           "sourceName": "大林組（公式・PR TIMES）",
           "sourceURL": "https://prtimes.com/main/html/rd/p/000000188.000118168.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Obayashi tests Oredoor, a lead-free radiation-shielding door for hospitals, at Fujita Health University Hospital",
+            "summary": "On Dec 18 Obayashi Corporation announced that it had tested Oredoor, a radiation-shielding door that uses no lead, at Fujita Health University Hospital, confirming shielding equivalent to 3.0 mm of lead or more.",
+            "body": [
+              "Obayashi Corporation, one of Japan's five largest general contractors, announced on Dec 18 that it had tested the performance of Oredoor, its lead-free radiation-shielding door, at Fujita Health University Hospital together with the Fujita Academy, the school corporation that runs the hospital. A full-size Oredoor was installed in the hospital's X-ray fluoroscopy room to confirm the shielding performance needed for use in medical facilities.",
+              "Rooms that use X-rays and similar equipment have long relied on lead-based building materials to keep radiation from escaping. But lead emits CO2 when it is produced, and it poses challenges in handling during construction, demolition and disposal. Doors and other fittings in particular are still commonly made with lead, according to the company.",
+              "The test confirmed a lead equivalent, a measure of shielding expressed as the thickness of lead it matches, of 3.0 mmPb or more. Oredoor integrates the shielding material into the door without welding, and its structure protects the entire door, including the parts where locks and hardware are mounted, where shielding has tended to have gaps."
+            ],
+            "commentary": "Have you ever noticed that the door to an X-ray room feels much heavier than other doors? One reason for that weight is the lead built into it.\nX-rays pass right through ordinary walls and doors. So in an imaging room, the walls and doors are wrapped in lead to keep the rays from leaking out. It's like dressing the whole room in one of the lead aprons you wear during an X-ray.\nBut a door needs metal hardware for locks and handles. Those spots tend to become breaks in the shielding. Oredoor is reportedly designed to protect the whole door, including the area around that hardware.\nLead is a material that emits CO2 when it's made and needs careful handling when a building is torn down. Every time a hospital is rebuilt, that lead comes out again.\nWhen people talk about decarbonizing buildings, the conversation usually turns to columns and exterior walls. I think we'll see more of this approach, changing materials one door at a time.",
+            "briefing": [
+              "The performance test was carried out from May 1 to 10, 2026, in the X-ray fluoroscopy room of Fujita Health University Hospital. The company says the results confirmed the performance needed for use in medical facilities.",
+              "Iken Engineering and Tanaka Sash Industry cooperated in the development. A patent for Oredoor is pending.",
+              "According to Obayashi, Oredoor keeps the amount of shielding material and the weight of the door down while matching the performance of conventional lead products. The company says going lead-free helps cut CO2 and reduces the risks of handling hazardous materials."
+            ],
+            "hojosen": [
+              {
+                "title": "Decarbonizing small components",
+                "body": "Decarbonization in construction tends to focus on high-volume materials like concrete and steel. But components such as interior finishes and doors also carry environmental burdens at the manufacturing and disposal stages. In buildings like hospitals, which use many specialized components, replacing them one by one is a challenge."
+              },
+              {
+                "title": "Doors as weak points",
+                "body": "In rooms that block radiation, no matter how thick the walls are, the area around a door that opens and closes tends to be the weak point. The heavier a door gets, the harder it is to open and close, so balancing shielding performance with ease of use has been a design headache."
+              }
+            ]
+          }
         }
       ]
     },
