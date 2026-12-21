@@ -1,6 +1,143 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-22",
+      "date": "2026-12-22",
+      "weekday": "火",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-22-s1",
+          "number": 1,
+          "title": "名古屋・栄のハンズ跡地に「ゲートフロント久屋大通」完成 13階建て、全区画のテナントが決定",
+          "summary": "三菱地所が名古屋・栄で開発した複合ビル「ゲートフロント久屋大通」の竣工式が21日に開かれました。竣工の時点で全区画のテナントが決まっています。",
+          "body": [
+            "三菱地所が名古屋市中区で開発を進めてきた複合ビル「ゲートフロント久屋大通」が完成し、12月21日に竣工式が開かれて、建物の一部が報道陣に公開されました。建っているのは、2021年に営業を終えたハンズが入居していた「セントラルパークアネックス」と、隣の「桜錦ビル」という2つのビルの跡地です。",
+            "建物は地下1階・地上13階建てで、上の階がオフィス、地下1階と1階が商業フロアです。市営地下鉄名城線の久屋大通駅と直結し、中部電力 MIRAI TOWERや久屋大通公園に面しています。竣工の時点で、オフィスと商業のすべての区画で入居するテナントが決まっています。",
+            "商業区画には、インテリアショップの「アクタス」が2027年1月15日に、寝具メーカー「エアウィーヴ」の旗艦店が1月21日にオープンする予定です。"
+          ],
+          "commentary": "テレビ塔のすぐ北、久屋大通公園に面した角地。ここには5年前まで、ハンズが入ったビルが建っていました。その跡地に、13階建てのビルが完成しました。\n注目したいのは、竣工の時点で全部の区画の借り手が決まっていることなんです。オフィスビルは、完成してから少しずつ埋まっていくのが普通です。新築なのに半分空いたまま、というビルも珍しくありません。\n理由の一つは立地だと思います。地下鉄の駅と直結していて、目の前は公園。窓の外に緑とテレビ塔が見える職場って、ちょっといいなと思いませんか。公園に人が集まるようになると、その周りの建物の価値も上がっていく。街の中で、そういう連鎖が起きているわけです。\n1階と地下に入るのは、家具と寝具のお店です。かつて工具や画材を買いに来た角地は、来月から暮らしの道具を選ぶ場所になります。",
+          "briefing": [
+            "2026年8月の時点で、このビルは12月に完成する予定と報じられており、予定どおりの完成となりました。計画段階の発表では、高さは約60m、延べ床面積は約2万4123㎡とされていました。",
+            "商業フロアは地下1階と1階で、アクタスとエアウィーヴのほかにも、1月15日から商業施設が順次開業する予定です。竣工式の当日には、建物の一部が報道陣に公開されました。"
+          ],
+          "sources": [
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2166461.html"
+            },
+            {
+              "name": "東海テレビ",
+              "url": "https://www.tokai-tv.com/tokainews/feature/article_20261221_49915"
+            },
+            {
+              "name": "R.E.port",
+              "url": "https://www.re-port.net/article/news/0000083693/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "公園が街を動かす",
+              "body": "久屋大通公園の北側は2020年、民間事業者が公園内に店舗を建て、その収益で広場や園路も整備する「Park-PFI」という制度で再整備されました。公園の再生が人の流れを変え、周りの古いビルの建て替えを後押しする例は、ほかの都市でも見られます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "Impress Watch",
+          "sourceURL": "https://www.watch.impress.co.jp/docs/news/2166461.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-22-s2",
+          "number": 2,
+          "title": "大阪府と京阪HDが副首都へ連携協定 大手前・天満橋のまちづくりと合同庁舎で協力",
+          "summary": "大阪府は18日、京阪ホールディングスと副首都の実現に向けた連携協定を結びました。府が副首都化で民間企業と協定を結ぶのは初めてです。",
+          "body": [
+            "大阪府と京阪ホールディングス（HD）は12月18日、「副首都・大阪の実現に向けた連携協定」を結びました。府庁で開かれた締結式には、吉村洋文知事と京阪HDの加藤好文会長が出席しました。府が副首都化をめぐって民間企業と協定を結ぶのは、今回が初めてです。",
+            "協力の柱は、大阪城の西側にある大手前地区と天満橋地区のまちづくり、そして国と府による新たな合同庁舎の整備です。府は大手前地区に「副首都庁合同庁舎（仮称）」や消防の拠点を整備することを構想しており、府庁の周辺は、災害時に首都の機能を代わりに担うバックアップ拠点として整備が進められています。",
+            "協定は府の側から提案したもので、京阪は創業以来、この地区の北側でインフラ整備を進めてきました。協定の有効期間は1年で、終了の申し出がなければ1年ごとに更新されます。具体的な事業の中身や時期は、今後の協議で決めるとしています。なお、大阪はまだ副首都に指定されていません。"
+          ],
+          "commentary": "大阪城の西、お堀の外側に府庁の建物が並ぶ一角があります。そこが大手前地区です。北へ歩くと、京阪の天満橋駅と大川の水辺に出ます。\n今回の協定は、この二つの場所を一つの街としてつなげていこう、という話なんです。\n官庁街というのは、平日の昼にしか人がいない場所になりがちです。夕方を過ぎると、広い歩道にほとんど人がいない。役所の多い街を夜に歩いたことがあれば、あの静けさ、わかりますよね。\nでも防災の拠点にするなら、ふだんから人が行き来して、道や広場がよく使われている方がいいと思うんです。いざというとき、使い慣れた場所の方が人も物も動かしやすいからです。駅と水辺を持つ鉄道会社が加わる意味は、そこにあると僕は見ています。\n具体的な中身は、まだこれからです。庁舎の顔をした街になるのか、人が集まる街になるのか。その線を引くのは誰なんでしょうね。",
+          "briefing": [
+            "協定で定めた連携・協力事項は、大手前・天満橋地区のまちづくり、国と府による新たな合同庁舎の整備、協定の目的に沿うその他の事項の3つです。行政・防災機能の強化に加え、水辺を生かしたにぎわいづくりでも協力するとしています。",
+            "締結式で吉村知事は、府と京阪が組んで二つの地区を一体的に整備することが重要だと述べました。加藤会長は、防災拠点の整備は「関西や日本全体にとって非常に重要だ」と話しています。",
+            "京阪グループにとって天満橋は創業の地とされています。同社は今回の協定で、副首都に必要な機能の導入・集積をめざすとしています。"
+          ],
+          "sources": [
+            {
+              "name": "京阪ホールディングス（公式）",
+              "url": "https://www.atpress.ne.jp/news/5509907"
+            },
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/535739"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUF181V50Y6A211C2000000/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "首都のバックアップ",
+              "body": "政府の機能が東京に集中しているため、首都直下地震などで東京が動けなくなったときの代わりの拠点をどう確保するかは、長く議論されてきたテーマです。大阪府は府庁周辺を、その受け皿となる拠点として位置づけています。"
+            },
+            {
+              "title": "鉄道会社と街",
+              "body": "関西の私鉄は、沿線の住宅地や駅前の開発を自ら手がけてきた歴史があります。庁舎を中心にした計画に、駅と水辺の両方に関わる鉄道会社が加わることで、行政の建物だけで完結しない街づくりになるかが注目点です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "京阪ホールディングス（公式）",
+          "sourceURL": "https://www.atpress.ne.jp/news/5509907",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-22-s3",
+          "number": 3,
+          "title": "大林組、鉛を使わない病院用の放射線防護ドア「オレドア」 藤田医科大学病院で性能を検証",
+          "summary": "大林組は18日、鉛を使わない放射線防護建具「オレドア」を藤田医科大学病院で検証し、鉛当量3.0mm以上の防護性能を確かめたと発表しました。",
+          "body": [
+            "大林組は12月18日、鉛を使わない放射線防護建具「オレドア」について、学校法人藤田学園と共同で、藤田医科大学病院での性能検証を行ったと発表しました。病院のX線透視室に実物大のオレドアを設置し、医療施設で使うために必要な防護性能を確かめたものです。",
+            "X線などを扱う診療室では、放射線が外にもれないよう、鉛を使った建材が広く使われてきました。ただ、鉛は製造のときにCO2を排出するうえ、工事や解体、廃棄のときの取り扱いにも課題があります。とくに扉などの建具は、今も鉛製の防護建具が一般的だといいます。",
+            "検証では、鉛の厚さに換算した遮へい性能（鉛当量）が3.0mmPb以上あることを確認しました。オレドアは防護材を溶接せずに扉と一体化させ、これまで防護が途切れがちだった鍵や金物の取り付け部分も含めて、扉全体を守る構造にしています。"
+          ],
+          "commentary": "レントゲン室の扉、ほかの部屋よりずっと重たく感じたことはありませんか。あの重さの理由の一つが、中に仕込まれた鉛なんです。\nX線は、ふつうの壁や扉なら通り抜けてしまいます。だから撮影室は、壁も扉も鉛で包んで、外にもれないようにしてある。部屋全体に、検査のときに着る鉛のエプロンを着せているような状態です。\nでも扉には、鍵や取っ手を付けるための金物がどうしても必要です。そこが防護の切れ目になりやすい。今回のオレドアは、その金物まわりも含めて扉全体を守る作りにしたといいます。\n鉛は、つくるときにCO2を出し、解体のときには慎重な扱いが要る素材です。病院を建て替えるたびに、その鉛がまた出てくるわけです。\n建物の脱炭素というと、柱や外壁の話になりがちです。扉一枚から素材を変えていく発想、これからもっと広がっていくと思います。",
+          "briefing": [
+            "性能の検証は、2026年5月1日から10日にかけて、藤田医科大学病院のX線透視室で行われました。検証の結果、医療施設に使うために必要な性能を確認したとしています。",
+            "開発には、医建エンジニアリングと田中サッシュ工業が協力しました。オレドアは特許を出願中です。",
+            "大林組によると、オレドアは防護材の使用量と建具の重さを抑えながら、従来の鉛製品と同等の性能を確保しています。鉛を使わないことで、CO2の削減と有害物質を扱うリスクの低減につながるとしています。"
+          ],
+          "sources": [
+            {
+              "name": "大林組（公式・PR TIMES）",
+              "url": "https://prtimes.com/main/html/rd/p/000000188.000118168.html"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=192045"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "小さな部材の脱炭素",
+              "body": "建設業界の脱炭素は、量の多いコンクリートや鉄骨が注目されがちです。ただ、内装材や建具のような部材も、製造や廃棄の段階で環境への負担を抱えています。病院のように特殊な部材が多い建物では、その一つ一つを置き換えていくことが課題になります。"
+            },
+            {
+              "title": "扉は弱点になりやすい",
+              "body": "放射線を遮る部屋では、壁をいくら厚くしても、開け閉めする扉のまわりが弱点になりがちです。扉は重くなるほど開け閉めが大変になるため、遮へい性能と使いやすさをどう両立するかが設計の悩みどころでした。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "大林組（公式・PR TIMES）",
+          "sourceURL": "https://prtimes.com/main/html/rd/p/000000188.000118168.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-21",
       "date": "2026-12-21",
       "weekday": "月",
@@ -7134,253 +7271,6 @@
           "imageCredit": "画像はイメージ（AI生成）",
           "imageKind": "ai",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-23-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-22",
-      "date": "2026-11-22",
-      "weekday": "日",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-22-s1",
-          "number": 1,
-          "title": "全国の建築祭が銀座に集結 文化庁「LinkArchiScape 2026」が23日まで",
-          "summary": "文化庁の「LinkArchiScape 2026」が11月21日に銀座で開幕。津山・大阪・名古屋・東京の4つの建築祭を映像で紹介します。",
-          "body": [
-            "文化庁が主催する建築ツーリズムのイベント「LinkArchiScape 2026―建築ツーリズムをつなぐ」の建築祭展が、11月21日に東京・銀座のGinza Sony Parkで始まりました。会期は23日（月・祝）までの3日間で、入場は無料です。2025年に京都で初めて開かれ、今年が2回目になります。",
-            "展示では、全国で広がる「建築祭」のうち、津山建築祭、生きた建築ミュージアムフェスティバル大阪、なごや建築まつり、東京建築祭の4つを取り上げています。各地の建物の写真をプログラミングで映像に仕立て、建物の特徴や場所、地域との関わりを見せる構成です。",
-            "12月12日には、東京・池袋の自由学園明日館の講堂でトークイベントも開かれます。定員は200人で、11月30日までの事前申し込み制です。応募が多い場合は抽選になります。"
-          ],
-          "commentary": "銀座の地下に、津山と大阪と名古屋と東京の建物が並んでいます。きのう始まった「LinkArchiScape 2026」は、全国の建築祭を一つの会場で見比べる展示です。建築祭って、ふだん閉まっている建物の扉が、その週末だけ開くお祭りなんです。オフィスの役員室や、銀行の金庫室にまで入れることがあります。主催が文化庁という点に、僕は注目しています。これまで建築祭は、地元の有志や建物の持ち主の協力で広がってきました。国がそれを観光の柱として後押しし始めた、ということなんですね。会場のGinza Sony Parkは、旧ソニービルの跡地です。名建築を壊したあとの場所で、建物を残す仕組みを紹介する。ちょっと考えさせられる組み合わせです。会場が開いているのは、あす23日の夕方5時までです。",
-          "briefing": [
-            "開場時間は11時から19時までで、最終日の23日だけは17時に閉まります。会場はGinza Sony Parkの地下1階です。",
-            "12月12日のトークイベントは定員200人で、申し込みの締め切りは11月30日17時です。当選者には別途、確定のメールが届く仕組みです。",
-            "主催は文化庁、協力は自由学園明日館で、企画・制作は株式会社KYO-ZONが担当しています。"
-          ],
-          "sources": [
-            {
-              "name": "文化庁（公式）",
-              "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94458401.html"
-            },
-            {
-              "name": "TECTURE MAG",
-              "url": "https://mag.tecture.jp/event/20261120-162361/"
-            },
-            {
-              "name": "MICE TIMES ONLINE",
-              "url": "https://micetimes.jp/linkarchiscape-2026/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "広がる建築祭",
-              "body": "建物を期間限定で公開する建築祭は、大阪の「生きた建築ミュージアムフェスティバル」などが先駆けとなり、名古屋、京都、東京などに広がってきました。2026年は北九州でも初めて開かれています。回を重ねるごとに参加する建物が増えていく例が目立ちます。"
-            },
-            {
-              "title": "会場の二つの建物",
-              "body": "展示会場のGinza Sony Parkは、1966年完成の旧ソニービル（芦原義信設計）の跡地に2025年1月に開業した施設です。トークイベントの自由学園明日館は、フランク・ロイド・ライトが設計した国の重要文化財で、結婚式や講演会の会場として使われながら保存されてきました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "文化庁（公式）",
-          "sourceURL": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94458401.html",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's architecture festivals gather in Tokyo's Ginza as the Agency for Cultural Affairs opens LinkArchiScape 2026",
-            "summary": "LinkArchiScape 2026, run by Japan's Agency for Cultural Affairs, opened on Nov 21 at Ginza Sony Park in central Tokyo. It uses video to introduce four architecture festivals, in Tsuyama, Osaka, Nagoya and Tokyo, and runs through Nov 23.",
-            "body": [
-              "The festival exhibition of LinkArchiScape 2026, an architecture tourism event run by the Agency for Cultural Affairs, the Japanese government body in charge of culture and heritage, opened on Nov 21 at Ginza Sony Park in Tokyo's Ginza shopping district. It runs for three days through Monday, Nov 23, a national holiday, and admission is free. The event was first held in Kyoto in 2025, and this is its second edition.",
-              "Of the architecture festivals spreading across Japan, events where buildings that are normally closed open their doors to the public for a few days, the exhibition focuses on four: the Tsuyama Architecture Festival, the Living Architecture Museum Festival Osaka, the Nagoya Architecture Festival and the Tokyo Architecture Festival. Photographs of buildings in each region are turned into video through programming, showing each building's features, where it stands and how it relates to its community.",
-              "A talk event will follow on Dec 12 in the auditorium of Jiyu Gakuen Myonichikan in Tokyo's Ikebukuro area. It has room for 200 people and requires advance registration by Nov 30. If there are more applicants than seats, attendees will be chosen by lottery."
-            ],
-            "commentary": "Under the streets of Ginza, buildings from Tsuyama, Osaka, Nagoya and Tokyo now sit side by side. LinkArchiScape 2026, which opened yesterday, is an exhibition that lets you compare Japan's architecture festivals in one room. An architecture festival is a kind of celebration where buildings that are usually closed open their doors for just one weekend. Sometimes you can even walk into a company boardroom or a bank vault. What catches my attention is that the organizer is the Agency for Cultural Affairs. Until now, these festivals have spread thanks to local volunteers and the cooperation of building owners. Now the national government has started backing them as a pillar of tourism. That's what this means. The venue, Ginza Sony Park, stands on the site of the former Sony Building. A place where a well-known building was torn down is now showing off systems for keeping buildings standing. It's a pairing that makes you think a little. The venue is open until 5 p.m. tomorrow, Nov 23.",
-            "briefing": [
-              "The exhibition is open from 11 a.m. to 7 p.m., except on the final day, Nov 23, when it closes at 5 p.m. It is on the first basement floor of Ginza Sony Park.",
-              "The Dec 12 talk event has 200 seats, and registration closes at 5 p.m. on Nov 30. Those selected will receive a separate confirmation email.",
-              "The event is organized by the Agency for Cultural Affairs with the cooperation of Jiyu Gakuen Myonichikan, and planning and production are handled by KYO-ZON Co., Ltd."
-            ],
-            "hojosen": [
-              {
-                "title": "Architecture festivals spread",
-                "body": "Architecture festivals, which open buildings to the public for a limited time, were pioneered by events such as Osaka's Living Architecture Museum Festival and have since spread to Nagoya, Kyoto, Tokyo and other cities. In 2026, Kitakyushu held its first one too. In many cases, the number of participating buildings grows with each edition."
-              },
-              {
-                "title": "Two buildings, two stories",
-                "body": "Ginza Sony Park, the exhibition venue, opened in January 2025 on the site of the former Sony Building, completed in 1966 and designed by Yoshinobu Ashihara. Jiyu Gakuen Myonichikan, the venue for the talk, was designed by Frank Lloyd Wright and is a national Important Cultural Property, Japan's main heritage designation for buildings. It has been preserved while being used for weddings and lectures."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-22/s1.jpg",
-          "imageCredit": "写真：Wpcpey／CC BY 4.0（Commons・切り抜き）",
-          "imageCreditEn": "Photo: Wpcpey / CC BY 4.0 (Wikimedia Commons, cropped)",
-          "imageKind": "commons",
-          "imageSource": "Wpcpey",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Ginza_sony_park_night_view_201912.jpg",
-          "namesEn": {
-            "文化庁（公式）": "Agency for Cultural Affairs (official)"
-          },
-          "imageLicense": "CC BY 4.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by/4.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-22-s1",
-          "imageCaption": "銀座ソニーパーク（2019年撮影）"
-        },
-        {
-          "id": "issue-2026-11-22-s2",
-          "number": 2,
-          "title": "タマホームの火災保険不正請求の疑い、損保大手が新規販売を停止 同社は保険代理業を廃業へ",
-          "summary": "タマホーム高松支店での火災保険の不正請求の疑いを受け、損保ジャパンが19日から同社での新規販売を停止。同社は代理業を廃業する方針です。",
-          "body": [
-            "住宅メーカーのタマホームで、高松支店の社員が住宅向け火災保険の保険金を不正に請求していた疑いが明らかになり、損害保険大手が対応に動いています。損保ジャパンは11月19日から、タマホームを通じた保険の新規販売を停止しました。三井住友海上火災保険や東京海上日動火災保険も、同様の方向で対応していると報じられています。",
-            "報道によると、過去の事故の写真を使い回して存在しない損害を装う「架空請求」や、修理費を実際より高く見積もる「水増し請求」が疑われています。高松支店の分だけで約340件、被害額は2300万円規模とみられ、遅くとも2020年ごろから続いていたとされます。",
-            "タマホームは11月14日、保険代理業を廃業する方針を損保各社に申し入れたと発表しました。同様の事例がないか全店で調査を進めており、外部の専門家の起用も検討しています。既存の契約者については、別の保険代理店への移管を想定しているとしています。"
-          ],
-          "commentary": "約340件。高松支店だけで、不正が疑われている請求の数です。住宅メーカーは、家を建てるときに火災保険の窓口にもなっていることが多いんです。台風で屋根が傷んだら、保険を申請して、同じ会社が修理する。お客さんにとっては、一か所で済んで楽ですよね。ただ、この形には弱点があります。被害を確かめる人と、修理で売上が立つ人が、同じ会社の中にいるんです。報道では、受注に応じた成果報酬の制度が不正を助長した可能性も指摘されています。現場の写真一枚が、保険金と工事代金の両方に直結する。そこに歯止めがないと、こういうことが起こりうるわけです。調査はまだ途中で、全容はこれからです。被害を確かめる人と直す人を分けるべきなのか、皆さんはどう思いますか。",
-          "briefing": [
-            "社内調査では、写真を流用した架空請求が約250件、実際より高く見積もった水増し請求が約90件あったとされます。被害に遭ったのは東京海上日動、三井住友海上、損保ジャパンの3社と報じられています。",
-            "共同通信は、架空請求で受け取った保険金が工事代金として売上に計上されていた疑いがあると報じました。会社側は、個別の報道内容については調査段階だとして詳しい説明を控えています。",
-            "火災保険の契約そのものは契約者と保険会社の間で結ばれています。代理店が変わっても、契約が一律に無効になるわけではないとされています。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC140J50U6A111C2000000/"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://kumanichi.com/articles/2057481"
-            },
-            {
-              "name": "神奈川新聞",
-              "url": "https://www.kanaloco.jp/news/economy/article-1320555.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "保険で直す住宅修理",
-              "body": "台風や大雪で傷んだ屋根や外壁の修理には、火災保険の風災・雪災の補償が使えることがあります。その一方で、「保険を使えば実質無料で直せる」と勧誘する業者とのトラブルが、以前から各地で問題になってきました。今回は住宅メーカー自身の支店で不正が疑われている点が異なります。"
-            },
-            {
-              "title": "代理店と施工の兼業",
-              "body": "住宅会社が保険代理店を兼ねるのは珍しくなく、新築時の保険加入やその後の修理まで一つの窓口で済むのが利点です。ただ、損害を確かめる立場と修理で収益を得る立場が重なるため、社内でのチェックの仕組みが問われます。損保側は今回、第三者委員会による客観的な調査を求めてきたと報じられています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC140J50U6A111C2000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Insurers halt new sales via Tama Home over suspected fire insurance fraud",
-            "summary": "After employees at Tama Home's Takamatsu branch were suspected of filing fraudulent fire insurance claims, Sompo Japan stopped selling new policies through the homebuilder from Nov 19. Tama Home plans to close its insurance agency business.",
-            "body": [
-              "Major non-life insurers are taking action after it emerged that employees at the Takamatsu branch of Tama Home, a Japanese homebuilder, are suspected of fraudulently claiming fire insurance payouts on homes. Sompo Japan stopped selling new policies through Tama Home on Nov 19. Mitsui Sumitomo Insurance and Tokio Marine & Nichido Fire Insurance are reported to be moving in the same direction. Takamatsu is the capital of Kagawa Prefecture, on the island of Shikoku.",
-              "According to reports, the suspected methods include fictitious claims, which reused photos from past incidents to make up damage that did not exist, and inflated claims, which estimated repair costs higher than they really were. The Takamatsu branch alone is thought to account for about 340 cases, with losses on the order of ¥23 million, and the practice is said to have gone on since around 2020 at the latest.",
-              "On Nov 14, Tama Home announced that it had told the insurers it intends to close its insurance agency business. It is investigating all of its branches for similar cases and is considering bringing in outside experts. For existing policyholders, the company says it expects to transfer them to another insurance agency."
-            ],
-            "commentary": "About 340. That's the number of claims under suspicion at the Takamatsu branch alone. In Japan, homebuilders often also act as the sales window for fire insurance when they build a house. If a typhoon damages your roof, you file a claim, and the same company does the repair. For the customer, it's easy to handle everything in one place, right? But this setup has a weak point. The people who check the damage and the people who make money from the repair sit inside the same company. Reports also point out that a bonus system tied to orders may have encouraged the fraud. A single photo from a site feeds directly into both the insurance payout and the construction fee. Without a brake on that, this kind of thing can happen. The investigation is still underway, and the full picture has yet to come out. Should the people who assess damage be separated from the people who fix it? What do you think?",
-            "briefing": [
-              "An internal investigation reportedly found about 250 fictitious claims using reused photos and about 90 inflated claims priced above the actual damage. The insurers that suffered losses are reported to be Tokio Marine & Nichido, Mitsui Sumitomo Insurance and Sompo Japan.",
-              "Kyodo News reported that insurance money received through fictitious claims is suspected of having been booked as sales, as payment for construction work. The company has declined to give details, saying it is still investigating the individual reports.",
-              "A fire insurance policy itself is a contract between the policyholder and the insurer. Even if the agency changes, policies are not said to become void across the board."
-            ],
-            "hojosen": [
-              {
-                "title": "Repairs paid by insurance",
-                "body": "In Japan, fire insurance policies often include coverage for wind and snow damage, which can pay to repair roofs and walls harmed by typhoons or heavy snow. At the same time, trouble with contractors who pitch homeowners by saying insurance will make repairs effectively free has long been a problem in many areas. What sets this case apart is that the suspected fraud took place at a branch of the homebuilder itself."
-              },
-              {
-                "title": "Agent and builder in one",
-                "body": "It is not unusual for housing companies to double as insurance agents, and the advantage is that customers can handle insurance at the time of building and later repairs through a single window. But because the role of assessing damage overlaps with the role of earning money from repairs, the company's internal checks come into question. Insurers are reported to have asked for an objective investigation by a third-party committee."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-22/s2.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "namesEn": {
-            "日本経済新聞": "Nikkei",
-            "熊本日日新聞（共同通信）": "Kumamoto Nichi Nichi Shimbun (Kyodo News)",
-            "神奈川新聞": "Kanagawa Shimbun"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-22-s2"
-        },
-        {
-          "id": "issue-2026-11-22-s3",
-          "number": 3,
-          "title": "世界建築フェスティバルの最高賞にインドの大学校舎 階段井戸を思わせる姿",
-          "summary": "米フロリダで開かれた世界建築フェスティバルで11月20日、最高賞にインド・インドールのプレステージ大学の校舎が選ばれました。",
-          "body": [
-            "世界の新しい建築を競う「世界建築フェスティバル（WAF）2026」が11月18日から20日まで、米フロリダ州フォートローダーデールで開かれました。20日夜の授賞式で、最高賞の「ワールド・ビルディング・オブ・ザ・イヤー」に、インドの設計事務所サンジェイ・プリ・アーキテクツによるプレステージ大学の校舎（インド・インドール）が選ばれました。",
-            "この校舎は、高等教育・研究施設の部門で部門賞を受け、各部門の受賞作の中から最高賞に選ばれました。5層の建物に、事務室や屋外の講堂、セミナー室、図書館、カフェテリアが入っています。",
-            "建物はアプローチ側から少しずつ高くなり、最も高いところで28メートルに達します。全体が延々と続く階段のような姿で、地下の水源へ降りていくインドの伝統的な「階段井戸」を思わせるデザインとされています。"
-          ],
-          "commentary": "高さ28メートルまで、ひたすら階段が続く校舎です。今年の世界建築フェスティバルで、最高賞に選ばれました。モチーフはインドの「階段井戸」。地下の水を汲むために、地面を何十段も掘り下げた井戸なんです。この校舎は、その階段を地上に向けてひっくり返したような形をしています。階段って、ふつうは上の階へ行くための通路ですよね。でも段が広ければ、座ったり、話したり、授業を聞いたりする場所にもなります。京都駅の大階段で、人が腰掛けて休んでいる光景を思い出してもらうとわかりやすいと思います。通路と居場所を一つにまとめるのは、敷地や予算に限りがある建物ほど効いてくる考え方です。今度、駅や商業施設の大階段の前を通ったら、そこが通路なのか居場所なのか、ちょっと眺めてみてください。",
-          "briefing": [
-            "授賞式は11月20日、会場のブロワード郡コンベンションセンターで行われた夕食会の場で開かれました。最高賞は、部門ごとの受賞作が改めてプレゼンテーションを行い、その中から選ばれる仕組みです。",
-            "同じ授賞式では、インテリアの最高賞「ワールド・インテリア・オブ・ザ・イヤー」に「&Matcha Three Yards」が選ばれました。",
-            "2025年の最高賞は、スペインの建築家フェルナンド・メニスによる教会とコミュニティセンター（Las Chumberas）でした。2025年の会場は米マイアミで、2年続けて米フロリダ州での開催となりました。"
-          ],
-          "sources": [
-            {
-              "name": "e-architect",
-              "url": "https://www.e-architect.com/awards/world-architecture-festival-2026-winners"
-            },
-            {
-              "name": "Kanto",
-              "url": "https://kanto.ph/voices/events/and-your-waf-2026-winners-are/"
-            },
-            {
-              "name": "Decostyle",
-              "url": "https://en.decostyle.info/matcha-three-yards-named-world-interior-of-the-year/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "WAFとは",
-              "body": "世界建築フェスティバルは、完成した建物と計画中のプロジェクトを部門ごとに審査する国際的な建築賞です。最終候補に残った設計者は、会場で審査員を前に公開でプレゼンテーションを行います。2026年は世界から416件が最終候補に選ばれました。"
-            },
-            {
-              "title": "インドの建築が存在感",
-              "body": "2026年は、インドの建築が二つの部門で部門賞を受けるなど、注目を集めた回でした。階段井戸は、水を得るだけでなく、地下の涼しさの中で人が集まる場所にもなってきたとされる建築で、現代の設計者がたびたび題材にしています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "e-architect",
-          "sourceURL": "https://www.e-architect.com/awards/world-architecture-festival-2026-winners",
-          "shoComment": "",
-          "en": {
-            "title": "World Architecture Festival names an Indian university building that evokes stepwells World Building of the Year",
-            "summary": "At the World Architecture Festival in Florida on Nov 20, the top prize went to a building at Prestige University in Indore, India, designed by Sanjay Puri Architects.",
-            "body": [
-              "The World Architecture Festival (WAF) 2026, which judges new architecture from around the world, was held Nov 18 to 20 in Fort Lauderdale, Florida. At the awards on the evening of Nov 20, World Building of the Year, the festival's top prize, went to a building at Prestige University in Indore, India, designed by the Indian firm Sanjay Puri Architects.",
-              "The building first won its category, Higher Education and Research, and was then chosen for the top prize from among the category winners. Its five levels hold administrative offices, an open-air auditorium, seminar halls, a library and a cafeteria.",
-              "The building rises gradually from the approach side, reaching 28 m (92 ft) at its highest point. The whole thing looks like a never-ending flight of stairs, and its design is described as recalling India's traditional stepwells, which descend to underground water sources."
-            ],
-            "commentary": "This is a school building where stairs just keep going, all the way up to 28 m (92 ft). It won the top prize at this year's World Architecture Festival. The motif is India's stepwell. It's a well dug dozens of steps down into the ground to reach water. This building looks like that staircase flipped to face the sky. Normally stairs are just a passage to get to the next floor, right? But if the steps are wide, they become a place to sit, talk, or even listen to a lecture. Think of the big staircase at Kyoto Station, where people sit down to rest. That picture makes it easy to understand. Combining a passage and a place to stay is an idea that pays off most in buildings with limited land or budget. Next time you pass a big staircase at a station or shopping mall, take a moment to look at whether it's a passage or a place to stay.",
-            "briefing": [
-              "The awards were presented on Nov 20 at a gala dinner held at the Broward County Convention Center, the festival venue. The top prize is chosen after the category winners give their presentations again.",
-              "At the same ceremony, &Matcha Three Yards was named World Interior of the Year, the top prize for interiors.",
-              "The 2025 top prize went to a church and community center at Las Chumberas by Spanish architect Fernando Menis. The 2025 festival was held in Miami, so this was the second year in a row in Florida."
-            ],
-            "hojosen": [
-              {
-                "title": "What WAF is",
-                "body": "The World Architecture Festival is an international architecture award that judges completed buildings and planned projects by category. Designers who make the shortlist present their work live in front of the jury at the festival. In 2026, 416 projects from around the world were shortlisted."
-              },
-              {
-                "title": "Indian architecture stands out",
-                "body": "In 2026, Indian architecture drew attention, winning in two categories. Stepwells are said to have served not only as a source of water but also as places where people gathered in the coolness below ground, and contemporary designers often take them as a theme."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-22/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-22-s3"
         }
       ]
     }
