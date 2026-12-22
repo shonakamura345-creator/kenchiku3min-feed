@@ -1,6 +1,151 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-23",
+      "date": "2026-12-23",
+      "weekday": "水",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-23-s1",
+          "number": 1,
+          "title": "新木場に6000人規模のライブホール 三菱地所とぴあが計画、2030年春の開業めざす",
+          "summary": "三菱地所とぴあが、東京・新木場に最大約6,000人が入るライブホールを整備すると発表しました。2027年3月に着工し、2030年春ごろの開業をめざします。",
+          "body": [
+            "三菱地所とぴあは12月21日、東京都江東区新木場で「（仮称）新木場ライブホール計画」を進めると発表しました。音楽ライブを主な用途にしたホールで、スタンディングなら最大約6,000人、座席を並べた場合は約5,000席になります。場所はJR京葉線・東京メトロ有楽町線・りんかい線の新木場駅から歩いて6分ほどです。",
+            "建物は地上4階建てで、延べ床面積は約15,435㎡。設計は梓設計と三菱地所設計、施工は佐藤工業が担当します。2027年3月1日に着工し、開業は2030年春ごろの予定です。",
+            "同じ日には、大阪の「（仮称）Osaka Metro森之宮新駅アリーナ」（約1万2,000人規模）の開発に両社が参画することもあわせて発表されました。このアリーナは、12月3日号でお伝えした、大阪メトロや三菱地所など5社が優先交渉権者に選ばれた計画です。"
+          ],
+          "commentary": "6,000人。それだけの人が一度に入れる規模のライブ会場が、新木場の駅から歩いて6分の場所に建ちます。\n音楽ホールの設計で難しいのは、実は「音を外に出さないこと」なんです。たとえばカラオケボックスの扉を開けた瞬間、廊下に歌声がドッと漏れてきますよね。あれが数千人分の低音になると、壁一枚では止まりません。だから重いコンクリートで箱を包んだり、入口に扉を二重にした小部屋を設けたりします。\nその点、新木場は木材の倉庫などが並ぶ湾岸の街で、まわりに住宅が少ない。大きな音を出す建物には、それだけで向いた場所なんです。\nもう一つの決め手は帰り道です。6,000人が一度に駅へ向かうので、駅までの距離と道幅が効いてきます。工事が始まるのは2027年3月1日、開業は2030年春の予定です。",
+          "briefing": [
+            "敷地面積は約12,699㎡で、所在地は東京都江東区新木場一丁目です。建物の構造は鉄筋コンクリート造・鉄骨造・鉄骨鉄筋コンクリート造を組み合わせたものとされています。",
+            "竣工の予定は、三菱地所の発表では2029年11月30日です。ぴあの発表資料には「2029年度中」という表記もあり、開業はいずれも2030年春ごろとしています。",
+            "ホールの開発と運営には、チケット販売大手のぴあが加わります。三菱地所はこの発表を、ライブ・エンタテインメント事業を本格的に広げる取り組みの一つと位置づけています。"
+          ],
+          "sources": [
+            {
+              "name": "三菱地所（公式）",
+              "url": "https://www.mec.co.jp/news/detail/2026/12/21_mec261221_arena"
+            },
+            {
+              "name": "ぴあ（公式）",
+              "url": "https://corporate.pia.jp/news/detail_shinkiba_morinomiya_20261221.html"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2166670.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "新木場とライブ会場",
+              "body": "新木場には、かつて「STUDIO COAST」というライブ会場があり、2022年に営業を終えています。今回の計画は、ライブの街としての新木場に、再び大きな会場が戻ってくる形になります。"
+            },
+            {
+              "title": "会場不足という背景",
+              "body": "首都圏では、老朽化した会場の閉館や改修が続き、コンサートの会場が取りにくい状況がたびたび話題になってきました。最近は大阪の森之宮のように、民間の不動産会社が音楽やスポーツの会場を自ら開発する例が増えています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "三菱地所（公式）",
+          "sourceURL": "https://www.mec.co.jp/news/detail/2026/12/21_mec261221_arena",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-23-s2",
+          "number": 2,
+          "title": "渋谷・神南一丁目に24階、高さ約145mのビル 再開発が都市計画決定、33年度竣工へ",
+          "summary": "渋谷・神南一丁目の再開発で都市計画が決まり、東急不動産などが発表しました。地上24階、高さ約145mのビルを建て、2033年度の竣工をめざします。",
+          "body": [
+            "東急不動産と神南一丁目地区市街地再開発準備組合は12月21日、渋谷区神南一丁目の再開発について都市計画が決定したと発表しました。12月17日付で東京都が計画地を「都市再生特別地区」に加える都市計画を、渋谷区が市街地再開発事業などの都市計画を、それぞれ告示しています。場所は、渋谷パルコに近い神南一丁目の一角です。",
+            "建てるのは地上24階・地下4階、高さ約145m、延べ床面積約10万8,000㎡の複合ビルです。低いフロアに商業施設、高いフロアにオフィスと宿泊施設が入り、新しい産業を支える施設や情報を発信する施設も設ける計画です。",
+            "敷地まわりの高低差を解消する立体的な歩行者の通路や広場もつくり、渋谷駅の方面と代々木公園の方面を歩いてつなぐことをめざします。2029年度に着工し、2033年度の竣工を予定しています。"
+          ],
+          "commentary": "渋谷駅から代々木公園へ歩いていくと、ずっと上り坂ですよね。渋谷は「谷」の名前のとおり、駅がいちばん低いところにある街なんです。\n今回のビルで僕が注目しているのは、高さ145mという数字より、足元のほうです。計画には、高低差を解消する立体的な通路と広場が入っています。坂道の途中で建物の中に入り、エスカレーターで上がって、別の通りに出られる。そんな「街の階段」の役目を、ビルが引き受けるわけです。\n渋谷ではここ十数年、駅のまわりの再開発でこうした通路が少しずつつながってきました。今度は駅から少し離れた公園通りの側に、その線が延びていきます。\n完成は2033年度。坂の街の歩きやすさを、民間のビルがどこまで担うべきなのか。皆さんはどう思いますか。",
+          "briefing": [
+            "敷地面積は約7,145㎡です。都市計画を提案したのは、神南一丁目地区市街地再開発準備組合と、事業協力者の東急不動産です。",
+            "2025年9月の時点では、この再開発は2026年度中の都市計画決定をめざすとされていました。今回の告示で、その目標どおりに手続きが進んだ形です。",
+            "東急不動産は、新しく設ける産業支援・情報発信の施設について、グリーン分野などサステナブルな取り組みを行う企業が交流し、活動する拠点にする考えを示しています。"
+          ],
+          "sources": [
+            {
+              "name": "東急不動産（公式）",
+              "url": "https://www.tokyu-land.co.jp/news/2026/001838.html"
+            },
+            {
+              "name": "シブヤ経済新聞",
+              "url": "https://www.shibukei.com/headline/20375"
+            },
+            {
+              "name": "R.E.port",
+              "url": "https://www.re-port.net/article/news/0000083698/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "続く渋谷の再開発",
+              "body": "渋谷では駅の周りで大規模な再開発が続いています。11月下旬には、公園通り西地区で権利変換計画が認可されたほか、ヒカリエの裏の渋谷二丁目西地区でも同じ段階に進みました。今回の神南一丁目は、駅から代々木公園へ向かう側の動きです。"
+            },
+            {
+              "title": "都市再生特別地区",
+              "body": "都市再生特別地区は、広場や歩行者の通路など、街に役立つ空間を整える代わりに、容積率などの決まりを緩められる仕組みです。渋谷駅周辺の大型ビルでも、この制度が使われてきました。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東急不動産（公式）",
+          "sourceURL": "https://www.tokyu-land.co.jp/news/2026/001838.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-23-s3",
+          "number": 3,
+          "title": "山形・大蔵村役場、浸水想定区域から高台へ 新庁舎が完成し式典、1月4日に業務開始",
+          "summary": "山形県大蔵村で、浸水想定区域から高台に移した新しい役場庁舎の完成式典が21日に開かれました。交流センターを併設し、1月4日に業務を始めます。",
+          "body": [
+            "山形県大蔵村で12月21日、新しい役場庁舎の完成を祝う式典が開かれました。いまの庁舎は古くなっていたうえ、最上川の浸水想定区域の中にありました。そこで村は、北に約500m離れた高台の合海地区に新庁舎を建てました。",
+            "新庁舎は鉄筋コンクリート造の3階建てです。東側に役場、西側に交流センターが入り、行政の窓口と村民が集まる場所を一つの建物にまとめています。災害時には防災拠点として使います。",
+            "新庁舎での業務は、2027年1月4日から始まる予定です。"
+          ],
+          "commentary": "最上川のそばにあった村の役場が、高台へ引っ越しました。移った距離は約500m。歩けば10分もかかりません。でも、この500mで、役場は川の水が来るかもしれない土地から、水の来にくい高台へ上がりました。\n役場は、災害のときにいちばん働かなければいけない建物です。避難の呼びかけ、物資の手配、被害の確認。その司令塔が水に浸かったら、村全体の動きが止まってしまいます。マンションで言えば、管理室と電気室が地下にあって、大雨のたびに心配になる。そんな状態を、建て替えにあわせて解消したわけです。\n全国には、浸水想定区域の中に建つ庁舎がまだあります。建て替えの時期は、場所を見直す数少ない機会でもあるんです。\n皆さんの住む市役所や町役場は、ハザードマップでどの色の場所に建っているでしょうか。一度、自治体のサイトで地図を開いて確かめてみてください。",
+          "briefing": [
+            "村は2023年3月に「大蔵村役場庁舎建設基本計画」をまとめていました。新庁舎と中央公民館の機能をあわせ持つ複合施設として整備し、災害時の防災拠点としての機能を強めるという方針です。",
+            "工事の安全祈願祭は2025年7月30日に行われました。完成式典の約1週間前の12月15日には、地元紙が新庁舎の完成と、1月4日からの業務開始を報じていました。"
+          ],
+          "sources": [
+            {
+              "name": "大蔵村（公式）",
+              "url": "https://www.vill.ohkura.yamagata.jp/soshikikarasagasu/somuka/gyomuannai/choshakensetsu/index.html"
+            },
+            {
+              "name": "山形新聞",
+              "url": "https://www.yamagata-np.jp/news/202612/22/kj_2026122200503.php"
+            },
+            {
+              "name": "YTS山形テレビ",
+              "url": "https://www.yts.co.jp/news/news-248419/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "庁舎を高台へ",
+              "body": "東日本大震災などで、庁舎そのものが被災して災害対応が遅れた例があったことから、庁舎の建て替えにあわせて浸水や津波の危険が小さい場所へ移す自治体が出ています。今月は長野市でも、防災拠点を意識した国の合同庁舎が完成しました。"
+            },
+            {
+              "title": "小さな村の複合化",
+              "body": "人口の少ない自治体では、役場と公民館や交流施設を一つの建物にまとめる例が増えています。建物の数を減らして維持費を抑えつつ、ふだんから人が集まる場所にしておくことで、災害時にも使いやすくする狙いがあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "大蔵村（公式）",
+          "sourceURL": "https://www.vill.ohkura.yamagata.jp/soshikikarasagasu/somuka/gyomuannai/choshakensetsu/index.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-22",
       "date": "2026-12-22",
       "weekday": "火",
@@ -7126,251 +7271,6 @@
           "imageCredit": "画像はイメージ（AI生成）",
           "imageKind": "ai",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-24-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-23",
-      "date": "2026-11-23",
-      "weekday": "月",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-23-s1",
-          "number": 1,
-          "title": "続報：首里城正殿で復元完成式 焼失から7年、きょう一般公開 内部見学は予約制",
-          "summary": "焼失から7年、首里城正殿の復元完成式が22日に開かれました。23日から一般公開が始まり、正殿内部の見学は日時指定の事前予約制です。",
-          "body": [
-            "2019年10月の火災で焼失した那覇市の首里城正殿について、国が主催する復元完成式が11月22日午後、正殿前の広場「御庭（うなー）」で開かれました。琉球王国の祝いの踊り「かぎやで風」で幕を開け、木原稔官房長官や古謝玄太知事らが出席しました。",
-            "11月17日号では報道陣への内部公開をお伝えしましたが、きょう23日からいよいよ一般公開が始まります。正殿の内部は、30分ごとの日時を指定する事前予約制です。消防法で建物に入れる人数に上限があることと、観光客の集中を避けることが理由とされています。正殿の外観や、内部を除く有料区域は予約なしで見られます。",
-            "今回の「令和の復元」では、1992年の前回の復元以降に見つかった資料を取り入れ、往時の姿により近づけたとされています。柱や壁の朱色には、市販の顔料に代えて沖縄産の天然顔料「久志間切弁柄（くしまぎりべんがら）」が使われ、焼失前より深い色合いになりました。"
-          ],
-          "commentary": "同じ赤でも、色の素が変わると印象はがらりと変わります。前回の正殿は市販の顔料で塗られていて、少し明るい朱色でした。今回使われたのは、沖縄の川でとれる天然の顔料、久志間切弁柄です。王国の時代に使われていたものを、もう一度つくり直したんです。復元というと、形を写し取る仕事を思い浮かべますよね。でも実際は、色の素から彫刻の模様まで、資料を一つずつ当たっていく調べものの仕事でもあります。1992年の復元のあとに新しく見つかった写真や文書が、今回の設計に生かされました。焼けてしまったからこそ、前回より正確になれた。皮肉ですが、復元とはそういうものだと思うんです。入場料も大人400円から1000円に上がりました。深い朱色の正殿は、きょうから誰でも見られます。",
-          "briefing": [
-            "個人の入場料は、大人1000円、高校生760円、小・中学生370円で、6歳未満は無料です。70歳以上の県民や障がい者手帳を持つ人は無料ですが、正殿内部の見学には予約が必要です。",
-            "個人の予約はウェブサイトで受け付けており、1回の決済で9枚まで買えます。2027年1月1日以降の入場分は、入場予定日の2か月前の1日午後1時から販売されます。",
-            "団体による正殿内部の見学は当面、予約フォームからの抽選制で、11月23日から12月6日までの分は受け付けていません。",
-            "復元工事は清水建設、國場組、大米建設の共同企業体が担当し、2026年9月末に工事を終えています。"
-          ],
-          "sources": [
-            {
-              "name": "清水建設（公式）",
-              "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026051.html"
-            },
-            {
-              "name": "琉球新報",
-              "url": "https://ryukyushimpo.jp/news/entry-5610958.html"
-            },
-            {
-              "name": "traicy",
-              "url": "https://www.traicy.com/posts/20260814379116/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "色の素を探す",
-              "body": "今回採用された久志間切弁柄は、川にすむ鉄バクテリアがつくる赤い沈殿物を原料にした顔料とされています。歴史的な建物の復元では、形だけでなく塗料や瓦の原料まで当時に近づけようとする動きが強まっており、材料を確保して作り方を復活させること自体が大きな仕事になります。"
-            },
-            {
-              "title": "見学の予約制",
-              "body": "人気の文化財や美術館では、混雑を避けるために日時指定の予約制を取り入れる例が増えています。木造の文化財は、火災のときの避難を考えると一度に入れる人数に限りがあり、建物を守ることと多くの人に見てもらうことの両立が課題になってきました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "清水建設（公式）",
-          "sourceURL": "https://www.shimz.co.jp/company/about/news-release/2026/2026051.html",
-          "shoComment": "",
-          "en": {
-            "title": "Update: Shuri Castle's restored main hall in Okinawa celebrates completion and opens to the public today",
-            "summary": "Seven years after it burned down, the main hall of Shuri Castle in Naha, Okinawa, marked the completion of its restoration with a ceremony on Nov 22. Public viewing starts Nov 23, and entry to the interior requires an advance reservation.",
-            "body": [
-              "A government-hosted ceremony marking the completed restoration of the Seiden, the main hall of Shuri Castle in Naha, was held on the afternoon of Nov 22 in the Una, the courtyard in front of the hall. Shuri Castle was the royal seat of the Ryukyu Kingdom, which ruled Okinawa before it became part of Japan, and the main hall was destroyed by fire in October 2019. The ceremony opened with Kagiyadefu, a celebratory dance from the Ryukyu court, and was attended by Chief Cabinet Secretary Minoru Kihara and Okinawa Governor Genta Koja, among others.",
-              "As we reported on Nov 17, when the interior was shown to the press, the hall opens to the general public today, Nov 23. Entry to the interior is by advance reservation, with time slots every 30 minutes. The reasons given are a cap under the Fire Service Act on how many people can be inside the building at once, and a wish to avoid overcrowding by tourists. The exterior of the hall and the paid areas outside the interior can be visited without a reservation.",
-              "This restoration, known as the Reiwa restoration after Japan's current imperial era, drew on records found after the previous restoration in 1992 to bring the building closer to its historical appearance. For the vermilion of the columns and walls, a natural pigment from Okinawa called Kushimagiri bengara replaced the commercial pigment used before, giving a deeper color than the hall had before the fire."
-            ],
-            "commentary": "The same red can look completely different when what it's made from changes. The previous main hall was painted with a commercial pigment, and its vermilion was a little brighter. This time they used Kushimagiri bengara, a natural pigment taken from a river in Okinawa. It's the pigment used in the days of the kingdom, made again from scratch. When you hear the word restoration, you probably picture copying a shape, right? But in practice it's also research work, checking records one by one, from what the paint is made of to the patterns of the carvings. Photos and documents found after the 1992 restoration were put to use in this design. Because it burned, it could become more accurate than last time. It's ironic, but I think that's what restoration is. The admission fee for adults has also gone up, from ¥400 to ¥1,000. Starting today, anyone can see the main hall in its deep vermilion.",
-            "briefing": [
-              "Individual admission is ¥1,000 for adults, ¥760 for high school students and ¥370 for elementary and junior high students, and free for children under 6. Okinawa residents aged 70 and over and holders of disability certificates get in free, but they still need a reservation to enter the main hall.",
-              "Individual reservations are taken online, and up to nine tickets can be bought in one payment. Tickets for visits on or after Jan 1, 2027 go on sale at 1 p.m. on the first day of the month two months before the visit date.",
-              "For now, group visits to the interior of the main hall are handled by lottery through a reservation form, and no group bookings are being accepted for Nov 23 through Dec 6.",
-              "The restoration work was carried out by a joint venture of Shimizu Corporation, Kokuba-gumi and Daibei Construction, which finished construction at the end of September 2026."
-            ],
-            "hojosen": [
-              {
-                "title": "Searching for the pigment",
-                "body": "Kushimagiri bengara, the pigment used this time, is said to be made from a red sediment produced by iron bacteria living in a river. In restoring historic buildings, there is a growing push to match not only the shapes but also the raw materials of paints and roof tiles to the originals, and securing materials and reviving how they were made is a major job in itself."
-              },
-              {
-                "title": "Reservations for visits",
-                "body": "More popular heritage sites and museums in Japan are introducing timed reservations to avoid crowding. In wooden heritage buildings, the number of people who can be inside at once is limited by the need to evacuate in a fire, and balancing protection of the building with letting many people see it has become a challenge."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-23/s1.jpg",
-          "imageCredit": "画像：清水建設（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "清水建設",
-          "namesEn": {
-            "清水建設": "Shimizu Corporation",
-            "清水建設（公式）": "Shimizu Corporation (official)",
-            "琉球新報": "Ryukyu Shimpo"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-23-s1"
-        },
-        {
-          "id": "issue-2026-11-23-s2",
-          "number": 2,
-          "title": "柏崎刈羽原発の建設現場で作業員がガラスの下敷きになり死亡 東電が全工事を中止",
-          "summary": "柏崎刈羽原発で建設中の事務本館の現場で、作業員が倒れてきたガラス十数枚の下敷きになり死亡。東電は全工事を止めました。",
-          "body": [
-            "新潟県の東京電力柏崎刈羽原子力発電所で11月22日、建設中の事務本館の現場で作業をしていた38歳の男性が、倒れてきたガラス十数枚の下敷きになり、搬送先の病院で死亡が確認されました。男性は下請けのガラス会社の社員だったと報じられています。",
-            "報道によると、男性は同僚1人と、搬入された窓ガラスの荷ほどきや枚数の確認をしていました。現場は原子炉に関係する建物ではないとされ、警察が事故の原因を調べています。",
-            "東京電力は、安全が確認できるまで発電所の工事をすべて中止すると発表しました。中止の対象には、テロ対策施設の工事も含まれます。"
-          ],
-          "commentary": "窓ガラスは、建物に取り付けられてしまえば静かな板です。でも現場に届いた直後は、重たい荷物そのものなんです。ガラスの重さは、同じ大きさのコンクリート板とほとんど変わりません。たとえば厚さ12ミリで1.5メートル角なら、計算上1枚で60キロを超えます。それが十数枚、まとめて立てかけてあるわけです。現場では、ガラスは専用の架台に斜めに立てて置き、倒れないように固定するのが基本です。荷ほどきや検品は、その固定をいったん緩める作業でもあります。高所からの転落や重機の事故に比べると、目立ちにくい危険かもしれません。今回の原因はまだ調査中で、何が起きたのかは分かっていません。荷を受け取る一番最初の作業の安全を、現場の誰が設計しているのか。そこが問われているんじゃないでしょうか。",
-          "briefing": [
-            "作業の内容について、多くの報道は「荷ほどき」と伝えていますが、NHKは「検品作業」と報じています。いずれも、現場に届いたガラスを扱う段階での事故です。",
-            "東京電力は、発電所で進めているテロ対策施設を含むすべての工事を止め、安全を確認してから再開する方針です。",
-            "日本経済新聞は、7号機のテロ対策施設の完成が遅れた場合、国内で稼働できる原発が一時的にゼロになる可能性があると伝えています。"
-          ],
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCC2222X0S6A121C2000000/"
-            },
-            {
-              "name": "新潟日報",
-              "url": "https://www.niigata-nippo.co.jp/articles/-/947677"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261122de80075"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "重層下請けの現場",
-              "body": "大規模な建設現場では、元請けの下に設備や内装、ガラスなど専門の会社が何層にも連なって作業します。資材の搬入や荷ほどきのように会社と会社の境目で起きる作業は、誰が段取りと安全を管理するのかがあいまいになりやすいと指摘されてきました。"
-            },
-            {
-              "title": "見えにくい労災",
-              "body": "建設業の死亡災害は墜落・転落が最も多く、対策もそこに集中してきました。一方で、資材の倒壊や崩壊による事故も毎年起きており、置き方や固定の方法といった地味な手順の徹底が、事故を防ぐうえで欠かせません。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日本経済新聞",
-          "sourceURL": "https://www.nikkei.com/article/DGXZQOCC2222X0S6A121C2000000/",
-          "shoComment": "",
-          "en": {
-            "title": "Worker killed under falling glass at construction site at Japan's Kashiwazaki-Kariwa nuclear plant; TEPCO halts all work",
-            "summary": "At the Kashiwazaki-Kariwa nuclear plant in Niigata, a worker on the site of a new office building under construction died after a dozen or so panes of glass fell on him. TEPCO, the plant's operator, has stopped all construction at the plant.",
-            "body": [
-              "On Nov 22, at Tokyo Electric Power Company's (TEPCO) Kashiwazaki-Kariwa Nuclear Power Station in Niigata Prefecture, on the Sea of Japan coast, a 38-year-old man working on the site of the main office building under construction was pinned under a dozen or so panes of glass that toppled onto him. He was confirmed dead at the hospital he was taken to. Reports say he was an employee of a glass company working as a subcontractor.",
-              "According to reports, the man was unpacking window glass that had been delivered and checking the number of panes together with one coworker. The site is said not to be a building related to the reactors, and police are investigating the cause of the accident.",
-              "TEPCO announced that it would halt all construction work at the plant until safety can be confirmed. The halt includes work on the plant's anti-terrorism facilities."
-            ],
-            "commentary": "Once it's installed in a building, window glass is just a quiet pane. But right after it arrives on site, it's a heavy load. Glass weighs almost the same as a concrete slab of the same size. For example, a pane 12 mm (about half an inch) thick and 1.5 m (4.9 ft) square works out to more than 60 kg (130 lb) on paper. And a dozen or so of those are standing together, leaning against each other. On a site, the basic rule is to stand glass at an angle on a dedicated rack and secure it so it can't fall. Unpacking and checking deliveries also means loosening that restraint for a while. Compared with falls from height or accidents with heavy machinery, it may be a danger that's harder to notice. The cause in this case is still under investigation, and what happened is not yet known. Who on the site is actually designing the safety of the very first task, receiving the load? Isn't that the question being asked here?",
-            "briefing": [
-              "Most reports describe the work as unpacking, while NHK, Japan's public broadcaster, reported it as inspecting the delivery. Either way, the accident happened at the stage of handling glass that had just arrived on site.",
-              "TEPCO plans to stop all construction under way at the plant, including the anti-terrorism facilities, and resume only after confirming safety.",
-              "The Nikkei newspaper reports that if completion of the anti-terrorism facilities for Unit 7 is delayed, the number of nuclear plants able to operate in Japan could temporarily fall to zero."
-            ],
-            "hojosen": [
-              {
-                "title": "Layers of subcontractors",
-                "body": "On large construction sites, specialist firms for equipment, interiors, glass and more work in many layers beneath the general contractor. It has long been pointed out that for tasks that fall on the boundaries between companies, such as delivering and unpacking materials, it tends to be unclear who manages the arrangements and safety."
-              },
-              {
-                "title": "Accidents that get less attention",
-                "body": "Falls from height are the most common cause of fatal accidents in Japan's construction industry, and safety measures have focused there. But accidents in which materials topple or collapse also happen every year, and sticking to unglamorous procedures, such as how materials are stored and secured, is essential to preventing them."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/sky/overcast.jpg",
-          "imageCredit": "画像はイメージ",
-          "imageKind": "sky",
-          "namesEn": {
-            "新潟日報": "Niigata Nippo",
-            "日本経済新聞": "Nikkei"
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-23-s2"
-        },
-        {
-          "id": "issue-2026-11-23-s3",
-          "number": 3,
-          "title": "英Dezeen Awards、2026年の建築部門最高賞に神奈川の森のサウナ",
-          "summary": "英デザイン誌が主催するDezeen Awards 2026で、神奈川県の森に建つサウナが建築部門の最高賞「今年の建築プロジェクト」に選ばれました。",
-          "body": [
-            "英国のデザイン誌Dezeenが主催する国際的な賞「Dezeen Awards 2026」で、神奈川県の森の中に建つ「Daichi Silent River Tree Sauna」が、建築部門の最高賞にあたる「Architecture Project of the Year」に選ばれました。受賞は11月中旬、ロンドンで開かれた授賞パーティーで発表されました。",
-            "設計したのは日本の建築事務所Daichi Incです。サウナは周囲の木々を建物の骨組みの中に通すようにつくられた「木の上のサウナ」で、ゲスト用のキャビンやほかのサウナを備えたリトリート施設「Daichi Silent River」の一角にあります。",
-            "このサウナは、レジャー・ウェルネス部門の賞もあわせて受賞しました。審査員は「美しくミニマルで、魂に触れるような精神性がある」と評しています。"
-          ],
-          "commentary": "森の木が、建物の骨組みを突き抜けています。今年のDezeen Awardsで、建築部門のいちばん上の賞を取ったのは、神奈川の森に建つサウナでした。ふつう建物は、木を切って場所を空けてから建てますよね。このサウナでは、周りの木々が建物の枠の中を通り抜けているんです。サウナで汗をかいて外に出ると、目の前が森。体と景色の境目がなくなるような体験を、建築でつくろうとしているわけです。この賞では去年も、レジャー・ウェルネス部門の作品が建築部門全体のトップに立ちました。美術館や庁舎のような大きな建物ではなく、小さな休むための建物が世界で評価される。建築の主役が少しずつ入れ替わっている、そういう流れの中にある受賞だと思います。",
-          "briefing": [
-            "このサウナは、Dezeen Awards 2026の一般投票でも、自分の部門で最も多くの票を集めました。審査員による賞と読者の投票の両方で選ばれた形です。",
-            "レジャー・ウェルネス部門の受賞作が建築部門全体の最高賞を取るのは、2年連続です。",
-            "Dezeen Awardsは英国のオンラインデザイン誌Dezeenが毎年開いている賞で、建築・インテリア・デザインの各部門ごとに「今年のプロジェクト」を選んでいます。"
-          ],
-          "sources": [
-            {
-              "name": "Dezeen",
-              "url": "https://www.dezeen.com/2026/11/16/dezeen-awards-2026-architecture-project-of-the-year-revealed/"
-            },
-            {
-              "name": "ADF Web Magazine",
-              "url": "https://www.adfwebmagazine.jp/en/architect/dezeen-awards-2026-architecture-winners/"
-            },
-            {
-              "name": "PRAGMATIKA.MEDIA",
-              "url": "https://pragmatika.media/news/sauna-sered-derev-u-iaponii-stala-arkhitekturnym-proiektom-roku-za-versiieiu-dezeen-awards-2026/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "サウナと建築",
-              "body": "日本では数年前からサウナの人気が続き、森や湖のそばに建つ小さなサウナ小屋が各地で生まれています。小さな建物は、構造や素材、景色の切り取り方を思い切って試しやすく、建築家にとって実験の場にもなっています。"
-            },
-            {
-              "title": "海外の賞と日本",
-              "body": "海外の建築賞やデザイン誌の賞では、日本の小規模な住宅や宿泊施設、休憩施設がたびたび評価されてきました。自然と建物の距離を近づける設計は、海外から見た日本の建築の特徴として受け止められることが多いテーマです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "Dezeen",
-          "sourceURL": "https://www.dezeen.com/2026/11/16/dezeen-awards-2026-architecture-project-of-the-year-revealed/",
-          "shoComment": "",
-          "en": {
-            "title": "Forest sauna in Kanagawa, Japan, wins top architecture prize at the Dezeen Awards 2026",
-            "summary": "At the Dezeen Awards 2026, run by the British design magazine Dezeen, a sauna in a forest in Kanagawa Prefecture, Japan, was named Architecture Project of the Year, the top prize in the architecture category.",
-            "body": [
-              "At the Dezeen Awards 2026, an international prize run by the British design magazine Dezeen, the Daichi Silent River Tree Sauna, which stands in a forest in Kanagawa Prefecture, southwest of Tokyo, was named Architecture Project of the Year, the top prize in the architecture category. The win was announced in mid-November at an awards party in London.",
-              "It was designed by the Japanese architecture studio Daichi Inc. The sauna is a tree-top sauna built so that the surrounding trees pass through the building's frame. It is part of Daichi Silent River, a retreat that also has guest cabins and other saunas.",
-              "The sauna also won the leisure and wellness project of the year award. The judges called it \"beautifully minimalist with a spiritual touch of the soul.\""
-            ],
-            "commentary": "Trees from the forest run straight through the building's frame. The top prize in the architecture category at this year's Dezeen Awards went to a sauna standing in a forest in Kanagawa. Normally, you cut the trees down to clear space before you build, right? In this sauna, the surrounding trees pass through the inside of the building's frame. You sweat in the sauna, step outside, and the forest is right in front of you. The idea is to use architecture to create an experience where the line between your body and the landscape disappears. At this award, a leisure and wellness project also took the top spot in the whole architecture category last year. Not a big building like a museum or a city hall, but a small building made for resting, is being recognized worldwide. I think this win is part of a shift in which the lead roles in architecture are slowly changing hands.",
-            "briefing": [
-              "The sauna also won its category in the Dezeen Awards 2026 public vote. That means it was chosen both by the judges and by readers' votes.",
-              "This is the second year in a row that the winner of the leisure and wellness category has taken the top prize for the whole architecture category.",
-              "The Dezeen Awards are held every year by Dezeen, a British online design magazine, and name a project of the year in each of its architecture, interiors and design categories."
-            ],
-            "hojosen": [
-              {
-                "title": "Saunas and architecture",
-                "body": "Saunas have stayed popular in Japan for several years, and small sauna huts beside forests and lakes have been appearing around the country. Small buildings make it easy to experiment boldly with structure, materials and how views are framed, so they also serve as a testing ground for architects."
-              },
-              {
-                "title": "Japan and overseas awards",
-                "body": "Small Japanese houses, lodgings and rest facilities have often been recognized by overseas architecture awards and design magazine prizes. Designs that bring buildings and nature closer together are a theme often seen from abroad as a feature of Japanese architecture."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-23/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-23-s3"
         }
       ]
     }
