@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "国土交通省（公式）",
           "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001175.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's first-class architect drawing exam pass rate plunges to 21.2%, with 2,661 passing",
+            "summary": "On Dec 23, Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) announced that 2,661 candidates passed this year's design drawing exam for the first-class kenchikushi license. The pass rate was 21.2%, down 13.8 points from last year.",
+            "body": [
+              "On Dec 23, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) announced the results of the 2026 design drawing exam for the first-class kenchikushi license, Japan's top architect license, which covers buildings of any size. The exam was held on Oct 11. Of the 12,523 people who actually sat it, 2,661 passed, a pass rate of 21.2%. Last year 3,988 passed, for a pass rate of 35.0%. In other words, more people took the exam than a year earlier, yet more than 1,300 fewer passed.",
+              "Candidates must first pass a written exam before taking the drawing exam. The overall pass rate across both stages was 7.5%, below last year's 11.4%. Drawing exam scripts are graded in four ranks, I to IV, and only Rank I passes. This year 1.9% were placed in Rank II, 53.1% in Rank III, and 23.7% in Rank IV, the rank for serious failures to meet the design conditions or the law.",
+              "Results are sent to each candidate through their personal online account page. The licensing exam itself is being overhauled. As we reported on Dec 11, a new system, including letting students sit the exam while still enrolled, is set to take full effect from fiscal 2029."
+            ],
+            "commentary": "When I passed the first-class exam in 2018, the drawing exam pass rate was 41.4%. This year it's 21.2%. Honestly, I was surprised the same exam could swing that much.\nI talked about this on my show too: I think one of the dividing lines this year was the \"fire spread line.\" It marks the zone where fire could easily jump over if a neighboring building caught fire. Stand near a campfire and your face gets hot even a few steps away, right? Windows inside that hot zone need fire-rated protection that keeps flames out. This year's site faced a park, and the exam stated that the park did not count as open space that blocks fire. Miss that, and that alone could be enough to fail.\nBut right now, people who fail don't get told what went wrong. I hope the grading yardstick becomes clearer, and the exam changes so candidates can see exactly where they fell short.",
+            "briefing": [
+              "In 2024 the drawing exam had 3,010 passing candidates and a pass rate of 26.6%. This year came in below that on both counts, and the pass rate fell 13.8 points from last year.",
+              "Common faults in Rank III and IV scripts included missing required rooms or facilities, drawings that contradicted each other, no information showing compliance with height limits, and failure to mark the zones at risk of fire spread and install fire-rated protection there.",
+              "This year's design brief was a hotel. Analysts say one focus of grading was whether candidates still assessed the fire spread zone on the side facing a park, rather than skipping it, and planned the fire-rated protection it required."
+            ],
+            "hojosen": [
+              {
+                "title": "Wide written, narrow drawing",
+                "body": "This year's written exam had a pass rate of 26.2%, up sharply from 16.5% the year before. With more people clearing the written stage, about 1,100 more sat the drawing exam than last year, but the field was cut hard at the drawing stage."
+              },
+              {
+                "title": "An exam in transition",
+                "body": "The revised Architects Act, passed in July 2026, will allow students at universities and similar schools to take the licensing exams while still enrolled. A trial of taking the drawing exam on CAD is also planned for next March, so an exam long built around hand drawing is starting to change."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-24-s2",
@@ -96,7 +121,31 @@
           "reliability": "高",
           "sourceName": "時事ドットコム",
           "sourceURL": "https://www.jiji.com/jc/article?k=2026122301004&g=eco",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's tallest timber building, Nihonbashi Honcho Mitsui Building &forest in Tokyo, shown to press",
+            "summary": "On Dec 23, Mitsui Fudosan and Takenaka Corporation showed the press an 18-story, roughly 84 m (276 ft) timber office building for lease in Tokyo's Nihonbashi district. Completion is scheduled for Jan 6.",
+            "body": [
+              "On Dec 23, developer Mitsui Fudosan and general contractor Takenaka Corporation opened Nihonbashi Honcho Mitsui Building &forest to the press. The building stands in Nihonbashi Honcho, part of Tokyo's historic Nihonbashi commercial district. At 18 stories above ground and about 84 m (276 ft) tall, it is the largest and tallest timber office building for lease in Japan. Completion is scheduled for Jan 6, 2027.",
+              "The building uses a hybrid structure that combines timber and steel. More than 1,100 cubic meters of Japanese-grown timber went into the structure, some of it sourced from forests owned by the Mitsui Fudosan group. The columns and beams use Moen Wood, a fire-resistant glulam developed by Takenaka, which the companies say achieves the three-hour fire resistance required of columns in high-rise buildings.",
+              "Inside, the timber columns and beams are left exposed, and the exterior also puts the look of wood up front. Construction began in January 2024, so the building has taken about three years to complete."
+            ],
+            "commentary": "An 84 m (276 ft) timber building now stands among the old wholesale streets of Nihonbashi. It's 18 stories tall.\nWhen you hear \"timber building,\" don't you think it's finished the moment it catches fire? Actually, thick wood doesn't burn through that easily. A thick log at a campfire takes forever to burn because the char on its surface gets in the way of heat reaching the inside.\nMoen Wood builds on that property. The outer wood is left on purpose as a layer that's allowed to burn, and a fire-stop layer is sandwiched inside it. Even if fire comes, it doesn't reach the core, and the column keeps holding the building up. What's asked of a high-rise column is that it doesn't collapse even after burning for three hours.\nReports say the goal was fire and earthquake performance on par with an ordinary steel building. Completion is Jan 6. That's 13 days away.",
+            "briefing": [
+              "Compared with an ordinary steel-framed office building, it is expected to cut CO2 emissions during construction by about 30%. That's because the timber becomes building material while still holding the carbon the trees absorbed as they grew.",
+              "Reports say the building aimed for fire and earthquake performance that holds up against an ordinary steel building. The idea is to put wood front and center while judging the safety of an office building by the same yardstick as a steel one."
+            ],
+            "hojosen": [
+              {
+                "title": "The return of big timber",
+                "body": "After World War II, large timber buildings declined in Japan, pushed out by policies to make cities fireproof and by cost competition from steel. A 1987 revision of the Building Standards Act made it easier to build large timber structures with heavy glulam, and in the 2010s standards and rules for CLT (panels made of boards layered at right angles) were put in place, so mid- and high-rise timber buildings have slowly grown in number."
+              },
+              {
+                "title": "Why timber pairs with steel",
+                "body": "Combining timber with steel instead of building in wood alone, as this building does, is a common approach for tall timber buildings. It keeps the look of wood and its carbon storage while handing the parts that take shaking and large forces to steel, which makes it easier to build higher."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-24-s3",
@@ -140,7 +189,31 @@
           "reliability": "高",
           "sourceName": "阪急電鉄（公式・@Press）",
           "sourceURL": "https://www.atpress.ne.jp/news/661802",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Hankyu plans a ¥820 billion overhaul of Osaka-umeda Station and its surroundings, finishing in 2039",
+            "summary": "On Dec 23, Hankyu Corporation and its partners announced they will go ahead with the Shibata 1-chome Project, which combines a renovation of Osaka-umeda Station in central Osaka with the rebuilding of nearby buildings. Total investment is about ¥820 billion.",
+            "body": [
+              "On Dec 23, railway operator Hankyu Corporation and Hankyu Hanshin Properties announced that they will carry out the Shibata 1-chome Project, a combined redevelopment of Hankyu's Osaka-umeda Station and its surroundings in Umeda, the main business and shopping hub of northern Osaka. The plan bundles a station renovation, new use for the site of the former Osaka Shin-Hankyu Hotel, the rebuilding of the Hankyu Terminal Building, and a full renovation of the Hankyu Sanbangai shopping arcade. The site covers about 33,420 m² (360,000 sq ft) in Shibata 1-chome, Kita Ward, Osaka, and total investment across the transport and real estate businesses is expected to be about ¥820 billion.",
+              "New construction will start in 2029, with Phase I completed in 2033, Phase II in 2038, and the whole project in 2039. The Urban Renaissance Agency (UR), a government-backed urban development body, joins as a co-developer, and Toho, the film and theater company, joins as a core partner.",
+              "The plan calls for a Central Atrium Grand Plaza that opens up vertically from street level through the platform level to the roof, as well as a rooftop plaza directly above the platforms. Besides railway facilities, the site will hold offices, shops and hotels."
+            ],
+            "commentary": "Hankyu's Osaka-umeda Station is a terminus: the tracks dead-end and the platforms line up side by side. The platforms sit in a row like the teeth of a comb under one big roof, right?\nThe plan is to put a rooftop plaza right above those platforms and link street level, the platforms and the roof with an open atrium. A station is usually a place you pass through. But with a big space where your eye can travel up and down, you find yourself wanting to pause in the middle of a transfer. I think this design is trying to turn the station itself into a plaza where people meet.\nFull completion is in 2039. That's 13 years of work. Next time you arrive in Umeda on the Hankyu line, look up at the roof from the end of the platform. Someday, up there will be a plaza.",
+            "briefing": [
+              "The project's stated aim is to create an international exchange hub that connects the world and the Kansai region. Toho, which produces films and stage shows, is said to be joining to strengthen the focus on entertainment and culture.",
+              "The white Hankyu Terminal Building will be rebuilt as Building B, mainly offices. The height and floor area of each building have not been disclosed at this stage."
+            ],
+            "hojosen": [
+              {
+                "title": "Umeda's renewal era",
+                "body": "North of JR Osaka Station, Grand Green Osaka held its first-phase opening in 2024, and major projects around the station keep coming. Stations and station buildings built during Japan's postwar boom are one after another reaching the point of rebuilding or renovation, and that is where Umeda is today."
+              },
+              {
+                "title": "Fixing station and city together",
+                "body": "This plan stands out for folding the station renovation and the rebuilding of the hotel site, station building and underground arcade into a single project. Rebuilding a station while trains keep running means splitting the work into many stages, which is why it is divided into Phase I and Phase II and spread over more than a decade."
+              }
+            ]
+          }
         }
       ]
     },
