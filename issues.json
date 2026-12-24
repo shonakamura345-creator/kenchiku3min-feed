@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "東京新聞",
           "sourceURL": "https://www.tokyo-np.co.jp/article/537264",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Ghibli Park near Nagoya plans an indoor Nausicaa building with a 30 m Ohmu shell, opening FY2030 or later",
+            "summary": "On Dec 24, Aichi Prefecture released the basic concept for phase 3 of Ghibli Park, the Studio Ghibli theme park near Nagoya. An indoor facility themed on Nausicaa of the Valley of the Wind will be built around the park's West Gate Plaza, aiming to open in fiscal 2030 or later.",
+            "body": [
+              "On Dec 24, Aichi Prefecture released the basic concept for phase 3 of Ghibli Park, which sits inside the Expo 2005 Aichi Commemorative Park in Nagakute, a city just east of Nagoya. The theme is the film Nausicaa of the Valley of the Wind, and the plan calls for an indoor facility that recreates the world of the story around the park's West Gate Plaza. The prefecture signed a basic agreement with Studio Ghibli and Ghibli Park's operating company.",
+              "Inside, the plan is to depict the shed shell of an Ohmu, the giant insect from the film, about 30 m (98 ft) long, along with the Sea of Corruption forest and a God Warrior shown as if it had just been dug out of the ground. The God Warrior is expected to stand about 12 m (39 ft) tall including its base. There will also be a space to display materials from the original manga and the film.",
+              "A large roof will be built in front of the indoor facility, and under it a cafe will sit in a separate building from the main hall where visitors view the exhibits. Main construction will start in fiscal 2028 or later, and the aim is to open as early as possible in fiscal 2030 or later. (Japan's fiscal year runs from April to March.)"
+            ],
+            "commentary": "About 30 m (98 ft) long. The plan is to put an entire Ohmu shell inside a building.\nTo fit something longer than a 25 m swimming pool indoors, you can't put columns in the middle. Think of a school gym. There isn't a single column in the middle of the floor, right? That's because the beams holding up the roof span all the way from wall to wall. This building needs the same kind of large, column-free space. And a 12 m (39 ft) God Warrior will stand in it too. In an ordinary building, that's roughly four stories.\nOne reason for making it indoors is to deal with the heat. Ghibli Park is a place you enjoy by walking around an existing park. That's exactly why you need a roof to escape to in midsummer. This facility is a container for the exhibits, and at the same time a giant patch of shade.\nMain construction starts in fiscal 2028 or later. The earliest it can open is fiscal 2030.",
+            "briefing": [
+              "The phase 3 concept was first announced by Aichi Governor Hideaki Omura at a press conference on Aug 7. The prefecture submitted about ¥390 million to its August assembly session for related surveys and design.",
+              "The prefecture cites two goals for phase 3: coping with extreme summer heat and getting visitors to stay longer in the park. It also aims to bring new activity to the area around the West Gate Plaza and raise the value of the park as a whole.",
+              "What has been released so far is an image of the facility and its basic direction. The size of the building and the project cost have not been disclosed yet, and the content and schedule may change as design and construction proceed."
+            ],
+            "hojosen": [
+              {
+                "title": "An outdoor park",
+                "body": "Ghibli Park has opened in stages since 2022 inside the Expo 2005 Aichi Commemorative Park, built on the site of the 2005 World Expo in Aichi. Rather than clearing new land, it scatters its areas across an existing park, which means visitors spend a long time walking outdoors."
+              },
+              {
+                "title": "Theme parks and heat",
+                "body": "Summers in Japan are getting hotter every year, and tourist sites where people walk around outdoors share the problem of providing shade and indoor places to rest. That is why this concept plans the exhibit building, a large roof and a cafe as a set."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-25-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "ソフトバンク（公式）",
           "sourceURL": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "SoftBank and Daiwa House test a humanoid robot on floor work in a physical AI partnership for construction",
+            "summary": "On Dec 22, SoftBank Corp. and homebuilder Daiwa House Industry began a partnership on physical AI for the construction industry. As a first step, they are testing a Japanese-made humanoid robot on the job of setting up the posts that hold up floor panels.",
+            "body": [
+              "On Dec 22, SoftBank Corp. and Daiwa House Industry, one of Japan's largest homebuilders and construction companies, announced a partnership to put physical AI designed for construction into practical use. Physical AI refers to technology that uses AI to make decisions for machines that move in the real world, such as robots. SoftBank brings its technology base, including AI, GPUs and communications networks, and Daiwa House brings its construction techniques and know-how from building sites.",
+              "As a first step, the two companies began joint testing of automated construction work on the same day. The target task is part of interior finishing: applying adhesive to the posts that support floor panels from below and then setting those posts in place. They are using a Japanese-made humanoid robot, but the maker of the robot has not been disclosed.",
+              "The testing combines two methods: running the robot in a virtual space built from 3D data of a construction site, and collecting motion data by operating the robot remotely in a test environment. The data will be used to build an AI model, and the companies will evaluate how often the task is completed successfully."
+            ],
+            "commentary": "The first job handed to the robot was the \"legs\" under the floor.\nIn apartments and offices, the floor often isn't laid directly on the concrete. You stand up lots of short legs and line panels on top of them. Wiring and pipes run through the gap underneath. Picture a crowd of table legs with tabletops laid edge to edge on top. Gluing and setting those legs one by one means repeating the same motion again and again while crouching. It's the kind of work that's hard on your back, right?\nI think there's a reason they chose a robot shaped like a person, too. Construction sites are built around the human body: the stairs, the passageways, the tools. If the robot has the same shape as a person, it can walk in without the site having to be remade for it.\nWill it become a partner that protects workers' backs, or a replacement for the workers themselves? Which future do you picture?",
+            "briefing": [
+              "The two companies say the goal of the partnership is to tackle structural problems in the construction industry, such as labor shortages and passing on skills. Media reports noted that they would also like robots to take on carrying heavy loads and working at height.",
+              "Based on the results of this testing, they plan to work with several robot makers and AI companies to test use on actual sites. In the longer term, they aim to develop and put into use an AI model that can be shared across many kinds of construction tasks and sites.",
+              "The companies say the specific scope of work and testing methods will be reviewed flexibly depending on progress and technical issues. No testing period or date for introduction on real sites has been given."
+            ],
+            "hojosen": [
+              {
+                "title": "Fewer hands on site",
+                "body": "The shortage of construction workers is getting more serious every year. On Dec 9, we reported on a government policy package that set up a help desk for labor shortages. At the JAPAN BUILD TOKYO trade show we covered on Dec 2, a new physical AI zone was added, and the move to hand site work to robots is spreading across the industry."
+              },
+              {
+                "title": "Repetition comes first",
+                "body": "Robotics on construction sites usually starts with tasks that repeat the same motion, such as welding, moving materials and finishing floors. Setting up these floor posts is also a task with fixed steps done in large numbers, which makes it a good subject for teaching an AI."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-25-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "Impress Watch",
           "sourceURL": "https://www.watch.impress.co.jp/docs/news/2166606.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "JR Takao Station in western Tokyo moves above the tracks; its 1927 wooden building may be rebuilt",
+            "summary": "On Dec 21, JR East announced it will start work around February 2027 on a north-south public passage and a new station building at Takao Station in Hachioji, western Tokyo. Rebuilding the old wooden north-side station building nearby is under consideration.",
+            "body": [
+              "On Dec 21, East Japan Railway Company (JR East) announced that it will begin construction around February 2027 on the north-south public passage project at Takao Station, which is being led by the city of Hachioji in western Tokyo. A passage will be built over the tracks, and the station will be rebuilt as an above-track station, with its ticket gates on a deck over the rails. The station will switch to a temporary building around the start of fiscal 2028, and the passage and new station building are expected to open around the end of fiscal 2031. (Japan's fiscal year runs from April to March.)",
+              "The new station building will be a two-story steel structure with a total floor area of about 960 m² (10,000 sq ft). Each platform will get one elevator, and restrooms, including an accessible restroom, will be added inside the ticket gates. The public passage will be about 74.7 m (245 ft) long with a usable width of 6 m (20 ft), and elevators and up escalators will be installed on the north side and where it connects to Keio Takao Station on the Keio Line.",
+              "The design concept is \"contrast and harmony.\" The aim is to carry on the station's historic character while blending it with a new design. Seen from the north side, the building will have large second-floor windows combined with black lattice and brown exterior walls. The wooden building at the north exit will be removed as a station facility, but JR East is considering rebuilding it near its current location."
+            ],
+            "commentary": "Have you ever seen the wooden station building at the north exit of Takao Station? It has been in use since 1927.\nUnder this plan, the station becomes an above-track station. Think of a station whose ticket gates sit on a pedestrian bridge over the tracks. You'll be able to go up from either the north or the south side and pass through to the other side of the station.\nWhat I'm curious about is what happens to the old building. Its role as a station is ending, but rebuilding it nearby is being considered. A wooden building can be taken apart at its joints, moved, and put together again somewhere else. It's a lot like taking apart a flat-pack shelf and putting it back together after you move.\nThe new building has black lattice and brown walls. Instead of imitating the old station, it tries to sit next to it through color and texture. I think that's what \"contrast and harmony\" means.\nEven after it stops being a station, will that building remain as the face of Takao? I want to keep a patient eye on where the rebuilding plan goes.",
+            "briefing": [
+              "The current wooden station is said to have been built from materials of a temporary station set up in Shinjuku Gyoen, a large garden in central Tokyo, for the 1927 imperial funeral. Hachioji says the building has a valuable exterior design and is of cultural heritage value.",
+              "The Keio Takao Station side of the passage is expected to be built by Keio Corporation under contract. A new south entrance (provisionally called the New South Exit) will be built by the city of Hachioji.",
+              "The whole project, including removal of the existing footbridge over the tracks, is scheduled to finish at the end of fiscal 2033. That works out to about two more years after the new station building opens."
+            ],
+            "hojosen": [
+              {
+                "title": "Raising suburban stations",
+                "body": "At suburban stations where the tracks split a town into north and south, moving the station up over the tracks along with a public passage is happening in many places. It lets the ticket gates be combined in one place and makes elevators easier to add, so it is also used as a way to improve accessibility."
+              },
+              {
+                "title": "Keeping old stations",
+                "body": "Every time a historic station building is replaced, whether to keep it or tear it down becomes a debate. Some, like the Marunouchi building of Tokyo Station, were restored in their original place, while others, like the old Kunitachi Station building, were taken apart, their parts stored, and then rebuilt on the same spot. The plan being considered here falls in between: rebuilding it nearby."
+              }
+            ]
+          }
         }
       ]
     },
