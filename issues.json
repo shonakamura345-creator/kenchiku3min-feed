@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-25",
+      "date": "2026-12-25",
+      "weekday": "金",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-25-s1",
+          "number": 1,
+          "title": "ジブリパークに「ナウシカ」の屋内施設 全長30mの王蟲の抜け殻、2030年度以降に開園へ",
+          "summary": "愛知県は12月24日、ジブリパーク第3期の基本構想を公表。「風の谷のナウシカ」の屋内施設を西口広場周辺に整備し、2030年度以降の開園をめざします。",
+          "body": [
+            "愛知県は12月24日、愛・地球博記念公園（長久手市）にあるジブリパークの第3期整備について基本構想を公表しました。テーマは映画「風の谷のナウシカ」で、公園の西口広場周辺に、作品の世界を表現する屋内施設をつくります。県はスタジオジブリ、ジブリパークの運営会社と基本合意書を結びました。",
+            "施設の中には、全長約30mの「王蟲の抜け殻」や「腐海の森」、地下から掘り出された姿の「巨神兵」を表現する計画です。巨神兵は台座を含めて高さ約12mを想定しています。原作のマンガや映画の資料を展示する空間も設けます。",
+            "屋内施設の前には大きな屋根をかけ、その下に、観覧の中心となる本体棟とは別の棟でカフェを整備します。本体工事には2028年度以降に着手し、開園は2030年度以降の、できるだけ早い時期をめざすとしています。"
+          ],
+          "commentary": "全長約30m。王蟲の抜け殻を、まるごと建物の中に置こうという計画です。\n25mプールより長いものを室内に入れるには、途中に柱を立てられません。学校の体育館って、真ん中に柱が一本もないですよね。屋根を支える梁を、壁から壁まで一気に渡しているからなんです。今回はそれと同じ「柱のない大きな空間」が要ります。そこに高さ12mの巨神兵も立つ。ふつうのビルなら4階分くらいの高さです。\n屋内にする理由の一つは暑さ対策だそうです。ジブリパークは、もともとある公園の中を歩いて楽しむ場所です。だからこそ真夏に逃げ込める屋根が要る。この施設は展示の器であると同時に、巨大な日陰にもなるわけです。\n本体工事は2028年度以降。開園は早くても2030年度です。",
+          "briefing": [
+            "第3期の構想は、大村秀章知事が8月7日の会見で初めて発表していました。県は8月の議会に、関連する調査や設計の費用として約3億9千万円を提出しています。",
+            "第3期の目的として、県は猛暑への対策と、来園者が公園にとどまる時間を延ばすことを挙げています。西口広場の周辺に新しいにぎわいをつくり、公園全体の価値を高める狙いもあります。",
+            "今回公表されたのは施設のイメージと基本的な方針で、建物の規模や事業費はまだ示されていません。今後の設計や工事の進み具合で、内容や時期が変わる可能性があります。"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/537264"
+            },
+            {
+              "name": "オリコン",
+              "url": "https://www.oricon.co.jp/news/2502198/full/"
+            },
+            {
+              "name": "映画ナタリー",
+              "url": "https://natalie.mu/eiga/news/704633"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "屋外型の公園",
+              "body": "ジブリパークは2005年の愛知万博の会場跡にできた愛・地球博記念公園の中に、2022年から順に開園してきました。新しい敷地を切り開くのではなく、既存の公園の中にエリアを点在させているのが特徴で、そのぶん来園者は屋外を長く歩くことになります。"
+            },
+            {
+              "title": "テーマ施設と暑さ",
+              "body": "夏の猛暑が年々厳しくなり、屋外を歩いて回る観光施設では、日陰や屋内の休憩場所をどう確保するかが共通の課題になっています。今回の構想でも、展示施設と大屋根、カフェをセットで計画しているのはそのためです。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "東京新聞",
+          "sourceURL": "https://www.tokyo-np.co.jp/article/537264",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-25-s2",
+          "number": 2,
+          "title": "ソフトバンクと大和ハウス、人型ロボットで床工事の自動化を検証 建設向けフィジカルAIで協業",
+          "summary": "ソフトバンクと大和ハウス工業が12月22日、建設業向けフィジカルAIで協業を開始。第一弾として、国産の人型ロボットで床の支柱を立てる作業を検証します。",
+          "body": [
+            "ソフトバンクと大和ハウス工業は12月22日、建設業に特化した「フィジカルAI」の実用化に向けて協業を始めたと発表しました。フィジカルAIは、ロボットなど現実の世界で体を動かす機械を、AIで判断させて動かす技術のことです。ソフトバンクがAIやGPU、通信ネットワークなどの技術基盤を、大和ハウス工業が施工の技術と建設現場の知見を持ち寄ります。",
+            "第一弾として、同じ日から施工作業の自動化を共同で検証しています。対象は内装工事のうち、床パネルを下から支える支柱に接着剤を塗り、その支柱を設置する作業です。国産のヒューマノイド（人型ロボット）を使いますが、ロボットのメーカーは公表されていません。",
+            "検証では、建設現場の3Dデータから仮想空間をつくってロボットを動かす方法と、試験環境でロボットを遠隔操作して動きのデータを集める方法を組み合わせます。集めたデータでAIモデルをつくり、作業がどのくらいの割合で成功するかを評価します。"
+          ],
+          "commentary": "ロボットが最初に任されたのは、床の下の「脚」でした。\nマンションやオフィスの床は、コンクリートの上に直接張られていないことが多いんです。短い脚をたくさん立てて、その上にパネルを並べる。すき間には配線や配管を通します。机の脚がずらっと並んで、その上に天板を敷き詰めたような形ですね。この脚を一本ずつ接着して立てていく作業は、しゃがんだ姿勢で同じ動きを何度も繰り返します。腰にくる仕事なんですよね。\n人の形をしたロボットを選んだのにも理由があると思うんです。建設現場は、階段も通路も道具も、人の体に合わせてできています。人と同じ形なら、現場の側を作り変えずに入っていけるわけです。\n職人さんの腰を守る相棒になるのか、それとも職人さんの代わりになるのか。皆さんは、どちらの未来を思い浮かべますか。",
+          "briefing": [
+            "協業の目的について両社は、建設業界の人手不足や技能の継承といった構造的な課題の解決を挙げています。報道では、重い物の運搬や高い所での作業もロボットに任せたいという考えが紹介されています。",
+            "今後は今回の検証の結果をふまえ、複数のロボットメーカーやAI企業と連携して、実際の現場での活用を検証する計画です。将来的には、さまざまな施工作業や現場で共通して使えるAIモデルの開発と実用化をめざします。",
+            "具体的な作業の範囲や検証の方法は、進み具合や技術的な課題に応じて柔軟に見直すとしています。検証の期間や、現場に導入する時期は示されていません。"
+          ],
+          "sources": [
+            {
+              "name": "ソフトバンク（公式）",
+              "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/"
+            },
+            {
+              "name": "マイナビニュース",
+              "url": "https://news.mynavi.jp/techplus/article/20261222-5584451/"
+            },
+            {
+              "name": "財経新聞",
+              "url": "https://www.zaikei.co.jp/article/20261222/883703.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "続く現場の省人化",
+              "body": "建設現場の担い手不足は年々深刻になっていて、12月9日号では、政府が人手不足への相談窓口を設ける政策パッケージをお伝えしました。12月2日号で紹介した見本市「JAPAN BUILD TOKYO」でもフィジカルAIのゾーンが新設されるなど、ロボットに現場作業を任せる動きが業界全体で広がっています。"
+            },
+            {
+              "title": "まずは単純な繰り返し",
+              "body": "現場のロボット化は、溶接や資材の運搬、床の仕上げなど、同じ動きを繰り返す作業から始まるのが一般的です。今回の支柱の設置も、手順が決まっていて数が多い作業で、AIに学ばせやすい題材だといえます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "ソフトバンク（公式）",
+          "sourceURL": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-25-s3",
+          "number": 3,
+          "title": "JR高尾駅を橋上駅舎に建て替えへ 2月に着工、昭和2年築の木造駅舎は近くに再築を検討",
+          "summary": "JR東日本は12月21日、高尾駅の自由通路と新駅舎の工事に2027年2月ごろ着手すると発表。北口の木造駅舎は、近くでの再築が検討されています。",
+          "body": [
+            "JR東日本は12月21日、東京都八王子市が進める高尾駅の南北自由通路整備事業について、2027年2月ごろから工事に着手すると発表しました。線路をまたぐ自由通路をつくり、駅を線路の上に改札のある「橋上駅舎」に建て替えます。2028年度の初めごろに仮駅舎へ切り替え、2031年度末ごろに自由通路と新駅舎の使用開始をめざします。",
+            "新駅舎は鉄骨造の地上2階建てで、延べ床面積は約960㎡です。各ホームにエレベーターを1基ずつ設け、改札内にはバリアフリートイレを含むトイレを整えます。自由通路は長さ約74.7m、有効幅6mで、北口側と京王高尾駅とつながる部分にはエレベーターと上りエスカレーターを設けます。",
+            "デザインのコンセプトは「対比と調和」です。高尾駅の歴史的な趣を受け継ぎながら新しいデザインとの融合を図るとしていて、北口側から見ると、2階の大きな窓に黒い格子と茶色の外壁を組み合わせた外観になります。北口にある木造の駅舎は駅の施設としては撤去されますが、JR東日本が今の駅舎の周辺に建て直す「再築」を検討しています。"
+          ],
+          "commentary": "皆さん、高尾駅の北口に立つ木造の駅舎を見たことはありますか。1927年、昭和2年から使われている駅舎です。\n今回の計画で、駅は「橋上駅舎」になります。線路をまたぐ歩道橋の上に改札がある駅、と思ってください。南北どちらからも上がれて、駅の向こう側へ通り抜けられるようになります。\n気になるのは古い駅舎の行方です。駅としては役目を終えますが、近くに建て直すことが検討されています。木造の建物は、部材をつなぎ目でばらして運び、別の場所でもう一度組み立てることができるんです。組み立て式の棚を一度ばらして、引っ越し先で組み直すのに近いですね。\n新しい駅舎は黒い格子と茶色の外壁。昔の駅をまねるのではなく、色や素材感で隣り合おうとするのが「対比と調和」なんだと思います。\n駅でなくなっても、高尾の玄関にあの駅舎が残るのかどうか。再築の行方を気長に見ていきたいです。",
+          "briefing": [
+            "今の木造駅舎は、1927年の大喪の礼の際に新宿御苑につくられた仮の停車場の部材を使って建てられたと言われています。八王子市は、外観のデザインが貴重で、文化財的な価値のある建物だとしています。",
+            "自由通路のうち京王高尾駅側の部分は京王電鉄に工事を委託する予定です。南側の新しい出入口（新南口、仮称）は八王子市が整備します。",
+            "既存の跨線橋の撤去などを含めた事業全体の完了は、2033年度末の予定です。新駅舎の使用開始から完了までさらに2年ほどかかる計算になります。"
+          ],
+          "sources": [
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2166606.html"
+            },
+            {
+              "name": "乗りものニュース",
+              "url": "https://trafficnews.jp/post/739202"
+            },
+            {
+              "name": "たまポン",
+              "url": "https://tamapon.com/2026/12/23/takao-station-renewal/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "郊外駅の橋上化",
+              "body": "線路で街が南北に分かれている郊外の駅では、自由通路とあわせて駅を線路の上に移す「橋上化」が各地で進んでいます。改札を一か所にまとめられ、エレベーターも設けやすくなるため、バリアフリー化の手段としても使われています。"
+            },
+            {
+              "title": "古い駅舎の残し方",
+              "body": "歴史のある駅舎は、建て替えのたびに保存か解体かが議論になります。東京駅丸の内駅舎のように元の場所で復原する例もあれば、旧国立駅舎のように一度解体して部材を保管し、同じ場所に再築した例もあります。今回はその中間の、近くに建て直す案が検討されています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "Impress Watch",
+          "sourceURL": "https://www.watch.impress.co.jp/docs/news/2166606.html",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-24",
       "date": "2026-12-24",
       "weekday": "木",
@@ -7131,254 +7277,6 @@
           "namesEn": {
             "London Museum（公式）": "Museum of London (official)"
           }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-25",
-      "date": "2026-11-25",
-      "weekday": "水",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-25-s1",
-          "number": 1,
-          "title": "渋谷ヒカリエ裏の再開発、権利変換計画を認可 38階のビルにバスターミナル、35年竣工へ",
-          "summary": "渋谷駅東口側の「渋谷二丁目西地区」の再開発で、権利変換計画が11月24日付で認可されました。38階建てのビルにバスターミナルを設け、35年の竣工をめざします。",
-          "body": [
-            "東京建物、UR都市機構、渋谷二丁目西地区市街地再開発組合は、渋谷駅東口側で進める「渋谷二丁目西地区第一種市街地再開発事業」について、11月24日付で東京都知事から権利変換計画の認可を受けたと発表しました。権利変換計画は、地権者がいま持っている土地や建物の権利を、完成後の新しいビルの床などに置き換える中身を決めるもので、再開発が工事に進むための大きな節目です。",
-            "計画の中心となるB街区のビルは、地下3階・地上38階、高さ約192m、延べ面積約23万5000平方メートルです。オフィス、店舗、ホテル、人材育成拠点が入り、高速バスや空港連絡バスが発着する5バースのバスターミナル（付帯施設を含めて約5000平方メートル）も設けます。観光バスも受け入れる計画です。",
-            "今後は既存の建物の解体などを経て、2029年に本体工事に着手し、2035年の竣工をめざします。宮益坂に面したA街区には上空広場や店舗を設ける計画で、デザインアーキテクトは藤本壮介建築設計事務所が務めます。"
-          ],
-          "commentary": "渋谷駅の東口から宮益坂を上がっていくと、ヒカリエの裏手に出ます。この一角に、38階、高さ約192mのビルを建てる計画が、きのう一歩前に進みました。都が認めた「権利変換計画」は、引っ越しの部屋割り表のようなものです。いまの土地や建物の持ち分を、新しいビルのどの床と交換するのか。これが決まらないと、壊すことも建てることもできないんです。僕が注目しているのは、ビルの中にバスターミナルが入ることです。高速バスや空港行きのバスが、5つの乗り場から出ていきます。スーツケースを転がして坂の多い渋谷を歩くのって、けっこう大変じゃないですか。乗り場がビルにまとまれば、駅の東側の人の流れそのものが変わります。坂に面した上空広場は、藤本壮介さんの事務所がデザインを担当します。完成予定は2035年。いま小学1年生の子が、中学3年生になるころです。",
-          "briefing": [
-            "2022年に公表された計画では、B街区のビルは地下4階・地上41階、最高高さ約208m、延べ面積約25万5000平方メートルで、2029年度の完成をめざしていました。今回の計画では階数と高さが抑えられ、完成時期も後ろにずれています。",
-            "再開発組合は2023年1月に設立が認可されました。当時は2024年度に権利変換計画の認可を受け、2025年度に着工する予定とされていました。",
-            "事業は、A街区・B街区の市街地再開発事業と、東京建物が主体となるC街区の共同建て替えを合わせた「Shibuya REGENERATION Project」として進められています。全体の敷地面積は約1万8700平方メートルで、渋谷エリアで最大規模の再開発とされています。",
-            "広場は、豊かな緑と大きな庇（ひさし）を備え、渋谷駅周辺では数少ない大規模な憩いの場にする計画です。"
-          ],
-          "sources": [
-            {
-              "name": "東京建物・UR都市機構ほか（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000633.000052843.html"
-            },
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2158810.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC2479G0U6A121C2000000/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "坂の上へ広がる再開発",
-              "body": "渋谷駅周辺では、2012年の渋谷ヒカリエ、2019年の渋谷スクランブルスクエア東棟など、駅の真上や駅前で高層ビルへの建て替えが続いてきました。今回の計画地は宮益坂を上った先にあり、再開発の範囲が駅から一歩離れた坂の上へ広がっている形です。"
-            },
-            {
-              "title": "計画の後ろ倒し",
-              "body": "建設費の高騰を背景に、全国の再開発で規模の見直しや延期が相次いでいます。11月13日号の函館駅前や11月20日号のJR富士駅北口では、規模を縮めて計画を進め直す判断が示されました。大規模な事業ほど、着工までの時間と費用の読みが難しくなっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東京建物・UR都市機構ほか（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000633.000052843.html",
-          "shoComment": "",
-          "en": {
-            "title": "Redevelopment behind Shibuya Hikarie in Tokyo wins key approval for a 38-story tower and bus terminal due in 2035",
-            "summary": "The redevelopment of the Shibuya 2-chome West district, on the east side of Shibuya Station in Tokyo, received approval for its rights-conversion plan as of Nov 24. A 38-story tower with a bus terminal is targeted for completion in 2035.",
-            "body": [
-              "Tokyo Tatemono, the Urban Renaissance Agency (UR, a government-backed urban development body) and the Shibuya 2-chome West District Urban Redevelopment Association said they received approval from the Governor of Tokyo, as of Nov 24, for the rights-conversion plan of the Shibuya 2-chome West District Type 1 Urban Redevelopment Project, on the east side of Shibuya Station. The project is an urban redevelopment project, a Japanese scheme in which landowners pool their plots to build a larger complex. The rights-conversion plan sets out how the land and building rights that owners hold today will be swapped for floor space and other rights in the finished building, and it is a major milestone before a redevelopment can move into construction.",
-              "The core of the plan is the tower on Block B: 3 floors below ground and 38 above, about 192 m (630 ft) tall, with a total floor area of about 235,000 m² (2.5 million sq ft). It will hold offices, shops, a hotel and a training center, plus a five-bay bus terminal (about 5,000 m² (54,000 sq ft) including support facilities) for long-distance highway buses and airport buses. Tour buses will also be able to use it.",
-              "After the existing buildings are demolished, main construction is set to begin in 2029, with completion targeted for 2035. Block A, which faces Miyamasuzaka, a sloping street that climbs east from Shibuya Station, will have an elevated plaza and shops, and Sou Fujimoto Architects is serving as design architect."
-            ],
-            "commentary": "Walk up Miyamasuzaka from the east exit of Shibuya Station and you come out behind Hikarie. Yesterday, a plan to build a 38-story tower about 192 m (630 ft) tall on this corner moved one step forward. The rights-conversion plan that Tokyo approved is a bit like a room-assignment chart for a move. Which floor in the new building does each owner get in exchange for the land or building they hold now? Until that's settled, nothing can be torn down and nothing can be built. What I'm watching is the bus terminal inside the tower. Highway buses and airport buses will leave from five bays. Rolling a suitcase through hilly Shibuya is pretty tiring, right? If the bus stops are gathered into one building, the whole flow of people on the station's east side changes. The elevated plaza facing the slope is being designed by Sou Fujimoto's office. Completion is planned for 2035. A child starting first grade today will be in the final year of junior high by then.",
-            "briefing": [
-              "In the plan announced in 2022, the Block B tower had 4 floors below ground and 41 above, a maximum height of about 208 m (680 ft) and a total floor area of about 255,000 m² (2.7 million sq ft), with completion targeted for fiscal 2029. The current plan lowers the floor count and height, and completion has also slipped later.",
-              "The redevelopment association was approved in January 2023. At that time, the plan was to obtain approval for the rights-conversion plan in fiscal 2024 and to start construction in fiscal 2025.",
-              "The project is being carried out as the Shibuya REGENERATION Project, which combines the urban redevelopment project for Blocks A and B with a joint rebuilding of Block C led by Tokyo Tatemono. The total site area is about 18,700 m² (201,000 sq ft), and it is described as the largest redevelopment in the Shibuya area.",
-              "The plaza is planned with plenty of greenery and large eaves, as one of the few large places to relax around Shibuya Station."
-            ],
-            "hojosen": [
-              {
-                "title": "Redevelopment moves uphill",
-                "body": "Around Shibuya Station, a series of high-rise rebuilds has gone up directly above or in front of the station, including Shibuya Hikarie in 2012 and the East Tower of Shibuya Scramble Square in 2019. This site sits at the top of Miyamasuzaka, so redevelopment is spreading one step away from the station, up the slope."
-              },
-              {
-                "title": "Pushed-back schedules",
-                "body": "Amid soaring construction costs, redevelopments across Japan have been scaled back or delayed one after another. As we reported on Nov 13 and Nov 20, the plans in front of Hakodate Station and at the north exit of JR Fuji Station were restarted at a smaller size. The bigger the project, the harder it is to predict the time and cost before construction begins."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-25/s1.jpg",
-          "imageCredit": "画像：東京建物株式会社（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "東京建物株式会社",
-          "namesEn": {
-            "日本経済新聞": "Nikkei",
-            "東京建物・UR都市機構ほか（公式）": "Tokyo Tatemono, Urban Renaissance Agency, and others (official)",
-            "東京建物株式会社": "Tokyo Tatemono Co., Ltd."
-          },
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-25-s1"
-        },
-        {
-          "id": "issue-2026-11-25-s2",
-          "number": 2,
-          "title": "広島・相生通りに20階建て、286室のホテル着工 丸紅都市開発と東急不動産、29年開業へ",
-          "summary": "丸紅都市開発と東急不動産は11月24日、広島市中区銀山町で20階建てホテルの本体工事に着工したと発表しました。全286室で、2029年の開業を予定しています。",
-          "body": [
-            "丸紅都市開発と東急不動産は11月24日、共同で進める「（仮称）広島市中区銀山町ホテル計画」の本体工事に着工したと発表しました。広島電鉄本線の「銀山町」電停から歩いて1分、路面電車が走る相生通りに面した敷地に、鉄骨造・地上20階建てのホテルを建てます。",
-            "客室は全286室の予定で、ダブルとツインの部屋を中心に、4人で泊まれるフォースルームも設けます。運営はソラーレホテルズアンドリゾーツが担い、開業は2029年を予定しています。"
-          ],
-          "commentary": "容積率900%。このホテルの敷地に認められている床面積の上限です。敷地の広さの9倍まで、床を積み上げてよいという意味なんです。敷地は約1185平方メートル。テニスコートでいうと4面半くらいの広さです。そこに20階まで客室を重ねて、286室をつくる。平らな土地を、縦に引き伸ばして使うイメージですよね。都心の商業地域でこれだけ高い数字が認められているのは、駅や電停の近くに人と建物を集めるためです。建物の前を走るのは、広島の街の足になっている路面電車です。電停から歩いて1分なら、大きな荷物を持った旅行者でも迷わずにたどり着けます。皆さんがふだん歩く大通りも、たぶん同じです。大きな再開発だけでなく、こうした一棟ずつの建て替えで通りの顔は変わっていく。都市はそういう積み重ねでできているんだと思います。",
-          "briefing": [
-            "客室の広さは21.60〜56.92平方メートルです。",
-            "所在地は広島市中区銀山町4番地1ほかで、敷地は約1185平方メートル、用途地域は商業地域、容積率は900%です。",
-            "設計は安藤・間（安藤ハザマ）が担当します。"
-          ],
-          "sources": [
-            {
-              "name": "東急不動産（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000785.000006953.html"
-            },
-            {
-              "name": "AMP",
-              "url": "https://ampmedia.jp/2026/11/24/mred-tokyu-hiroshima"
-            },
-            {
-              "name": "Dellows News",
-              "url": "https://news.dellows.jp/1316672/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "路面電車の街",
-              "body": "広島電鉄の路面電車は、国内でも最大規模の路線網を持ち、市民の日常の足になっています。2025年には広島駅の駅ビル2階に電車が直接乗り入れる新しいルートも開業しました。電停の近くに宿や店を集めるのは、こうした公共交通を軸にした街づくりと相性のよい建て方です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東急不動産（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000785.000006953.html",
-          "shoComment": "",
-          "en": {
-            "title": "Construction begins on a 20-story, 286-room hotel on Aioi-dori in Hiroshima, with opening set for 2029",
-            "summary": "Marubeni Urban Development and Tokyu Land Corporation said on Nov 24 that main construction has begun on a 20-story hotel in the Kanayamacho area of Naka Ward, Hiroshima. It will have 286 rooms and is scheduled to open in 2029.",
-            "body": [
-              "Marubeni Urban Development and Tokyu Land Corporation said on Nov 24 that main construction has started on their joint project, provisionally named the Hiroshima Naka Ward Kanayamacho Hotel Project. The steel-framed, 20-story hotel will stand on a site facing Aioi-dori, a main avenue in central Hiroshima served by streetcars, a one-minute walk from the Kanayamacho stop on the Hiroden Main Line.",
-              "The hotel is planned to have 286 rooms, mainly doubles and twins, plus quad rooms that sleep four. It will be operated by Solare Hotels & Resorts and is scheduled to open in 2029."
-            ],
-            "commentary": "A floor area ratio of 900%. That's the cap on floor space allowed on this hotel's site. It means you can stack up floors totaling nine times the area of the land. The site is about 1,185 m² (12,800 sq ft). That's roughly four and a half tennis courts. On it, guest rooms will be stacked up to the 20th floor to create 286 rooms. Picture a flat piece of land being stretched upward, right? Such a high ratio is allowed in commercial districts downtown to gather people and buildings close to stations and streetcar stops. Running in front of the building is the streetcar line that serves as a main way of getting around Hiroshima. At a one-minute walk from the stop, even travelers with big bags can find their way without trouble. The main avenues you walk every day are probably the same. Not just big redevelopments, but rebuilding one building at a time changes the face of a street. I think that kind of accumulation is how cities are made.",
-            "briefing": [
-              "Guest rooms will range from 21.60 to 56.92 m² (232 to 613 sq ft).",
-              "The address is 4-1 Kanayamacho and other lots, Naka Ward, Hiroshima. The site is about 1,185 m² (12,800 sq ft), zoned commercial, with a floor area ratio of 900%.",
-              "The design is by Hazama Ando Corporation."
-            ],
-            "hojosen": [
-              {
-                "title": "A streetcar city",
-                "body": "Hiroshima Electric Railway's streetcars run one of the largest networks of their kind in Japan and are an everyday way of getting around for residents. In 2025, a new route also opened that brings the streetcars directly into the second floor of the Hiroshima Station building. Gathering hotels and shops near the stops is a way of building that fits well with this kind of transit-centered city planning."
-              }
-            ]
-          },
-          "namesEn": {
-            "東急不動産株式会社": "Tokyu Land Corporation",
-            "東急不動産（公式）": "Tokyu Land (official)",
-            "そらみみ": "Soramimi"
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-25/s2.jpg",
-          "imageCredit": "写真：Ujinaport／CC BY-SA 3.0（Commons・切り抜き）",
-          "imageCreditEn": "Photo: Ujinaport / CC BY-SA 3.0 (Wikimedia Commons, cropped)",
-          "imageKind": "commons",
-          "imageSource": "Ujinaport",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Hiroden_Kanayama-cho_Sta.01.jpg",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-25-s2",
-          "imageCaption": "銀山町電停（2009年撮影）"
-        },
-        {
-          "id": "issue-2026-11-25-s3",
-          "number": 3,
-          "title": "リフォーム会社の倒産、10月までに108件で年間最多を更新 資材と人件費の上昇を吸収できず",
-          "summary": "東京商工リサーチによると、2026年1〜10月のリフォーム工事業の倒産は108件に達し、年間で過去最多だった2025年の105件をすでに上回りました。",
-          "body": [
-            "東京商工リサーチは11月23日、2026年1〜10月に起きたリフォーム工事業の倒産が108件にのぼったと発表しました。2002年以降で年間最多だった2025年（1〜12月）の105件を、10カ月で上回ったことになります。",
-            "住宅価格の高騰で中古住宅の人気が高まり、リフォームの需要そのものは増えています。一方で、資材価格や人件費の上昇を工事代金に反映しきれず、赤字の工事を受けざるを得ない小規模・零細の事業者で倒産に至るケースが多いと、同社は分析しています。",
-            "従業員5人未満の事業者が86件と、全体の約8割を占めました。同社は、年間では130件も視野に入るとの見方を示しています。"
-          ],
-          "commentary": "皆さん、家のリフォームを頼むとしたら、どんな会社を思い浮かべますか。大手のハウスメーカーより、近所の工務店や、職人さんが数人の小さな会社を思い浮かべる人も多いと思うんです。今年、そのリフォーム会社の倒産が10月までで108件。過去最多です。しかも8割は従業員5人未満でした。意外に聞こえるかもしれませんが、仕事が減ったわけではないんです。新築が高くなって、中古の家を買って直す人は増えています。苦しいのは値段のほうです。たとえば浴室の入れ替えを春の見積もりで引き受けたら、工事のころには材料も職人さんの手間賃も上がっていた。その差は会社がかぶるしかありません。体力の小さい会社ほど、これが効いてきます。頼む側にもできることがあります。今度リフォームの見積もりを取るときは、工事が始まる前にいくら払う約束なのか、契約書で確かめてみてください。",
-          "briefing": [
-            "9月末時点（1〜9月）の倒産は96件で、前年同期を20.0%上回り、この時点で2002年以降の最多を更新していました。",
-            "帝国データバンクの調査（11月17日発表）では、10月時点で正社員が不足していると答えた企業は全体で53.6%、建設業では68.9%にのぼりました。",
-            "帝国データバンクの集計では、2026年度上半期の人手不足倒産は225件で4年連続の過去最多となり、業種別では建設業が70件で最も多くなりました。"
-          ],
-          "sources": [
-            {
-              "name": "東京商工リサーチ（公式）",
-              "url": "https://www.tsr-net.co.jp/data/detail/1203443_1527.html"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://news.yahoo.co.jp/articles/e1bee9b60c5508ae469a10cf8ce742fdd371599c"
-            },
-            {
-              "name": "帝国データバンク（公式）",
-              "url": "https://www.tdb.co.jp/report/economic/20261007-laborshortage-br26fy-h/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "中古シフトの担い手",
-              "body": "11月21日号でお伝えしたように、10月の首都圏の新築マンションの平均価格は9308万円でした。新築に手が届きにくくなるほど、中古住宅を買って手を入れる選択は増えます。その工事を支えているのが、地域の小さなリフォーム会社や職人です。"
-            },
-            {
-              "title": "前払い金に注意",
-              "body": "東京商工リサーチの2025年上半期の分析では、リフォーム・塗装業の倒産は9割超が破産で、未完成の工事に払った前払い金は戻りにくいと指摘されています。着工前に多額を払う契約ほど、相手の会社が倒れたときの影響が大きくなります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東京商工リサーチ（公式）",
-          "sourceURL": "https://www.tsr-net.co.jp/data/detail/1203443_1527.html",
-          "shoComment": "",
-          "en": {
-            "title": "Renovation contractor bankruptcies in Japan hit 108 through October, already a record for a full year",
-            "summary": "According to Tokyo Shoko Research, bankruptcies in the home renovation industry reached 108 from January to October 2026, already passing the 105 recorded in 2025, the highest annual total on record.",
-            "body": [
-              "Tokyo Shoko Research, a Japanese credit research firm, said on Nov 23 that bankruptcies among renovation contractors reached 108 from January to October 2026. That means the 105 cases of 2025 (January to December), the highest annual total since 2002, were passed in just ten months.",
-              "Demand for renovation itself is growing, as soaring housing prices have made existing homes more popular. At the same time, the firm says many of the bankruptcies are at small and very small businesses that cannot fully pass rising material and labor costs on to their prices and end up having to take on loss-making jobs.",
-              "Businesses with fewer than five employees accounted for 86 cases, about 80% of the total. The firm says the full-year figure could reach 130."
-            ],
-            "commentary": "If you were going to have your home renovated, what kind of company would you picture? Rather than a big homebuilder, I think many people picture a local builder or a small company with a handful of tradespeople. This year, bankruptcies among those renovation companies reached 108 through October. That's a record. And 80% were businesses with fewer than five employees. It may sound surprising, but it's not that the work has dried up. New homes have become expensive, and more people are buying existing homes and fixing them up. The pain is in the prices. Say a company took on a bathroom replacement based on a quote from the spring. By the time the work began, both materials and the tradespeople's wages had gone up. The company has no choice but to absorb the difference. The smaller the company, the harder that hits. There's something the customer can do, too. Next time you get a quote for renovation work, check in the contract how much you've agreed to pay before the work starts.",
-            "briefing": [
-              "As of the end of September (January to September), there were 96 bankruptcies, 20.0% more than a year earlier, already the most since 2002 at that point.",
-              "In a Teikoku Databank survey (released Nov 17), 53.6% of all companies said they were short of full-time employees as of October, rising to 68.9% in construction.",
-              "Teikoku Databank counted 225 bankruptcies caused by labor shortages in the first half of fiscal 2026, a record for the fourth year in a row, and construction had the most of any industry with 70."
-            ],
-            "hojosen": [
-              {
-                "title": "Who handles the resale shift",
-                "body": "As we reported on Nov 21, the average price of a new condo in the Tokyo area was ¥93.08 million in October. The harder new homes are to afford, the more people choose to buy an existing home and work on it. Small local renovation companies and tradespeople are the ones doing that work."
-              },
-              {
-                "title": "Watch the deposits",
-                "body": "In an analysis of the first half of 2025, Tokyo Shoko Research pointed out that more than 90% of bankruptcies in the renovation and painting industries were liquidations, and that advance payments for unfinished work are hard to get back. The more a contract requires you to pay before work begins, the bigger the impact if the company goes under."
-              }
-            ]
-          },
-          "namesEn": {
-            "FNNプライムオンライン": "FNN Prime Online",
-            "帝国データバンク": "Teikoku Databank",
-            "帝国データバンク（公式）": "Teikoku Databank (official)",
-            "東京商工リサーチ（公式）": "Tokyo Shoko Research (official)"
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-25/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-25-s3"
         }
       ]
     }
