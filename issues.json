@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "大成建設（公式・PR TIMES）",
           "sourceURL": "https://prtimes.com/main/html/rd/p/000000015.000179755.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Taisei completes a wooden hill-shaped terrace for the Yokohama horticultural expo, built for reuse",
+            "summary": "On Dec 24, Taisei Corporation announced that its large wooden terrace, a landmark at the center of the GREEN×EXPO 2027 site in Yokohama, was completed on Dec 23. Its timber frame can be taken apart and reused after the expo.",
+            "body": [
+              "Taisei Corporation, one of Japan's five largest general contractors, announced on Dec 24 that TAISEI GREEN TERRACE, a large wooden terrace it was building on the site of GREEN×EXPO 2027, was completed on Dec 23. GREEN×EXPO 2027 is an international horticultural exhibition that opens in Yokohama, the port city just south of Tokyo, in March 2027. Construction began on April 3, so the building took about eight and a half months.",
+              "The terrace is a hill-shaped viewing structure near the center of the expo site. Its ramp runs about 90 m (300 ft), the viewing level sits about 4.5 m (15 ft) up, and the total floor area is about 800 m² (8,600 sq ft). Visitors walk up a gentle slope and take in the whole site, surrounded by flowers and greenery. Flower beds will sit on top, and the floor will be decorated with photographic works by Mika Ninagawa with EiM, a creative team led by photographer Mika Ninagawa.",
+              "The timber frame is joined with bolts and screws so it can be taken apart after the expo and its parts reused or recycled. During construction, Taisei used next-generation biodiesel fuel and electric cranes, applying what it calls Zero Carbon Construction, an approach that aims for net-zero CO2 emissions at the construction stage."
+            ],
+            "commentary": "The expo runs for 192 days. This is a building whose job is done in a little over half a year.\nUsually, a building's columns and beams are welded or bonded into one solid piece. Once they're joined, the only way to take them down is to cut or crush them. This terrace goes the other way. Its timber frame is held together with bolts and screws. It's like flat-pack furniture: take out the screws and you're back to a pile of parts.\nI've talked on my show about how buildings in Japan have short lifespans, and expo buildings are the extreme case of that, right? Built, then torn down six months later. That's exactly why it matters so much to design in, from day one, where the parts go after demolition.\nThe visitors walking on top will look at the flowers and the photos, and hardly anyone may notice the bolted joints. Have you ever walked through a building thinking about where it goes next?\nThe expo opens on March 19, 2027. That's exactly 86 days after completion.",
+            "briefing": [
+              "The terrace includes 12 environmental technologies that the Taisei group announced in August. Among them are Green Multi Solar, a facade material that generates electricity, and T-eConcrete, a concrete that cuts CO2 emissions during production.",
+              "Two types of biodiesel fuel were used in construction, Sustaeo 100 and Sustaeo 51, with decarbonization effects of about 100% and about 51%, respectively. Solar power was also used on site.",
+              "During the expo, an LED installation using light and video is planned for the space beneath the terrace. The expo runs from March 19 to Sept 26, 2027, on the former Kamiseya communications facility site in Yokohama."
+            ],
+            "hojosen": [
+              {
+                "title": "Expos and demolition",
+                "body": "Most expo pavilions are taken down once the event ends, so what happens after demolition has become a major design theme in recent years. At Expo 2025 Osaka, Kansai, efforts to pass the wood of the Grand Ring and parts of pavilions on to other buildings and local governments after the closing drew attention."
+              },
+              {
+                "title": "Wood across the expo",
+                "body": "At this expo, the theme pavilion Nekko (\"roots\"), supervised by architect Kengo Kuma, is also a timber building made with CLT (cross-laminated timber), and wooden architecture stands out across the site. When the site was shown to the press, as we reported on Dec 2, framing work was nearly finished, and the facilities are now being completed one after another ahead of the opening."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-26-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "竹中工務店（公式リリース・日本経済新聞掲載）",
           "sourceURL": "https://www.nikkei.com/article/DGXZRSP717057_S6A221C2000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Takenaka launches an \"AI chief engineer\" that draws on site-inspection photos and advice collected since 2004",
+            "summary": "Takenaka Corporation has built an in-house AI chat tool, AI Gishicho (\"AI chief engineer\"), that uses generative AI on photos and advice left by veteran engineers during site inspections. It has been in use since November.",
+            "body": [
+              "On Dec 22, Takenaka Corporation, one of Japan's five largest general contractors, announced that it has developed an internal AI chat tool called AI Gishicho, or \"AI chief engineer,\" to pass on knowledge from construction sites to young and mid-career engineers. The company built the tool itself and has been using it since November.",
+              "At Takenaka, a gishicho, or chief engineer, is a veteran who has served in roles such as site manager. Chief engineers make rounds of construction sites and give guidance on safety, quality, schedules and costs. AI Gishicho uses generative AI on the photos and guidance comments that chief engineers have recorded on each site visit since 2004. It answers questions about construction and shows good examples from past projects.",
+              "Behind the development is a decline in chances to pass on skills through hands-on work, driven by work-style reforms and the changing age makeup of the workforce. According to media reports, the system was developed in-house on a cloud platform, employees spent about six months building a prototype, and the tool was then improved while its data was expanded until it was put into use."
+            ],
+            "commentary": "For over 20 years, every time veterans made the rounds of a site, they took photos and added a few words of advice. That is the \"textbook\" for this AI.\nI've talked about this on my show: I spent about four years as a construction manager on timber-frame sites. When a steel-frame project suddenly came along, the places you need to check and the photos you need to take were completely different. Even with a first-class kenchikushi license, Japan's top architect license, what you really know is only what you've done in practice. Site knowledge is that tied to your own experience.\nSo I think being able to pull up records of other people saying \"look here\" across lots of sites is a big deal. In cooking terms, it's like getting to read every tasting note a master chef ever wrote.\nBut reading the notes doesn't mean you can taste the difference yourself, right? In the end, it's a person who checks things on site. The AI is less a teacher handing over answers and more a tool for borrowing a veteran's eye. I think that's how it will come to be used.",
+            "briefing": [
+              "Takenaka has been building up the chief engineers' site-visit records since 2004. Based on these photos and guidance comments, AI Gishicho answers questions and also shows good examples from similar situations in the past.",
+              "The tool was developed in-house rather than outsourced and built on the cloud service AWS. According to reports, a prototype was made in about six months, then improved while the data was expanded until it went into use.",
+              "Since around 2023, Takenaka had laid out a plan to develop an internal system called \"Digital Toryo\" (digital master carpenter) that draws out veterans' know-how with generative AI."
+            ],
+            "hojosen": [
+              {
+                "title": "Passing on skills",
+                "body": "Japan's construction workforce is aging, and how to preserve on-site instincts and know-how before veterans retire is a challenge for every company. Young workers used to learn by following senior colleagues around the site, but caps on overtime and other changes have made the slow, learn-by-watching approach harder."
+              },
+              {
+                "title": "Contractors and generative AI",
+                "body": "Japan's major general contractors have been introducing systems that use generative AI to search and summarize internal design and construction documents. What stands out here is that the material is not documents but site photos and short pieces of guidance, records that only come from the field."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-26-s3",
@@ -137,7 +187,31 @@
           "reliability": "高",
           "sourceName": "中日新聞（共同通信）",
           "sourceURL": "https://www.chunichi.co.jp/article/1358272",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's housing starts rise 4.9% in November to 62,434 units as condo starts jump 30%",
+            "summary": "On Dec 25, Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) reported 62,434 new housing starts in November, up 4.9% from a year earlier. Starts on large for-sale condominium projects pushed the total up.",
+            "body": [
+              "On Dec 25, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) released the number of new homes on which construction began in November, known as new housing starts. Nationwide, starts totaled 62,434 units, up 4.9% from the same month last year and the first increase in three months. The rise was attributed to construction starting on large for-sale condominium projects in some areas.",
+              "For-sale condominiums jumped 30.7% from a year earlier to 7,253 units. Rental housing, such as apartment buildings, rose 1.8% to 25,708 units, the first increase in three months. Meanwhile, owner-built homes, which individuals build on their own land, came to 17,875 units, falling below the previous year for the third straight month.",
+              "By region, the Tokyo metropolitan area rose 10.5%, the Chubu region around Nagoya rose 2.5%, and the Kinki region around Osaka rose 7.3%. In October, every region was below the previous year, but in November all three major metropolitan areas were in positive territory."
+            ],
+            "commentary": "Down 30% last month, up 30% this month. For-sale condo starts in November came to 7,253 units, and in just one month the numbers flipped.\nHere's the thing: condo starts swing a lot when just one big project moves. Even a building with hundreds of units is counted all at once in the statistics, in the month construction begins. It's like stepping on a bathroom scale while picking up and putting down a heavy bag, right? So I think it's too early to read a market recovery from a single month's rise or fall.\nWhat concerns me more is owner-built homes. They've been below the previous year for three months in a row. Building costs are going up, and interest rates are rising too. The choice of an individual building a house on their own land may be slipping a little further out of reach.\nWill the rise in condos continue, or will the decline in owner-built homes stop? Which way do you think next month's numbers will go?",
+            "briefing": [
+              "A year earlier, in November 2025, housing starts fell sharply, down 8.5% from the year before. The low number being compared against also contributed to this month's increase.",
+              "October starts were down 10.0% from a year earlier at 64,695 units, with for-sale condominiums down 30.6%. November's increase is partly a rebound in the month after that big drop."
+            ],
+            "hojosen": [
+              {
+                "title": "Reading housing starts",
+                "body": "New housing starts is a monthly statistic that MLIT compiles from construction notices, and it is a leading indicator of where the housing market is headed. But a single for-sale condominium building can hold hundreds of units, so monthly numbers rise and fall sharply depending on when large projects break ground. The standard way to see the trend is to read several months side by side."
+              },
+              {
+                "title": "Fewer owner-built homes",
+                "body": "Starts of owner-built homes, which correspond to custom-built houses, have been on a downward trend amid soaring construction costs and rising mortgage rates. With the Bank of Japan's rate hike, which we reported on Dec 20, variable mortgage rates are also expected to rise, and attention is on how it will affect the financing plans of people building homes."
+              }
+            ]
+          }
         }
       ]
     },
