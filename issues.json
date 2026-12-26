@@ -1,6 +1,149 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-27",
+      "date": "2026-12-27",
+      "weekday": "日",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 11,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-27-s1",
+          "number": 1,
+          "title": "続報：1級建築士試験の見直しで中間報告案 在学中の受験は指定科目30単位から",
+          "summary": "国交省は12月24日、1級建築士試験見直しの中間報告案を公表。在学中受験は卒業学年で指定科目30単位以上を条件とし、1月23日まで意見を募ります。",
+          "body": [
+            "国土交通省は12月24日、中央建築士審査会の小委員会で議論してきた1級建築士試験制度の見直しについて、中間報告案を公表しました。7月に成立した改正建築士法で可能になった大学在学中の受験を、どんな条件で認めるかが具体的に示されています。案に対する一般からの意見は、2027年1月23日まで受け付けます。",
+            "中間報告案では、大学などの卒業学年に在籍し、国が指定する科目を30単位以上修得していれば、在学中でも受験できるとしました。現在は受験するときと免許を登録するときの両方で、指定科目40単位以上が必要です。受験時の条件を30単位に緩める一方、免許登録時の40単位以上は今のまま維持します。小委員会では、30単位への引き下げを求める意見と、40単位を保つべきだという意見の両方が出ていました。",
+            "学科試験には、合格した科目の受験を一定期間免除する「合格科目試験免除制度」を導入します。見直しは、改正法が全面施行される2029年の試験からの実施を提言し、一部は2027年度の試験から反映させる考えです。12月11日号でお伝えした第2回会合での議論が、今回の案の形にまとまりました。"
+          ],
+          "commentary": "30単位。在学中に1級建築士を受けるための条件が、案として初めて数字で示されました。\n大学の建築学科で、構造や法規、設計製図など国が指定した科目を積み上げた単位のことです。免許を受け取るときは今まで通り40単位が要るので、受験の時点ではその4分の3まで来ていればいい、という考え方なんです。スタンプラリーでいえば、40個のうち30個を集めた人には、もうゴールに挑戦させてあげよう、という感じです。\n放送でも話したんですが、卒業しないと受験できない今の仕組みは、正直おかしな話だったと思っています。いちばん勉強に時間を使えるのは在学中ですよね。卒業して仕事が始まると、学校で習ったことをもう一度やり直すことになります。\n一方で、大学4年生にしかできない研究や卒業設計の時間が削られる、という心配にも一理あると思うんです。科目ごとに合格を持ち越せる仕組みがセットになったのは、その負担を軽くするためでもあります。\n学生にとっての受験が、卒業後の「やり直し」から、学びの延長に変わっていく。そういう時代なんだと思います。",
+          "briefing": [
+            "設計製図試験について、学科試験に合格した人が学科を受け直さずに製図を受けられる仕組み（現在は5年間で3回まで）は、期間の延長や受験回数の拡大も含めて引き続き検討するとしています。",
+            "CADやBIMを使った試験など、より長い目で見た見直しの方向性は、審査会と小委員会で議論を続け、2027年夏に最終報告書をまとめる予定です。",
+            "報道によると、国交省は受験時に必要な科目の修得状況や卒業見込みの確認方法をはっきりさせる方針で、大学などの教育機関にも対応を促すとしています。",
+            "小委員会は2026年10月19日に初会合を開き、11月に見直しの素案を示していました。今回の中間報告案は、意見募集を経て2027年1月にも正式に決まる見通しと報じられています。"
+          ],
+          "sources": [
+            {
+              "name": "建設通信新聞",
+              "url": "https://www.kensetsunews.com/archives/1326522"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=192936"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "受験資格の変遷",
+              "body": "2020年に施行された改正建築士法で、実務経験は「受験の条件」から「免許登録の条件」に移り、大学を卒業してすぐに1級を受けられるようになりました。今回の見直しはそこからさらに一歩進み、卒業前の受験を認める流れです。合格しても、免許の登録には卒業後の実務経験が必要な点は変わりません。"
+            },
+            {
+              "title": "大学教育とのバランス",
+              "body": "在学中受験には、研究や卒業設計の時間が受験勉強に押されるのではないか、大学が受験予備校のようになるのではないか、という懸念も出ています。受験時の単位数を何単位にするかは、試験の門を広げることと大学教育の中身を守ることの、どこで折り合いをつけるかという問題でもあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "建設通信新聞",
+          "sourceURL": "https://www.kensetsunews.com/archives/1326522",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-27-s2",
+          "number": 2,
+          "title": "昭島の巨大データセンター計画、住民が事業者を提訴 8棟の建設差し止め求める",
+          "summary": "東京・昭島市の住民8人が12月25日、データセンター8棟などを計画する日本GLPなどを提訴。火災や地下水汚染の危険を訴え、建設の差し止めを求めています。",
+          "body": [
+            "東京都昭島市で進むデータセンターの開発をめぐり、周辺に住む住民8人が12月25日、開発を手がける日本GLPなど5社を相手取り、建設の差し止めを求める訴えを東京地裁立川支部に起こしました。原告側によると、データセンターの開発事業者を直接訴えた裁判は全国で初めてだということです。",
+            "計画は、JR昭島駅の北側にあるゴルフ場の跡地などおよそ58.8ヘクタールに、データセンター8棟と物流施設3棟を建てるものです。データセンターは停電でも止められないため、大量の蓄電池や非常用発電機を備えます。住民側は、それらによる火災や爆発の危険、発電機の燃料となる重油が漏れた場合の地下水汚染などを訴え、人格権に基づいて建設をやめるよう求めています。",
+            "住民側は、事業者が話し合いに応じてこなかったとして、裁判を通じて被害を未然に防ぎたいとしています。事業者側の主張は、今後の裁判の中で示されることになります。"
+          ],
+          "commentary": "58.8ヘクタール。東京ドームおよそ12個分の土地に、データセンター8棟が並ぶ計画です。\nデータセンターは、AIやクラウドの計算をする機械がぎっしり詰まった建物です。停電しても一瞬たりとも止められません。だから建物の中に大量の蓄電池と、非常用発電機の燃料を抱えています。家でいえば、部屋いっぱいにモバイルバッテリーを積んで、裏庭に大きな灯油タンクを置いているようなものなんです。住民の方が心配しているのは、まさにそこですよね。\n建物は、建築基準法や都市計画のルールに合っていれば建てられます。ただ、ルールに合っていることと、隣に住む人が安心できることは、必ずしも同じではありません。今回の裁判は、その間にあるすき間を問う形になっています。\nスマホで写真を保存するたびに、どこかでこうした建物が動いています。必要な建物を、どこに、どんな距離感で建てるのか。その線を引くのは誰なんでしょうね。",
+          "briefing": [
+            "被告は日本GLPと、開発のために設けられた特定目的会社4社の計5社です。日本GLPは、米国の投資運用会社アレス・マネジメントの完全子会社です。",
+            "住民側はこれまで公害紛争の調停で解決を目指してきましたが、合意の見込みがないとして2026年8月に打ち切られ、今回の提訴に至りました。",
+            "訴えでは、データセンターに置かれる大量の蓄電池と非常用発電機の燃料が主な争点になる見通しです。住民側は、事業者が話し合いに応じず、訴訟で被害を未然に防ぎたいと説明しています。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97653"
+            },
+            {
+              "name": "オルタナ",
+              "url": "https://www.alterna.co.jp/182300/"
+            },
+            {
+              "name": "中日新聞",
+              "url": "https://www.chunichi.co.jp/article/1358418"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "東京に集まるDC",
+              "body": "AIの広がりで、データセンターの建設は首都圏の郊外に集中しています。11月30日号でお伝えしたように、東京はデータセンターの建設費が4年連続で世界一になるほど需要が高まっています。電力や排熱、景観をめぐって、地域とどう折り合うかが各地で課題になっています。"
+            },
+            {
+              "title": "倉庫から計算の工場へ",
+              "body": "広い敷地と高速道路へのアクセスが必要な点で、データセンターは物流倉庫と似た場所に建ちます。今回の計画でも物流施設とデータセンターが同じ敷地に並びます。ただ、データセンターは電力を大量に使い、電池や燃料を抱える点で、倉庫とは周辺への影響の質が違います。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-27-s3",
+          "number": 3,
+          "title": "鹿島が「テトラポッド」の不動テトラを買収へ 1株5800円、約626億円でTOB",
+          "summary": "鹿島は12月25日、地盤改良や海洋土木に強い不動テトラを約626億円のTOBで子会社化すると発表。買付価格は前日終値の約2倍で、28日に始まります。",
+          "body": [
+            "大手ゼネコンの鹿島は12月25日、東証プライム上場の不動テトラに対し、株式の公開買い付け（TOB）を行うと発表しました。買い付け価格は1株5800円で、総額は約626億円です。不動テトラを非公開化して連結子会社にする計画で、不動テトラの取締役会は賛同を表明し、株主に応募を勧めています。",
+            "不動テトラは、海岸や港に積まれる消波ブロック「テトラポッド」で知られる会社で、柔らかい地盤を固める地盤改良や海の工事を得意としています。鹿島は、不動テトラの地盤改良技術と自社の設計・研究開発の力を組み合わせ、陸と海の両方で競争力を高める考えです。洋上風力発電や防衛関連の施設など、港湾・海洋の工事の需要が高まっていることも背景にあります。",
+            "買い付け期間は12月28日から2027年2月15日まで。不動テトラ株の約29%を持つ投資ファンドのエフィッシモ・キャピタル・マネージメントは応募せず、株主として残る方針です。"
+          ],
+          "commentary": "テトラポッド。海岸に積まれた、あの4本足のコンクリートブロックです。でも今回、鹿島が欲しかったのは、どちらかというと地面の下の技術なんです。\n地盤改良は、柔らかい土を建物が建てられる固さに変える仕事です。プリンの上に家は建てられませんよね。そこで土に砂や固める材料を入れて、プリンを固めのようかんに変えていくイメージです。地震のときに地面が水のようになる液状化を防ぐのにも、この技術が使われます。\nビルも橋も風車も、最初に向き合うのは足元の地面です。洋上風力のように海の上に建てるものが増えるほど、海の地盤を扱える会社の価値は上がります。買い付け価格は、発表前の株価のおよそ2倍。それだけ払ってでも手に入れたい技術だということです。\n買い付けは、あす12月28日から始まります。",
+          "briefing": [
+            "買い付け予定数に上限はなく、下限は400万8300株です。応募が下限に届かなかった場合は、全ての株を買い付けないとしています。",
+            "1株5800円という価格は、発表前の営業日である12月24日の終値2840円を104.23%上回る水準です。",
+            "エフィッシモが応募しないため、TOBが成立した場合は鹿島が約70.6%、エフィッシモが約29.4%の株を持つ形を目指すと報じられています。成立すると、不動テトラは上場廃止となる見込みです。"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC253M20V21C26A2000000/"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344515"
+            },
+            {
+              "name": "M&A Online",
+              "url": "https://maonline.jp/news/20261225i"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "ゼネコンと専門工事",
+              "body": "大きな建物や港の工事では、ゼネコンが全体をまとめ、杭や地盤改良、鉄骨などはそれぞれの専門会社が受け持つのが一般的です。地盤改良のように特殊な機械とノウハウが要る分野は、専門会社の技術がそのまま強みになります。今回は、元請けの大手が専門の技術を持つ上場会社をまるごとグループに取り込む形です。"
+            },
+            {
+              "title": "海の工事の需要",
+              "body": "日本では洋上風力発電の整備が国の方針として進められており、港や海底の地盤を扱う工事の需要が見込まれています。防衛関連の施設やインフラの更新も重なり、海の工事の担い手をどう確保するかが建設業界の課題になっています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日本経済新聞",
+          "sourceURL": "https://www.nikkei.com/article/DGXZQOUC253M20V21C26A2000000/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-26",
       "date": "2026-12-26",
       "weekday": "土",
@@ -7127,262 +7270,24 @@
           }
         }
       ]
-    },
-    {
-      "id": "issue-2026-11-27",
-      "date": "2026-11-27",
-      "weekday": "金",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-27-s1",
-          "number": 1,
-          "title": "坂茂さんが母校の新校舎を構想 御茶の水美術学院、神田の3校舎を1棟に建て替えへ",
-          "summary": "美術予備校を運営するOCHABIが、坂茂さんによる新校舎の構想を発表。神田駿河台の3校舎を1棟にまとめ、2030〜35年の供用開始をめざします。",
-          "body": [
-            "美術予備校「御茶の水美術学院」などを運営する学校法人服部学園（通称OCHABI）は、創立71周年を迎えた11月25日、校舎の建て替え構想を発表しました。東京・神田駿河台にある既存の3つの校舎を、1棟に統合・再編する計画です。新校舎のコンセプトデザインは、建築家の坂茂さんが手がけます。",
-            "坂さんは渡米する前の高校時代に、御茶の水美術学院で学んでいました。構想の名前は「環境の緑の丘」。南側の道路に向かって段状にテラスが連なり、そこに緑を配して、都市の中に丘のような自然の空間をつくるという案です。校舎の中には図書館やラウンジなど、学びと交流のための場所も描かれています。",
-            "新校舎の供用開始は、2030年から2035年の間をめざすとしています。公表された外観パースは構想段階のイメージで、今後の検討で変わる可能性があるとしています。"
-          ],
-          "commentary": "段々畑のようなテラスが、通りに向かって下りていく。坂茂さんが、自分の学んだ美術予備校のために描いた新校舎の姿です。予備校の校舎って、ふつうは机がぎっしり並んだビルですよね。そこに緑の丘を持ち込むのが、今回の構想なんです。noteでも書いたんですが、坂さんは紙管、つまりラップの芯のような紙の筒で、避難所の間仕切りをつくってきた建築家です。使える材料を最後まで使い切る人なんですね。今回も、窓を開ければ風が抜けて、昼間は外の光で明るい教室をめざしています。降った雨は貯めて、植木の水やりなどに回す計画です。さらに、壊す3つの校舎の資源をどう引き継ぐかまで検討するといいます。建て替えを「壊して終わり」にしない考え方です。供用開始の目標は2030年から2035年の間。いまの小中学生が、この丘で画板を抱えることになります。",
-          "briefing": [
-            "OCHABIは1955年創立の学校法人で、今回の発表は創立71周年の11月25日に合わせたものです。美大・芸大受験の予備校「御茶の水美術学院」のほか、専門学校も運営しています。",
-            "環境面では、自然換気と自然採光を生かすこと、雨水を貯めて植栽への散水や雑用水に使う仕組みが検討されています。建物を長く使うための構造・材料・維持管理の方法は、今後の設計で詰めるとしています。",
-            "既存校舎の解体で出る資源の扱いも含め、建設から運用、将来の更新まで資源をどう引き継ぐかを検討する方針です。工事の具体的な日程や事業費は、まだ公表されていません。"
-          ],
-          "sources": [
-            {
-              "name": "OCHABI（公式・PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000017.000062469.html"
-            },
-            {
-              "name": "TECTURE MAG",
-              "url": "https://mag.tecture.jp/culture/20261126-162730/"
-            },
-            {
-              "name": "architecturephoto",
-              "url": "https://architecturephoto.net/260458/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "建築家と母校",
-              "body": "建築家が自分の出身校の校舎を手がける例は少なくありません。学んだ側の記憶がある分、どんな場所で学生が過ごしているかを知っていることが強みになります。今回は大学ではなく、受験のための予備校の校舎という点が珍しいところです。"
-            },
-            {
-              "title": "神田駿河台の学生街",
-              "body": "神田駿河台は、明治大学や日本大学などのキャンパスが集まる学生街です。大学の校舎は近年、高層化や建て替えが続いていて、街の表情も少しずつ変わっています。その中に、緑のテラスで道路に向かって開く校舎が加わる構想です。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "OCHABI（公式・PR TIMES）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000017.000062469.html",
-          "shoComment": "",
-          "en": {
-            "title": "Shigeru Ban designs a vision for a new building at his old Tokyo art prep school, merging three buildings into one",
-            "summary": "OCHABI, which runs the Ochanomizu Bijutsu Gakuin art prep school in Tokyo, has unveiled a concept by architect Shigeru Ban for a new school building. It would merge three buildings in Kanda-Surugadai into one, opening sometime between 2030 and 2035.",
-            "body": [
-              "Hattori Gakuen, the educational corporation known as OCHABI, announced a plan to rebuild its school on Nov 25, the 71st anniversary of its founding. OCHABI runs Ochanomizu Bijutsu Gakuin, a prep school for students aiming to get into art universities. The plan would consolidate its three existing buildings in Kanda-Surugadai, a student district in central Tokyo, into a single building. Architect Shigeru Ban is responsible for the concept design.",
-              "Ban studied at Ochanomizu Bijutsu Gakuin as a high school student, before he left for the United States. The concept is called the Green Hill of the Environment. Terraces step down toward the street on the south side, planted with greenery, to create a hill-like natural space in the middle of the city. The plan also shows a library, lounges and other spaces for learning and meeting.",
-              "The school aims to put the new building into use sometime between 2030 and 2035. It says the published exterior renderings are concept images and may change as planning continues."
-            ],
-            "commentary": "Terraces stepping down toward the street like rice paddies on a hillside. That's the new building Shigeru Ban has sketched for the art prep school where he once studied. A prep school building is usually just a block packed with desks, right? This plan brings a green hill into it. I've written about this on note before: Ban is the architect who builds partitions for evacuation shelters out of paper tubes, the same kind of cardboard tube you find inside a roll of plastic wrap. He's someone who uses materials right to the end. Here too, the aim is classrooms where a breeze flows through when you open the windows, and daylight keeps them bright during the day. Rainwater would be stored and used for watering plants and similar uses. The school will even study how to carry forward the resources from the three buildings it tears down. It's a way of thinking that doesn't treat rebuilding as just demolition and done. The target for opening is between 2030 and 2035. Today's elementary and junior high school kids will be the ones carrying drawing boards up this hill.",
-            "briefing": [
-              "OCHABI is an educational corporation founded in 1955, and the announcement was timed to its 71st anniversary on Nov 25. Besides the Ochanomizu Bijutsu Gakuin prep school for art university entrance exams, it also runs a vocational college.",
-              "On the environmental side, the plan is studying natural ventilation and daylighting, and a system to store rainwater for watering plants and other non-drinking uses. How to structure, build and maintain the building for long-term use will be worked out in later design stages.",
-              "The school will also study how to carry resources forward from construction through operation and future renewal, including materials from demolishing the existing buildings. A construction schedule and project cost have not yet been announced."
-            ],
-            "hojosen": [
-              {
-                "title": "Architects and their alma maters",
-                "body": "It's not unusual for architects to design buildings for the schools they attended. Having been a student there, they know how students actually spend their time. What makes this case unusual is that it's a prep school for entrance exams, not a university."
-              },
-              {
-                "title": "Kanda-Surugadai student district",
-                "body": "Kanda-Surugadai is a student district in central Tokyo, home to campuses of Meiji University, Nihon University and others. University buildings there have been rebuilt and grown taller in recent years, gradually changing the look of the area. This plan would add a school that opens toward the street with green terraces."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-27/s1.jpg",
-          "imageCredit": "画像：学校法人服部学園（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "学校法人服部学園",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-27-s1",
-          "namesEn": {
-            "OCHABI（公式・PR TIMES）": "OCHABI (official, PR TIMES)",
-            "学校法人服部学園": "Hattori Educational Institute"
-          }
-        },
-        {
-          "id": "issue-2026-11-27-s2",
-          "number": 2,
-          "title": "奈良県立美術館、奈良公園の「甍」へ移転 旧公会堂を改修し収蔵庫棟を増築する素案",
-          "summary": "奈良県は、老朽化した県立美術館を奈良公園内の施設「甍」に移す再整備計画の素案をまとめました。建物を改修し、作品を守る収蔵庫棟を新しく増築します。",
-          "body": [
-            "奈良県は、老朽化が進む県立美術館（奈良市登大路町）の再整備に向けて、基本計画の素案をまとめました。奈良公園の中にある「奈良春日野国際フォーラム甍（いらか）」（奈良市春日野町）を改修して美術館とし、本館の西側に作品を保管する収蔵庫棟を増築する案です。",
-            "素案は11月20日の有識者会議で示され、意見が交わされました。県はこの日の意見をもとに計画を直し、12月中旬から県民の意見を募集したうえで、今年度末に基本計画を決める方針です。新しい美術館のコンセプトは「共に創る」で、マンガなども含めた多様な展示を想定しています。",
-            "甍は、もとは「奈良県新公会堂」として建てられた施設です。2015年度に隣のシルクロード交流館と一体で改修され、いまの名前になりました。美術館の再開館は、2030年代半ばをめざすとされています。"
-          ],
-          "commentary": "公会堂を美術館に変える。奈良県が選んだのは、いまの場所での建て替えではなく、奈良公園の中への引っ越しでした。ここで大事なのが、新しく建てる収蔵庫棟です。収蔵庫は、作品をしまっておく倉庫のこと。押し入れにしまった服が、梅雨にカビていたことってありませんか。美術品にとって、あれは取り返しのつかない傷なんです。だから収蔵庫は、温度も湿度も一年中ほとんど動かないようにつくります。会議やコンサートのための公会堂を、そこまでの倉庫に改造するのは大変です。展示は既存の建物を生かし、作品を守る部分は新しく建てる。役割を分けた、筋のいい判断だと思います。ただ、建物には公会堂として使われてきた時間があります。その面影を残すのか、美術館らしく塗り替えるのか。12月からの意見募集で、皆さんならどちらを書きますか。",
-          "briefing": [
-            "県は2025年8月の時点で、現在地での建て替え以外の案として、甍などへの移転を初めて検討の対象に示していました。",
-            "2026年4月に県が策定した基本構想では、現在地での建て替え案と、甍への機能移転案の2つが並べて書かれていました。その後の会議を経て、今回の素案で甍への移転が軸になりました。",
-            "甍は、奈良県の置県100年を記念して建設が始まり、平成元年（1989年）に開館した旧新公会堂です。計画の正式な決定は今年度末の予定です。"
-          ],
-          "sources": [
-            {
-              "name": "奈良新聞",
-              "url": "https://www.nara-np.co.jp/news/20261121205918.html"
-            },
-            {
-              "name": "奈良テレビ放送（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/e33049a5eb1673da218abf48d621cac0f314bb1b"
-            },
-            {
-              "name": "奈良県（公式）",
-              "url": "https://www.pref.nara.jp/secure/135855/houdoushiryou.pdf"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "施設を転用する美術館",
-              "body": "使われなくなった建物や役目を終えた施設を美術館に変える例は、国内外で増えています。11月26日号のロンドン博物館も、1880年代の市場建築を改修した新館でした。新築より工期や費用を抑えやすい一方、作品を守るための温湿度の管理が大きな課題になります。"
-            },
-            {
-              "title": "奈良公園という立地",
-              "body": "奈良公園は、東大寺や興福寺、春日大社などが集まる、古都奈良の観光の中心です。公園の中には景観を守るための厳しいルールがあり、新しく大きな建物を建てるのは簡単ではありません。既存の建物を生かす方法は、そうした場所の事情とも合っています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "奈良新聞",
-          "sourceURL": "https://www.nara-np.co.jp/news/20261121205918.html",
-          "shoComment": "",
-          "en": {
-            "title": "Nara Prefectural Museum of Art to move into the Iraka hall in Nara Park, with a new storage wing added",
-            "summary": "Nara Prefecture has drafted a plan to move its aging prefectural art museum into Iraka, a facility inside Nara Park. The building would be renovated, and a new storage wing would be added to protect the collection.",
-            "body": [
-              "Nara Prefecture, home to the ancient capital of Nara in western Japan, has put together a draft basic plan for redeveloping its aging Nara Prefectural Museum of Art, now located in Noborioji-cho, Nara. The draft would renovate the Nara Kasugano International Forum Iraka, a facility inside Nara Park in Kasugano-cho, into the museum, and add a storage wing for the collection on the west side of its main building.",
-              "The draft was presented and discussed at an expert panel meeting on Nov 20. The prefecture will revise the plan based on that feedback, invite public comments from mid-December, and finalize the basic plan by the end of this fiscal year, which in Japan ends in March. The concept for the new museum is Creating Together, and it envisions a wide range of exhibitions, including manga.",
-              "Iraka was originally built as the Nara Prefecture New Public Hall. In fiscal 2015 it was renovated together with the neighboring Silk Road Exchange Hall and given its current name. The museum aims to reopen in the mid-2030s."
-            ],
-            "commentary": "Turning a public hall into an art museum. Instead of rebuilding on the current site, Nara Prefecture chose to move the museum into Nara Park. The key piece here is the new storage wing. A storage area is basically a warehouse where the artworks are kept. Have you ever found clothes you put away in a closet covered in mold after the rainy season? For an artwork, that kind of damage can't be undone. That's why museum storage is built so the temperature and humidity barely move all year. Converting a hall made for meetings and concerts into storage that good is hard. Use the existing building for exhibitions, and build the part that protects the art from scratch. I think splitting the roles that way is a sound call. Still, the building carries all the years it spent as a public hall. Should it keep traces of that, or be fully repainted as a museum? If you were writing in during the public comment period starting in December, which would you choose?",
-            "briefing": [
-              "As of August 2025, the prefecture had for the first time put forward options other than rebuilding on the current site, including a move to Iraka.",
-              "The basic concept the prefecture drew up in April 2026 listed two options side by side: rebuilding on the current site, or moving the museum's functions to Iraka. After further meetings, the move to Iraka became the core of this draft.",
-              "Iraka is the former New Public Hall, whose construction began to mark the 100th anniversary of Nara Prefecture's establishment, and which opened in 1989. The plan is set to be formally adopted at the end of this fiscal year."
-            ],
-            "hojosen": [
-              {
-                "title": "Museums in converted buildings",
-                "body": "Turning disused buildings or facilities that have outlived their original role into museums is becoming more common in Japan and abroad. London Museum, which we covered on Nov 26, also opened in a renovated 1880s market building. Conversion can make schedules and costs easier to control than new construction, but managing temperature and humidity to protect the works becomes a major challenge."
-              },
-              {
-                "title": "Building in Nara Park",
-                "body": "Nara Park is the heart of sightseeing in the ancient capital, home to Todaiji, Kofukuji, Kasuga Taisha and other temples and shrines. Strict rules protect the landscape inside the park, so putting up a large new building is not easy. Reusing an existing building fits those conditions."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-27/s2.jpg",
-          "imageCredit": "写真：Drivephotographer／CC0（Commons・切り抜き）",
-          "imageCreditEn": "Photo: Drivephotographer / CC0 (Wikimedia Commons, cropped)",
-          "imageCaption": "奈良春日野国際フォーラム 甍（2022年撮影）",
-          "imageKind": "commons",
-          "imageSource": "Drivephotographer",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:%E5%A5%88%E8%89%AF%E6%98%A5%E6%97%A5%E9%87%8E%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0_%E5%88%A5%E9%A4%A8.jpg",
-          "imageLicense": "CC0",
-          "imageLicenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-27-s2",
-          "namesEn": {
-            "奈良テレビ放送（Yahoo!ニュース）": "Nara Television (Yahoo! News)",
-            "奈良新聞": "Nara Shinbun",
-            "奈良県（公式）": "Nara Prefecture (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-27-s3",
-          "number": 3,
-          "title": "首相が第2次補正予算の編成を指示 公共工事は「ゼロ国債」で春の閑散期対策へ",
-          "summary": "首相が24日、第2次補正予算の編成を指示しました。国土強靱化の事業では、来年度の工事を今年度中に発注できる「ゼロ国債」の活用が見込まれます。",
-          "body": [
-            "高市早苗首相は11月24日の経済財政諮問会議で、2026年度第2次補正予算の編成を指示しました。対象は、災害対応などに必要な経費に限る方針です。",
-            "建設業界にとって注目されるのは、国土強靱化（災害に強い国土づくり）の予算の扱いです。政府は、5年間の国土強靱化実施中期計画の2年目にあたる2027年度の予算を、今回の第2次補正予算と2027年度当初予算の2つで手当てする方向で調整に入りました。補正予算には、「ゼロ国債」を使った国土強靱化関係の事業が盛り込まれる見通しです。",
-            "ゼロ国債は、今年度のうちに工事の契約だけを結び、実際の支出は翌年度に回す仕組みです。建設業界からは、年度が替わる4〜6月に工事量が減ることを心配する声が出ていました。ゼロ国債で2027年度に施工する工事を今年度中に発注できれば、施工時期をならす効果が期待されます。2年目の予算規模は、年末までに固まる見通しです。"
-          ],
-          "commentary": "4月から6月。公共工事の現場が、毎年いちばん静かになる季節です。国の予算は1年ごとに区切られていて、工事の締め切りは年度末の3月に集まりがちです。3月になると、道路工事がやけに増えたと感じること、ありますよね。その反動で、4月からは新しい工事の契約がそろうまで、現場に空白ができてしまうんです。ゼロ国債は、その空白を埋めるための道具です。たとえるなら、年内に来年の旅行の予約だけ済ませて、支払いは年明けにするようなもの。契約を先に結んでおけば、4月になってすぐ現場を動かせます。これは道路や堤防だけの話ではありません。学校や庁舎の改修も、同じ公共工事の予算の流れの中にあります。そして現場で働く職人さんにとっては、仕事が途切れない月があるかどうかが、そのまま暮らしに響きます。工事の量を増やすより、工事の波をならす。地味ですが、担い手を守るにはそこが効くんだと思います。",
-          "briefing": [
-            "第2次補正予算は、災害対応などを念頭に規模を限る方針と報じられています。7月の熊本地震（10月28日号で復旧・復興プランをお伝えしました）など、相次ぐ災害の復旧・復興への対応が背景にあります。",
-            "ゼロ国債を使う場合、国の支出は2027年度に発生します。2026年度の補正予算の段階では、国の支出は伴いません。",
-            "国土交通省の2027年度概算要求では、中期計画2年目の事業の経費は、金額を示さない「事項要求」とされていました。金額は年末までの予算編成の中で決まります。"
-          ],
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261124de80761"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189870"
-            },
-            {
-              "name": "建設専門紙の会",
-              "url": "https://www.senmonshi.com/news/2026/10/09/n10224/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "施工時期の平準化",
-              "body": "国や自治体は以前から、工事が年度末に集中して年度初めに途切れる状態を改めようと、「平準化」に取り組んできました。2年がかりの工事を契約できる「2か年国債」と、ゼロ国債がその主な道具です。発注者によって取り組みに差があることも、課題として指摘されてきました。"
-            },
-            {
-              "title": "働き方改革との関係",
-              "body": "建設業では2024年4月から残業時間の上限規制が適用され、限られた時間で工事を進める必要が強まっています。繁忙期と閑散期の差が大きいと、繁忙期に無理が集中しやすくなります。工事量の波をならすことは、休みの取りやすさとも直結しています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "NHK",
-          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261124de80761",
-          "shoComment": "",
-          "en": {
-            "title": "Japan's prime minister orders a second extra budget, with zero-year bonds to ease the spring lull in public works",
-            "summary": "Prime Minister Sanae Takaichi ordered a second supplementary budget for fiscal 2026 on Nov 24. For national resilience projects, the government is expected to use zero-year bonds, which let next year's work be ordered this fiscal year.",
-            "body": [
-              "Prime Minister Sanae Takaichi ordered the drafting of a second supplementary budget for fiscal 2026 at a meeting of the Council on Economic and Fiscal Policy on Nov 24. The government plans to limit it to spending needed for disaster response and similar purposes.",
-              "What the construction industry is watching is the budget for national resilience, Japan's program to make the country more resistant to disasters. The government has begun working toward funding fiscal 2027, the second year of its five-year mid-term implementation plan for national resilience, through both this second supplementary budget and the initial fiscal 2027 budget. The supplementary budget is expected to include resilience projects funded with zero-year bonds.",
-              "Zero-year bonds, known in Japan as zero kokusai, let the government sign construction contracts within the current fiscal year while pushing the actual spending into the next one. The industry had voiced concern that the volume of work drops in April through June, when the fiscal year turns over (Japan's fiscal year starts in April). If work to be built in fiscal 2027 can be ordered this fiscal year using zero-year bonds, it is expected to even out construction timing. The size of the second-year budget is expected to be settled by the end of the year."
-            ],
-            "commentary": "April through June. That's when Japan's public works sites go quietest every year. The national budget runs in one-year blocks, so construction deadlines tend to pile up in March, at the end of the fiscal year. You've probably noticed roadwork suddenly multiplying in March, right? The flip side is that from April, there's a gap on site until new contracts get signed. Zero-year bonds are a tool to fill that gap. Think of it like booking next year's trip before the year ends, but paying for it after New Year. If the contract is signed in advance, crews can get to work as soon as April starts. This isn't only about roads and levees. School and city hall renovations run through the same public works budget cycle. And for the tradespeople working on site, whether some months go without work hits their livelihoods directly. Rather than adding more work, smooth out its peaks and valleys. It's unglamorous, but I think that's what actually helps protect the people who build things.",
-            "briefing": [
-              "The second supplementary budget is reported to be limited in size, with disaster response in mind. The backdrop is the recovery and rebuilding needed after a series of disasters, including the Kumamoto earthquake in July (we covered the recovery plan on Oct 28).",
-              "When zero-year bonds are used, the national government's spending occurs in fiscal 2027. At the fiscal 2026 supplementary budget stage, no national spending takes place.",
-              "In its fiscal 2027 budget request, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) listed the costs of second-year projects under the mid-term plan as an itemized request with no amount attached. The amount will be decided in the budget process by the end of the year."
-            ],
-            "hojosen": [
-              {
-                "title": "Evening out construction timing",
-                "body": "National and local governments have long worked on leveling, an effort to fix the pattern where work piles up at the end of the fiscal year and dries up at the start. The main tools are two-year bonds, which allow contracts for work spanning two years, and zero-year bonds. Critics have pointed out that how far this goes varies widely between public clients."
-              },
-              {
-                "title": "Link to work-style reform",
-                "body": "Since April 2024, caps on overtime hours have applied to Japan's construction industry, making it more important to get work done within limited hours. When the gap between busy and slow seasons is large, the strain tends to pile up in the busy season. Smoothing out the workload is directly tied to how easily workers can take time off."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-27/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-27-s3",
-          "namesEn": {
-            "建設専門紙の会": "Kensetsu Senmonshi no Kai (Official: Association of Construction Daily Newspapers)",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shinbun (Official: The Nikkan Kensetsu Kogyo Shinbun)"
-          }
-        }
-      ]
     }
   ],
   "weeklyFeatures": [
+    {
+      "id": "feature-2026-w52",
+      "title": "今週の建築ニュースまとめ",
+      "dateRangeText": "12/21-12/27",
+      "heroTitle": "北海道東方沖のM7.4の地震で役場の天井パネルが落ち、一級建築士の製図試験の合格率が21.2％に急落し、国内最高層の木造ビルが日本橋で公開された一週間 横浜・山下ふ頭の再開発、新築マンションの超短期転売への課税、名古屋・栄のゲートフロント久屋大通、大阪府と京阪の副首都連携、大林組の鉛を使わない防護ドア、新木場のライブホール計画、渋谷・神南一丁目の再開発、大蔵村役場の高台移転、阪急の大阪梅田駅の再整備、ジブリパークのナウシカの施設、人型ロボットによる床工事、JR高尾駅の建て替え、横浜花博の木製テラス、竹中工務店のAI技師長、11月の住宅着工、建築士試験見直しの中間報告案、昭島のデータセンター訴訟、鹿島による不動テトラの買収",
+      "issueIds": [
+        "issue-2026-12-27",
+        "issue-2026-12-26",
+        "issue-2026-12-25",
+        "issue-2026-12-24",
+        "issue-2026-12-23",
+        "issue-2026-12-22",
+        "issue-2026-12-21"
+      ]
+    },
     {
       "id": "feature-2026-w51",
       "title": "今週の建築ニュースまとめ",
