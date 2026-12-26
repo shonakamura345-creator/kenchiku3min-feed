@@ -49,7 +49,33 @@
           "reliability": "高",
           "sourceName": "建設通信新聞",
           "sourceURL": "https://www.kensetsunews.com/archives/1326522",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Update: Japan publishes interim plan for its architect exam, letting students sit it with 30 credits",
+            "summary": "On Dec 24, Japan's construction ministry released an interim report on reforming the first-class kenchikushi exam, the country's top architect license. Students in their final year with 30 designated credits could take the exam, and public comments are open until Jan 23.",
+            "body": [
+              "On Dec 24, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) released a draft interim report on reforming the exam for first-class kenchikushi, Japan's top architect license, which covers buildings of any size. The report comes from a subcommittee of the Central Architect Examination Board, which has been reviewing the exam. It spells out the conditions for letting university students take the exam before graduating, which a revised Architects Act passed in July made possible. The ministry is taking public comments on the draft until Jan 23, 2027.",
+              "Under the draft, students enrolled in their final year at a university or similar school could take the exam if they have earned at least 30 credits in courses designated by the national government. Today, candidates need at least 40 designated credits both when they take the exam and when they register for the license. The draft relaxes the requirement at exam time to 30 credits, while keeping the 40-credit requirement for license registration. Within the subcommittee, some members argued for cutting the number to 30 and others for keeping it at 40.",
+              "For the written exam, the draft introduces a system that exempts candidates from retaking subjects they have passed for a set period. The report recommends starting the reforms with the 2029 exam, when the revised law takes full effect, with some changes reflected from the fiscal 2027 exam. As we reported on Dec 11, the subcommittee discussed these ideas at its second meeting, and they have now taken shape in this draft."
+            ],
+            "commentary": "Thirty credits. For the first time, there's a number, in a draft, for what it takes to sit the first-class architect exam while still in school.\nThese are credits earned in courses the government designates, such as structures, building law and design studio, in a university architecture program. You'll still need 40 credits to receive the license, just like now. So the idea is that by exam time, you only need to be three-quarters of the way there. Think of a stamp rally: if you've collected 30 of the 40 stamps, you get to try for the finish line.\nI've talked about this on my show: honestly, I think the current rule that you can't take the exam until you graduate never made much sense. Your time in school is when you can put the most hours into studying, right? Once you graduate and start working, you end up relearning what you studied in class.\nAt the same time, I think there's a point to the worry that it will eat into the research and graduation design projects only final-year students get to do. Pairing this with a system that lets you carry passed subjects forward is partly meant to ease that load.\nFor students, the exam is shifting from a do-over after graduation to an extension of their studies. I think that's the kind of era we're in now.",
+            "briefing": [
+              "For the design drafting exam, the current system lets people who pass the written exam take the drafting exam without retaking the written part, up to three times within five years. The draft says the ministry will keep studying changes, including a longer period and more attempts.",
+              "Longer-term directions, such as exams using CAD or BIM, will continue to be discussed by the board and the subcommittee, with a final report planned for summer 2027.",
+              "According to media reports, the ministry plans to clarify how it checks the credits a candidate has earned and whether they are expected to graduate, and will ask universities and other schools to prepare.",
+              "The subcommittee held its first meeting on Oct 19, 2026, and presented an outline of the reforms in November. Media reports say the interim report could be finalized as early as January 2027, after public comments."
+            ],
+            "hojosen": [
+              {
+                "title": "How eligibility has changed",
+                "body": "Under the revised Architects Act that took effect in 2020, work experience moved from being a condition for taking the exam to a condition for registering the license, so graduates could take the first-class exam right after finishing university. This reform goes a step further by allowing candidates to sit the exam before they graduate. Even after passing, registering the license will still require work experience after graduation."
+              },
+              {
+                "title": "Balancing exams and education",
+                "body": "Some worry that letting students take the exam will push aside time for research and graduation design projects, or turn universities into something like cram schools. Deciding how many credits to require at exam time is also a question of where to strike a balance between opening the exam to more people and protecting what universities teach."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-27-s2",
@@ -94,7 +120,32 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97653",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Residents sue developer to halt eight data center buildings in Akishima, a Tokyo suburb",
+            "summary": "On Dec 25, eight residents of Akishima, a city in western Tokyo, sued GLP Japan and other companies planning eight data center buildings and other facilities. They cite risks of fire and groundwater contamination and want construction stopped.",
+            "body": [
+              "On Dec 25, eight people living near a data center development in Akishima, a city in the western suburbs of Tokyo, filed a lawsuit at the Tachikawa branch of the Tokyo District Court against GLP Japan and four other companies developing the project, seeking an injunction to stop construction. According to the plaintiffs, it is the first lawsuit in Japan filed directly against a data center developer.",
+              "The plan calls for eight data center buildings and three logistics facilities on about 58.8 hectares (145 acres), including a former golf course, north of JR Akishima Station. Because data centers cannot be allowed to shut down even during a power outage, they are equipped with large numbers of storage batteries and emergency generators. The residents cite the risk of fire and explosion from this equipment and of groundwater contamination if the heavy fuel oil for the generators leaks. They are seeking a halt to construction based on their personal rights, a legal basis in Japan for protecting people's health and daily life.",
+              "The residents say the developer has not engaged in dialogue with them, and that they want to use the courts to prevent harm before it happens. The developer's position is expected to be set out as the case proceeds."
+            ],
+            "commentary": "58.8 hectares. The plan would line up eight data center buildings on land equal to about 12 Tokyo Domes, the baseball stadium Japanese people use as a yardstick for big areas.\nA data center is a building packed with machines that run computing for AI and the cloud. It can't stop for even a moment during a blackout. So these buildings hold huge numbers of storage batteries and fuel for emergency generators. In home terms, it's like filling your room with mobile phone battery packs and putting a big kerosene tank in the backyard. That's exactly what the residents are worried about, isn't it?\nA building can go up as long as it meets the Building Standards Act and the city planning rules. But meeting the rules and making the neighbors feel safe aren't always the same thing. This lawsuit is asking about the gap between the two.\nEvery time you save a photo on your phone, a building like this is running somewhere. Where should we put the buildings we need, and how far from people? Who gets to draw that line, I wonder.",
+            "briefing": [
+              "The defendants are five companies: GLP Japan and four special purpose companies set up for the development. GLP Japan is a wholly owned subsidiary of Ares Management, a US investment firm.",
+              "The residents had sought a settlement through mediation for pollution disputes, but the mediation was ended in August 2026 because there was no prospect of agreement, which led to this lawsuit.",
+              "The main issues in the case are expected to be the large numbers of storage batteries and the fuel for emergency generators housed in the data centers. The residents say the developer has refused to talk and that they want to use the lawsuit to prevent harm before it happens."
+            ],
+            "hojosen": [
+              {
+                "title": "Data centers gather around Tokyo",
+                "body": "With the spread of AI, data center construction is concentrating in the suburbs of the Tokyo area. As we reported on Nov 30, demand is so high that Tokyo has had the world's highest data center construction costs for four years in a row. How to coexist with local communities over power, waste heat and the landscape has become an issue in many places."
+              },
+              {
+                "title": "From warehouses to computing plants",
+                "body": "Data centers need large sites and access to expressways, so they tend to be built in the same kinds of places as logistics warehouses. In this plan too, logistics facilities and data centers sit on the same site. But data centers use huge amounts of electricity and hold batteries and fuel, so their impact on the surrounding area differs in kind from that of a warehouse."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-27-s3",
@@ -139,7 +190,32 @@
           "reliability": "高",
           "sourceName": "日本経済新聞",
           "sourceURL": "https://www.nikkei.com/article/DGXZQOUC253M20V21C26A2000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kajima moves to buy Fudo Tetra, the company behind Tetrapod seawall blocks, in a ¥62.6 billion tender offer",
+            "summary": "On Dec 25, Kajima Corporation announced a tender offer of about ¥62.6 billion to make Fudo Tetra, a specialist in ground improvement and marine civil engineering, a subsidiary. The price is about double the previous closing price, and the offer starts on Dec 28.",
+            "body": [
+              "On Dec 25, Kajima Corporation, one of Japan's five largest general contractors, announced a tender offer for Fudo Tetra, which is listed on the Prime Market of the Tokyo Stock Exchange. Kajima will offer ¥5,800 a share, about ¥62.6 billion in total. It plans to take Fudo Tetra private and make it a consolidated subsidiary. Fudo Tetra's board has expressed support and recommends that shareholders tender their shares.",
+              "Fudo Tetra is known for Tetrapod, the wave-breaking concrete blocks piled along coasts and harbors, and specializes in ground improvement, which makes soft ground firm, and in marine construction. Kajima plans to combine Fudo Tetra's ground improvement technology with its own design and research strengths to compete better both on land and at sea. Rising demand for port and marine work, including offshore wind farms and defense-related facilities, is also behind the deal.",
+              "The tender offer runs from Dec 28 to Feb 15, 2027. Effissimo Capital Management, an investment fund that holds about 29% of Fudo Tetra's shares, plans not to tender and will remain a shareholder."
+            ],
+            "commentary": "Tetrapod. Those four-legged concrete blocks piled along the shore. But what Kajima really wanted this time is, if anything, the technology under the ground.\nGround improvement is the work of turning soft soil into something firm enough to build on. You can't build a house on pudding, right? So you mix sand or hardening materials into the soil, turning the pudding into something like firm yokan, a dense Japanese bean jelly. The same technology is also used to prevent liquefaction, when the ground turns almost to liquid during an earthquake.\nBuildings, bridges and wind turbines all start by dealing with the ground under them. The more we build things at sea, like offshore wind farms, the more valuable a company that can handle the seabed becomes. The offer price is about double the share price before the announcement. That's how much Kajima is willing to pay for this technology.\nThe tender offer begins tomorrow, Dec 28.",
+            "briefing": [
+              "There is no upper limit on the number of shares to be bought, and the minimum is 4,008,300 shares. If tenders fall short of the minimum, Kajima will buy none of the shares.",
+              "The ¥5,800 price is 104.23% above the closing price of ¥2,840 on Dec 24, the last trading day before the announcement.",
+              "Because Effissimo will not tender, media reports say that if the offer succeeds, the aim is for Kajima to hold about 70.6% of the shares and Effissimo about 29.4%. If the offer succeeds, Fudo Tetra is expected to be delisted."
+            ],
+            "hojosen": [
+              {
+                "title": "General and specialist contractors",
+                "body": "On large building and port projects, a general contractor usually manages the whole job, while specialist companies handle piles, ground improvement, steel and other trades. In fields like ground improvement that need special machinery and know-how, a specialist's technology is its main strength. In this case, a major prime contractor is bringing an entire listed specialist company into its group."
+              },
+              {
+                "title": "Demand for marine work",
+                "body": "Japan is promoting offshore wind power as national policy, and demand is expected for work that deals with ports and the seabed. With defense-related facilities and infrastructure renewal on top of that, securing enough capacity for marine construction has become an issue for the industry."
+              }
+            ]
+          }
         }
       ]
     },
@@ -7286,7 +7362,12 @@
         "issue-2026-12-23",
         "issue-2026-12-22",
         "issue-2026-12-21"
-      ]
+      ],
+      "en": {
+        "title": "This week in Japanese architecture",
+        "dateRangeText": "Dec 21 – Dec 27",
+        "heroTitle": "The week a magnitude 7.4 earthquake off eastern Hokkaido brought down ceiling panels at a town hall, the pass rate for the first-class architect design exam plunged to 21.2%, and Japan's tallest timber office building was unveiled in Tokyo's Nihonbashi. Plus the redevelopment of Yokohama's Yamashita Pier, a tax on ultra-short-term resale of new condos, Gate Front Hisaya-odori in Nagoya's Sakae district, a tie-up between Osaka Prefecture and Keihan on a secondary capital, Obayashi's lead-free radiation shielding door, a planned live music hall in Shinkiba, a redevelopment in Shibuya's Jinnan 1-chome, Okura Village moving its office to higher ground, Hankyu's rebuilding of Osaka-umeda Station, a Nausicaa facility at Ghibli Park, humanoid robots for floor work, the rebuilding of JR Takao Station, a timber terrace for the Yokohama horticultural expo, Takenaka's AI chief engineer, November housing starts, an interim plan to reform the architect exam, a data center lawsuit in Akishima and Kajima's bid for Fudo Tetra"
+      }
     },
     {
       "id": "feature-2026-w51",
