@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-28",
+      "date": "2026-12-28",
+      "weekday": "月",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-28-s1",
+          "number": 1,
+          "title": "再開発の補助金、当初より約3千億円増の1.56兆円に 全国143地区の6割で計画延長",
+          "summary": "全国143地区の市街地再開発で、国などの補助金が当初より約3千億円増えて約1兆5600億円に。資材高騰などで約6割が計画期間を延ばしています。",
+          "body": [
+            "共同通信は12月26日、全国で進む市街地再開発事業についての調査結果を報じました。27都道府県の143地区で、国などが出す補助金の合計が当初の計画より約3千億円増え、約1兆5600億円になっていました。2026年3月末時点の計画書を、都道府県への情報公開請求で集めて分析したものです。",
+            "事業費の合計も、当初の約10兆4千億円から約16%増えて約12兆円にふくらんでいます。最も増えたのは東京・大手町の「大手町二丁目常盤橋地区」で、当初より約2200億円多い7186億円を見込んでいます。約6割の地区では計画期間が延びており、資材費の高騰や人手不足が背景にあるとみられます。",
+            "市街地再開発事業は、古い建物や細かく分かれた土地をまとめて、ビルや広場、道路を一体で整備し直す仕組みです。国土交通省は補助金制度を厳しくする方針を示しており、ふくらみ続ける事業費をどこまで公費で支えるのかが問われています。"
+          ],
+          "commentary": "1兆5600億円。全国143地区の再開発に、国などが出す補助金の合計です。当初の計画より、約3千億円ふくらみました。\n再開発は、古い建物が並ぶ一角をまとめて、ビルと広場と道路を一緒につくり直す仕組みなんです。お金は、新しいビルの床の一部を売って生み出すのが基本。足りない分を補助金が埋めます。\n例えるなら、親戚で割り勘して実家を建て替えるようなものです。資材や人件費が上がって見積もりが膨らむと、売る床を増やすか、補助を増やすか、計画を小さくするしかありません。\n6割の地区で計画期間が延びているのは、その調整に時間がかかっている表れだと思うんです。駅前の工事の囲いが、何年たっても外れない。そんな光景が各地で増えるかもしれません。\n国は補助のルールを厳しくする方針です。にぎやかな駅前は欲しい、でも税金はこれ以上かけたくない。皆さんの街の再開発なら、どこまで公費で支えてほしいと思いますか。",
+          "briefing": [
+            "共同通信は27日にも続報を配信し、岐阜駅前の「岐阜駅北中央東地区」では補助金が当初の1.8倍に増えたと伝えています。",
+            "千葉県習志野市の津田沼駅南口地区では、野村不動産が2025年5月に、建築費の高騰などを理由に一時中止を市に申し入れました。都市計画は決まっていたものの事業計画の認可前に止まった形で、公共施設の建て替えも中断し、住民の生活に影響が出ていると報じられています。",
+            "調査の対象は、2026年3月末時点で進行中だった全国の「第1種市街地再開発事業」です。"
+          ],
+          "sources": [
+            {
+              "name": "中日新聞（共同通信配信）",
+              "url": "https://www.chunichi.co.jp/article/1358692"
+            },
+            {
+              "name": "沖縄タイムス（共同通信配信）",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1997493"
+            },
+            {
+              "name": "岐阜新聞（共同通信配信）",
+              "url": "https://www.gifu-np.co.jp/articles/-/825777"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "見直しの連鎖",
+              "body": "共同通信は2026年5月にも、資材高騰で各地の市街地再開発の延期が相次いでいると報じ、帝国ホテル東京本館の建て替え時期が未定になった例などを挙げていました。中野サンプラザの跡地計画も、12月に計画の改定を2027年度中へ最大約1年先送りしています。"
+            },
+            {
+              "title": "床を売る仕組み",
+              "body": "再開発では、地権者が元の土地の権利に見合う新しい床を受け取り、残りの「保留床」を売って工事費をまかなうのが基本です。建設費が上がっても床の売値が同じだけ上がらなければ、その差は補助金の増額か計画の縮小で埋めるしかなくなります。"
+            }
+          ],
+          "reliability": "中",
+          "sourceName": "中日新聞（共同通信配信）",
+          "sourceURL": "https://www.chunichi.co.jp/article/1358692",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-28-s2",
+          "number": 2,
+          "title": "磯崎新氏設計の西日本総合展示場が31日で閉館 改修40億円超で解体、跡地に1万人施設",
+          "summary": "北九州市の西日本総合展示場本館が31日で閉館し解体へ。雨漏りなどで改修費が40億円を超えるためで、市は跡地に1万人規模の集客施設を公募します。",
+          "body": [
+            "北九州市小倉北区にある西日本総合展示場の本館が、12月31日で閉館します。運営する北九州観光コンベンション協会が12月23日に発表しました。1977年に開館した建物で、建築家の磯崎新氏が設計し、つり屋根式の構造が特徴です。",
+            "近年は雨漏りが相次ぎ、耐震を含む大規模な改修には40億円以上かかる見込みとなったため、存続を断念しました。すでに11月22日の催事を最後に休館しており、閉館後は建物を解体・撤去します。隣にある新館の「北九州メッセ」は、今後も使われます。",
+            "土地を所有する北九州市は12月24日、跡地などに最大で1万人以上が入る大規模な集客施設を整備・運営する民間事業者の公募を始めました。対象は小倉駅新幹線口側の市有地など約3万5000平方メートルで、スポーツやエンターテインメントでの利用を想定しています。"
+          ],
+          "commentary": "天井を見上げると、屋根が上から吊られている。1977年にできた西日本総合展示場は、そんな「つり屋根」の建物です。\nふつうの屋根は、柱や壁が下から持ち上げて支えます。つり屋根はその逆で、上から引っ張って支える考え方なんです。吊り橋の道路を、そのまま屋根にしたような仕組みですね。\nその建物が、49年で役目を終えます。雨漏りが続き、直すには40億円以上。それなら解体して、跡地に1万人規模の施設を呼ぼう、という判断です。\n放送でも話したんですが、日本の建物は直しながら長く使う文化が根付きにくいんです。理由の一つが、しっかり直すお金が建て替えとあまり変わらなくなること。今回も、その計算が働いた形だと思います。\nただ、名前のある建築家の建物は、壊したら同じものは二度とつくれません。費用の比較だけでは測れない価値を、どう判断に入れるのか。北九州の選択は、全国の公共建築にとって他人事ではないはずです。\n大晦日、49年の歴史に幕が下ります。",
+          "briefing": [
+            "開館以来、展示会などに4548件使われ、延べ4047万人以上が来場しました。",
+            "閉館が決まった時点で入っていた予約69件のうち、40件は代わりの会場を手配済みです。2件は代わりが見つからず中止が決まり、残る27件は会場を探している段階と報じられています。",
+            "市は跡地を50年以上貸し出す条件とし、隣の「あさの汐風公園」を活用する提案も受け付けます。建物や設備の取得費の最大5%、上限30億円を補助する制度を新たに設ける予定です。",
+            "提案の受け付けは2027年4月15日までで、優先交渉権者は5月中旬に決める予定です。跡地に建つ施設の完成時期は、まだ示されていません。"
+          ],
+          "sources": [
+            {
+              "name": "KBC九州朝日放送",
+              "url": "https://kbc.co.jp/news/article.php?id=18729842"
+            },
+            {
+              "name": "朝日新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/c70bbaf794307b26efd4353bfa3e2d18e474ba6b"
+            },
+            {
+              "name": "RKB毎日放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/0f8ec0d2e6cd962f5059b753f0d46585e017e1b3"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "改修費と名建築",
+              "body": "修理にかかる費用を理由に、名のある建築家の公共建築が姿を消す例は各地で続いています。丹下健三氏が設計した香川県立体育館も、改修費の高さから解体が決まりました。設計者の評価が高くても、雨漏りや耐震の費用を誰が負担するのかという問題は避けられません。"
+            },
+            {
+              "title": "展示場から集客施設へ",
+              "body": "北九州市は、展示場の跡地をスポーツやライブもできる1万人規模の施設に置き換える方針です。全国では大阪・森之宮や新潟などでもアリーナ計画が進んでおり、展示会中心の施設から、多目的に使える集客施設へと地方都市の投資先が移りつつあります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "KBC九州朝日放送",
+          "sourceURL": "https://kbc.co.jp/news/article.php?id=18729842",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-28-s3",
+          "number": 3,
+          "title": "ロンドン博物館、旧スミスフィールド市場で新館が開館 ビクトリア朝の建物を約10年かけ再生",
+          "summary": "ロンドン博物館が11月28日、使われなくなっていたスミスフィールドの旧市場の建物を改修して移転開館。事業費は4億3700万ポンドで、常設展示は無料です。",
+          "body": [
+            "ロンドンの歴史を伝える「ロンドン博物館」が11月28日、市内中心部のスミスフィールドに移って新たに開館しました。使われなくなっていたビクトリア朝時代の市場の建物「ジェネラル・マーケット」を改修したもので、常設展示は無料で見ることができます。",
+            "設計は、英国のスタントン・ウィリアムズとアシフ・カーン。歴史的建造物の保存の専門家として、ジュリアン・ハラップ・アーキテクツも加わりました。約10年がかりの改修で、事業費は4億3700万ポンドとされています。",
+            "市場の建物を博物館に生まれ変わらせることで、長く閉ざされていた歴史的建物が、再び誰でも入れる場所になりました。隣にある1960年代の市場の建物「ポウルトリー・マーケット」も、2028年に開館する予定です。"
+          ],
+          "commentary": "皆さん、使われなくなった市場の建物を、どうしたらいいと思いますか。ロンドンが出した答えは、街の歴史を伝える博物館でした。\n古い建物を博物館にするのは、実は新しく建てるより難しいんです。展示品を守るには、温度や湿度をずっと一定に保つ必要があります。古い建物は、すきま風の入る昔の家のようなもの。その中に、美術品の保管庫のような環境をつくらないといけません。\n事業費は4億3700万ポンド。設計者が選ばれてから開館まで、約10年かかりました。それでも、壊して建て直すのではなく、市場の建物そのものを残す道を選んだわけです。\n同じ週、北九州では、直すのに40億円以上かかる展示場が解体を決めました。どちらが正しいという話ではありません。ただ、日本でも古い建物を壊さずに使い続ける例は少しずつ増えています。\n時間もお金もかかるけれど、街の記憶ごと残せる。そういう選択肢が当たり前になっていくといいなと思います。",
+          "briefing": [
+            "博物館は2022年12月まで、ロンドン・ウォールにあった建物で運営していました。旧館を閉じて移転の準備を進め、2024年には名称を「Museum of London」から「London Museum」に改めています。",
+            "スタントン・ウィリアムズとアシフ・カーンは、2016年7月の国際設計競技で、新しい博物館の設計者に選ばれました。",
+            "今回開館したのは常設展示が入るジェネラル・マーケットで、隣のポウルトリー・マーケットを使う第2期は2028年の開館を予定しています。"
+          ],
+          "sources": [
+            {
+              "name": "London Museum（公式）",
+              "url": "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-smithfield-will-open-doors/"
+            },
+            {
+              "name": "Dezeen",
+              "url": "https://www.dezeen.com/2026/11/24/london-museum-stanton-williams-asif-khan-julian-harrap-architects/"
+            },
+            {
+              "name": "The Architects' Journal",
+              "url": "https://www.architectsjournal.co.uk/buildings/london-museums-new-home-inside-smithfield-market-opens-this-week"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "産業建築の再生",
+              "body": "使われなくなった市場や工場、ガレージを文化施設に変える動きは欧州で続いています。11月29日号でお伝えしたブリュッセルの美術館「Kanal」も、旧シトロエンのガレージを改修したものでした。大きな屋根と広い床を持つ産業建築は、展示空間に転用しやすいのが利点です。"
+            },
+            {
+              "title": "日本の「残す」選択",
+              "body": "日本でも、12月19日号でお伝えした池袋のサンシャインシティが、建て替えずに改修を重ねて「100年建築」をめざす方針を打ち出しました。壊して新しくするのが当たり前だった大型建築で、使い続ける選択肢が少しずつ現実的になっています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "London Museum（公式）",
+          "sourceURL": "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-smithfield-will-open-doors/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-27",
       "date": "2026-12-27",
       "weekday": "日",
@@ -7123,256 +7270,6 @@
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-29-s3",
           "namesEn": {
             "ポンピドゥー・センター（公式）": "Centre Pompidou (official)"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-28",
-      "date": "2026-11-28",
-      "weekday": "土",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-28-s1",
-          "number": 1,
-          "title": "神戸の「日本真珠会館」建て替えが完成 1952年築の登録文化財の跡に13階の複合マンション",
-          "summary": "東京建物と日本真珠輸出組合が、神戸・旧居留地の日本真珠会館の建て替え完了を発表。1・2階に新しい会館、上の階は53戸の住宅です。",
-          "body": [
-            "東京建物と日本真珠輸出組合は11月26日、神戸市中央区の旧居留地で進めてきた「日本真珠会館」の建て替え事業で、複合マンション「Brillia 神戸旧居留地」が竣工したと発表しました。建物は鉄筋コンクリート造の地上13階・地下1階です。竣工日は10月5日で、住戸の引き渡しは12月中旬に始まる予定です。",
-            "旧会館は1952年に建てられ、約70年にわたって日本の真珠産業の拠点として使われてきました。2005年には国の登録有形文化財になりましたが、老朽化のため2023年3月に閉館していました。新しい建物の1・2階には組合が新たな「日本真珠会館」を設け、事務所や真珠の入札会場、ミュージアムが入ります。休館していた「神戸パールミュージアム」は、「JAPAN PEARL MUSEUM」として2027年4月に再オープンする予定です。",
-            "上の階は総戸数53戸の分譲住宅で、旧居留地では14年ぶりの分譲マンションになります。外観は、旧居留地の西洋建築に多い縦のラインや、低層・中層・上層に分ける三層構成を取り入れました。バルコニーの手すりは、真珠を支える爪の形をモチーフにしています。"
-          ],
-          "commentary": "真珠を支える爪。新しいマンションのバルコニーの手すりは、この形がモチーフです。指輪の真珠を、台座の小さな爪が四方から押さえている、あの形ですね。1952年に建った日本真珠会館は、約70年間、真珠の取引の場所でした。国の登録有形文化財でもありました。ただ、登録文化財は、建物を残すことを義務づける仕組みではないんです。届け出をすれば、所有者が建て替えを選ぶこともできます。今回選ばれたのは、建物は新しくして、仕事と場所を残す道でした。真珠の入札会場もミュージアムも、同じ場所の1・2階に戻ってきます。組合だけで建て直すのではなく、デベロッパーと組んで住宅と一緒に建てる。都心の古いビルでよく見る建て替え方ですよね。モダニズムの名建築が消えたのは、やっぱり寂しいです。それでも、真珠のまちの看板は同じ住所に残りました。ミュージアムの再オープンは、2027年4月です。",
-          "briefing": [
-            "設計はD＆D建築設計事務所、施工は大木工務店、デザイン監修は光井純アンドアソシエーツ建築設計事務所が担当しました。売主・建築主は東京建物で、旧建物を所有していた日本真珠輸出組合と連携して事業を進めました。",
-            "2024年7月の着工発表の時点では、竣工は2026年7月下旬の予定とされていました。実際の竣工は10月5日で、発表は竣工から約1カ月半後の11月26日でした。",
-            "旧会館は、兵庫県の営繕課に所属していた光安義光氏の設計とされ、神戸を象徴するモダニズム建築として評価されてきました。住戸の専有面積は約38.7〜147.7㎡です。"
-          ],
-          "sources": [
-            {
-              "name": "東京建物（公式・PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000634.000052843.html"
-            },
-            {
-              "name": "ラジオ関西",
-              "url": "https://jocr.jp/raditopi/2026/11/27/711037/"
-            },
-            {
-              "name": "遊都総研",
-              "url": "https://yutosoken.com/wp/2026/11/27/tatemono-98/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "登録文化財の限界",
-              "body": "国の登録有形文化財は、重要文化財のような「指定」と比べて規制がゆるい仕組みです。外観を大きく変えたり解体したりする場合も、届け出で済みます。所有者の負担を軽くして登録を広げる狙いがある一方で、建物が残る保証にはなりません。"
-            },
-            {
-              "title": "旧居留地の街並み",
-              "body": "旧居留地は、明治時代に外国人の居住地として整備された区画です。近代の洋風建築が残る一方で、オフィスや商業ビルへの建て替えも進んできました。住宅の新築は少なく、今回が14年ぶりの分譲マンションです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東京建物（公式・PR TIMES）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000634.000052843.html",
-          "shoComment": "",
-          "en": {
-            "title": "Kobe's Japan Pearl Hall, a 1952 registered heritage building, is replaced by a 13-story condo and pearl center",
-            "summary": "Tokyo Tatemono and the Japan Pearl Exporters' Association announced the completion of the rebuilt Japan Pearl Hall in Kobe's Former Foreign Settlement. A new pearl hall fills the first two floors, with 53 condominiums above.",
-            "body": [
-              "Developer Tokyo Tatemono and the Japan Pearl Exporters' Association announced on Nov 26 that Brillia Kobe Kyu-Kyoryuchi, a mixed-use condominium building, has been completed as part of the project to rebuild the Japan Pearl Hall. The site is in the Former Foreign Settlement (Kyu-Kyoryuchi) of Kobe's Chuo Ward, a historic district in the port city of Kobe, west of Osaka. The reinforced concrete building has 13 floors above ground and one below. It was completed on Oct 5, and handover of the homes is scheduled to begin in mid-December.",
-              "The old hall was built in 1952 and served as the hub of Japan's pearl industry for about 70 years. It became a nationally Registered Tangible Cultural Property in 2005, but closed in March 2023 because of its age. On the first and second floors of the new building, the association has set up a new Japan Pearl Hall, with offices, a pearl auction room and a museum. The Kobe Pearl Museum, closed since then, is set to reopen as the JAPAN PEARL MUSEUM in April 2027.",
-              "The upper floors hold 53 condominiums for sale, the first new condo development in the Former Foreign Settlement in 14 years. The exterior borrows the vertical lines and the three-part composition of base, middle and top seen in the district's Western-style buildings. The balcony railings are modeled on the prongs that hold a pearl in place."
-            ],
-            "commentary": "The prongs that hold a pearl. That's the motif for the balcony railings on this new condo building. Think of a pearl ring, where tiny prongs on the setting grip the pearl from four sides. That shape. The Japan Pearl Hall, built in 1952, was where pearls were traded for about 70 years. It was also a nationally registered cultural property. But here's the thing: registration doesn't require anyone to keep the building. With a notification, the owner can choose to rebuild. What was chosen here was a new building that keeps the work and the place. The pearl auction room and the museum are coming back to the first and second floors, on the same site. Instead of the association rebuilding on its own, it teamed up with a developer and built it together with housing. That's a common way old buildings get rebuilt in city centers, right? It is sad to lose a fine modernist building. Even so, the sign of the pearl town stayed at the same address. The museum reopens in April 2027.",
-            "briefing": [
-              "The building was designed by D&D Architects, built by Ohki Komuten, with design supervision by Jun Mitsui & Associates Architects. Tokyo Tatemono is the seller and building owner, and it ran the project together with the Japan Pearl Exporters' Association, which owned the old building.",
-              "When construction start was announced in July 2024, completion was scheduled for late July 2026. The building was actually completed on Oct 5, and the announcement came about a month and a half later, on Nov 26.",
-              "The old hall is said to have been designed by Yoshimitsu Mitsuyasu, who worked in Hyogo Prefecture's building department, and it was valued as a modernist building symbolic of Kobe. The homes range from about 38.7 to 147.7 m² (417 to 1,590 sq ft)."
-            ],
-            "hojosen": [
-              {
-                "title": "Limits of registration",
-                "body": "Japan's Registered Tangible Cultural Property status is much looser than a designation such as Important Cultural Property. Major exterior changes or even demolition only require a notification. The system aims to spread registration by keeping the burden on owners light, but it does not guarantee that a building survives."
-              },
-              {
-                "title": "The Former Foreign Settlement",
-                "body": "Kobe's Former Foreign Settlement is a district laid out in the Meiji era, the late 19th century, as a residential area for foreigners. Modern Western-style buildings remain there, while many sites have been rebuilt as offices and shops. New housing is rare, and this is the first condo development there in 14 years."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-28/s1.jpg",
-          "imageCredit": "画像：東京建物株式会社（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "東京建物株式会社",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-28-s1",
-          "namesEn": {
-            "ラジオ関西": "Radio Kansai",
-            "東京建物株式会社": "Tokyo Tatemono Co., Ltd.",
-            "東京建物（公式・PR TIMES）": "Tokyo Tatemono (official, PR TIMES)",
-            "遊都総研": "Yuto Soken"
-          }
-        },
-        {
-          "id": "issue-2026-11-28-s2",
-          "number": 2,
-          "title": "隈研吾氏ら6人が手がける名古屋・熱田の「MTG PARK」 現場を公開、27年春開業へ",
-          "summary": "美容機器のMTGが、熱田神宮近くで建設中の本社複合施設「MTG PARK」を報道公開。隈研吾氏ら6人のつくり手が集まり、27年春の開業をめざします。",
-          "body": [
-            "美容機器ブランド「ReFa」などで知られるMTGは11月24日、名古屋市熱田区で建設中の複合施設「MTG PARK」で現場視察会を開き、同じ日に熱田神宮会館で報道向けの発表会を行いました。施設は2027年春の開業を予定しています。",
-            "MTG PARKには、MTGの新しい本社のほか、日本料理店やレストラン、カフェなどが入ります。熱田神宮の周辺ににぎわいをつくる「熱田外苑プロジェクト」の一つと位置づけられています。施設全体の設計・監修は、隈研吾建築都市設計事務所が担当しています。",
-            "発表会では、建築家の隈研吾氏のほか、数寄屋建築の中村公治氏、空間デザイナーの小坂竜氏と青野恵太氏、フラワーアーティストのHIKARU SEINO氏、アーティストのロッコ・リッチー氏の6人が「つくり手」として紹介されました。視察会では隈氏が建設中のロビーを案内し、壁が立体的に波打つデザインについて説明しました。"
-          ],
-          "commentary": "建築家、数寄屋の職人、空間デザイナー2人、花の作家、アーティスト。一つの建物の発表に、6人の名前が並びました。僕は以前、「また隈研吾か」という声に答える記事をnoteに書いたことがあります。そのときも思ったんですが、大きな建物ほど、1人の名前だけでは語れないんです。オーケストラで言えば、隈さんの事務所は全体をまとめる指揮者。楽器を弾く人は、それぞれ別にいるイメージです。日本料理の店は数寄屋の職人が、ロビーの壁は立体的に波打つデザインで。同じ屋根の下に、手ざわりの違う仕事が隣り合うことになります。会社の本社って、ふつうは社員証がないと入れない場所じゃないですか。そこにカフェやレストランを入れて、熱田神宮のそばで街の人も立ち寄れる場所にする計画です。開業は2027年春。完成した建物で、皆さんは誰の仕事に目が止まると思いますか。",
-          "briefing": [
-            "MTGの公式発表によると、施設には本社に加えて研究開発の拠点とブランドミュージアムも入ります。カフェとレストランは、一般の人も利用できる場所として計画されています。",
-            "日本料理店は懐石割烹「露結」で、数寄屋建築を手がける中村外二工務店がかかわります。視察会のあと、熱田神宮会館で報道向けの発表会が開かれました。",
-            "開業の正確な日付や総事業費は、今回の発表では示されていません。"
-          ],
-          "sources": [
-            {
-              "name": "MTG（公式・PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000001170.000029736.html"
-            },
-            {
-              "name": "東海テレビ（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/6e6c863a82438ce636f9a2754c4f85fdeb77985e"
-            },
-            {
-              "name": "ADF Web Magazine",
-              "url": "https://www.adfwebmagazine.jp/architect/permalinkmtg-park-kengo-kuma-six-creators/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "開かれる本社",
-              "body": "企業の本社は、かつては社員だけが出入りする建物でした。近年は、1階にカフェや展示を置いて、地域の人を呼び込む本社が増えています。ブランドを体験してもらう場所としての役割を、建物そのものに持たせる考え方です。"
-            },
-            {
-              "title": "熱田という場所",
-              "body": "名古屋では、11月24日号でお伝えした栄のPARCO_ya名古屋など、商業の再編が続いています。熱田は名駅や栄と違い、熱田神宮を中心にした街です。熱田外苑プロジェクトは、その周辺ににぎわいをつくる取り組みで、MTG PARKはその一つです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "MTG（公式・PR TIMES）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000001170.000029736.html",
-          "shoComment": "",
-          "en": {
-            "title": "Kengo Kuma and five other creators show off MTG PARK in Nagoya's Atsuta district, opening spring 2027",
-            "summary": "Beauty device maker MTG opened its MTG PARK headquarters complex, under construction near Atsuta Shrine in Nagoya, to the press. Six creators including Kengo Kuma are involved, with an opening planned for spring 2027.",
-            "body": [
-              "MTG, known for beauty device brands such as ReFa, held a site tour on Nov 24 at MTG PARK, a complex under construction in Nagoya's Atsuta Ward, and a press presentation the same day at the Atsuta Jingu Hall. Atsuta Shrine is one of the best-known Shinto shrines in Nagoya, the central Japanese city between Tokyo and Osaka. The complex is scheduled to open in spring 2027.",
-              "MTG PARK will house MTG's new headquarters along with a Japanese restaurant, other restaurants and a cafe. It is positioned as one part of the Atsuta Gaien Project, an effort to bring more activity to the area around Atsuta Shrine. Kengo Kuma & Associates is responsible for the design and supervision of the whole complex.",
-              "At the presentation, six people were introduced as the creators: architect Kengo Kuma, sukiya builder Koji Nakamura, spatial designers Ryu Kosaka and Keita Aono, flower artist HIKARU SEINO and artist Rocco Ritchie. Sukiya is a traditional Japanese style of refined wooden architecture associated with tea houses. On the site tour, Kuma showed visitors the lobby under construction and explained its design, with walls that undulate in three dimensions."
-            ],
-            "commentary": "An architect, a sukiya craftsman, two spatial designers, a flower artist and an artist. Six names lined up for the announcement of a single building. I once wrote a piece on note answering people who say 'Kengo Kuma, again?' I thought about it then too: the bigger the building, the less you can describe it with one person's name. Think of an orchestra. Kuma's office is the conductor pulling it all together, and other people play the instruments. The Japanese restaurant goes to a sukiya craftsman, and the lobby gets walls that undulate in three dimensions. Work with very different hands will sit side by side under the same roof. A company headquarters is usually a place you can't enter without an employee badge, right? Here the plan is to add a cafe and restaurants and make it a place where people in the neighborhood can drop in, right next to Atsuta Shrine. It opens in spring 2027. When you see the finished building, whose work do you think will catch your eye?",
-            "briefing": [
-              "According to MTG's official announcement, the complex will include an R&D center and a brand museum in addition to the headquarters. The cafe and restaurants are planned as spaces the general public can use.",
-              "The Japanese restaurant is a kaiseki restaurant called Roketsu, with the involvement of Nakamura Sotoji Komuten, a builder known for sukiya architecture. After the site tour, a press presentation was held at the Atsuta Jingu Hall.",
-              "The exact opening date and the total project cost were not disclosed in this announcement."
-            ],
-            "hojosen": [
-              {
-                "title": "Headquarters that open up",
-                "body": "Corporate headquarters used to be buildings only employees went in and out of. In recent years, more headquarters put cafes or exhibitions on the ground floor to draw in local people. The idea is to give the building itself a role as a place to experience the brand."
-              },
-              {
-                "title": "Atsuta as a place",
-                "body": "In Nagoya, retail is being reshuffled, including PARCO_ya Nagoya in the Sakae district, which we reported on Nov 24. Unlike the Meieki station area or Sakae, Atsuta is a district centered on Atsuta Shrine. The Atsuta Gaien Project aims to bring activity to the area around the shrine, and MTG PARK is one part of it."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-28/s2.jpg",
-          "imageCredit": "画像：株式会社MTG（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "株式会社MTG",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-28-s2",
-          "namesEn": {
-            "MTG（公式・PR TIMES）": "MTG (official, PR TIMES)",
-            "東海テレビ（Yahoo!ニュース）": "Tokai Television Broadcasting (Yahoo! News)",
-            "株式会社MTG": "MTG Co., Ltd."
-          }
-        },
-        {
-          "id": "issue-2026-11-28-s3",
-          "number": 3,
-          "title": "北九州空港の造成工事で設計と違う施工 五洋建設と大本組を6週間の指名停止",
-          "summary": "九州地方整備局が、北九州空港の造成工事で設計図書と違う施工があったとして、五洋建設と大本組を6週間の指名停止にしました。",
-          "body": [
-            "国土交通省九州地方整備局は11月16日、福岡県苅田町の北九州空港で行われた滑走路延長用地の造成工事で、設計図書と異なる施工があったとして、五洋建設と大本組を6週間の指名停止にしました。期間は12月27日までで、この間、両社は同局が発注する工事の入札に参加できません。",
-            "工事は両社の共同企業体（JV）が受注したものです。発注者と事前に協議しないまま、排水工の地下水対策や取付管、照明施設の工事で、設計図書と違う施工をしていたとされています。",
-            "問題がわかったきっかけは、工事が終わったあと、別の施工者が側溝をつくるために地面を掘り返したことでした。その際、排水管が設計図書より浅い位置に埋まっているのが見つかりました。その後の調査で、照明の基礎の位置や、マンホールにつながる管の角度にも誤りがあったと報じられています。"
-          ],
-          "commentary": "排水管が、図面より浅いところに埋まっていた。見つけたのは、工事が終わったあとに側溝を掘った、別の会社でした。地面の下の管は、埋めてしまえば誰の目にも触れません。だからこそ、図面と違う形にするなら、発注者と協議して記録を残す決まりがあるんです。家で言えば、壁紙の下の電気の配線を、施主に伝えずに別のルートに変えるようなものです。見た目は同じでも、あとで壁に穴を開けた人が困りますよね。今回の報道では、なぜ変えたのかという理由までは明らかになっていません。図面どおりにいかない事情は、どの現場にもあります。問われているのは、変えたことそのものより、協議の手順を通らなかったことなんです。工期に追われる現場ほど、手続きは後回しになりがちです。手間でも一度立ち止まって、発注者に相談する。その積み重ねが、地面の下の品質を守るんだと思います。",
-          "briefing": [
-            "対象は「令和6年度北九州空港滑走路延長用地造成工事」です。日経クロステックによると、同じJVが2024〜25年度に行った工事でした。",
-            "北九州空港では、滑走路を延ばす事業が進められています。今回の工事は、その延長に使う用地を造成するものでした。",
-            "指名停止は、刑事処分や建設業法にもとづく営業停止とは別のものです。発注者が一定の期間、その会社を入札に参加させない措置で、ほかの発注者の工事には直接は及びません。"
-          ],
-          "sources": [
-            {
-              "name": "日経クロステック",
-              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02836/"
-            },
-            {
-              "name": "西日本新聞",
-              "url": "https://www.nishinippon.co.jp/item/1560966/"
-            },
-            {
-              "name": "JC-NET",
-              "url": "https://n-seikei.jp/2026/11/kitakyushu-airport-goyo-ohmoto-shimeiteishi.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "埋めたら見えない工事",
-              "body": "排水管や基礎のように、完成すると地中に隠れる部分は、あとから確かめるのが難しい工事です。そのため公共工事では、埋め戻す前に写真や立会いで状態を記録する段階確認が行われています。今回は、別の工事で掘り返したことで食い違いが見つかりました。"
-            },
-            {
-              "title": "現場の変更と協議",
-              "body": "現場では、地盤や地下水の状態が想定と違い、図面どおりに施工しにくいことは珍しくありません。その場合は発注者と協議し、設計を変更してから施工するのがルールです。今回は、その協議を経ずに変えた点が問われています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "日経クロステック",
-          "sourceURL": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02836/",
-          "shoComment": "",
-          "en": {
-            "title": "Penta-Ocean and Ohmoto Gumi suspended from bidding for 6 weeks over off-plan work at Kitakyushu Airport",
-            "summary": "The Kyushu Regional Development Bureau suspended general contractors Penta-Ocean Construction and Ohmoto Gumi from its bidding for six weeks after work on a site preparation project at Kitakyushu Airport was found to differ from the design documents.",
-            "body": [
-              "On Nov 16, the Kyushu Regional Development Bureau of the Ministry of Land, Infrastructure, Transport and Tourism (MLIT) suspended Penta-Ocean Construction and Ohmoto Gumi from bidding for six weeks. The reason: work that differed from the design documents on a project to prepare land for the runway extension at Kitakyushu Airport in Kanda, Fukuoka Prefecture, in southwestern Japan. The suspension runs until Dec 27, and during that time the two companies cannot bid on projects ordered by the bureau.",
-              "The work was contracted to a joint venture (JV) of the two companies. Without consulting the client in advance, the JV allegedly carried out work that differed from the design documents on groundwater measures for the drainage, the connecting pipes and the lighting facilities.",
-              "The problem came to light after the work was finished, when another contractor dug up the ground to build a side ditch. Drainage pipes were found buried shallower than the design documents specified. Later investigation also found errors in the positions of the lighting foundations and in the angles of pipes connecting to manholes, according to reports."
-            ],
-            "commentary": "A drainage pipe buried shallower than the drawings said. It was found by a different company digging a side ditch after the work was done. Once a pipe is in the ground, nobody sees it again. That's exactly why the rules say that if you change something from the drawings, you consult the client and keep a record. At home, it's like rerouting the electrical wiring behind the wallpaper without telling the owner. It looks the same, but the next person who drills into the wall is in trouble, right? The reports so far don't explain why the changes were made. Every site has reasons things can't go exactly by the drawings. What's being questioned is less the change itself than skipping the consultation step. The more a site is pressed for time, the more paperwork gets pushed back. Even when it's a hassle, you stop once and check with the client. I think that habit, repeated, is what protects the quality you can't see underground.",
-            "briefing": [
-              "The project was the fiscal 2024 Kitakyushu Airport runway extension site preparation work. According to Nikkei xTECH, the same JV carried out the work in fiscal 2024 and 2025.",
-              "Kitakyushu Airport is in the middle of a project to extend its runway. This work prepared the land to be used for that extension.",
-              "A bidding suspension is different from a criminal penalty or a business suspension under Japan's Construction Business Act. It is a measure in which a client bars a company from its bidding for a set period, and it does not directly affect projects ordered by other clients."
-            ],
-            "hojosen": [
-              {
-                "title": "Work you can't see",
-                "body": "Parts like drainage pipes and foundations end up hidden underground once a project is finished, which makes them hard to check later. That's why public works in Japan use stage inspections, recording the condition with photos or on-site witnesses before backfilling. In this case, the discrepancy was found only because another project dug the ground up again."
-              },
-              {
-                "title": "Site changes and consultation",
-                "body": "On site, it's not unusual for ground or groundwater conditions to differ from expectations, making it hard to build exactly to the drawings. The rule in that case is to consult the client and change the design before building. What's in question here is that the changes were made without that consultation."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-28/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-28-s3",
-          "namesEn": {
-            "日経クロステック": "Nikkei XTECH",
-            "西日本新聞": "Nishinippon Shimbun"
           }
         }
       ]
