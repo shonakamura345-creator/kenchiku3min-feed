@@ -53,7 +53,33 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97500",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Japan's housing ministry plans a 10-year fixed-rate mortgage priced below Flat 35",
+            "summary": "With interest rates rising, Japan's housing ministry has put together a mortgage support package. Its main pillars are a new fixed-rate loan with lower rates for the first 10 years and bigger discounts on the Flat 35 loan.",
+            "body": [
+              "On Dec 25, the Ministry of Land, Infrastructure, Transport and Tourism (MLIT), which oversees housing and construction in Japan, put together a \"mortgage support package\" to help people buying homes as interest rates keep rising. Minister Tatsunori Ibayashi announced it at a press conference after a cabinet meeting. The two main pillars are a new 10-year fixed-rate loan built on the system of the Japan Housing Finance Agency, a government-backed mortgage lender, and wider rate discounts on Flat 35, the agency's long-term fixed-rate mortgage.",
+              "The new product is designed to keep the rate for the first 10 years lower than Flat 35, whose rate is fixed for the whole term. After 10 years, the rate will be reset at set intervals. For Flat 35, the maximum rate cut for the first five years will grow from 1% today to 1.5%, and the range of homes that qualify for the discount will also widen. Ibayashi said that if borrowers make full use of these measures, the current Flat 35 rate of 3.85% would fall to about 1.85%.",
+              "The ministry will also back private lenders in developing mortgages that let borrowers switch flexibly between variable and fixed rates. The new product is to be rolled out in stages from spring 2027, and details such as the rate level and which lenders will offer it are still to be worked out."
+            ],
+            "commentary": "3.85%. That's the December rate on Flat 35, Japan's long-term fixed-rate mortgage. According to the government, if you use the new measures to the fullest, it drops to about 1.85%.\nMortgages come in two broad types. \"Fixed,\" where the rate never changes, and \"variable,\" where it moves with market rates. Fixed gives you peace of mind, so the rate is a bit higher, right?\nThe new 10-year fixed loan aims for the space in between. Think of a phone plan where \"the price stays the same for the first 10 years.\" When the kids are small and money is tight, you get through those years with payments you can predict.\nBut after 10 years, the rate gets reset. Nobody knows yet where rates will be then.\nAs an architect, I see loan terms tied directly to how big and how well built a home can be. If the monthly payment gets a little lighter, there may be room to step up the windows or the insulation by one grade. Money talk is also talk about what goes inside the house.\nNext time you see a mortgage ad, check not just the rate but also how many years that rate lasts.",
+            "briefing": [
+              "The new 10-year fixed loan will be funded mainly through bonds issued by the Japan Housing Finance Agency. How often the rate will be reset after the first 10 years is still under consideration.",
+              "For private lenders, the agency will attach its mortgage insurance to the home loans that banks hold, lowering their risk of default. The idea is for lenders to use the extra lending room this frees up for loans that can switch between variable and fixed rates.",
+              "Reports differ on how much lower the 10-year fixed rate will be, with some saying about 0.5 to 1 percentage point below Flat 35 and others saying up to 2%. The actual level has yet to be decided.",
+              "Flat 35's December rate of 3.85% is the highest since the current system began in October 2017, as we reported on Dec 5."
+            ],
+            "hojosen": [
+              {
+                "title": "Back to real interest rates",
+                "body": "In December, the Bank of Japan raised its policy rate to 1.5%, the highest level in about 31 years, as we reported on Dec 20. The long-held assumption from years of ultra-low rates, that a variable-rate loan is the cheap option, is starting to wobble, and the government has moved to widen fixed-rate choices."
+              },
+              {
+                "title": "Loans and building performance",
+                "body": "Flat 35 already has a system that lowers the rate for homes with better energy efficiency, earthquake resistance and other qualities. Loan discounts are also a tool for showing what kind of homes the government wants more of, and wider eligibility can shape how far performance gets pushed at the design stage."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-29-s2",
@@ -98,7 +124,32 @@
           "reliability": "高",
           "sourceName": "香川県広域水道企業団（公式）",
           "sourceURL": "https://union.suido-kagawa.lg.jp/soshiki/49/16553.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Kagawa Prefecture cuts bidding bans to six months for 27 builders found to have rigged bids",
+            "summary": "Kagawa Prefecture in western Japan has shortened the bidding bans on 27 Takamatsu construction companies found to have rigged bids on its public works to a uniform six months. It cited the impact on the local economy, and the prefecture's water utility followed suit.",
+            "body": [
+              "On Dec 23, Kagawa Prefecture, on the island of Shikoku in western Japan, announced that it would shorten to a uniform six months the \"nomination suspension\" on 27 construction companies based in the city of Takamatsu. The suspension bars them from bidding on prefectural public works. Japan's Fair Trade Commission (JFTC), the national antitrust regulator, had found that the companies repeatedly rigged bids on civil engineering work ordered by the prefecture. On Dec 28, the Kagawa Prefecture Water Supply Agency, which runs water services across the prefecture, also announced it would change the suspension period for the same 27 companies.",
+              "In June 2026, the JFTC ordered the 27 companies to pay surcharges totaling about ¥440 million. It found that from May 2021 to September 2024, the companies had talked before bidding and decided in advance which of them would win in more than 90% of 268 civil engineering contracts ordered by the prefecture. In response, the prefecture suspended 20 of the companies for 12 months in July, and the seven that had voluntarily quit the bid-rigging for eight months.",
+              "The prefecture said it shortened the bans because so many companies were affected and it wanted to avoid harming the local economy, among other reasons. Separately from the suspensions, the prefecture plans to claim damages from the 27 companies equal to 20% of the contract amounts, which is expected to total more than ¥2 billion."
+            ],
+            "commentary": "After a typhoon, someone clears the fallen trees blocking the road. After heavy rain, someone repairs the collapsed slope. Much of that work is taken on by local construction companies.\nThese 27 companies had been hit with a \"nomination suspension,\" which bars them from bidding on the prefecture's public works. The longest ban was 12 months. Now every ban is cut to six months.\nA nomination suspension is basically a suspension in the sports sense, like being benched for a set number of games. But if 27 companies from the same area drop out at once, there may not be enough companies left to take on the prefecture's projects. That's the situation behind the prefecture citing the impact on the local economy.\nBid-rigging means setting the price of work paid for with taxes without any competition. Of course it has to be dealt with firmly, doesn't it? At the same time, the companies that maintain the roads and rivers are those same local firms.\nSeparately from the suspensions, the prefecture also plans to claim more than ¥2 billion in total damages. Shorten the bench time, but make sure they pay back in money. You can read it as that kind of setup.\nFair competition, and the people who do the work in the region. How do we make both work? What do you think?",
+            "briefing": [
+              "The JFTC also issued cease-and-desist orders to 20 of the 27 companies, requiring them to stop the bid-rigging and prevent it from happening again. The seven companies that voluntarily left the scheme were not covered by the orders.",
+              "The largest surcharge, ¥35.24 million, went to Tosan Kensetsu, and 11 companies were ordered to pay ¥20 million or more. The contracts won through rigged bids are estimated at about ¥12 billion.",
+              "The Kagawa Prefecture Water Supply Agency is shortening the suspensions for construction work, but it is not changing the suspensions that apply to purchases of goods."
+            ],
+            "hojosen": [
+              {
+                "title": "A string of bidding scandals",
+                "body": "Bidding scandals surfaced across Japan in 2026. In October, local government officials and others in Natori, Miyagi Prefecture, and in Shizuoka Prefecture were arrested on suspicion of leaking bidding information to contractors, among other allegations. On Dec 16, we reported a suspected leak of the ceiling price for a town road project in Niyodogawa, Kochi Prefecture."
+              },
+              {
+                "title": "The penalty dilemma",
+                "body": "Much of the public works in regional Japan is handled by small and midsize construction companies with offices in the area. When a penalty knocks many of them out of bidding at once, the pool of firms that can do the work shrinks, so the agencies ordering the work face a hard call between the weight of the penalty and keeping local projects going."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-29-s3",
@@ -143,7 +194,32 @@
           "reliability": "高",
           "sourceName": "リセウ大劇場（公式）",
           "sourceURL": "https://www.liceubarcelona.cat/en/noticies/snohetta-batlleiroig-liceu-mar",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Barcelona's opera house picks Snohetta and Batlleiroig's \"Wave of Light\" for a waterfront second venue",
+            "summary": "In the design competition for Liceu Mar, a second venue that Barcelona's Gran Teatre del Liceu plans on the city's harbor, a joint entry by Snohetta and Batlleiroig was chosen as the winner.",
+            "body": [
+              "On Dec 22, a joint entry by the Norwegian firm Snohetta and the Barcelona firm Batlleiroig won the international design competition for Liceu Mar, a second venue that the Gran Teatre del Liceu, Barcelona's opera house, is planning on the city's harbor. The scheme is called \"Ona de Llum,\" Catalan for \"Wave of Light.\"",
+              "The site is the Moll d'Espanya, a pier in Port Vell, the city's old harbor. Of the roughly 46,000 m² (500,000 sq ft) waterfront site, the building will take up only about 9,000 m² (97,000 sq ft), with the rest given over to public squares and waterfront space open to everyone. The competition was judged anonymously, with the designers' names hidden, and the winner was chosen from five finalists.",
+              "The building will hold a 900-seat main hall along with rehearsal rooms and a restaurant. Plans also include an international center for creating new opera, Petit Liceu for children and families, and a regular dance season. The contract is scheduled to be signed in late February 2027."
+            ],
+            "commentary": "When you hear \"opera house,\" what kind of building comes to mind? Red carpet, heavy doors. Maybe a slightly intimidating place you dress up to go to.\nLiceu Mar is a plan that goes the other way. Of the 46,000 m² (500,000 sq ft) waterfront, the building takes about 9,000 m² (97,000 sq ft). The rest, roughly 80% of the site, becomes squares and waterfront you can walk through without a ticket.\nPicture a theater that just happens to stand in one corner of the plaza in front of a train station. That kind of distance. You pass by on a walk, and in the evening, the light from a rehearsal spills out through the glass. That's the scene the name \"Wave of Light\" brings to mind.\nSnohetta, the designer, is the firm known for the Oslo Opera House in Norway. That building let anyone walk up its sloping roof, and turned the theater itself into a public square for the city.\nIn Japan too, theaters and concert halls are being rebuilt all over the country. Not just how many seats it has, but what it can do on days without a performance. Thinking that far ahead is what theater design is going to be about from now on, I think.\nThe target for opening is 2032.",
+            "briefing": [
+              "The jury reportedly praised the scheme's openness, with people free to pass through the site, and its human scale.",
+              "According to reports, the contract will be signed in late February 2027, design work will follow, and the venue is to open in 2032. The Port of Barcelona will handle the squares and other public space.",
+              "Reports give different figures for the project cost, 60 million euros and 70 million euros, and the official amount is not yet clear."
+            ],
+            "hojosen": [
+              {
+                "title": "Giving the harbor back",
+                "body": "Barcelona's old harbor, Port Vell, was transformed around the 1992 Olympics from port facilities into a waterfront where residents can walk. Liceu Mar is positioned as part of a second major redevelopment that remakes that waterfront once again."
+              },
+              {
+                "title": "Opening up the theater",
+                "body": "The Oslo Opera House, which Snohetta completed in 2008, turned its white roof sloping down to the sea into a public square anyone can walk on, and is known as an example of making a theater a place that people visit even without seeing a show. In Japan too, projects like the redevelopment of the Nakano Sun Plaza site in Tokyo are rethinking the size and use of their halls."
+              }
+            ]
+          }
         }
       ]
     },
