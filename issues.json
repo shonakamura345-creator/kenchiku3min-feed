@@ -1,6 +1,153 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-29",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-29-s1",
+          "number": 1,
+          "title": "国交省が住宅ローン対策 フラット35より金利を抑えた10年固定型を開発へ",
+          "summary": "金利の上昇を受け、国交省が住宅ローン対策をまとめました。当初10年の金利を抑えた固定型の新商品と、フラット35の優遇拡大が柱です。",
+          "body": [
+            "国土交通省は12月25日、金利の上昇が続くなかで住宅を買う人を支えるため、「住宅ローン対策パッケージ」を取りまとめました。井林辰憲国土交通相が閣議後の記者会見で明らかにしたものです。柱は、住宅金融支援機構の仕組みを使った新しい10年固定型ローンの開発と、長期固定型ローン「フラット35」の金利優遇の拡大です。",
+            "新しい商品は、借りてから10年間の金利を、全期間固定のフラット35より低く抑える設計です。10年が過ぎたあとは、一定の期間ごとに金利を見直します。フラット35では、当初5年間の金利の引き下げ幅を、いまの最大1%から最大1.5%に広げ、優遇を受けられる住宅の条件も広げます。井林国交相は、これらを最大限使えば、現在3.85%のフラット35の金利が1.85%程度まで下がると説明しました。",
+            "民間の金融機関に対しても、変動金利と固定金利を柔軟に切り替えられる住宅ローンの開発を後押しします。新商品は2027年春から順次提供する方針で、金利の水準や取り扱う金融機関などは、これから詰めていきます。"
+          ],
+          "commentary": "3.85%。長期固定の住宅ローン「フラット35」の、12月の金利です。国の説明では、新しい仕組みを最大限使えば、これが1.85%程度まで下がります。\n住宅ローンには、大きく2つのタイプがあるんです。金利がずっと変わらない「固定」と、世の中の金利に合わせて動く「変動」。固定は安心できるぶん、金利は高めですよね。\n今回の10年固定型は、その間を狙った商品です。スマホの料金プランで言えば、「最初の10年だけ料金が変わらない」契約。子どもが小さくて家計が苦しい時期を、読める支払いで乗り切れるわけです。\nただ、10年たてば金利は見直されます。その時の金利がどうなっているかは、まだ誰にも分かりません。\n建築士として見ると、ローンの条件は、建てられる家の広さや性能に直結します。毎月の返済が少し軽くなれば、窓や断熱材のグレードを一段上げる余裕が生まれるかもしれない。お金の話は、家の中身の話でもあるんです。\n今度、住宅ローンの広告を見かけたら、金利の数字と一緒に「その金利が何年続くのか」も確かめてみてください。",
+          "briefing": [
+            "新しい10年固定型は、住宅金融支援機構が発行する債券（機構債）などで資金を集めて提供する仕組みです。10年後の金利をどのくらいの間隔で見直すかは、今後検討するとしています。",
+            "民間向けの対策では、金融機関が持つ住宅ローンの債権に機構の住宅融資保険を付けて、貸し倒れのリスクを軽くします。そこで生まれた融資の余力を、変動と固定を切り替えられる商品に回してもらう考えです。",
+            "10年固定型でどれだけ金利が下がるかは、報道によって「フラット35より0.5〜1ポイント程度」「最大2%」などと伝え方が分かれており、具体的な水準はこれから決まります。",
+            "フラット35の12月の金利3.85%は、現行の制度になった2017年10月以降で最も高い水準です（12月5日号でお伝えしました）。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97500"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026122500716&g=soc"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA252TC0V21C26A2000000/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "金利のある時代",
+              "body": "日本銀行は12月、政策金利を1.5%に引き上げ、約31年ぶりの水準になりました（12月20日号）。長く続いた超低金利のもとで当たり前だった「変動金利で借りれば安い」という前提が揺らぎ、国が固定型の選択肢を広げに動いた形です。"
+            },
+            {
+              "title": "ローンと家の性能",
+              "body": "フラット35にはもともと、省エネ性能や耐震性などが高い住宅ほど金利を下げる仕組みがあります。ローンの優遇は、国が「どんな家を増やしたいか」を示す道具でもあり、優遇の条件が広がれば、設計の段階で性能をどこまで上げるかの判断にも影響します。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97500",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-29-s2",
+          "number": 2,
+          "title": "談合で指名停止の高松の建設会社27社、香川県が期間を一律6カ月に短縮",
+          "summary": "県発注工事の談合で指名停止中の27社について、香川県が期間を一律6カ月に短縮しました。地域経済への影響を避けるためで、水道企業団も続きました。",
+          "body": [
+            "香川県は12月23日、県発注の土木工事の入札で談合を繰り返したと公正取引委員会に認定された高松市の建設会社27社について、県の工事の入札に参加させない「指名停止」の期間を、一律6カ月に短縮すると発表しました。28日には、県内の水道事業を担う香川県広域水道企業団も、同じ27社の指名停止の期間を変更すると発表しています。",
+            "公取委は2026年6月、27社に計約4億4千万円の課徴金の納付を命じました。2021年5月から2024年9月にかけて、県が発注した土木工事268件の9割以上で、入札の前に話し合って落札する会社を決めていたと認定しています。これを受けて県は7月、20社を12カ月、談合から自主的に抜けていた7社を8カ月の指名停止にしていました。",
+            "県は短縮の理由について、処分を受けた会社が多く、地域経済への悪い影響などを避けるためと説明しています。一方で県は、指名停止とは別に、工事の請負金額の20%にあたる賠償金を27社に請求する方針で、総額は20億円を超える見込みです。"
+          ],
+          "commentary": "台風のあと、道をふさいだ倒木をどける。大雨で崩れた斜面を直す。こうした仕事の多くを引き受けているのは、地元の建設会社です。\n今回の27社は、県の公共工事の入札に参加できない「指名停止」を受けていました。期間は最長12カ月。それが一律6カ月に縮まります。\n指名停止は、スポーツでいう「出場停止」の処分なんです。ただ、同じ地域の27社が一度に抜けると、県の工事を引き受ける会社が足りなくなるおそれがある。県が地域経済への影響を理由に挙げたのは、そういう事情です。\n談合は、税金で払う工事の値段を、競争なしに決めてしまう行為です。厳しく向き合うべきなのは言うまでもありません。一方で、道路や河川の維持を担っているのも、同じ地元の会社です。\n県は、指名停止とは別に、総額20億円を超える賠償金の請求も予定しています。出場停止を短くするかわりに、お金できちんと償わせる。そういう組み立てとも読めます。\n公正な競争と、地域の工事の担い手。この2つをどう両立させるのか、皆さんはどう考えますか。",
+          "briefing": [
+            "公取委は27社のうち20社に、談合をやめて再発を防ぐよう求める排除措置命令も出しました。談合から自主的に抜けた7社は、この命令の対象外です。",
+            "課徴金の最高額は東讃建設の3524万円で、2000万円以上を命じられた会社は11社にのぼります。不正に落札した工事の受注額は、約120億円とみられています。",
+            "香川県広域水道企業団は、工事の指名停止は短縮する一方、物品の買い入れに関する指名停止は変更しないとしています。"
+          ],
+          "sources": [
+            {
+              "name": "香川県広域水道企業団（公式）",
+              "url": "https://union.suido-kagawa.lg.jp/soshiki/49/16553.html"
+            },
+            {
+              "name": "KSB瀬戸内海放送",
+              "url": "https://news.ksb.co.jp/article/17156332"
+            },
+            {
+              "name": "OHK岡山放送（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/f1dd840e001ea890652238e11a4bb4b0781c6843"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "相次ぐ入札不正",
+              "body": "2026年は入札をめぐる事件が各地で続きました。10月には宮城県名取市や静岡県で、自治体の職員らが入札の情報を業者側に漏らした疑いなどで逮捕されています。12月16日号では、高知県仁淀川町の町道工事で予定価格が漏れた疑いをお伝えしました。"
+            },
+            {
+              "title": "処分のジレンマ",
+              "body": "地方の公共工事の多くは、地元に事務所を構える中小の建設会社が担っています。処分で一度に多くの会社が入札から外れると、工事の担い手そのものが細ってしまうため、罰の重さと地域の工事を回すことの間で、発注者は難しい判断を迫られます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "香川県広域水道企業団（公式）",
+          "sourceURL": "https://union.suido-kagawa.lg.jp/soshiki/49/16553.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-29-s3",
+          "number": 3,
+          "title": "バルセロナの歌劇場が港に第2会場 スノヘッタらの「光の波」案が設計競技で1等に",
+          "summary": "バルセロナのリセウ大劇場が港に計画する第2会場「リセウ・マル」の設計競技で、スノヘッタとバトリェイロイグの共同案が選ばれました。",
+          "body": [
+            "スペイン・バルセロナの歌劇場「リセウ大劇場」が港に計画する第2の拠点「リセウ・マル」の国際設計競技で、12月22日、ノルウェーの設計事務所スノヘッタと、地元バルセロナの設計事務所バトリェイロイグの共同案が最優秀に選ばれました。案の名前は、カタルーニャ語で「光の波」を意味する「Ona de Llum」です。",
+            "敷地は、旧港「ポルト・ベイ」にある埠頭、モル・デスパーニャです。約4万6000㎡の水辺のうち、建物が占めるのは約9000㎡にとどめ、残りを誰でも歩ける広場や水辺の空間にあてます。審査は案の作者を伏せた匿名で行われ、最終候補に残った5案の中から選ばれました。",
+            "建物には900席のメインホールのほか、リハーサル室やレストランが入ります。新しいオペラを生み出す国際的な拠点や、子どもや家族向けの「プティ・リセウ」、ダンスの定期公演なども計画されています。契約は2027年2月下旬の予定です。"
+          ],
+          "commentary": "皆さん、オペラハウスと聞いて、どんな建物を思い浮かべますか。赤いじゅうたんに、重い扉。おしゃれをして出かける、ちょっと敷居の高い場所かもしれません。\nリセウ・マルは、その逆を行く計画なんです。4万6000㎡の水辺のうち、建物は約9000㎡。残りの8割ほどは、チケットがなくても歩ける広場や水辺になります。\n駅前の広場の一角に、たまたま劇場が建っている。そんな距離感です。散歩のついでに前を通ると、夕方、ガラス越しに稽古の明かりが漏れている。「光の波」という名前からは、そういう光景が浮かびます。\n設計するスノヘッタは、ノルウェーのオスロ・オペラハウスで知られる事務所です。あの建物は、斜めの屋根を誰でも歩いて登れるようにして、劇場そのものを街の広場にしました。\n日本でも、劇場やホールの建て替えが各地で続いています。客席の数だけでなく、公演のない日に何ができるか。そこまで含めて考えるのが、これからの劇場の設計なんだと思います。\n開館の目標は、2032年です。",
+          "briefing": [
+            "審査では、敷地の中を自由に通り抜けられる開放性と、人の背丈に合ったスケール感が評価されたと伝えられています。",
+            "スケジュールは、2027年2月下旬に契約を結んだあと、設計を進め、2032年の開館をめざすと報じられています。広場など公共空間の整備は、バルセロナ港が担います。",
+            "事業費については、報道によって6000万ユーロ、7000万ユーロと数字が分かれており、公式の金額はまだはっきりしていません。"
+          ],
+          "sources": [
+            {
+              "name": "リセウ大劇場（公式）",
+              "url": "https://www.liceubarcelona.cat/en/noticies/snohetta-batlleiroig-liceu-mar"
+            },
+            {
+              "name": "designboom",
+              "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/"
+            },
+            {
+              "name": "ArchDaily",
+              "url": "https://www.archdaily.com/1190751/snohetta-and-batlleiroig-to-design-liceu-mar-opera-venue-and-public-space-on-barcelonas-waterfront"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "港を街に返す",
+              "body": "バルセロナの旧港ポルト・ベイは、1992年のオリンピックを機に、港湾施設から市民が歩ける水辺へと大きく生まれ変わった場所です。リセウ・マルは、その水辺をもう一度つくり直す、2度目の大きな再整備の一部と位置づけられています。"
+            },
+            {
+              "title": "劇場を開く流れ",
+              "body": "スノヘッタが2008年に完成させたオスロ・オペラハウスは、海に向かって傾く白い屋根を誰でも歩ける広場にし、劇場を「公演を見ない人も訪れる場所」に変えた例として知られます。日本でも、中野サンプラザの跡地計画のように、ホールの規模や使い方を見直す動きが続いています。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "リセウ大劇場（公式）",
+          "sourceURL": "https://www.liceubarcelona.cat/en/noticies/snohetta-batlleiroig-liceu-mar",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-28",
       "date": "2026-12-28",
       "weekday": "月",
@@ -7125,259 +7272,6 @@
             "ターナー＆タウンゼント（公式）": "Turner & Townsend (official)",
             "建設通信新聞": "Kensetsu Tsushin Shimbun",
             "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-29",
-      "date": "2026-11-29",
-      "weekday": "日",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-29-s1",
-          "number": 1,
-          "title": "神戸市が全国初の「空室税」条例案を提出 都心マンションの空き部屋に課税、30年度導入へ",
-          "summary": "神戸市が11月27日、都心部の分譲マンションで住民票のない部屋の所有者に課税する「空室税」の条例案を市議会に提出しました。",
-          "body": [
-            "神戸市は11月27日、三宮や元町を中心とした都心部の分譲マンションについて、住民票が置かれていない空き部屋の所有者に課税する「空室税」の条例案を、開会した市議会に提出しました。マンションの空室だけを対象にした課税は、成立すれば全国で初めてになります。市は、成立後に総務相の同意を得たうえで、2030年度までの導入をめざしています。",
-            "税額は、家屋の評価額の0.7%に、立地や床面積に応じた額を加えて決める仕組みです。住んでいるかどうかは住民票の有無を基本に判断します。評価額が400万円未満の部屋や、事業所などとして使われている部屋は課税されません。転勤や相続で一時的に住所を移している場合や、賃貸の入居者を募集してから1年たっていない場合は、減免の対象になります。",
-            "市によると、都心部のマンション約2万6000戸のうち約6700戸、およそ4戸に1戸で住民票が置かれていません。投資目的で買われたまま人が住まない部屋を減らし、都心の住まいを実際に使ってもらうことが狙いです。条例案は委員会での審議を経て、12月4日の本会議で採決される見込みです。"
-          ],
-          "commentary": "4戸に1戸。神戸の都心部の分譲マンションで、住民票が置かれていない部屋の割合です。夜に駅前のマンションを見上げると、明かりのつかない窓がところどころにありますよね。あの暗い窓に税をかけよう、というのが今回の条例案なんです。建物は、人が住んで、窓を開けて、水を流して、はじめて健康を保てます。閉め切った部屋は、配管のトラブルやカビに気づくのも遅れがちです。空き部屋が増えると、管理組合の役のなり手も減ります。建築士から見ると、これは建物の寿命に関わる話なんです。一方で、投資として買った人の財産とどう折り合うかという難しさもあります。転勤や相続を減免にしたのは、その線引きへの配慮だと思います。部屋を「持つ」ことと「住む」ことを、税で結びつけようとする試みです。都心の部屋は誰のためにあるべきなのか、皆さんはどう考えますか。",
-          "briefing": [
-            "条例案の名称は「神戸市都心マンション非居住住宅税条例」です。税の使い道を決めない法定外普通税で、地方税法にない新しい税なので、導入には総務相の同意が必要です。",
-            "非居住かどうかは住民票の有無を基本にしつつ、納税の実績なども見て判断する見通しです。納税義務者は空き住戸の所有者で、借りている人ではありません。",
-            "市議会の本会議では、タワーマンションだけでなくマンション全体を対象にした理由を問う質疑がありました。市長は、都心の住宅の利活用を促すことが目的だと説明しています。"
-          ],
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82415"
-            },
-            {
-              "name": "サンテレビ",
-              "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/11/27/98118/"
-            },
-            {
-              "name": "神戸経済ニュース",
-              "url": "https://news.kobekeizai.jp/blog-entry-24041.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "タワマン規制の次",
-              "body": "神戸市はこれまで、都心部でタワーマンションの新築を規制し、オフィスや商業の機能を都心に呼び込む方針を取ってきました。今回の空室税は、すでに建っている部屋の使われ方に目を向けた政策です。建てる量を絞る規制から、使い方を促す仕組みへと、手段を広げた形になります。"
-            },
-            {
-              "title": "海外の空き家課税",
-              "body": "空き家や空室への課税は、カナダのブリティッシュコロンビア州やフランス、スペインなどに例があります。神戸市の有識者検討会も、これらの海外事例を比較しながら制度の形を議論してきました。日本では京都市が別荘や空き家を対象にした「非居住住宅利活用促進税」の導入を決めていますが、マンションの空室に絞った税は神戸が初めてです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "NHK",
-          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261127de82415",
-          "shoComment": "",
-          "en": {
-            "title": "Kobe proposes Japan's first vacancy tax on empty condos in its city center, aiming to start by FY2030",
-            "summary": "On Nov 27, the city of Kobe submitted a bill to its city council for a vacancy tax on owners of condominium units in the city center where no one is registered as living. If passed, it would be the first tax of its kind in Japan.",
-            "body": [
-              "The city of Kobe, the port city west of Osaka, submitted a bill on Nov 27 to its city council, which opened its session that day, to create a vacancy tax. It would apply to owners of units in condominium buildings in the city center, mainly around the Sannomiya and Motomachi districts, where no one has registered their residence. If passed, it would be Japan's first tax aimed only at vacant condo units. After passage, the city needs the consent of the Minister of Internal Affairs and Communications, and it aims to introduce the tax by FY2030 (Japan's fiscal year starts in April).",
-              "The tax would be 0.7% of the unit's assessed building value, plus an amount based on location and floor area. Whether a unit is lived in would be judged mainly by whether anyone is listed there in Japan's resident registry, the official record of where people live. Units with an assessed value under ¥4 million, and units used as offices or for other business, would be exempt. Reductions or exemptions would apply when owners have moved their registration temporarily because of a job transfer or an inheritance, or when a unit has been listed for rent for less than a year.",
-              "According to the city, about 6,700 of the roughly 26,000 condo units in the city center, about one in four, have no registered resident. The aim is to reduce units bought as investments and left empty, and to get homes in the center actually used. The bill will go through committee review, and a vote at a plenary session of the council is expected on Dec 4."
-            ],
-            "commentary": "One in four. That's the share of condo units in central Kobe where no one is registered as living. Look up at a condo tower near the station at night, and you'll see windows here and there that never light up, right? This bill is about putting a tax on those dark windows. A building stays healthy only when people live in it, open the windows and run the water. In a closed-up unit, a plumbing problem or mold tends to go unnoticed for longer. And as empty units increase, fewer people are around to take on roles in the owners' association, the body that runs and maintains the building. From an architect's point of view, this is about how long the building lasts. On the other hand, there's the hard question of how this fits with the property of people who bought as an investment. Giving reductions for job transfers and inheritances is, I think, a nod to where that line should be drawn. It's an attempt to tie owning a unit to living in it, through a tax. Who should homes in the city center be for? What do you think?",
-            "briefing": [
-              "The bill is called the Kobe City Ordinance on the Tax on Non-Residential Housing in City-Center Condominiums. It is a non-statutory general tax with no restriction on how the revenue is used, and because it is a new tax not defined in Japan's Local Tax Act, introducing it requires the consent of the Minister of Internal Affairs and Communications.",
-              "Whether a unit is non-residential is expected to be judged mainly by the resident registry, while also looking at records such as tax payments. The taxpayer is the owner of the empty unit, not a tenant.",
-              "At the plenary session, one question asked why the tax covers all condominiums rather than only high-rise towers. The mayor explained that the aim is to encourage the use of housing in the city center."
-            ],
-            "hojosen": [
-              {
-                "title": "After the tower rules",
-                "body": "Kobe has restricted the construction of new high-rise condo towers in its city center, as part of a policy to draw offices and commercial uses to the center. The vacancy tax turns to how units in existing buildings are used. It broadens the city's tools, from limiting how much gets built to encouraging how homes are used."
-              },
-              {
-                "title": "Vacancy taxes abroad",
-                "body": "Taxes on empty homes or units exist in places such as the Canadian province of British Columbia, France and Spain. Kobe's expert panel compared these overseas examples as it discussed the design of the system. In Japan, the city of Kyoto has decided to introduce a tax to promote the use of non-resident housing, covering second homes and vacant houses, but Kobe's is the first to focus on vacant condo units."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-29/s1.jpg",
-          "imageCredit": "写真：663highland／CC BY 2.5（Commons・切り抜き）",
-          "imageCreditEn": "Photo: 663highland / CC BY 2.5 (Wikimedia Commons, cropped)",
-          "imageCaption": "神戸市役所（2009年撮影）",
-          "imageKind": "commons",
-          "imageSource": "663highland",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Kobe_city_hall01_1920.jpg",
-          "imageLicense": "CC BY 2.5",
-          "imageLicenseURL": "https://creativecommons.org/licenses/by/2.5",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-29-s1",
-          "namesEn": {
-            "サンテレビ": "Sun Television",
-            "神戸経済ニュース": "Kobe Keizai News"
-          }
-        },
-        {
-          "id": "issue-2026-11-29-s2",
-          "number": 2,
-          "title": "渋谷・公園通り西地区の再開発、権利変換計画を認可 神南小学校も建て替え、32年度完成へ",
-          "summary": "渋谷区の公園通り西地区の再開発が11月27日、権利変換計画の認可を受けました。区立神南小学校の建て替えと一体で進めます。",
-          "body": [
-            "東急不動産などは、渋谷区宇田川町と神南一丁目で進める「公園通り西地区第一種市街地再開発事業」について、11月27日付で東京都知事から権利変換計画の認可を受けたと発表しました。区域は約1.4ヘクタールで、集合住宅の「渋谷ホームズ」がある場所を中心に、高さ約140mの複合施設を建てる計画です。あわせて、隣接する渋谷区立神南小学校も建て替えて再整備します。",
-            "複合施設には住宅や事務所、店舗、多目的スペースのほか、外国語に対応した医療施設も入る予定です。東京都の資料では、延べ面積は約7万平方メートルです。小学校の建て替えによって災害時に地域の人が使える避難所を確保し、帰宅困難者への対策も含めて、地域の防災力を高めることを目的に掲げています。",
-            "この計画では、小学校の敷地で使われていない容積を再開発側に移し、その代わりに民間の資金で校舎を建て替える手法が取られています。事業は2024年1月に都市計画が決まり、2025年9月に再開発組合の設立が認可されていました。今回の認可で工事に向けた段階に進み、2032年度の完成をめざします。"
-          ],
-          "commentary": "小学校の上に、使われていない「空」がある。今回の再開発は、そこに目をつけた計画です。土地ごとに、建ててよい床の広さの上限が決まっています。容積率といいます。コップに注げる水の量のようなもので、低い校舎は、コップの半分も使っていないことが多いんです。その余った分を隣の再開発に移し、代わりに民間のお金で校舎を建て替える。これが空中権を使った仕組みです。区は負担を抑えて新しい校舎と避難所を手に入れ、再開発側は床を上乗せできる。よくできた交換ですよね。ただ、空の値段をいくらと見るかは、簡単な計算ではありません。公共の資産を使う以上、その中身を丁寧に示すことが大切だと思います。11月25日号でお伝えした渋谷二丁目西地区に続いて、渋谷でまた一つ、再開発が工事の段階に進みました。完成目標は2032年度です。",
-          "briefing": [
-            "東急不動産は、この事業に特定業務代行者と参加組合員として参画しています。特定業務代行者は、組合の業務の一部を代わりに担い、工事の施工や保留床の取得などを引き受ける役割です。施工は清水建設と東急建設が担当すると報じられています。",
-            "複合施設の階数は、資料によって地上33階とするものと34階とするものがあります。高さ約140mという点はどの資料でも共通しています。",
-            "都の資料によると、事業の目的は、小学校の建て替えによる避難所の確保と帰宅困難者対策などで、安全で快適な複合市街地をつくることです。区域は、渋谷駅の北西に延びる公園通りの西側にあたります。"
-          ],
-          "sources": [
-            {
-              "name": "東急不動産（公式・PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000791.000006953.html"
-            },
-            {
-              "name": "シブヤ経済新聞",
-              "url": "https://www.shibukei.com/headline/20315"
-            },
-            {
-              "name": "東京都都市整備局（公式）",
-              "url": "https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/shigaichi_seibi/sai-kai/saikaihatsu/shibuya_13_12"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "空中権という手法",
-              "body": "空中権の移転は、使い切れていない容積を別の敷地に移す考え方です。東京駅の丸の内駅舎の復元では、駅舎の上の容積を周辺のビルに売り、その資金を復元工事に充てました。歴史的建物や学校のように高く建てない施設を残しながら、周りの開発とお金を回す方法として使われています。"
-            },
-            {
-              "title": "権利変換とは",
-              "body": "権利変換計画は、地権者がいま持っている土地や建物の権利を、完成後の新しい建物の床などに置き換える中身を決めるものです。認可されると既存の建物の明け渡しや解体へ進むため、再開発が工事に入る前の大きな節目とされています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東急不動産（公式・PR TIMES）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000791.000006953.html",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo approves rights conversion plan for Shibuya's Koen-dori West redevelopment, which will also rebuild a school",
-            "summary": "The Koen-dori West redevelopment in Tokyo's Shibuya Ward received approval of its rights conversion plan on Nov 27. The project goes together with rebuilding Jinnan Elementary School, a public school next to the site.",
-            "body": [
-              "Developer Tokyu Land Corporation and its partners announced that the Koen-dori West District Category 1 Urban Redevelopment Project in Udagawa-cho and Jinnan 1-chome, Shibuya Ward, received approval of its rights conversion plan from the Governor of Tokyo on Nov 27. An urban redevelopment project is a Japanese scheme in which landowners pool their plots to build a larger complex. The area covers about 1.4 hectares (3.5 acres). Centered on the site of the Shibuya Homes apartment building, the plan calls for a mixed-use complex about 140 m (460 ft) tall. Shibuya Ward's Jinnan Elementary School, next door, will also be rebuilt and redeveloped.",
-              "The complex is planned to include housing, offices, shops and multipurpose space, as well as a medical facility that can serve patients in foreign languages. Tokyo Metropolitan Government documents put the total floor area at about 70,000 m² (750,000 sq ft). The stated goals include strengthening local disaster resilience, by securing an evacuation shelter for local residents through the school rebuild, and by measures for commuters stranded after a disaster.",
-              "The plan transfers unused floor area from the school site to the redevelopment, and in return the school building is rebuilt with private money. The urban plan was decided in January 2024, and the redevelopment association was approved in September 2025. With this approval, the project moves toward construction, aiming for completion in FY2032 (Japan's fiscal year starts in April)."
-            ],
-            "commentary": "Above the elementary school, there's 'sky' that isn't being used. This redevelopment is built around that idea. Every plot of land has a cap on how much floor space can be built on it. It's called the floor area ratio, or FAR. Think of it as how much water you're allowed to pour into a cup, and a low school building often fills less than half of its cup. The leftover is moved to the redevelopment next door, and in return, private money rebuilds the school. That's how this use of air rights works. The ward gets a new school and an evacuation shelter while keeping its own costs down, and the redevelopment gets to add floor space. A well-made trade, right? But putting a price on the sky is not a simple calculation. Since public assets are involved, I think it matters to explain carefully what goes into that figure. Following the Shibuya 2-chome West district, which we reported on Nov 25, another redevelopment in Shibuya has moved to the construction stage. The target for completion is FY2032.",
-            "briefing": [
-              "Tokyu Land Corporation is taking part as the specified agent and as a participating association member. A specified agent takes over part of the association's work, handling construction and acquiring the extra floor space created for sale. Shimizu Corporation and Tokyu Construction have been reported as the builders.",
-              "Sources differ on the number of floors, with some giving 33 stories above ground and others 34. All of them agree on a height of about 140 m (460 ft).",
-              "According to Tokyo Metropolitan Government documents, the project aims to create a safe and comfortable mixed-use district, through measures such as securing an evacuation shelter by rebuilding the school and providing for stranded commuters. The area lies on the west side of Koen-dori, the street that runs northwest from Shibuya Station."
-            ],
-            "hojosen": [
-              {
-                "title": "How air rights work",
-                "body": "Transferring air rights means moving unused floor area from one site to another. In the restoration of Tokyo Station's Marunouchi building, the floor area above the station was sold to surrounding buildings, and the money went to the restoration work. It is a way to keep low-rise facilities such as historic buildings and schools while sharing money with development around them."
-              },
-              {
-                "title": "What rights conversion is",
-                "body": "A rights conversion plan sets out how landowners' current rights to land and buildings will be swapped for floor space and other rights in the new building. Once it is approved, the project moves on to vacating and demolishing the existing buildings, so it is seen as a major milestone before a redevelopment begins construction."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-29/s2.jpg",
-          "imageCredit": "画像：東急不動産株式会社（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "東急不動産株式会社",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-29-s2",
-          "namesEn": {
-            "シブヤ経済新聞": "Shibuya Keizai Shimbun",
-            "東京都都市整備局（公式）": "Tokyo Metropolitan Government Bureau of Urban Development (official)",
-            "東急不動産株式会社": "Tokyu Fudosan Co., Ltd.",
-            "東急不動産（公式・PR TIMES）": "Tokyu Fudosan (official, PR TIMES press release)"
-          }
-        },
-        {
-          "id": "issue-2026-11-29-s3",
-          "number": 3,
-          "title": "ブリュッセルの旧シトロエンのガレージが美術館「Kanal」に ポンピドゥーと組み28日開館",
-          "summary": "ベルギー・ブリュッセルで、1930年代の自動車ガレージを改修した美術館「Kanal」が11月28日に開館しました。広さは約4万㎡です。",
-          "body": [
-            "ベルギーの首都ブリュッセルで11月28日、近現代美術と建築を扱う新しい美術館「Kanal（カナル）」が開館しました。運河沿いに建つ、自動車メーカーのシトロエンのガレージ兼ショールームだった建物を改修したもので、延べ約4万平方メートルの規模です。英建築メディアのDezeenは「ヨーロッパ最大の美術館開発」と紹介しています。",
-            "改修の設計は、チューリッヒのEM2N、ブリュッセルのnoAarchitecten、ロンドンのSergison Batesの3事務所による「Atelier Kanal」が担当しました。3社は2018年に設計者に選ばれています。かつての車のホールの中に新しい展示室やイベントの場を組み込みつつ、もとのショールームの建築はできるだけ見えるように残しました。",
-            "展示はパリのポンピドゥー・センターと組んでつくられ、開館時には10の展覧会が開かれます。その一つ「A Truly Immense Journey」では、主にポンピドゥー・センターの所蔵品から350点以上の作品が並びます。美術だけでなく、パフォーマンスや音楽、映画、建築なども楽しめる、街の人が集まる場所をめざしています。"
-          ],
-          "commentary": "車のショールームだった建物が、美術館に生まれ変わりました。シトロエンのガレージが建ったのは1930年代です。車を並べ、修理するための建物なので、もともと大きな空間を持っています。実は、こういう建物は美術館にとても向いているんです。大きな作品を運び込めて、壁の位置も展示ごとに変えやすい。体育館を、行事のたびに区切り直して使うのに似ています。今回の改修では、元のショールームの姿をなるべく見せたまま、展示室やイベントの場を中に組み込みました。全部を真っ白な箱に作り替えない、という判断です。日本にも、役目を終えた工場や倉庫はたくさんありますよね。壊して建て直すか、骨組みを生かすか。古い建物の懐の深さを見極めることが、これからの設計の大事な仕事になる。そういう時代なんだと思います。",
-          "briefing": [
-            "ガレージは1933年から1934年にかけてシトロエンのために建てられました。シトロエンが2014年に建物を出たあと、2015年にブリュッセル首都圏地域が買い取り、文化施設への転用が始まりました。",
-            "改修の事業費は約2億3000万ユーロと報じられています。運営費なども含めて、ブリュッセルが3億6000万ユーロを投じたとする報道もあります。",
-            "開館日はポンピドゥー・センターの公式サイトでも11月28日と案内されています。所在地はブリュッセル中心部のサンクトレット広場に面した場所です。"
-          ],
-          "sources": [
-            {
-              "name": "ポンピドゥー・センター（公式）",
-              "url": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou"
-            },
-            {
-              "name": "Dezeen",
-              "url": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal/"
-            },
-            {
-              "name": "designboom",
-              "url": "https://www.designboom.com/architecture/kanal-centre-pompidou-brussels-restored-1930s-citroen-garage-em2n-noaarchitecten-sergison-bates/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "広がるポンピドゥー",
-              "body": "ポンピドゥー・センターは、スペインのマラガや中国の上海などにも連携館を持ち、所蔵品を世界各地で見せる展開を続けています。パリの本館は2025年秋から大規模な改修のため長く休館しており、その間も所蔵品を生かせる場があることは、美術館側にとっても意味を持ちます。"
-            },
-            {
-              "title": "産業遺構を美術館に",
-              "body": "工場や発電所などの産業建築を美術館に変える例は、ロンドンの発電所を改修したテート・モダンなど、ヨーロッパで多く見られます。天井が高く、柱の少ない大空間は、大きな作品や変化する展示に対応しやすいことが理由の一つです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "ポンピドゥー・センター（公式）",
-          "sourceURL": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou",
-          "shoComment": "",
-          "en": {
-            "title": "A former Citroën garage in Brussels opens as the Kanal museum with the Centre Pompidou on Nov 28",
-            "summary": "In Brussels, Belgium, Kanal, a museum in a renovated 1930s car garage, opened on Nov 28. It covers about 40,000 m² (430,000 sq ft).",
-            "body": [
-              "Kanal, a new museum of modern and contemporary art and architecture, opened on Nov 28 in Brussels, the Belgian capital. It occupies a former garage and showroom of the carmaker Citroën beside the canal, and covers about 40,000 m² (430,000 sq ft). The UK architecture outlet Dezeen describes it as Europe's largest museum development.",
-              "The renovation was designed by Atelier Kanal, a team of three firms: EM2N of Zurich, noAarchitecten of Brussels and Sergison Bates of London. The three were selected as the designers in 2018. New exhibition spaces and event areas were built inside the old car halls, while the original showroom architecture was kept visible as much as possible.",
-              "The exhibitions were developed with the Centre Pompidou in Paris, and ten exhibitions open with the museum. One of them, A Truly Immense Journey, brings together more than 350 works, mostly from the Centre Pompidou's collection. The museum aims to be a place where people gather to enjoy not only visual art but also performance, music, film and architecture."
-            ],
-            "commentary": "A building that was once a car showroom has been reborn as a museum. Citroën's garage went up in the 1930s. It was built to line up and repair cars, so it has big spaces to begin with. Here's the thing: buildings like this are actually very well suited to museums. You can bring in large works, and it's easy to move the walls for each exhibition. It's like a school gym that gets divided up differently for every event. In this renovation, exhibition rooms and event spaces were fitted inside while keeping as much of the original showroom in view as possible. It was a decision not to turn everything into a plain white box. Japan, too, has plenty of factories and warehouses that have finished their working lives, right? Tear down and rebuild, or keep the frame? Judging how much an old building can take on will be an important part of design from here on. I think that's the kind of era we're in.",
-            "briefing": [
-              "The garage was built for Citroën in 1933 and 1934. After Citroën moved out in 2014, the Brussels-Capital Region bought it in 2015, and its conversion into a cultural facility began.",
-              "The renovation is reported to cost about €230 million. Another report says Brussels has spent €360 million, including operating costs.",
-              "The Centre Pompidou's official website also gives the opening date as Nov 28. The museum stands on Sainctelette Square in central Brussels."
-            ],
-            "hojosen": [
-              {
-                "title": "The Pompidou's reach",
-                "body": "The Centre Pompidou has partner venues in places such as Malaga in Spain and Shanghai in China, and keeps showing its collection around the world. Its main building in Paris has been closed for a major renovation since fall 2025, so having places where the collection can still be used matters to the museum as well."
-              },
-              {
-                "title": "Industrial sites into museums",
-                "body": "Turning factories, power stations and other industrial buildings into museums is common in Europe, as with London's Tate Modern, a converted power station. One reason is that tall, column-free spaces adapt easily to large works and changing exhibitions."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-29/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-29-s3",
-          "namesEn": {
-            "ポンピドゥー・センター（公式）": "Centre Pompidou (official)"
           }
         }
       ]
