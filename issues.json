@@ -1,6 +1,152 @@
 {
   "issues": [
     {
+      "id": "issue-2026-12-30",
+      "date": "2026-12-30",
+      "weekday": "水",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "07:00",
+      "stories": [
+        {
+          "id": "issue-2026-12-30-s1",
+          "number": 1,
+          "title": "六本木に「BASE LAYER HOTEL」開業 屋上に約100㎡の禅の庭、黒い石と水面",
+          "summary": "六本木駅から徒歩2分に全64室のホテルが12月28日に開業しました。屋上にはアーティストのYOSHIROTTEN氏が手がけた約100㎡の庭があります。",
+          "body": [
+            "ホテル「BASE LAYER HOTEL ROPPONGI」が12月28日、東京・六本木に開業しました。東京メトロ日比谷線の六本木駅から徒歩2分の場所にあり、客室は6タイプ・全64室です。「カルチャーとビジネスが交差するホテル」を掲げるブランドの4拠点目で、東京エリアには初めての進出です。",
+            "いちばんの特徴は屋上です。アーティストでアートディレクターのYOSHIROTTEN氏が手がけたインスタレーション「BLH_WAVE GARDEN」で、約100㎡の空間に黒い石を敷き、その中央に円形の水面を一つだけ設けました。水面に映る光が外側から中心に向かって波紋を描き、Kuniyuki氏が制作したアンビエントの音源が流れます。",
+            "1階には、屋上と同じ世界観でつくった無人のバー「BLH_WAVE BAR」も設けました。屋上の庭と1階のバーは、どちらも宿泊者だけが使えます。ホテルを運営するFHG hotelsとGREENINGが、屋上のアート空間の詳細を共同で発表しました。"
+          ],
+          "commentary": "黒い石を敷き詰めた庭の真ん中に、丸い水面がひとつ。六本木のホテルの屋上に、そんな約100㎡の庭ができました。\nビルの屋上って、ふだんは室外機や水のタンクが並ぶ「裏方」の場所なんです。街からは見えないし、人もほとんど上がりません。\nそこを、泊まる人だけが入れる庭にした。ここが面白いところだと思うんです。\n皆さん、六本木の夜はネオンも車の音もにぎやかですよね。部屋に戻る前に、空の下の静かな場所を一度通る。玄関で靴を脱ぐように、街の空気をそこで脱いでから眠るわけです。\n建築士として見ると、水面がよく効いています。水は空や光を映すので、狭い場所でも目線が下へ抜けていく。約100㎡は、学校の教室1つ半くらい。決して広くはありませんが、石と水だけに絞ることで、広さ以上の静けさをつくろうとしているように見えます。\n庭が開いているのは、夕方5時から夜12時までです。",
+          "briefing": [
+            "屋上の庭を使えるのは17時から24時までです。1階の無人バーは24時間使えるとされています。",
+            "屋上の庭は、にぎやかな街から戻ってきた宿泊者の気分をリセットする場所として構想されました。「禅」をテーマにした、瞑想のためのアート空間と紹介されています。",
+            "施設名の表記は、発表や媒体によって「BLH_WAVE GARDEN」「BLH _ WAVE GARDEN」と揺れがあります。"
+          ],
+          "sources": [
+            {
+              "name": "PR TIMES（公式）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000181.000074146.html"
+            },
+            {
+              "name": "AXIS",
+              "url": "https://www.axismag.jp/posts/2026/12/735458.html"
+            },
+            {
+              "name": "MICE TIMES ONLINE",
+              "url": "https://micetimes.jp/base-layer-hotel-roppongi/"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "屋上という余白",
+              "body": "都心の敷地は狭く、建物の中で外の空気に直接触れられる場所は限られます。屋上は数少ない「空に開いた床」で、ここを設備置き場にするか人の居場所にするかで、建物の性格が大きく変わります。"
+            },
+            {
+              "title": "石で水を描く庭",
+              "body": "日本には、石や砂だけで水の流れを表す枯山水という庭の形式があります。今回の屋上は、黒い石の中に本物の水面を一つだけ置く構成で、石と水の組み合わせ方に「禅の庭」をいまの素材で読み替えた工夫が見られます。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "PR TIMES（公式）",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000181.000074146.html",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-30-s2",
+          "number": 2,
+          "title": "丹下健三の「船の体育館」、耐震性を第三者が鑑定へ 解体設計めぐり住民監査請求も",
+          "summary": "香川県の旧県立体育館の解体をめぐる裁判で、地裁が耐震性の鑑定を民間企業に託しました。同じ日、解体設計の不備を問う監査請求も出ました。",
+          "body": [
+            "丹下健三氏が設計し、1964年に建てられた高松市の旧香川県立体育館（通称「船の体育館」）をめぐって、12月25日に2つの動きがありました。解体費の支出差し止めを求める住民訴訟で、高松地裁は争点の耐震性について、東京の技術コンサルティング会社・構造計画研究所に鑑定を嘱託する決定をしました。期限は2027年2月10日です。",
+            "鑑定するのは、現地調査が終わった2026年10月13日時点で、建物に耐震性能があるかどうかとその程度です。現地調査のデータに加え、1998年と2012年の耐震診断の報告書や構造計算書などをもとに判断します。県は9月15日から1カ月、地裁の要請を受けて解体工事を止め、その間に原告側の費用負担でコンクリートの強さや地盤の調査が行われていました。",
+            "同じ25日、市民オンブズ香川が住民監査請求を出しました。県が2023年8月に高松市の建築事務所と約4500万円で結んだ解体設計の業務に不備があり、工事中に想定外のアスベストが相次いで見つかるなどして県に損害が出ていると主張し、事務所に損害賠償を求めるよう知事に勧告することを求めています。解体工事は2026年4月に始まり、当初は2027年9月までに終える予定でしたが、工期は延びる見通しです。"
+          ],
+          "commentary": "船の形をした大屋根の体育館。その耐震性について、利害のない第三者が答えを出す期限が決まりました。2027年2月10日です。\n12月28日号でお伝えした西日本総合展示場と同じく、この建物も屋根をつる構造です。ふつうの四角いコンクリートの建物とは、力の流れ方がまるで違います。\n耐震診断は、建物の健康診断のようなものなんです。ただ、人の健康診断でも子どもと大人では見るべき数値が違いますよね。建物も、形によって当てはめるものさしが変わります。\n県は過去の診断をもとに「倒壊の危険がある」と判断してきました。一方で原告側の建築家らは、そのものさしが、つり屋根という特殊な形には合わないと主張しています。今回の鑑定は、そのものさしを第三者に当て直してもらう場なんです。\n同じ日に出た監査請求は、解体の設計そのものを問うものでした。工事を始めてからアスベストが見つかり、工期は延びる見通しです。壊すにしても残すにしても、古い建物は開けてみないと分からないことが多い。そこが難しいところです。\n名建築を残すか壊すか。皆さん、その判断の材料は、誰がどこまで集めてから決めるべきなんでしょうね。",
+          "briefing": [
+            "県は2012年の耐震診断をもとに、倒壊の危険があるとして解体を進めてきました。原告側の再生委員会は、少なくとも鑑定結果を確かめるまでは建物本体の解体に着手しないよう県に強く求めるコメントを出しています。",
+            "原告側は2025年7月に、民間の資金で建物を再生する案を示しています。そのうえで、県が十分に検討しないまま解体費を支出するのは違法だとして、差し止めを求めています。",
+            "住民監査請求は、自治体のお金の使い方や財産の管理が適切かどうかを、住民が監査委員に調べるよう求める制度です。今回の請求について、監査委員の判断はまだ出ていません。"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97707"
+            },
+            {
+              "name": "KSB瀬戸内海放送",
+              "url": "https://news.ksb.co.jp/article/17165067"
+            },
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/517094"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "1964年の丹下建築",
+              "body": "1964年は東京オリンピックの年で、丹下健三氏は同じ年に国立代々木競技場も完成させています。旧香川県立体育館は、船の形をした大きな屋根で知られる同時期の作品で、日本のモダニズム建築を代表する建物の一つとされてきました。"
+            },
+            {
+              "title": "監査請求と住民訴訟",
+              "body": "自治体の支出の差し止めなどを裁判で求める住民訴訟は、先に住民監査請求を経ることが前提になっています。今回の体育館では、解体をめぐって監査請求と住民訴訟が何段階も重なっており、建物の行方は鑑定と監査の結果の両方に左右される状況です。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "NHK",
+          "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97707",
+          "shoComment": ""
+        },
+        {
+          "id": "issue-2026-12-30-s3",
+          "number": 3,
+          "title": "続報：万博跡地の記念公園、大屋根リング200mを展望台に 平屋3000㎡の記念館も",
+          "summary": "大阪府と市が、万博跡地につくる「夢洲記念公園」の素案を示しました。大屋根リングの約200mを登れる展望台にし、リング沿いに記念館を建てます。",
+          "body": [
+            "大阪府と大阪市は12月23日の副首都推進本部会議で、大阪・関西万博の跡地に整備する「夢洲記念公園」の素案を示しました。9月29日号でお伝えした基本計画づくりが進み、施設の規模や配置、整備の進め方が初めて具体的な形になったものです。全体の計画面積は約2.9ヘクタールです。",
+            "万博のシンボルだった木造の大屋根リングは、北東部の約200mを残し、人が登れる展望台に改修します。そのリングに沿って、平屋で約3000㎡の記念館を建て、屋上を広場にします。記念館では、万博の記録や最先端の技術を展示・発信する構想です。公園には園路や広場、休憩の施設なども整えます。",
+            "寄付金を使って、公式キャラクター「ミャクミャク」の巨大な像を置く方針も示されました。府と市は2027年春ごろに基本計画案をまとめ、概算の事業費と財源を明らかにします。2028年度から実施設計と整備に進む予定です。"
+          ],
+          "commentary": "皆さんの中にも、あのリングの上を歩いた人は多いと思います。その一部、約200mが展望台として残ることになりました。\n動画でも話したんですが、大屋根リングは半年だけ使う「仮設建築物」として建てられたんです。だから、大きな木造の建物に本来かかる厳しい防火のルールの一部が免除されていました。木の骨組みがむき出しのまま見えていたのは、そのおかげでもあります。\nずっと残すとなると、話が変わります。お祭りの屋台をそのまま常設のお店にはできないのと同じで、ルールに合わせた見直しが必要になる。リングを建物ではなく、展望台のような「工作物」として扱う方法も議論されてきました。どう扱うかは、これからの設計で詰めていくことになります。\n記念館を平屋にして、屋上を広場にする案も面白いですよね。リングより高くならず、横に寄り添う形です。\n1970年の万博からは、太陽の塔が残りました。お金の話はこれからですが、このリングも、50年後に語り継がれるシンボルになっていってほしいと思います。",
+          "briefing": [
+            "記念公園は夢洲第2期区域のうち「記念公園ゾーン」の計画で、跡地の大半は民間の開発に充てられます。周辺の約42ヘクタールについては事業者の公募が進んでおり、2027年2月に決まる予定です。",
+            "基本計画づくりは、電通・電通ライブ・日建設計の共同企業体が大阪市から受託して進めています（9月29日号でお伝えしました）。今回の素案はその途中段階で、報道では「素案」「計画案」と呼び方が分かれています。",
+            "夢洲の隣の第1期区域では統合型リゾート（IR）の建設が進んでおり、2030年秋ごろの開業が計画されています。"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUF233KY0T21C26A2000000/"
+            },
+            {
+              "name": "日刊建設工業新聞",
+              "url": "https://www.decn.co.jp/?p=192927"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2167809.html"
+            }
+          ],
+          "hojosen": [
+            {
+              "title": "太陽の塔という前例",
+              "body": "1970年の大阪万博では、ほとんどのパビリオンが会期後に取り壊されるなか、岡本太郎の「太陽の塔」が残され、いまも万博記念公園のシンボルになっています。万博の建物を何か一つ残すという判断は、半世紀あとの街の記憶を左右します。"
+            },
+            {
+              "title": "仮設から常設へ",
+              "body": "会期中だけ使う仮設建築物は、建築基準法の一部の規定が緩められる代わりに、使える期間が限られます。会期後も残すには、防火や構造の基準に合わせた改修や、建物とは別の扱いにする整理が必要になり、ここに費用と手間がかかります。"
+            }
+          ],
+          "reliability": "高",
+          "sourceName": "日本経済新聞",
+          "sourceURL": "https://www.nikkei.com/article/DGXZQOUF233KY0T21C26A2000000/",
+          "shoComment": ""
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-29",
       "date": "2026-12-29",
       "weekday": "火",
@@ -7116,263 +7262,6 @@
           "imageKind": "press",
           "imageSource": "株式会社Moat Experience",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-01-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-11-30",
-      "date": "2026-11-30",
-      "weekday": "月",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-11-30-s1",
-          "number": 1,
-          "title": "福島駅前の空きビル、イオンモールが借り上げて再生 「ふくしまひらいビル」27日開業",
-          "summary": "福島市本町で2022年から空きビルだった「本町ひらいビル」が、耐震工事などを経て、11月27日に「ふくしまひらいビル」として開業しました。",
-          "body": [
-            "福島市本町の「本町ひらいビル」が、改修を終えて11月27日、「ふくしまひらいビル」として新たに開業しました。福島駅の近くに建つこのビルは、1・2階に入っていた飲食店が閉店し、2022年から空きビルになっていました。ビルを所有するのは地元の家庭金物卸売会社「ひらい」です。",
-            "再生を担ったのはイオンモールです。郊外の大型ショッピングモールで知られる同社がビルを借り上げ、耐震工事などの改修を進めてきました。福島市も、中心市街地のにぎわいづくりにつながるとして、改修費用を支援しています。",
-            "館内には、福島の地酒や郷土料理を楽しめる飲食店、うどん店「庵ど」の新業態、美容・健康系の店舗などが入り、地域の魅力を発信するコミュニティスペースも設けられました。開業から50年以上がたつビルを、まちなかの新しい拠点として使い直す試みです。"
-          ],
-          "commentary": "開業日は11月27日、金曜日でした。福島駅の近くで、2022年から空いていたビルに、もう一度明かりがともりました。駅前に、明かりの消えたビルがぽつんと残っている光景、地方の街でよく見かけますよね。今回おもしろいのは、イオンモールが「建てる側」ではなく「借りる側」に回ったことなんです。郊外に大きなモールを建ててきた会社が、駅前の古いビルを1棟借りて、直して、お店を集める。家に例えるなら、新しい家を建てずに、空いている実家を手入れして人に貸すような話です。50年以上前に建ったビルは、1981年の新しい耐震基準より前の生まれです。だから使い直すときの最初の壁は、内装のおしゃれさより先に、地震への備えなんです。ここを越えられれば、柱や梁はまだまだ働けます。空きビルが再び開くまでに、およそ4年かかりました。",
-          "briefing": [
-            "建物の所有者は家庭金物卸売業の「ひらい」です。イオンモールが建物を借り上げて改修と運営を担い、福島市が改修費用を支援する形で、民間と行政が協力しました。",
-            "空きビルになったきっかけは、1階と2階に入っていた飲食店の閉店でした。2022年以降、テナントが入らない状態が続いていました。",
-            "入居するのは、地酒や郷土料理の飲食店、うどんを中心とした「庵ど」の新業態、美容サロンなどの美容・健康系の店舗です。あわせて、地域の情報を発信するコミュニティスペースが設けられました。"
-          ],
-          "sources": [
-            {
-              "name": "イオンモール（公式）",
-              "url": "https://kyodonewsprwire.jp/release/202611119913"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82684"
-            },
-            {
-              "name": "福島民報",
-              "url": "https://www.minpo.jp/news/moredetail/20260227130617"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "モールが街なかへ",
-              "body": "イオンモールは、郊外の広い敷地に大型の商業施設を建てて運営する会社として知られています。そうした会社が、駅前の中規模なビル1棟を借りて再生するのは珍しい動きです。福島駅周辺では2020年に百貨店の中合福島店が閉店しており、中心市街地のにぎわいをどう保つかが課題になってきました。"
-            },
-            {
-              "title": "古いビルと耐震",
-              "body": "1981年6月に建築基準法の耐震基準が大きく改められ、それより前に建った建物は「旧耐震」と呼ばれます。旧耐震のビルを新しい用途で使い直すには、耐震診断と補強が欠かせず、その費用が再生をためらわせる理由になりがちです。今回のように行政が改修費を支援する仕組みは、その壁を下げる手段の一つです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "イオンモール（公式）",
-          "sourceURL": "https://kyodonewsprwire.jp/release/202611119913",
-          "shoComment": "",
-          "en": {
-            "title": "Mall developer Aeon Mall revives an empty building near Fukushima Station as the Fukushima Hirai Building",
-            "summary": "The Honmachi Hirai Building in central Fukushima, empty since 2022, reopened on Nov 27 as the Fukushima Hirai Building after seismic work and other renovations led by Aeon Mall.",
-            "body": [
-              "The Honmachi Hirai Building in the Honmachi area of Fukushima, the capital of Fukushima Prefecture in northeastern Japan, reopened on Nov 27 as the Fukushima Hirai Building after a renovation. The building stands near Fukushima Station. It had been empty since 2022, when the restaurants on its first and second floors closed. It is owned by Hirai, a local wholesaler of household hardware.",
-              "The revival was led by Aeon Mall, a company known for large suburban shopping malls. It leased the building and carried out renovations including seismic work. The city of Fukushima also supported the renovation costs, seeing the project as a way to bring life back to the city center.",
-              "Tenants include a restaurant serving local sake and regional dishes, a new concept from the udon noodle shop Ando, and beauty and wellness businesses. There is also a community space for sharing what the area has to offer. The project puts a building more than 50 years old back to use as a new hub in the center of town."
-            ],
-            "commentary": "It opened on Nov 27, a Friday. Near Fukushima Station, a building that had been empty since 2022 has its lights on again. In regional towns in Japan, you often see a dark, empty building left standing alone near the station, right? What I find interesting here is that Aeon Mall took the role of the tenant, not the builder. A company that has built big malls in the suburbs leased one old building by the station, fixed it up and brought in shops. Think of it like not building a new house, but fixing up your family's empty home and renting it out. A building put up more than 50 years ago dates from before the 1981 seismic code, the line that separates older and newer buildings in Japan. So when you reuse it, the first hurdle is earthquake safety, before any stylish interior. Clear that, and the columns and beams still have plenty of work left in them. It took about four years for this empty building to open again.",
-            "briefing": [
-              "The building is owned by Hirai, a household hardware wholesaler. Aeon Mall leased the building and took charge of the renovation and operations, while the city of Fukushima supported the renovation costs, a partnership between the private sector and local government.",
-              "The building became empty when the restaurants on its first and second floors closed. From 2022 on, no tenants moved in.",
-              "Tenants are a restaurant serving local sake and regional dishes, a new concept from Ando centered on udon noodles, and beauty and wellness businesses such as a beauty salon. A community space for sharing local information was also added."
-            ],
-            "hojosen": [
-              {
-                "title": "A mall developer goes downtown",
-                "body": "Aeon Mall is known for building and running large shopping centers on wide suburban sites. It is unusual for such a company to lease and revive a single mid-sized building by a station. Around Fukushima Station, the Nakago Fukushima department store closed in 2020, and keeping the city center lively has been a challenge."
-              },
-              {
-                "title": "Old buildings and seismic safety",
-                "body": "Japan's seismic code under the Building Standards Act was overhauled in June 1981, and buildings from before then are called \"old seismic code\" buildings. Reusing such a building for a new purpose requires a seismic assessment and retrofit, and that cost often holds owners back from reviving them. Local government support for renovation costs, as in this case, is one way to lower that barrier."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-30/s1.jpg",
-          "imageCredit": "画像：イオンモール（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "イオンモール",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-30-s1",
-          "namesEn": {
-            "イオンモール": "AEON Mall",
-            "イオンモール（公式）": "AEON Mall (official)",
-            "福島民報": "Fukushima Mimpo"
-          }
-        },
-        {
-          "id": "issue-2026-11-30-s2",
-          "number": 2,
-          "title": "隈研吾氏監修案を白紙にした北海道八雲町、新庁舎の素案を説明 延べ4700㎡に縮小",
-          "summary": "資材高騰で隈研吾氏監修の新庁舎計画を白紙にした北海道八雲町が、延べ床面積を約4700平方メートルに縮小した素案を町民に説明しています。",
-          "body": [
-            "北海道八雲町は、新しい役場庁舎の設計素案をまとめ、11月24日から町内で町民説明会を開いています。素案では、延べ床面積をおよそ4700平方メートルとし、2階建て以下の低い建物にする方向です。これまでの計画よりも規模を小さくしました。",
-            "もとの計画は、建築家の隈研吾氏がデザインを監修し、二本柳慶一建築研究所と隈研吾建築都市設計事務所の共同体が設計した、延べ床面積約6150平方メートルの庁舎でした。しかし資材価格の高騰などで建設費が約9億円増える見込みとなり、2度の入札はどちらも応札する業者がなく不調に終わりました。町は設計を白紙に戻し、設計費などに使った約1億9000万円が無駄になったとして、町民から批判の声も上がりました。",
-            "町は説明会での意見を踏まえて、2027年2月に基本設計案を固め、その後パブリックコメントを行う予定です。"
-          ],
-          "commentary": "6150平方メートルから、4700平方メートルへ。八雲町の新しい庁舎は、床の広さを4分の1近く削ることになりました。役場って、住民票を取りに行ったり、子どもの手続きをしたり、町の人がいちばんよく通う公共建築ですよね。白紙になった理由は、設計のデザインよりも、お金の事情なんです。建設費は約9億円増える見込みになり、2度の入札で手を挙げる建設会社が一社も現れませんでした。洋服でいえば、仕立てる前に生地代が3割上がり、引き受けてくれる仕立て屋も見つからない状態です。こうなると、設計を作り直すしかありません。規模を削れば、何かを手放すことになります。窓口の広さなのか、待合のゆとりなのか、会議室の数なのか。そして削った分は、これから何十年も町の人の使い勝手に響きます。限られた予算の中で、残すものと削るものを決めるのは誰なんでしょうね。",
-          "briefing": [
-            "白紙になったもとの計画では、建設費をおよそ33億円と見込んでいました。資材高騰の影響で、そのままでは約9億円の増額が避けられない見通しでした。",
-            "設計を白紙に戻す決定について、隈研吾氏の事務所は疑問を呈するコメントを出したと報じられています。",
-            "町民説明会は11月24日から町内の複数の会場で開かれています。町は説明会のあと、2027年2月をめどに基本設計案をまとめる方針です。"
-          ],
-          "sources": [
-            {
-              "name": "北海道ニュースUHB",
-              "url": "https://www.uhb.jp/news/single.html?id=63576"
-            },
-            {
-              "name": "HTB北海道ニュース",
-              "url": "https://www.htb.co.jp/news/archives_40650.html"
-            },
-            {
-              "name": "北海道建設新聞",
-              "url": "https://e-kensin.net/n/n4656a994b6ff?gs=7849e0985e670b762a9a7cdc55fbb7f8"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "各地の入札不調",
-              "body": "資材と人件費の上昇で、公共建築の入札に建設会社が手を挙げない「入札不調」や、事業費の見直しが各地で起きています。11月10日号でお伝えした富山県高岡市の庁舎整備では、全面新築の256億円から耐震補強の36億円まで、7つの案が議会に示されました。計画を立てた時点の値段で、完成まで建てきれるとは限らない時代になっています。"
-            },
-            {
-              "title": "設計費は戻らない",
-              "body": "公共建築では、設計を設計事務所に、工事を建設会社に、別々に発注するのが一般的です。設計が終わってから工事の入札が不調になると、それまでの設計費は支払われたまま、計画だけがやり直しになります。設計の段階で工事費の見通しをどこまで確かめておくかが、発注する自治体にとって重い課題になっています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "北海道ニュースUHB",
-          "sourceURL": "https://www.uhb.jp/news/single.html?id=63576",
-          "shoComment": "",
-          "en": {
-            "title": "Yakumo, a Hokkaido town that scrapped a Kengo Kuma-supervised town hall, presents a plan cut to 4,700 m² (51,000 sq ft)",
-            "summary": "The town of Yakumo in Hokkaido, which scrapped its Kengo Kuma-supervised town hall plan after material costs soared, is presenting residents with a new draft that cuts the floor area to about 4,700 m² (51,000 sq ft).",
-            "body": [
-              "The town of Yakumo in Hokkaido, Japan's northernmost main island, has drawn up a draft design for its new town hall and has been holding briefings for residents across the town since Nov 24. The draft sets the total floor area at about 4,700 m² (51,000 sq ft), in a low building of no more than two stories. It is smaller than the previous plan.",
-              "The original plan was a town hall of about 6,150 m² (66,000 sq ft), with design supervision by architect Kengo Kuma and designed by a joint venture of Nihonyanagi Keiichi Architects and Kengo Kuma and Associates. But soaring material prices and other factors meant construction costs were expected to rise by about ¥900 million, and two rounds of bidding both failed because no contractor bid. The town scrapped the design, and residents criticized the town because about ¥190 million spent on design fees and other costs had gone to waste.",
-              "After hearing residents' views at the briefings, the town plans to finalize a basic design in February 2027 and then invite public comment."
-            ],
-            "commentary": "From 6,150 m² (66,000 sq ft) to 4,700 m² (51,000 sq ft). Yakumo's new town hall will lose nearly a quarter of its floor area. A town hall is the public building people use most, to get a residence certificate or handle paperwork for their kids, right? The reason the plan was scrapped is money, more than the design. Construction costs were expected to rise by about ¥900 million, and in two rounds of bidding not a single contractor stepped forward. In clothing terms, it's like the fabric price going up 30% before the suit is even cut, and no tailor willing to take the job. At that point, the only option is to redo the design. Cutting the size means giving something up. Is it the size of the service counters, the room in the waiting area, or the number of meeting rooms? Whatever is cut will affect how residents use the building for decades. Within a limited budget, who gets to decide what stays and what goes?",
-            "briefing": [
-              "The scrapped original plan estimated construction costs at about ¥3.3 billion. With material prices soaring, an increase of about ¥900 million was unavoidable if the plan went ahead as it was.",
-              "Kengo Kuma's office reportedly issued a comment questioning the decision to scrap the design.",
-              "The resident briefings have been held at several venues in the town since Nov 24. After them, the town aims to put together a basic design by around February 2027."
-            ],
-            "hojosen": [
-              {
-                "title": "Failed bids across Japan",
-                "body": "With materials and labor getting more expensive, failed tenders, where no contractor bids on a public building, and reviews of project budgets are happening across Japan. In Takaoka, Toyama Prefecture, which we reported on Nov 10, seven options for the city hall were presented to the council, ranging from a full rebuild at ¥25.6 billion to a seismic retrofit at ¥3.6 billion. It is no longer certain that a building can be finished at the price set when it was planned."
-              },
-              {
-                "title": "Design fees don't come back",
-                "body": "For public buildings in Japan, it is common to hire the architect for the design and the contractor for construction separately. If the construction tender fails after the design is done, the design fees have already been paid, and only the plan goes back to square one. How far to check the construction cost outlook at the design stage has become a heavy issue for the local governments that commission buildings."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-30/s2.jpg",
-          "imageCredit": "写真：Ozizo／Public domain（Commons・切り抜き）",
-          "imageCreditEn": "Photo: Ozizo / Public domain (Wikimedia Commons, cropped)",
-          "imageCaption": "現在の八雲町役場（2010年撮影）",
-          "imageKind": "commons",
-          "imageSource": "Ozizo",
-          "imagePage": "https://commons.wikimedia.org/wiki/File:Yakumo_Town_Hall.jpg",
-          "imageLicense": "Public domain",
-          "imageLicenseURL": "",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-30-s2",
-          "namesEn": {
-            "HTB北海道ニュース": "HTB Hokkaido News (unofficial)",
-            "北海道ニュースUHB": "Hokkaido News UHB (unofficial)",
-            "北海道建設新聞": "Hokkaido Kensetsu Shimbun (official)"
-          }
-        },
-        {
-          "id": "issue-2026-11-30-s3",
-          "number": 3,
-          "title": "データセンターの建設費、東京が4年連続で世界一 大阪も2位、英コンサル調べ",
-          "summary": "英国のターナー＆タウンゼントが、データセンター建設コストの世界比較を発表しました。東京が4年連続で最も高く、大阪も2位に入りました。",
-          "body": [
-            "英国の建設コンサルタント会社ターナー＆タウンゼントは、世界のデータセンターの建設費を比べた「データセンター建設コスト指数」の2026〜27年版を発表しました。世界62の市場で進む500件あまりのプロジェクトをもとに、施設の電力容量1ワットあたりの平均建設費を米ドルで算出したものです。",
-            "東京は1ワットあたり18.28ドルで、4年連続の世界1位でした。前年版の15.20ドルから約2割上がっています。大阪は17.15ドルで2位に入りました。3位はチューリッヒ、4位はシンガポールでした。",
-            "コストを押し上げている理由として、AI向けの計算需要の拡大による施設の大型化に加え、資材費と労務費の上昇、電力と用地の確保の難しさ、熟練した労働者の不足が挙げられています。一方で、コストが高くても日本が選ばれる理由として、事業の確実性や安定性が指摘されています。"
-          ],
-          "commentary": "消費電力1000ワットの電気ケトルを思い浮かべてみてください。それと同じだけの電気を使う計算機を置く場所を東京でつくると、建物代だけで約1万8000ドルかかる計算なんです。1ワットあたり18.28ドル。4年連続で、世界で一番高い値段です。スマホでAIに質問するたび、どこかの建物で機械が熱を出しているんですよね。データセンターは、建物というより巨大な電気と冷房の機械です。お金の多くは、電気の設備と、熱を逃がす空調に使われます。ここで大事なのは、その設備を組み立てる電気や空調の職人さんが、オフィスビルや病院、マンションの現場と同じ人たちだということです。データセンターの現場が増えるほど、ほかの現場から職人さんが引っ張られます。巡り巡って、身近な建物の工期や値段にも響いてくるんです。AIの話は、もう建築の現場の話でもあるんだと思います。",
-          "briefing": [
-            "順位の3位はチューリッヒで1ワットあたり15.93ドル、4位はシンガポールで15.39ドルでした。上位2つを日本の都市が占めています。",
-            "大阪は前年版の4位から2位に順位を上げました。前年版で初めて世界のトップ5に入っており、2年続けて順位を上げた形です。",
-            "東京の首位は、これで4年連続です。前年版の1ワットあたり15.20ドルから約2割上がり、コストの上昇が続いています。"
-          ],
-          "sources": [
-            {
-              "name": "ターナー＆タウンゼント（公式）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000005.000162683.html"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189885"
-            },
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/web-kan/1315061"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "設備職人の取り合い",
-              "body": "データセンターは、建物の費用の大きな部分を電気設備と空調設備が占めます。これらを担う設備の技能者は、オフィスや病院、工場の現場でも欠かせない存在です。大型のデータセンターや半導体工場の計画が重なる地域では、同じ職人を複数の現場が奪い合う形になり、ほかの建物の工期や工事費にも影響が出やすくなります。"
-            },
-            {
-              "title": "国も人材対策へ",
-              "body": "11月9日号でお伝えしたとおり、政府はAI・半導体工場などの建設を支えるため、建設人材の不足に省庁横断のタスクフォースで取り組む方針を示しています。データセンターの建設費の高さは、建設の担い手不足が数字に表れた一つの例ともいえます。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "ターナー＆タウンゼント（公式）",
-          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000005.000162683.html",
-          "shoComment": "",
-          "en": {
-            "title": "Tokyo is the world's most expensive place to build a data center for the fourth year running, with Osaka second",
-            "summary": "British consultancy Turner & Townsend has released its global comparison of data center construction costs. Tokyo ranked as the most expensive for the fourth straight year, and Osaka came in second.",
-            "body": [
-              "Turner & Townsend, a British construction consultancy, has released the 2026-27 edition of its Data Centre Cost Index, which compares data center construction costs around the world. Based on more than 500 projects in 62 markets, it calculates the average construction cost per watt of a facility's power capacity, in US dollars.",
-              "Tokyo came in at $18.28 per watt, ranking first in the world for the fourth year in a row. That is up about 20% from $15.20 in the previous edition. Osaka was second at $17.15. Zurich was third and Singapore fourth.",
-              "The reasons cited for rising costs include larger facilities driven by growing demand for AI computing, higher material and labor costs, the difficulty of securing power and land, and a shortage of skilled workers. At the same time, the certainty and stability of projects are cited as reasons Japan is chosen despite the high cost."
-            ],
-            "commentary": "Picture an electric kettle that draws 1,000 watts. Build a space in Tokyo for computers that use that same amount of power, and the building alone works out to about $18,000. That's $18.28 per watt, the highest price in the world for four years running. Every time you ask an AI something on your phone, a machine somewhere in a building is giving off heat, right? A data center is less a building than a giant electrical and cooling machine. Much of the money goes into electrical equipment and the air conditioning that carries heat away. Here's the key point. The electricians and HVAC workers who install that equipment are the same people working on office buildings, hospitals and condo projects. The more data center sites there are, the more those workers get pulled away from other sites. In the end, that affects the schedules and prices of the buildings around us. I think the AI story has become a story about construction sites too.",
-            "briefing": [
-              "Third place went to Zurich at $15.93 per watt, and fourth to Singapore at $15.39. Japanese cities took the top two spots.",
-              "Osaka rose from fourth in the previous edition to second. It had entered the world's top five for the first time in the previous edition, so it has moved up two years in a row.",
-              "This makes four straight years at the top for Tokyo. Its cost rose about 20% from $15.20 per watt in the previous edition, and costs are still climbing."
-            ],
-            "hojosen": [
-              {
-                "title": "Competing for building services trades",
-                "body": "In a data center, electrical and mechanical systems make up a large share of the building cost. The skilled workers who install them are also essential on office, hospital and factory sites. In areas where large data center or semiconductor plant projects overlap, multiple sites end up competing for the same workers, which can easily affect the schedules and costs of other buildings."
-              },
-              {
-                "title": "The government steps in on labor",
-                "body": "As we reported on Nov 9, the Japanese government plans to tackle the construction labor shortage with a cross-ministry task force to support construction of AI and semiconductor facilities. The high cost of building data centers can be seen as one example of the construction workforce shortage showing up in the numbers."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-11-30/s3.jpg",
-          "imageCredit": "画像：ターナー&タウンゼント株式会社（プレスリリース）",
-          "imageKind": "press",
-          "imageSource": "ターナー&タウンゼント株式会社",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-11-30-s3",
-          "namesEn": {
-            "ターナー&タウンゼント株式会社": "Turner & Townsend K.K.",
-            "ターナー＆タウンゼント（公式）": "Turner & Townsend (official)",
-            "建設通信新聞": "Kensetsu Tsushin Shimbun",
-            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun"
-          }
         }
       ]
     }
