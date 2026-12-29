@@ -52,7 +52,32 @@
           "reliability": "高",
           "sourceName": "PR TIMES（公式）",
           "sourceURL": "https://prtimes.jp/main/html/rd/p/000000181.000074146.html",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "BASE LAYER HOTEL opens in Tokyo's Roppongi with a rooftop Zen garden of black stones and water",
+            "summary": "A 64-room hotel opened on Dec 28 a two-minute walk from Roppongi Station in central Tokyo. Its rooftop holds a garden of about 100 m² (1,100 sq ft) by the artist YOSHIROTTEN.",
+            "body": [
+              "BASE LAYER HOTEL ROPPONGI opened on Dec 28 in Roppongi, a nightlife and art district in central Tokyo. It sits a two-minute walk from Roppongi Station on the Tokyo Metro Hibiya Line and has 64 rooms in six types. It is the fourth location of a brand that bills itself as \"a hotel where culture and business meet,\" and its first in the Tokyo area.",
+              "The main feature is the roof. Artist and art director YOSHIROTTEN created an installation there called \"BLH_WAVE GARDEN.\" The space of about 100 m² (1,100 sq ft) is covered in black stones, with a single circular pool of water at its center. Light reflected on the water forms ripples that move from the outer edge toward the middle, while an ambient soundtrack made by Kuniyuki plays.",
+              "On the first floor there is also an unstaffed bar, \"BLH_WAVE BAR,\" designed in the same spirit as the roof. Both the rooftop garden and the first-floor bar are for hotel guests only. FHG hotels, which runs the hotel, and GREENING jointly announced the details of the rooftop art space."
+            ],
+            "commentary": "A single round pool of water in the middle of a garden of black stones. That's what now sits on the roof of a hotel in Roppongi, in a space of about 100 m² (1,100 sq ft).\nOn most buildings, the roof is a backstage area, full of air-conditioning units and water tanks. You can't see it from the street, and hardly anyone goes up there.\nHere, it became a garden only guests can enter. I think that's the interesting part.\nRoppongi at night is loud with neon and traffic, right? Before going back to your room, you pass once through a quiet place under the sky. It's like taking off your shoes at the entrance of a Japanese home: you leave the city's air there before you go to sleep.\nAs an architect, I think the water does a lot of work. Water reflects the sky and light, so even in a tight space, your eye can travel downward. About 100 m² (1,100 sq ft) is roughly one and a half school classrooms. It isn't large, but by narrowing things down to stone and water, it seems to be aiming for a calm that feels bigger than the space itself.\nThe garden is open from 5 p.m. to midnight.",
+            "briefing": [
+              "The rooftop garden is open from 17:00 to 24:00. The first-floor unstaffed bar is said to be open 24 hours a day.",
+              "The rooftop garden was conceived as a place where guests returning from the busy streets can reset their mood. With Zen as its theme, it is described as an art space for meditation.",
+              "The installation's name appears in slightly different forms depending on the announcement or outlet, such as \"BLH_WAVE GARDEN\" and \"BLH _ WAVE GARDEN.\""
+            ],
+            "hojosen": [
+              {
+                "title": "The roof as open space",
+                "body": "Sites in central Tokyo are tight, and there are few places inside a building where you can step straight into the open air. The roof is one of the rare floors open to the sky, and whether it holds equipment or people changes the character of a building a great deal."
+              },
+              {
+                "title": "A garden that draws water with stone",
+                "body": "Japan has a garden style called karesansui, or dry landscape garden, which uses only stones and sand to suggest flowing water. This rooftop places one real pool of water among black stones, a way of reworking the idea of a Zen garden with present-day materials."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-30-s2",
@@ -97,7 +122,32 @@
           "reliability": "高",
           "sourceName": "NHK",
           "sourceURL": "https://news.web.nhk/newsweb/na/nd-20261225de97707",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Court orders independent seismic review of Kenzo Tange's \"Ship Gymnasium\" in Kagawa, as residents seek audit",
+            "summary": "In a lawsuit over demolishing the former Kagawa Prefectural Gymnasium, a court asked a private firm to assess its earthquake resistance. The same day, residents filed an audit request over flaws in the demolition design.",
+            "body": [
+              "Two developments came on Dec 25 over the former Kagawa Prefectural Gymnasium in Takamatsu, the capital of Kagawa Prefecture on the island of Shikoku. Designed by Kenzo Tange and built in 1964, it is known as the \"Ship Gymnasium.\" In a residents' lawsuit seeking to stop the prefecture from paying for its demolition, the Takamatsu District Court decided to commission Kozo Keikaku Engineering, a Tokyo technical consulting firm, to assess the building's earthquake resistance, the central issue in the case. The deadline is Feb 10, 2027.",
+              "The firm will assess whether, and to what degree, the building had seismic performance as of Oct 13, 2026, when on-site surveys ended. It will base its judgment on the survey data, along with seismic evaluation reports from 1998 and 2012 and structural calculations. At the court's request, the prefecture halted demolition for one month from Sept 15, and during that time, surveys of the concrete's strength and the ground were carried out at the plaintiffs' expense.",
+              "Also on Dec 25, the citizens' group Shimin Ombuds Kagawa filed a residents' audit request. It claims that the demolition design work, which the prefecture contracted to an architecture firm in Takamatsu in August 2023 for about ¥45 million, was flawed, and that the prefecture has suffered losses, including from asbestos that was not anticipated and kept turning up during the work. The group asks the auditors to recommend that the governor seek damages from the firm. Demolition began in April 2026 and was originally set to finish by September 2027, but the schedule is expected to be extended."
+            ],
+            "commentary": "A gymnasium with a huge roof shaped like a ship. A deadline has now been set for a neutral third party to give an answer on its earthquake resistance: Feb 10, 2027.\nLike the West Japan General Exhibition Center we covered on Dec 28, this building has a suspended roof. The way forces travel through it is completely different from an ordinary boxy concrete building.\nA seismic evaluation is like a health checkup for a building. But even with people, the numbers that matter differ between children and adults, right? Buildings are the same: the yardstick you apply changes with the shape.\nThe prefecture has judged, based on past evaluations, that the building is at risk of collapse. The architects and others on the plaintiffs' side argue that the yardstick doesn't fit a special form like a suspended roof. This review is a chance to have a third party apply the yardstick again.\nThe audit request filed the same day questions the demolition design itself. Asbestos turned up after work began, and the schedule is expected to run longer. Whether you tear it down or keep it, with an old building there's a lot you can't know until you open it up. That's what makes it hard.\nKeep a landmark or tear it down? Who should gather the evidence for that decision, and how much of it, before deciding?",
+            "briefing": [
+              "The prefecture has moved ahead with demolition based on a 2012 seismic evaluation, saying the building is at risk of collapse. The plaintiffs' revitalization committee issued a statement strongly urging the prefecture not to start demolishing the main structure at least until it has seen the results of the review.",
+              "In July 2025, the plaintiffs presented a plan to restore the building with private money. They argue that it is illegal for the prefecture to spend money on demolition without giving that plan enough consideration, and are seeking to stop the spending.",
+              "A residents' audit request is a system that lets residents ask a local government's audit commissioners to examine whether public money has been spent, or public property managed, properly. The commissioners have not yet ruled on this request."
+            ],
+            "hojosen": [
+              {
+                "title": "Tange's buildings of 1964",
+                "body": "1964 was the year of the Tokyo Olympics, and Kenzo Tange completed the Yoyogi National Gymnasium the same year. The former Kagawa Prefectural Gymnasium, known for its large ship-shaped roof, is a work from the same period and has long been seen as one of the representative buildings of Japanese modernism."
+              },
+              {
+                "title": "Audit requests and lawsuits",
+                "body": "In Japan, residents who want to sue to stop a local government's spending must first file a residents' audit request. At the Kagawa gymnasium, audit requests and lawsuits over the demolition have piled up in several rounds, and the building's fate now depends on both the seismic review and the audit."
+              }
+            ]
+          }
         },
         {
           "id": "issue-2026-12-30-s3",
@@ -142,7 +192,32 @@
           "reliability": "高",
           "sourceName": "日本経済新聞",
           "sourceURL": "https://www.nikkei.com/article/DGXZQOUF233KY0T21C26A2000000/",
-          "shoComment": ""
+          "shoComment": "",
+          "en": {
+            "title": "Update: Osaka Expo site memorial park plan keeps 200 m of the Grand Ring as an observation deck",
+            "summary": "Osaka Prefecture and Osaka City presented a draft plan for Yumeshima Memorial Park on the former Expo 2025 site. About 200 m (660 ft) of the Grand Ring will become an observation deck, with a memorial hall built alongside it.",
+            "body": [
+              "At a Dec 23 meeting of their joint headquarters for promoting Osaka as a secondary capital, Osaka Prefecture and Osaka City presented a draft plan for Yumeshima Memorial Park, to be built on the former site of Expo 2025 Osaka, Kansai. The work on the basic plan that we reported on Sept 29 has moved forward, and the size, layout and schedule of the facilities have taken concrete shape for the first time. The planned area is about 2.9 hectares (7.2 acres) in total.",
+              "The Grand Ring, the giant wooden ring-shaped walkway that was the Expo's symbol, will keep about 200 m (660 ft) of its northeastern section, which will be renovated into an observation deck that visitors can climb. Along the ring, a single-story memorial hall of about 3,000 m² (32,000 sq ft) will be built, with a plaza on its roof. The hall is envisioned as a place to exhibit the Expo's records and cutting-edge technology. The park will also have paths, plazas and rest facilities.",
+              "The plan also calls for a giant statue of the official mascot, Myaku-Myaku, paid for with donations. The prefecture and city will put together a basic plan around spring 2027 and show rough project costs and funding sources. Detailed design and construction are set to begin in fiscal 2028."
+            ],
+            "commentary": "Many of you probably walked on top of that ring. Part of it, about 200 m (660 ft), will now stay as an observation deck.\nI've talked about this in a video too: the Grand Ring was built as a \"temporary building,\" meant to be used for just six months. That's why it was exempt from some of the strict fire rules that normally apply to large wooden buildings. It's partly thanks to that exemption that the wooden frame could stay exposed.\nKeeping it for good changes things. Just as you can't turn a festival food stall into a permanent shop as is, it needs to be revisited to meet the rules. One approach that has been discussed is to treat the ring not as a building but as a \"structure,\" like an observation tower. How it will be treated will be worked out in the design to come.\nThe idea of making the memorial hall single-story, with a plaza on its roof, is interesting too, isn't it? It stays lower than the ring and sits alongside it.\nFrom the 1970 Expo, the Tower of the Sun was left standing. The money question is still ahead, but I hope this ring, too, grows into a symbol people still talk about 50 years from now.",
+            "briefing": [
+              "The memorial park covers the memorial park zone of Yumeshima's Phase 2 area, and most of the former site will go to private development. A developer for the surrounding area of about 42 hectares (104 acres) is being sought, with a decision expected in February 2027.",
+              "The basic plan is being drawn up by a joint venture of Dentsu, Dentsu Live and Nikken Sekkei under contract with Osaka City, as we reported on Sept 29. This draft is an interim step, and reports differ in calling it a \"draft\" or a \"plan.\"",
+              "In the neighboring Phase 1 area of Yumeshima, construction of an integrated resort (IR), a casino resort complex, is underway, with an opening planned around fall 2030."
+            ],
+            "hojosen": [
+              {
+                "title": "The Tower of the Sun precedent",
+                "body": "At the 1970 Osaka Expo, most pavilions were torn down after the event, but Taro Okamoto's Tower of the Sun was kept and is still the symbol of Expo '70 Commemorative Park. Choosing one Expo structure to keep shapes how a city remembers it half a century later."
+              },
+              {
+                "title": "From temporary to permanent",
+                "body": "Temporary buildings used only during an event are allowed some relief from the Building Standards Act, in exchange for a limited period of use. Keeping one after the event requires renovation to meet fire and structural standards, or classifying it as something other than a building, and that takes time and money."
+              }
+            ]
+          }
         }
       ]
     },
