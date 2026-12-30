@@ -82,7 +82,11 @@
           "imageCredit": "画像：株式会社 GREENING（プレスリリース）",
           "imageKind": "press",
           "imageSource": "株式会社 GREENING",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-30-s1"
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-30-s1",
+          "namesEn": {
+            "PR TIMES（公式）": "PR TIMES (official)",
+            "株式会社 GREENING": "GREENING Inc."
+          }
         },
         {
           "id": "issue-2026-12-30-s2",
@@ -152,6 +156,14 @@
                 "body": "In Japan, residents who want to sue to stop a local government's spending must first file a residents' audit request. At the Kagawa gymnasium, audit requests and lawsuits over the demolition have piled up in several rounds, and the building's fate now depends on both the seismic review and the audit."
               }
             ]
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-30/s2.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-30-s2",
+          "namesEn": {
+            "KSB瀬戸内海放送": "KSB Setonaikai Broadcasting",
+            "東京新聞": "Tokyo Shimbun"
           }
         },
         {
@@ -222,6 +234,14 @@
                 "body": "Temporary buildings used only during an event are allowed some relief from the Building Standards Act, in exchange for a limited period of use. Keeping one after the event requires renovation to meet fire and structural standards, or classifying it as something other than a building, and that takes time and money."
               }
             ]
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-30/s3.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-30-s3",
+          "namesEn": {
+            "日刊建設工業新聞": "Nikkan Kensetsu Kogyo Shimbun",
+            "日本経済新聞": "Nikkei"
           }
         }
       ]
