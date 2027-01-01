@@ -77,7 +77,11 @@
           "namesEn": {
             "国土交通省": "Ministry of Land, Infrastructure, Transport and Tourism",
             "国土交通省 発表資料": "Infrastructure ministry press release"
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-01/s1.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-01-s1"
         },
         {
           "id": "issue-2027-01-01-s2",
@@ -144,7 +148,11 @@
                 "body": "Participants rated how well they felt they had slept when they woke up. That rating is distinct from the amount of time they spent asleep."
               }
             ]
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-01/s2.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-01-s2"
         },
         {
           "id": "issue-2027-01-01-s3",
@@ -217,7 +225,11 @@
                 "body": "The wall beneath a window hides different parts of the view depending on whether you stand up or lie in bed."
               }
             ]
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-01/s3.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-01-s3"
         }
       ]
     },
