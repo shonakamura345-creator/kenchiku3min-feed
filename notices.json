@@ -1,0 +1,15 @@
+{
+  "notices": [
+    {
+      "id": "new-year-2027-ja",
+      "title": "あけましておめでとうございます！",
+      "subtitle": "昨年は建築3分ニュースを読んでいただき、ありがとうございました。\n\n2027年も、皆さんの毎日が建築でもっと楽しくなるようなニュースをお届けします！\n\n今年もよろしくお願いします。\n\nSho建築士",
+      "button": "元日号を読む",
+      "url": "https://shonakamura345-creator.github.io/kenchiku3min-feed/i/2027-01-01/",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "lang": "ja",
+      "icon": "sunrise.fill"
+    }
+  ]
+}

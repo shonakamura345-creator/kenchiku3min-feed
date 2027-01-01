@@ -269,6 +269,14 @@ def render_issue(issue: dict, prev_issue: dict | None, next_issue: dict | None) 
         f"<h1>{jp_date(date, wd)}号</h1>"
         f'<div class="meta">{len(stories)} stories ・ 要点約{issue.get("readingMinutesSummary", 3)}分／全文約{issue.get("readingMinutesFull", 10)}分</div></div>'
     )
+    if date == "2027-01-01":
+        out.append(
+            '<figure style="margin:0 0 22px">'
+            '<img src="../../assets/new-year-2027.webp" alt="木造の縁側から望む富士山と初日の出のイラスト" '
+            'style="display:block;width:100%;height:auto;border-radius:18px" fetchpriority="high">'
+            '<figcaption style="text-align:center;margin-top:10px;font-size:.95rem;font-weight:700">'
+            'あけましておめでとうございます！</figcaption></figure>'
+        )
     out.append('<div class="toc"><div class="kicker">IN THIS ISSUE</div><ol>')
     for s in stories:
         out.append(f'<li><span class="num">{s.get("number", "")}</span><a href="#s{s.get("number", "")}">{esc(s.get("title", ""))}</a></li>')
