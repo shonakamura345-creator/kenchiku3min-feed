@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>建築3分ニュース</title>
-<meta name="description" content="毎朝3分で読める建築ニュースのアプリ。iPhoneはApp Storeへ、それ以外はブラウザで今日の号を読めます。">
+<meta name="description" content="建築の最新ニュースを毎朝3本お届けします。iPhoneはApp Storeへ、AndroidはGoogle Playへ。パソコンではブラウザで今日の号を読めます。">
 <meta property="og:title" content="建築3分ニュース">
-<meta property="og:description" content="毎朝3分で読める建築ニュースのアプリ">
+<meta property="og:description" content="建築の最新ニュースを毎朝3本お届けします">
 <meta property="og:image" content="https://shonakamura345-creator.github.io/kenchiku3min-feed/assets/og.jpg">
 <meta name="apple-itunes-app" content="app-id=6800172328">
 <link rel="icon" href="https://shonakamura345-creator.github.io/kenchiku3min-feed/assets/favicon.png">
@@ -20,20 +20,20 @@ a.btn{display:block;background:#F97316;color:#fff;text-decoration:none;font-weig
 a.sub{background:#fff;color:#2D2A26;border:1px solid rgba(45,42,38,.15)}
 </style>
 <script>
-// LINEのメニューから来た人の振り分け：iPhone・iPadはApp Storeへそのまま飛ばす
-// （Android版はPlayストア公開後にここへ足す）
+// LINEのメニューから来た人の振り分け：端末別にストアを開く
 (function(){
   var ua = navigator.userAgent;
   var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   if (ios) location.replace('https://apps.apple.com/jp/app/id6800172328');
+  else if (/Android/i.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.atapworks.kenchikunews');
 })();
 </script>
 </head>
 <body><div class="wrap">
 <img src="https://shonakamura345-creator.github.io/kenchiku3min-feed/assets/apple-touch-icon.png" alt="">
 <h1>建築3分ニュース</h1>
-<p>毎朝6時、建築のニュースを3本。<br>Sho建築士AIの解説つき。</p>
+<p>建築の最新ニュースを毎朝3本、<br>Sho建築士AIの解説付きでお届けします。</p>
 <a class="btn" href="https://apps.apple.com/jp/app/id6800172328">iPhoneアプリ（App Store）</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.atapworks.kenchikunews">Androidアプリ（Google Play）</a>
 <a class="btn sub" href="https://shonakamura345-creator.github.io/kenchiku3min-feed/">ブラウザで今日の号を読む</a>
-<p style="font-size:.85rem;margin-top:20px">Android版は準備中です</p>
 </div></body></html>

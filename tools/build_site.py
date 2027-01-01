@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://shonakamura345-creator.github.io/kenchiku3min-feed"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.atapworks.kenchikunews"
 APP_STORE_URL = "https://apps.apple.com/jp/app/id6800172328"
 LINE_URL = "https://line.me/R/ti/p/@860krbpe"
 SITE_NAME = "建築3分ニュース"
@@ -97,7 +98,7 @@ article p{margin:0 0 14px}
 .appbox p{margin:0 0 12px;font-size:.95rem;opacity:.9}
 .appbox .cta{background:var(--orange)}
 .appbox .cta.line{background:#06C755;margin-top:10px}
-.appbox .btns{display:flex;flex-direction:column;align-items:center;gap:2px}
+.appbox .btns{display:flex;flex-direction:column;align-items:center;gap:10px}
 .list a.row{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:0 0 10px;text-decoration:none;color:var(--ink)}
 .list .date{font-weight:800;font-size:.95rem}
 .list .date span{color:var(--sub);font-weight:600;font-size:.8rem;margin-left:8px}
@@ -187,15 +188,15 @@ def head(title: str, desc: str, url: str, extra_css: str = "", alt: str = "", la
 <body><div class="wrap">
 <header class="site">
   <a class="brand" href="{BASE_URL}/"><span class="badge">建築<b>NEWS</b></span><span class="name">{SITE_NAME}</span></a>
-  {f'<span class="right">{lang_link}<a class="cta small" href="{APP_STORE_URL}">アプリで読む</a></span>' if lang_link else f'<a class="cta small" href="{APP_STORE_URL}">アプリで読む</a>'}
+  {f'<span class="right">{lang_link}<a class="cta small" href="{BASE_URL}/app/">アプリで読む</a></span>' if lang_link else f'<a class="cta small" href="{BASE_URL}/app/">アプリで読む</a>'}
 </header>
 """
 
 
 FOOTER = f"""
 <footer>
-  <p>「{SITE_NAME}」は、毎朝3分で読める建築ニュースのiPhoneアプリです。記事は出典を要約・再構成したもので、詳細は各出典をご覧ください。解説は「Sho建築士AI」が生成しています。</p>
-  <p><a href="{APP_STORE_URL}">App Store</a> ・ <a href="{LINE_URL}">公式LINE</a> ・ <a href="https://kenchiku3min.web.app/">サポート</a> ・ <a href="https://kenchiku3min.web.app/privacy.html">プライバシーポリシー</a> ・ <a href="{BASE_URL}/credits/">写真のクレジット</a><br>© 2026 Sho Nakamura / 株式会社ATAP Works</p>
+  <p>「{SITE_NAME}」は、建築の最新ニュースを毎朝3本お届けするiPhone・Androidアプリです。記事は出典を要約・再構成したもので、詳細は各出典をご覧ください。解説は「Sho建築士AI」が生成しています。</p>
+  <p><a href="{APP_STORE_URL}">App Store</a> ・ <a href="{PLAY_URL}">Google Play</a> ・ <a href="{LINE_URL}">公式LINE</a> ・ <a href="https://kenchiku3min.web.app/">サポート</a> ・ <a href="https://kenchiku3min.web.app/privacy.html">プライバシーポリシー</a> ・ <a href="{BASE_URL}/credits/">写真のクレジット</a><br>© 2026 Sho Nakamura / 株式会社ATAP Works</p>
 </footer>
 </div></body></html>
 """
@@ -290,7 +291,7 @@ def render_issue(issue: dict, prev_issue: dict | None, next_issue: dict | None) 
 
     out.append(
         f'<div class="appbox"><p>毎朝6時すぎに新しい号が届きます。<br>通知・バックナンバー・Podcastはアプリで。</p>'
-        f'<div class="btns"><a class="cta" href="{APP_STORE_URL}">App Storeで「{SITE_NAME}」を入手</a>'
+        f'<div class="btns"><a class="cta" href="{APP_STORE_URL}">App Storeで「{SITE_NAME}」を入手</a><a class="cta" href="{PLAY_URL}">Google Playで入手（Android）</a>'
         f'<a class="cta line" href="{LINE_URL}">Sho建築士の公式LINEに登録（ツアー・登壇の告知）</a></div></div>'
     )
     nav = []
@@ -303,8 +304,8 @@ def render_issue(issue: dict, prev_issue: dict | None, next_issue: dict | None) 
 
 def render_index(issues: list[dict]) -> str:
     latest = issues[0] if issues else None
-    title = f"{SITE_NAME} | 毎朝3分で読める建築ニュース"
-    desc = "建築業界のニュースを毎朝3本、Sho建築士AIの解説付きで。iPhoneアプリ「建築3分ニュース」のWeb版バックナンバー。"
+    title = f"{SITE_NAME} | 建築の最新ニュースを毎朝3本お届けします"
+    desc = "建築業界のニュースを毎朝3本、Sho建築士AIの解説付きで。iPhone・Androidアプリ「建築3分ニュース」のWeb版バックナンバー。"
     en_top = f"{BASE_URL}/en/" if any(has_en(i) for i in issues) else None
     out = [head(title, desc, f"{BASE_URL}/", alt=alternates(f"{BASE_URL}/", en_top),
                 lang_link=f'<a class="lang" href="{en_top}" hreflang="en">English</a>' if en_top else "")]
@@ -320,7 +321,7 @@ def render_index(issues: list[dict]) -> str:
         out.append("</ol></div>")
     out.append(
         f'<div class="appbox"><p>毎朝6時すぎに新しい号が届きます。<br>通知・保存・Podcastはアプリで。</p>'
-        f'<div class="btns"><a class="cta" href="{APP_STORE_URL}">App Storeで「{SITE_NAME}」を入手</a>'
+        f'<div class="btns"><a class="cta" href="{APP_STORE_URL}">App Storeで「{SITE_NAME}」を入手</a><a class="cta" href="{PLAY_URL}">Google Playで入手（Android）</a>'
         f'<a class="cta line" href="{LINE_URL}">Sho建築士の公式LINEに登録（ツアー・登壇の告知）</a></div></div>'
     )
     out.append('<div class="sec-label">Daily archive</div><div class="list">')
@@ -366,7 +367,7 @@ def head_en(title: str, desc: str, url: str, ja_url: str) -> str:
 <body><div class="wrap">
 <header class="site">
   <a class="brand" href="{BASE_URL}/en/"><span class="badge">建築<b>NEWS</b></span><span class="name">{SITE_NAME_EN}</span></a>
-  <span class="right"><a class="lang" href="{esc(ja_url)}" hreflang="ja" lang="ja">日本語</a><a class="cta small" href="{APP_STORE_URL_EN}">Get the app</a></span>
+  <span class="right"><a class="lang" href="{esc(ja_url)}" hreflang="ja" lang="ja">日本語</a><a class="cta small" href="{BASE_URL}/en/app/">Get the app</a></span>
 </header>
 """
 
@@ -374,7 +375,7 @@ def head_en(title: str, desc: str, url: str, ja_url: str) -> str:
 FOOTER_EN = f"""
 <footer>
   <p>{SITE_NAME_EN} is a daily app with three short stories on architecture and construction in Japan, each with commentary from an architect's point of view. Stories are summaries of the linked sources, most of which are in Japanese. The commentary is generated by "Sho Architect AI".</p>
-  <p><a href="{APP_STORE_URL_EN}">App Store</a> · <a href="https://kenchiku3min.web.app/">Support</a> · <a href="https://kenchiku3min.web.app/privacy.html">Privacy policy</a><br>© 2026 Sho Nakamura / ATAP Works Inc.</p>
+  <p><a href="{APP_STORE_URL_EN}">App Store</a> · <a href="{PLAY_URL}">Google Play</a> · <a href="https://kenchiku3min.web.app/">Support</a> · <a href="https://kenchiku3min.web.app/privacy.html">Privacy policy</a><br>© 2026 Sho Nakamura / ATAP Works Inc.</p>
 </footer>
 </div></body></html>
 """
@@ -444,7 +445,7 @@ def render_story_en(story: dict) -> str:
 
 APPBOX_EN = (
     f'<div class="appbox"><p>A new issue arrives every morning, Japan time.<br>Notifications, back issues and bookmarks are in the app.</p>'
-    f'<div class="btns"><a class="cta" href="{APP_STORE_URL_EN}">Get {SITE_NAME_EN} on the App Store</a></div></div>'
+    f'<div class="btns"><a class="cta" href="{APP_STORE_URL_EN}">Get {SITE_NAME_EN} on the App Store</a><a class="cta" href="{PLAY_URL}">Get it on Google Play</a></div></div>'
 )
 
 
