@@ -67,7 +67,17 @@
           "namesEn": {
             "東急不動産（公式）": "Tokyu Land Corporation",
             "ブランズシティ大津京（公式）": "Branz City Otsukyo"
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-02/s1.jpg",
+          "imageCredit": "写真：Marikino2522／Public domain・切り抜き",
+          "imageCreditEn": "Photo: Marikino2522 / Public domain (Wikimedia Commons, cropped)",
+          "imageCaption": "JR大津京駅（2008年撮影）",
+          "imageKind": "commons",
+          "imageSource": "Marikino2522",
+          "imagePage": "https://commons.wikimedia.org/wiki/File:Otsukyo-station-20080315.jpg",
+          "imageLicense": "Public domain",
+          "imageLicenseURL": "",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-02-s1"
         },
         {
           "id": "issue-2027-01-02-s2",
@@ -127,7 +137,11 @@
                 "body": "Individual sites may produce only small amounts of each material. Nippon Express gathers offcuts of the same kind from multiple sites at a transfer hub. Once enough has accumulated, the company ships each batch to the respective manufacturer's recycling plant."
               }
             ]
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-02/s2.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-02-s2"
         },
         {
           "id": "issue-2027-01-02-s3",
@@ -194,7 +208,11 @@
                 "body": "An office needs places to welcome visitors and places for focused work. When adapting a house, it helps to trace which rooms guests will pass on their way from the front door to the meeting table."
               }
             ]
-          }
+          },
+          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2027-01-02/s3.jpg",
+          "imageCredit": "画像はイメージ（AI生成）",
+          "imageKind": "ai",
+          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2027-01-02-s3"
         }
       ]
     },
