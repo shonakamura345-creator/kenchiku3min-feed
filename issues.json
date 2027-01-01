@@ -1,6 +1,204 @@
 {
   "issues": [
     {
+      "id": "issue-2027-01-02",
+      "date": "2027-01-02",
+      "weekday": "土",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "06:22",
+      "stories": [
+        {
+          "id": "issue-2027-01-02-s1",
+          "number": 1,
+          "title": "大津京駅近くに627戸と店舗　屋上庭園やカフェ機能付きのキッズルームを計画",
+          "summary": "滋賀県大津市で、東急不動産など5社が「ブランズシティ大津京」の第1期販売を始めました。全627戸のマンションで、敷地内に店舗を設け、住民が使える屋上庭園や仕事場も整えます。",
+          "body": [
+            "東急不動産など5社は2026年12月25日、JR大津京駅から徒歩3分の場所に建つ「ブランズシティ大津京」の第1期販売を、同月18日に始めたと発表しました。",
+            "計画では、子どもが遊ぶ部屋にカフェの機能を持たせた「ファミリーデッキ」と、屋上庭園の「セントラルデッキ」を設けます。住民が仕事や運動をする部屋のほか、共用のランドリールームも用意します。",
+            "買い物も敷地内で済ませられるようにする計画です。どんな店が入るかや営業時間は、発表時点では決まっていません。"
+          ],
+          "commentary": "皆さん、マンションの共用施設までの距離って、どこから測りますか？\n例えば、今回の計画にあるランドリールーム。大きな毛布を洗いに行くとしたら、両手に洗濯物を抱えて、自宅の玄関から歩くことになりますよね。\n仮に同じ距離の道が二つあって、一方には手前に引く扉が３枚、もう一方は自動ドアが１枚。荷物があるときは、どちらを選びますか？\nマンションの案内図を見かけたら、気になる住戸から共用施設まで指でたどって、途中で何回ドアを開けるか数えてみてください。",
+          "briefing": [
+            "建物は15階建てです。主な構造は鉄筋コンクリート造で、一部に鉄骨造を使います。",
+            "共用部の電気には、青森県横浜町の風力発電所に由来する非化石証書を組み合わせる予定です。発電所からマンションに直接送電する仕組みではありません。"
+          ],
+          "hojosen": [
+            {
+              "title": "共用の部屋の使い方",
+              "body": "マンションの共用室には、住民が自由に出入りできる部屋も、時間を区切って予約する部屋もあります。利用できる時間帯や料金は、管理規約や使用細則で確認できます。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "東急不動産（公式）",
+              "url": "https://www.tokyu-land.co.jp/news/uploads/99a0c4689b1224db815364b24dff7c21be6e0e74.pdf"
+            },
+            {
+              "name": "ブランズシティ大津京（公式）",
+              "url": "https://sumai.tokyu-land.co.jp/branz/otsukyo/"
+            }
+          ],
+          "sourceName": "東急不動産（公式）",
+          "sourceURL": "https://www.tokyu-land.co.jp/news/uploads/99a0c4689b1224db815364b24dff7c21be6e0e74.pdf",
+          "reliability": "中",
+          "shoComment": "",
+          "en": {
+            "title": "Developers plan a rooftop garden and a playroom with a cafe area for 627 homes in Otsu",
+            "summary": "Tokyu Land Corporation and four partners have begun selling condos at Branz City Otsukyo in Otsu, Shiga Prefecture, east of Kyoto. The 627-home project includes retail space, a rooftop garden and a shared workspace.",
+            "body": [
+              "Sales began December 18, 2026, at Branz City Otsukyo, a three-minute walk from JR Otsukyo Station, the five developers announced December 25.",
+              "Plans include a children's playroom with a cafe area, called the Family Deck, and a rooftop garden called the Central Deck. Residents will also have access to a workspace, a fitness room and a shared laundry room.",
+              "The developers want residents to be able to shop on site. The types of stores and their hours were still undecided at the time of the announcement."
+            ],
+            "commentary": "When you look at a condo brochure, where do you start measuring the distance to a shared amenity?\nTake the laundry room in this project. Imagine you want to wash a bulky blanket. You have to carry it all the way from your front door, and your hands are full.\nNow imagine two routes of exactly the same length. On one, you have to pull three doors toward you. On the other, you pass through a single automatic door. Which way would you go with that blanket?\nNext time you see a floor plan for a condo building, pick an apartment and trace the route to the laundry room with your finger. Count how many times you would have to put your basket down to open a door.",
+            "briefing": [
+              "The building will rise 15 stories. The design uses mostly reinforced concrete, with steel framing in some areas.",
+              "The developers plan to pair electricity for common areas with non-fossil energy certificates from a wind farm in Yokohama, Aomori Prefecture. The wind farm will not supply power directly to the building."
+            ],
+            "hojosen": [
+              {
+                "title": "Using shared rooms",
+                "body": "Some condo buildings have rooms residents can drop into and others they must book for a time slot. The building's rules spell out the hours and any fees."
+              }
+            ]
+          },
+          "namesEn": {
+            "東急不動産（公式）": "Tokyu Land Corporation",
+            "ブランズシティ大津京（公式）": "Branz City Otsukyo"
+          }
+        },
+        {
+          "id": "issue-2027-01-02-s2",
+          "number": 2,
+          "title": "建材の切れ端を台車ごとクレーンで下ろす器具を開発　八千代市の新庁舎工事に導入へ",
+          "summary": "日本通運、清水建設、恵産業は、建材の切れ端を集めた台車を、上の階からクレーンで地上に下ろせる器具を開発しました。工事用のエレベーターがない現場でも、材料ごとに分けたまま運べます。",
+          "body": [
+            "日本通運と清水建設、建築資材を貸し出す恵産業が共同で開発したのは、日本通運の回収用かご台車「NRBOX」をクレーンでつり下ろす専用の器具です。清水建設などが2026年12月22日に発表しました。",
+            "これまで、この台車はクレーンで直接つることができず、工事用のエレベーターを設けない低層の建物などでは使いにくいのが課題でした。新しい器具は台車を上からすっぽり覆い、底に爪を差し込んで台車全体を支えます。",
+            "清水建設は2027年1月から、千葉県八千代市の新庁舎の工事でこの器具を使う予定です。天井などに使う岩綿吸音板と、床に敷くタイルカーペットなどの切れ端を種類別に集め、再資源化します。"
+          ],
+          "commentary": "皆さん、部屋の床に四角いタイルカーペットを敷き詰めるとしたら、どこで切るでしょうか？\n壁際で幅が合わないところ。柱が出っ張っているところ。部屋の真ん中はきれいに並んでいても、端の方ではいろんな形の切れ端が出ますよね。\nさて、その切れ端を台車いっぱいに集めたとします。廊下は押していけます。じゃあ、階段に着いたらどうしましょうか。\nこの台車を上の階から地上に下ろすところで、今回の器具が活躍します。次にオフィスでタイルカーペットを見かけたら、柱の足元を見てみてください。どんな形の端材が出たか、想像できると思います。",
+          "briefing": [
+            "NRBOXの扉は左右に開きます。中が見えるので、積み込むときに材料の種類を確かめられます。",
+            "日本通運は2027年1月から、建設会社にこの器具を貸し出す計画です。全国の工事現場での利用を見込んでいます。"
+          ],
+          "hojosen": [
+            {
+              "title": "少しずつ出る端材の行方",
+              "body": "現場ごとに出る端材が少量でも、日本通運は複数の現場から同じ種類の端材を集めて、輸送の中継拠点に保管します。ある程度まとまると、建材メーカーごとの再資源化工場へ運びます。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "清水建設（公式）",
+              "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026059.html"
+            },
+            {
+              "name": "LNEWS",
+              "url": "https://www.lnews.jp/2026/12/s1222603.html"
+            }
+          ],
+          "sourceName": "清水建設（公式）",
+          "sourceURL": "https://www.shimz.co.jp/company/about/news-release/2026/2026059.html",
+          "reliability": "高",
+          "shoComment": "",
+          "namesEn": {
+            "清水建設（公式）": "Shimizu Corporation",
+            "LNEWS": "LNEWS"
+          },
+          "en": {
+            "title": "A new lifting frame lets cranes lower whole carts of construction scraps to the ground",
+            "summary": "Nippon Express, Shimizu Corporation and Megumi Sangyo have developed a frame that lets a crane lower a loaded recycling cart from an upper floor. Crews can keep offcuts sorted by material even on sites without a construction elevator.",
+            "body": [
+              "On December 22, 2026, Shimizu Corporation and its partners announced a lifting frame for the NRBOX, a wheeled cage that Nippon Express supplies to collect construction offcuts. The two companies developed it with Megumi Sangyo, a construction equipment rental company.",
+              "Cranes could not lift the cart directly, limiting its use on sites such as low-rise buildings without a temporary construction elevator. The new frame fits over the cart from above. Prongs slide under the base to support the entire cart.",
+              "Shimizu plans to start using the frame in January 2027 on the construction site of the new city hall in Yachiyo, Chiba Prefecture, east of Tokyo. Crews will collect offcuts of materials such as mineral wool acoustic ceiling panels and carpet tiles separately for recycling."
+            ],
+            "commentary": "Imagine you're covering the floor of a room with square carpet tiles. Where would you have to cut them?\nAlong a wall where there's no room for a full tile, for one. And around a column that sticks out into the room. The middle of the floor might look like a perfect grid, but the pieces you trim off around the edges come in all sorts of shapes.\nNow imagine you've filled a whole cart with those pieces. You can roll it down the hall. What happens when you reach the stairs?\nThat's where the new frame comes in, getting the cart from an upper floor down to the ground. Next time you see carpet tiles in an office, look at the base of a column. Can you picture the shape of the piece the installer cut away?",
+            "briefing": [
+              "The NRBOX has a pair of doors that swing open. Workers can see inside to check the material as they load the cart.",
+              "Nippon Express plans to start leasing the frames to contractors in January 2027. It expects crews to use them at construction sites across Japan."
+            ],
+            "hojosen": [
+              {
+                "title": "Combining small loads",
+                "body": "Individual sites may produce only small amounts of each material. Nippon Express gathers offcuts of the same kind from multiple sites at a transfer hub. Once enough has accumulated, the company ships each batch to the respective manufacturer's recycling plant."
+              }
+            ]
+          }
+        },
+        {
+          "id": "issue-2027-01-02-s3",
+          "number": 3,
+          "title": "路地の奥の伝統家屋を事務所に　中庭との配置を守った改修がソウル市で最高点",
+          "summary": "ソウル市が2026年の「今年のソウル韓屋」に、伝統家屋を事務所に改修した「ペグジェ（白友斎）」を選びました。建物と中庭の位置関係を保ち、古い窓格子や柱を丁寧に修復しました。",
+          "body": [
+            "韓国のソウル市は2026年12月28日、韓国の伝統家屋「韓屋（ハノク）」の工法や美しさを今の暮らしに生かした5件を「ソウル優秀韓屋」に認定したと発表しました。",
+            "審査で最高点を得たのは、細い路地の奥にある事務所「ペグジェ（白友斎）」です。既存の韓屋を全面的に改修しながら、建物と中庭の配置を残したことや、窓格子や柱などの古い木材を修復したことが評価されました。",
+            "認定を受けた建物は、今後5年間、毎年点検を受けます。点検結果に応じて、小規模な修繕にかかる費用を1棟あたり最大400万ウォンまで市が補助します。"
+          ],
+          "commentary": "皆さんなら、中庭のある家を事務所にするとき、打ち合わせ用のテーブルをどこに置きますか？\n僕ならまず、図面に椅子を描き込んで、座った人の目線の先に何があるかを見てみます。\n例えば、テーブルの片側に座った人には庭がよく見えるのに、向かいの人には壁しか見えない。そんなとき、テーブルを90度回すと、両側の人が少し横を向くだけで同じ庭を眺められるかもしれません。\n家のダイニングでも、いつもと反対側の席に座ってみてください。窓の外に何が見えますか？",
+          "briefing": [
+            "今回は13件の応募がありました。書類審査の後、現地で2回審査し、最終審査で選びました。",
+            "市が制度を始めたのは2016年です。第11回の今回を含め、計114件が認定されました。"
+          ],
+          "hojosen": [
+            {
+              "title": "中庭を囲む部屋",
+              "body": "中庭に面して複数の部屋が並ぶと、庭越しに別の部屋の様子も見えます。窓の位置や家具の向きで、部屋同士の視線の重なり方が変わります。"
+            },
+            {
+              "title": "住まいを仕事場に",
+              "body": "事務所には、来客を迎える場所と集中して仕事をする場所が必要です。住宅を改修するときは、玄関から打ち合わせの席まで、お客さんがどの部屋の前を通るかも設計のポイントです。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "ソウル市（公式）",
+              "url": "https://japanese.seoul.go.kr/%E9%98%B2%E7%A9%BA%E5%A3%95%E3%81%AE%E3%81%82%E3%82%8B%E9%9F%93%E5%B1%8B%E3%81%8B%E3%82%89%E5%A4%9A%E5%B1%A4%E6%A7%8B%E9%80%A0%E3%81%AE%E9%9F%93%E5%B1%8B%E3%81%BE%E3%81%A7%E3%80%8C%E3%82%BD/"
+            },
+            {
+              "name": "Seoul Metropolitan Government",
+              "url": "https://english.seoul.go.kr/five-new-seoul-exemplary-hanoks-selected-including-baekujae/"
+            }
+          ],
+          "sourceName": "ソウル市（公式）",
+          "sourceURL": "https://japanese.seoul.go.kr/%E9%98%B2%E7%A9%BA%E5%A3%95%E3%81%AE%E3%81%82%E3%82%8B%E9%9F%93%E5%B1%8B%E3%81%8B%E3%82%89%E5%A4%9A%E5%B1%A4%E6%A7%8B%E9%80%A0%E3%81%AE%E9%9F%93%E5%B1%8B%E3%81%BE%E3%81%A7%E3%80%8C%E3%82%BD/",
+          "reliability": "中",
+          "shoComment": "",
+          "namesEn": {
+            "ソウル市（公式）": "Seoul Metropolitan Government (Japanese)"
+          },
+          "en": {
+            "title": "A courtyard home converted into an office wins Seoul Hanok of the Year",
+            "summary": "Seoul named Baekujae its 2026 Hanok of the Year. The renovation of a traditional Korean house for office use preserved the courtyard layout and restored the original wooden window lattices and columns.",
+            "body": [
+              "On Dec 28, 2026, the Seoul Metropolitan Government announced it had certified five buildings under its Seoul Exemplary Hanok program. The city recognizes projects that adapt the craftsmanship and aesthetics of traditional Korean houses, known as hanoks, to modern life.",
+              "Baekujae, an office at the end of a narrow alley, earned the highest score. The judges praised the way the renovation team kept the house and courtyard in their original positions and carefully restored old woodwork, including the window lattices and columns.",
+              "The city will inspect the certified buildings annually for five years. Depending on the results, owners can receive up to 4 million Korean won per building for minor repairs."
+            ],
+            "commentary": "If you were turning a house with a courtyard into an office, where would you put the meeting table?\nI’d start by drawing the chairs on the floor plan and tracing what each person would see from their seat.\nImagine sitting on one side of the table with a great view of the garden. The person across from you might be looking straight at a blank wall. What happens if you turn the table 90 degrees? Now everyone on both sides might be able to see the same garden with just a slight turn of the head.\nTry sitting across from your usual spot at the dining table at home. What can you see through the window?",
+            "briefing": [
+              "The city received 13 applications. The judges reviewed documents and made two rounds of site visits before the final review.",
+              "Seoul launched the program in 2016. This 11th round brings the total to 114 certified buildings."
+            ],
+            "hojosen": [
+              {
+                "title": "Across the courtyard",
+                "body": "When several rooms face the same courtyard, people in one room can often see into another. Window placement and the way furniture faces affect where those sightlines cross."
+              },
+              {
+                "title": "From home to office",
+                "body": "An office needs places to welcome visitors and places for focused work. When adapting a house, it helps to trace which rooms guests will pass on their way from the front door to the meeting table."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "issue-2027-01-01",
       "date": "2027-01-01",
       "weekday": "金",
@@ -7162,241 +7360,6 @@
               }
             ]
           }
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-12-03",
-      "date": "2026-12-03",
-      "weekday": "木",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-12-03-s1",
-          "number": 1,
-          "title": "大阪城の東・森之宮に1万人超のアリーナ 大阪メトロ、三菱地所など5社を優先交渉権者に",
-          "summary": "大阪メトロは11月30日、大阪城東部地区の開発で、1万人以上が入るアリーナを核にする区画の優先交渉権者に三菱地所など5社を選びました。",
-          "body": [
-            "大阪メトロは11月30日、大阪城の東側に広がる「大阪城東部地区」の1.5期開発のうち、B地区の事業を担う優先交渉権者を選んだと発表しました。選ばれたのは三菱地所を代表とするグループです。三菱地所レジデンス、丸紅都市開発、チケット販売のぴあ、コンサートの興行を手がけるLive Nation Japanを加えた5社で構成されています。",
-            "場所は大阪市城東区森之宮一丁目で、敷地面積は約2万2000平方メートルです。収容規模1万人以上の多目的アリーナを核にした開発を計画しています。今後、大阪メトロとグループが協議を進め、事業の中身を具体的に詰めていきます。",
-            "このB地区は、2025年度に大阪メトロと大阪公立大学が事業者を募集した際、応募がなく公募が取りやめになった経緯があります。その後、地区ごとに個別に進める方針に切り替え、今回の選定にこぎつけました。"
-          ],
-          "commentary": "1万人が一度に帰る場面を想像してみてください。皆さんもライブの帰り、駅の改札までなかなか進めなかったことがありますよね。アリーナの計画で実はいちばん難しいのは、客席よりもこの「帰り道」なんです。だから大きなアリーナは、駅とセットで考えます。森之宮では、大阪メトロ中央線を約1.1km延ばした新駅が、2028年春に開業する予定です。駅をつくる会社が、駅前の土地の使い道も決める。電車で来て電車で帰る人の流れまで、一つの計画の中で描けるのが、この開発の強みだと思います。一度は応募ゼロで止まった区画でした。チケットのぴあと、ライブ興行のLive Nation Japanを加えた5社で、ようやく動き出します。敷地は約2万2000平方メートルです。",
-          "briefing": [
-            "大阪メトロは、中央線の森ノ宮駅から約1.1km線路を延ばした先に「（仮称）森之宮新駅」をつくる計画で、2024年に国から軌道事業の特許を取得しています。新駅の開業は2028年春の予定です。",
-            "大阪府と大阪市は、新駅の開業に合わせて駅ビルの整備や大規模なアリーナ・ホールの導入を進め、2028年春からのまちびらきを目指す方針を示してきました。",
-            "アリーナの事業費や開業の時期、アリーナ以外に何を併設するかは、今回の発表では明らかにされていません。"
-          ],
-          "sources": [
-            {
-              "name": "Osaka Metro（公式）",
-              "url": "https://subway.osakametro.co.jp/news/news_release/20261130_barea.php"
-            },
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2160613.html"
-            },
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/web-kan/1317246"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "大阪にアリーナ続々",
-              "body": "大阪市浪速区のクボタ旧本社跡地でも、三井不動産と関電不動産開発が、収容約1万2500人の多目的アリーナを核にした複合開発「Kubota field」を進めています。開業は2032年以降の予定です。関西では大型のスポーツや音楽イベントを開けるアリーナが足りないとされ、民間の大きな計画が相次いでいます。"
-            },
-            {
-              "title": "駅から街をつくる",
-              "body": "森之宮新駅は、大阪メトロの車両基地の跡地に生まれる新しい街の玄関口として計画されています。大勢が一度に集まって一度に帰るアリーナは、駅からの近さと人の流れのさばき方で、使い勝手が大きく変わります。鉄道会社が駅と街を一緒に計画する進め方は、関西の私鉄が長く得意としてきたやり方でもあります。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "Osaka Metro（公式）",
-          "sourceURL": "https://subway.osakametro.co.jp/news/news_release/20261130_barea.php",
-          "shoComment": "",
-          "en": {
-            "title": "Osaka Metro picks Mitsubishi Estate-led group to build a 10,000-plus-seat arena east of Osaka Castle",
-            "summary": "On Nov 30, Osaka Metro, the city's subway operator, named a five-company group led by Mitsubishi Estate as preferred negotiator for a site in the area east of Osaka Castle, where a multipurpose arena for 10,000 or more people will be the centerpiece.",
-            "body": [
-              "On Nov 30, Osaka Metro announced that it had selected a preferred negotiator for Zone B of the phase 1.5 development of the Osaka Castle East district, the area spreading out east of the castle. The winner is a group led by Mitsubishi Estate. Its five members are Mitsubishi Estate, Mitsubishi Estate Residence, Marubeni Urban Development, the ticketing company Pia, and the concert promoter Live Nation Japan.",
-              "The site is in Morinomiya 1-chome, Joto Ward, Osaka, and covers about 22,000 m² (237,000 sq ft). The plan centers on a multipurpose arena with a capacity of 10,000 or more. Osaka Metro and the group will now hold talks to work out the details of the project.",
-              "Zone B has a history. In fiscal 2025, when Osaka Metro and Osaka Metropolitan University sought developers, no one applied and the call was withdrawn. The partners then switched to moving ahead zone by zone, which led to this selection."
-            ],
-            "commentary": "Picture 10,000 people all heading home at the same time. You've probably been stuck shuffling toward the ticket gates after a concert, right? In planning an arena, the hardest part is actually not the seats. It's this trip home. That's why big arenas are planned together with a station. In Morinomiya, a new station on the Osaka Metro Chuo Line, extended about 1.1 km (0.7 miles), is scheduled to open in spring 2028. The company building the station also decides how the land in front of it gets used. Being able to draw the whole flow of people, arriving by train and leaving by train, inside one plan is the strength of this development, I think. This was a zone that once stalled with zero applicants. Now, with five companies including the ticketing firm Pia and the live-event promoter Live Nation Japan, it is finally moving. The site covers about 22,000 m² (237,000 sq ft).",
-            "briefing": [
-              "Osaka Metro plans a new station, tentatively called Morinomiya Shin-eki, at the end of a roughly 1.1 km (0.7-mile) extension of the Chuo Line from Morinomiya Station, and received a rail business license from the national government in 2024. The new station is scheduled to open in spring 2028.",
-              "Osaka Prefecture and Osaka City have said they aim to build a station building and bring in a large arena or hall in step with the new station, with the first phase of the neighborhood opening from spring 2028.",
-              "The arena's project cost, its opening date, and what else will be built alongside it were not disclosed in this announcement."
-            ],
-            "hojosen": [
-              {
-                "title": "More arenas for Osaka",
-                "body": "At the former Kubota headquarters site in Osaka's Naniwa Ward, Mitsui Fudosan and Kanden Realty & Development are also working on a mixed-use project called Kubota field, built around a multipurpose arena for about 12,500 people. It is scheduled to open in 2032 or later. The Kansai region, which includes Osaka, Kyoto and Kobe, is said to lack arenas big enough for major sports and music events, and large private-sector plans keep coming."
-              },
-              {
-                "title": "Building a town from a station",
-                "body": "The new Morinomiya station is planned as the front door to a new neighborhood rising on the site of a former Osaka Metro rail yard. An arena, where crowds arrive all at once and leave all at once, works better or worse depending on how close the station is and how well the flow of people is handled. Planning a station and a town together is also something Kansai's private railways have long been good at."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-03/s1.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-03-s1"
-        },
-        {
-          "id": "issue-2026-12-03-s2",
-          "number": 2,
-          "title": "吉祥寺の武蔵野公会堂、改修をやめて解体へ 1964年開館、小さめの暫定施設と広場に",
-          "summary": "武蔵野市は、資材高騰で入札を中止していた武蔵野公会堂の改修を取りやめ、解体して面積を抑えた暫定施設と広場を整える方向で検討に入りました。",
-          "body": [
-            "東京都武蔵野市は11月25日の市長定例記者会見で、吉祥寺南町にある武蔵野公会堂について、予定していた改修工事を取りやめ、建物を解体する方向で検討していることを明らかにしました。跡地には、今より面積を抑えた暫定的な文化施設と広場を整備する考えで、2030年度のオープンを目指します。",
-            "公会堂は1964年に開館し、60年以上がたって老朽化が進んでいました。市は改修工事を発注する予定でしたが、中東情勢の悪化による資材価格の高騰や調達の不確実さを理由に、今年4月に入札手続きを中止していました。事業費は予算ベースで約35億円にのぼる見込みでした。",
-            "市は7月と10月の市議会の全員協議会で議論を重ねたうえで、休館が長引くのを避け、吉祥寺のパークエリアのまちづくりへの影響を抑えるため、解体の方向性を示しました。ただし、まだ最終決定ではありません。市は今後、基本計画を早めに改定する方針です。"
-          ],
-          "commentary": "築60年を超えた建物を、あと何年使うのか。武蔵野市の資料が示した答えは「残り約17年」でした。築80年まで使う前提で数えると、改修しても働けるのは17年ほど。そこに予算ベースで約35億円がかかります。古い車に大きな修理代をかけるか、乗り換えるかの判断に近いんです。改修で壁や設備は新しくなっても、骨組みの年齢は戻りません。だから修理代は「あと何年使えるか」で割って考えます。今回は、その割り算が合わなかった。ただ、公会堂は吉祥寺の駅近くで60年以上使われてきたホールです。次の暫定施設は、今より小さくなります。何を残して、何を手放すのか。その線を引くのは行政なのか、使ってきた市民なのか、皆さんはどう思いますか。",
-          "briefing": [
-            "市の資料は、築80年まで使う前提では、改修後に使える期間は残り約17年だと整理しています。その期間に対して事業費が大きく膨らむことに、市民の理解を得るのは難しいと判断しました。",
-            "市は入札を止めた理由として、石油由来の主な建築資材の供給不足が起き始め、工期が延びたり、工事が途中で止まったりするおそれがあったことも挙げていました。",
-            "公会堂は現在、当面の間閉館しています。暫定施設の具体的な規模や設備は、これから検討される段階です。"
-          ],
-          "sources": [
-            {
-              "name": "武蔵野市（公式資料）",
-              "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/053/515/20260513-1.pdf"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/531587"
-            },
-            {
-              "name": "建設通信新聞",
-              "url": "https://www.kensetsunews.com/archives/1315299"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "縮める公共建築",
-              "body": "11月30日号では、北海道八雲町が新庁舎の床面積を約6150平方メートルから約4700平方メートルに縮める素案を示したことを、11月10日号では富山県高岡市が全面新築から耐震補強まで7つの案を議会に示したことをお伝えしました。建設費の高騰を受けて、自治体が公共施設の規模や進め方を見直す動きが各地で続いています。"
-            },
-            {
-              "title": "直すか、建て直すか",
-              "body": "古い建物を改修するか建て替えるかは、工事費の大きさだけでは決まりません。改修した後に何年使えるか、その間の維持費はいくらかを合わせて比べます。武蔵野市が「残り約17年」を判断の材料に挙げたのは、この考え方に沿ったものです。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "武蔵野市（公式資料）",
-          "sourceURL": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/053/515/20260513-1.pdf",
-          "shoComment": "",
-          "en": {
-            "title": "Musashino Public Hall in Tokyo's Kichijoji to be demolished instead of renovated",
-            "summary": "Musashino, a city in western Tokyo, has begun considering dropping the renovation of Musashino Public Hall, whose bidding it halted over soaring material costs, and instead demolishing it to build a smaller temporary facility and a plaza.",
-            "body": [
-              "At a regular press conference on Nov 25, the mayor of Musashino, a city in western Tokyo, said the city is considering canceling the planned renovation of Musashino Public Hall in the Kichijoji Minamicho area and demolishing the building. On the site, the city plans a temporary cultural facility with less floor area than today and a plaza, aiming to open in fiscal 2030.",
-              "The hall opened in 1964, and after more than 60 years the building had aged significantly. The city had planned to put the renovation out to bid, but in April it halted the bidding, citing soaring material prices and uncertain supply caused by worsening conditions in the Middle East. The project cost had been expected to reach about ¥3.5 billion on a budget basis.",
-              "After discussions at plenary meetings of the city council in July and October, the city laid out the direction of demolition to avoid a long closure and to limit the impact on the town planning of Kichijoji's park area. It is not a final decision yet. The city plans to revise its basic plan soon."
-            ],
-            "commentary": "How many more years should a building over 60 years old be used? The answer in Musashino's documents was \"about 17 more years.\" If you assume the building is used until it turns 80, a renovation would buy about 17 years of service. And that would cost about ¥3.5 billion on a budget basis. It's close to deciding whether to pay a big repair bill on an old car or trade it in. A renovation can make the walls and equipment new, but it can't turn back the age of the structural frame. So you divide the repair bill by how many more years you'll get out of it. This time, that division didn't work out. Still, the hall has been used near Kichijoji Station for more than 60 years. The next, temporary facility will be smaller than today's. What do we keep, and what do we let go? Should that line be drawn by the city government, or by the residents who have used it? What do you think?",
-            "briefing": [
-              "The city's documents say that, assuming the building is used until it turns 80, it would have only about 17 years of use left after a renovation. The city judged that it would be hard to win residents' understanding for a sharp rise in project cost over such a period.",
-              "As reasons for halting the bidding, the city also cited the start of shortages of major petroleum-based building materials, and the risk that construction could run long or stop partway through.",
-              "The hall is currently closed for the time being. The size and features of the temporary facility are still to be studied."
-            ],
-            "hojosen": [
-              {
-                "title": "Shrinking public buildings",
-                "body": "On Nov 30, we reported that the town of Yakumo in Hokkaido presented a draft plan to shrink the floor area of its new town hall from about 6,150 m² (66,200 sq ft) to about 4,700 m² (50,600 sq ft), and on Nov 10 that Takaoka in Toyama Prefecture presented seven options to its council, ranging from a full rebuild to a seismic retrofit. With construction costs rising, local governments across Japan keep revisiting the size and approach of their public facilities."
-              },
-              {
-                "title": "Repair or rebuild",
-                "body": "Whether to renovate an old building or rebuild it is not decided by the size of the construction bill alone. You weigh how many years the building can be used after the work, along with the upkeep in the meantime. Musashino citing \"about 17 more years\" as a factor follows exactly this way of thinking."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-03/s2.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-03-s2"
-        },
-        {
-          "id": "issue-2026-12-03-s3",
-          "number": 3,
-          "title": "土を3Dプリントした壁で熊本地震の復興住宅 Lib Work、国交省の次世代住宅事業に採択",
-          "summary": "熊本の住宅会社Lib Workが、土を主原料にした3Dプリント土壁の戸建てで国の補助事業に採択されました。完成後は地震の被災者向けに販売します。",
-          "body": [
-            "熊本県の住宅会社Lib Work（リブワーク）は12月2日、土を主な原料にした3Dプリント土壁を使う震災復興住宅の実証プロジェクトが、国土交通省の「次世代住宅プロジェクト2026（第2回）」に採択されたと発表しました。第2回の採択は2事業者でした。",
-            "計画では、柱や梁などの主な構造を木造とし、3Dプリンターで造形した土壁を組み合わせた戸建て住宅を1棟建てます。施工のしやすさや住み心地、耐久性などを確かめます。完成後はしばらくモデルハウスとして使い、その後、今年7月に起きた令和8年熊本地震で被災した人に向けた復興住宅として販売する計画です。",
-            "同社は2025年、熊本県山鹿市に、土を主原料とした約100平方メートルの3Dプリント住宅「Lib Earth House model B」を完成させています。今回の土壁には、その開発で培った材料技術を使います。"
-          ],
-          "commentary": "お城の土塀や、古い蔵の白い壁の中身。日本の家は昔から、土で壁をつくってきました。土壁は、梅雨には湿気を吸って、乾いた日には吐き出すんです。押し入れの除湿剤が、壁一面に広がっているようなものだと思ってください。ただ、土を何度も塗り重ねる左官の仕事は手間がかかります。皆さんの周りでも、土壁の家を建てる話はあまり聞かないですよね。そこを3Dプリンターに任せようというのが、今回の試みです。ケーキにクリームを絞るように、ノズルから土を少しずつ積み上げて壁にします。値段も完成の時期も、まだ発表されていません。それでも、地震で家を失った人が実際に暮らす家として、まず1棟で確かめる。新しい工法が試作から暮らしの側へ一歩進む、そういう段階に来たんだと思います。",
-          "briefing": [
-            "令和8年熊本地震は、7月28日午後4時27分ごろ、熊本県熊本地方の深さ16kmを震源に起きたマグニチュード7.1の地震です。宇城市と氷川町で震度7を観測しました。",
-            "土壁の材料には、同社が特許（第7784587号）を取った技術を使います。前身のmodel Bは、木の軸組に土のプリント壁を組み合わせるハイブリッド構法で、骨組みもプリント壁も耐震等級3相当の強度があるとしています。",
-            "model Bは、イタリアの3DプリンターメーカーWASPと組んで開発され、6000万円で販売予約を受け付けたと報じられました。今回の復興住宅の価格や完成時期は、発表では明らかにされていません。",
-            "次世代住宅プロジェクトは、先導的な住まいづくりの取り組みを国が支援する事業です。調査設計の費用や建設工事費、効果の検証にかかる費用などの2分の1を補助します。"
-          ],
-          "sources": [
-            {
-              "name": "国土交通省（公式）",
-              "url": "https://www.mlit.go.jp/report/press/house04_hh_001377.html"
-            },
-            {
-              "name": "PR TIMES（Lib Workの発表）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000185.000022440.html"
-            },
-            {
-              "name": "R.E.port",
-              "url": "https://www.re-port.net/article/news/0000082821/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "なぜ土の壁なのか",
-              "body": "土壁は、竹を編んだ下地に土を塗り重ねてつくる日本の伝統的な壁です。湿気を調整し、役目を終えれば土に還せる素材として見直されています。一方で、塗っては乾かすを繰り返すため工期が長く、手がける左官職人も減っています。3Dプリンターで壁を造形する方法は、その手間を機械に置き換える試みの一つです。"
-            },
-            {
-              "title": "被災地の住まい",
-              "body": "11月16日号では、能登半島地震で焼けた輪島の朝市通りに、地震後初めての建物として木造2階建ての店舗兼住宅が完成したことをお伝えしました。災害のあとの住まいづくりでは、早く建てることと、長く安心して暮らせることをどう両立するかが、各地で問われています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "国土交通省（公式）",
-          "sourceURL": "https://www.mlit.go.jp/report/press/house04_hh_001377.html",
-          "shoComment": "",
-          "en": {
-            "title": "Lib Work wins national funding for 3D-printed earthen-wall homes for Kumamoto quake survivors",
-            "summary": "Lib Work, a homebuilder in Kumamoto in southern Japan, has been selected for a national subsidy program for a detached house with 3D-printed walls made mainly of soil. Once complete, it will be sold to people affected by the earthquake.",
-            "body": [
-              "On Dec 2, Lib Work, a homebuilder in Kumamoto Prefecture on the southern island of Kyushu, announced that its pilot project for disaster-recovery housing using 3D-printed earthen walls made mainly of soil had been selected for the Ministry of Land, Infrastructure, Transport and Tourism (MLIT)'s Next-Generation Housing Project 2026 (second round). Two companies were selected in the second round.",
-              "The plan is to build one detached house with a timber main structure, including the posts and beams, combined with earthen walls shaped by a 3D printer. The project will test how easy it is to build, how comfortable it is to live in, and how durable it is. After completion, the house will serve as a model home for a while, and then be sold as recovery housing to people affected by the 2026 Kumamoto Earthquake, which struck in July this year.",
-              "In 2025, the company completed Lib Earth House model B, a 3D-printed house of about 100 m² (1,100 sq ft) made mainly of soil, in Yamaga, a city in Kumamoto Prefecture. The new earthen walls will use material technology the company developed for that project."
-            ],
-            "commentary": "The insides of castle earthen walls, and the white walls of old storehouses. Homes in Japan have been built with earthen walls for a very long time. An earthen wall soaks up moisture in the rainy season and lets it out on dry days. Think of it as the dehumidifier packs people tuck into closets, spread across an entire wall. But plastering clay on, coat after coat, takes a lot of work. You don't hear much about anyone building a house with earthen walls these days, do you? This project hands that job to a 3D printer. Like piping cream onto a cake, a nozzle stacks the soil up little by little to form a wall. Neither the price nor the completion date has been announced yet. Even so, they will test it first with one house that people who lost homes in the earthquake will actually live in. I think we've reached the stage where a new construction method takes a step from prototype toward everyday life.",
-            "briefing": [
-              "The 2026 Kumamoto Earthquake struck at about 4:27 p.m. on July 28 with a magnitude of 7.1, centered 16 km (10 miles) deep in the Kumamoto region of Kumamoto Prefecture. The city of Uki and the town of Hikawa recorded the maximum intensity of 7 on Japan's seismic scale.",
-              "The earthen-wall material uses technology the company has patented (Patent No. 7784587). Its predecessor, model B, uses a hybrid method that combines a timber post-and-beam frame with printed soil walls, and the company says both the frame and the printed walls have strength equivalent to seismic grade 3, the highest level in Japan's housing performance rating.",
-              "Model B was developed with WASP, an Italian 3D printer maker, and was reported to be taking reservations at a price of ¥60 million. The price and completion date of the recovery house were not disclosed in the announcement.",
-              "The Next-Generation Housing Project is a national program that supports pioneering approaches to housing. It covers half of costs such as survey and design, construction, and evaluating the results."
-            ],
-            "hojosen": [
-              {
-                "title": "Why walls of earth",
-                "body": "Earthen walls are a traditional Japanese wall made by plastering layers of clay onto a woven bamboo lath. They are being reappraised as a material that regulates humidity and can return to the soil at the end of its life. On the other hand, the repeated cycle of plastering and drying makes the work slow, and the number of plasterers who do it is shrinking. Shaping walls with a 3D printer is one attempt to hand that labor to machines."
-              },
-              {
-                "title": "Homes after disasters",
-                "body": "On Nov 16, we reported that a two-story timber shop-house had been completed on Wajima's Asaichi morning market street, burned in the Noto Peninsula earthquake, as the first new building there since the quake. In rebuilding homes after disasters, places across Japan are asking how to build quickly while also giving people homes they can live in safely for a long time."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-03/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-03-s3"
         }
       ]
     }
