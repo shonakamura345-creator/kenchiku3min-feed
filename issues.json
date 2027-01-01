@@ -1,6 +1,227 @@
 {
   "issues": [
     {
+      "id": "issue-2027-01-01",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "isRead": false,
+      "readingMinutesSummary": 3,
+      "readingMinutesFull": 10,
+      "updatedAt": "09:38",
+      "stories": [
+        {
+          "id": "issue-2027-01-01-s1",
+          "number": 1,
+          "title": "設計時の建物データを改修や解体にも　国交省が2030年ごろを見据えたDX戦略",
+          "summary": "国土交通省は、設計や施工で使う建物の情報を、完成後の点検や改修、解体まで引き継ぐ方針を示しました。建物の立体モデルに部材の情報などを結びつけるBIMがその柱です。",
+          "body": [
+            "国土交通省は2026年12月25日、「建築ライフサイクルDX戦略」を公表しました。建築分野の将来を話し合う検討会の作業部会が、2030年ごろを見据えてまとめました。",
+            "戦略では、建物を企画する段階から、設計、施工、日々の管理、改修、解体に至るまで、BIMなどを使って建物の情報を活用する方針です。建物の価値を保ち、高めることを目指します。",
+            "既存の建物を調べる際にセンサーや通信機器を使うことや、AIやロボットの活用も盛り込みました。国交省は民間企業の技術開発や導入を後押しするため、2027年2月にまとめる予定の中長期ビジョンに先立って戦略を公表しました。"
+          ],
+          "commentary": "天井の中を通る配管を交換するとします。図面を開くと、配管が通っているはずの場所に、点検口がない。さて、どこを開けましょうか。\n僕が気になるのは、工事中に配管の位置を少しずらしたとき、誰がその変更を記録するかです。設計したときの配管が立体でどんなにきれいに見えても、現場で動かしたことが伝わらないと困りますよね。\n皆さんの家にも、リフォームの際に壁を閉じる直前の写真が残っていたら、ぜひ見返してみてください。普段は見えない配管の位置。次に工事をする人が知りたいのは、案外そんな情報かもしれません。",
+          "briefing": [
+            "国交省が2026年12月25日に戦略を公表しました。",
+            "BIMなどの情報を建物の完成後も使う方針です。",
+            "2030年ごろは、戦略が描く将来像の目安です。"
+          ],
+          "hojosen": [
+            {
+              "title": "BIMとは",
+              "body": "建物の立体モデル上で、壁や窓などの部材に材質や寸法といった情報を持たせる仕組みです。"
+            },
+            {
+              "title": "設計図と竣工図",
+              "body": "設計図はこれから造る建物を示します。工事中の変更を反映し、完成した時点の状態を記録するのが竣工図です。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/house05_hh_001177.html"
+            },
+            {
+              "name": "国土交通省 発表資料",
+              "url": "https://www.mlit.go.jp/report/press/content/002052632.pdf"
+            }
+          ],
+          "sourceName": "国土交通省",
+          "sourceURL": "https://www.mlit.go.jp/report/press/house05_hh_001177.html",
+          "reliability": "高",
+          "shoComment": "",
+          "en": {
+            "title": "Japan wants building data to stay useful from design to demolition",
+            "summary": "Japan’s infrastructure ministry wants building owners and contractors to be able to use design and construction data for inspections, renovations and eventual demolition. Its strategy centers on building information modeling (BIM), which links details about components to a digital model.",
+            "body": [
+              "Japan’s Ministry of Land, Infrastructure, Transport and Tourism released a digital strategy for the life cycle of buildings on Dec 25, 2026. A working group looking at the future of the building industry drew up the plan with a horizon of around 2030.",
+              "The strategy calls for teams to use BIM and other tools to carry building information through planning, design, construction, day-to-day operations, renovation and demolition. One goal is to preserve and increase the value of buildings.",
+              "The plan also promotes the use of connected sensors to survey existing buildings, along with AI and robotics. The ministry released the strategy ahead of a broader plan due in February 2027 to encourage companies to develop and adopt new technology."
+            ],
+            "commentary": "Imagine you’re replacing a pipe above a ceiling. You check the drawing, then look up. There’s no access panel where the pipe is supposed to run. Where do you cut into the ceiling?\nHere’s what I want to know. If the crew shifts that pipe a little during construction, who records the change? Even the most detailed model of the original design can leave you guessing if nobody tells you the pipe moved.\nIf you have photos from a home renovation, take another look at the ones taken just before the walls went up around the pipes. The next person to work on your home might be very glad to see exactly where those pipes run.",
+            "briefing": [
+              "The ministry released the strategy on Dec 25, 2026.",
+              "It calls for teams to keep using BIM data after construction ends.",
+              "The strategy looks ahead to around 2030."
+            ],
+            "hojosen": [
+              {
+                "title": "What BIM does",
+                "body": "Building information modeling links details such as materials and dimensions to components like walls and windows in a digital model."
+              },
+              {
+                "title": "Design and as-built drawings",
+                "body": "Design drawings show what the team plans to build. As-built drawings record the finished building, including changes the crew made during construction."
+              }
+            ]
+          },
+          "namesEn": {
+            "国土交通省": "Ministry of Land, Infrastructure, Transport and Tourism",
+            "国土交通省 発表資料": "Infrastructure ministry press release"
+          }
+        },
+        {
+          "id": "issue-2027-01-01-s2",
+          "number": 2,
+          "title": "スギやヒノキの寝室で睡眠の満足度が向上　三井ホームと東大らが研修施設で寝比べ実験",
+          "summary": "三井ホームと東京大学、三井不動産が研修施設の宿泊室で内装を変えて眠りを比べました。スギやヒノキを使った部屋では、ビニルクロスの部屋より、起床時の睡眠の満足度が高くなりました。",
+          "body": [
+            "三井ホームは2026年12月22日、東京大学、三井不動産と共同で取り組んだ、寝室の内装と睡眠に関する研究の結果を発表しました。",
+            "実験の舞台は、三井ホームの新百合ヶ丘研修施設です。宿泊室の一部にスギやヒノキなどを使い、一般的なビニルクロスで仕上げた部屋と寝比べました。",
+            "睡眠の満足度を調べた実験には、5月に22〜23歳の男女15人、11月に35〜58歳の男女16人が参加しました。どちらのグループも、木を使った部屋で眠った朝のほうが、アンケートで睡眠の満足度を高く評価しました。",
+            "研究チームは2024年から2026年にかけて、木を使う量や測定方法を変えながら実験を重ねました。身に着ける機器で睡眠を測った実験では、スギの内装で夜中に目を覚ましている時間が短くなる可能性も示されました。"
+          ],
+          "commentary": "寝室の内装を選ぶとき、僕ならまずベッドに横になった目線で部屋を見ます。立っているときには気にならなかった天井が、枕に頭を置くと視界の大半を占めることがありますよね。\n今回の実験を読んで気になったのは、同じ量の木を使うなら、どこに張ると気持ちよく感じるのか。枕元の壁と、横になったときに見える天井。仕上げの見本をそれぞれに当てて、寝る前の照明で見比べてみたいです。\nもう一つ、木目の向きも見てみてください。細長い板をベッドと同じ向きに張るか、横切るように張るか。僕なら、寝転んだときにどちらが落ち着くか、見本を回して比べます。",
+          "briefing": [
+            "三井ホームの研修施設で宿泊室の内装を変えて実験しました。",
+            "若年層と中年層の両方で、木を使った部屋のほうが睡眠の満足度は高くなりました。",
+            "起床時のアンケートと、機器で測った睡眠の記録は別の指標です。"
+          ],
+          "hojosen": [
+            {
+              "title": "木を使う場所",
+              "body": "今回比べたのは、部屋の中に見える仕上げの材料です。柱や梁に何を使って建物を支えるかという、構造の違いを比べた実験ではありません。"
+            },
+            {
+              "title": "睡眠の満足度",
+              "body": "朝起きたときに、どれくらいよく眠れたと自分で感じたかを尋ねたものです。眠っていた時間の長さとは区別して読みます。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "三井ホーム（三井不動産掲載）",
+              "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1222_02/"
+            }
+          ],
+          "sourceName": "三井ホーム（三井不動産掲載）",
+          "sourceURL": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1222_02/",
+          "reliability": "高",
+          "shoComment": "",
+          "namesEn": {
+            "三井ホーム（三井不動産掲載）": "Mitsui Home via Mitsui Fudosan"
+          },
+          "en": {
+            "title": "People reported better sleep in rooms finished with Japanese cedar and cypress",
+            "summary": "Mitsui Home, the University of Tokyo and Mitsui Fudosan compared bedrooms at a training center. Participants rated their sleep higher after a night in rooms finished with Japanese cedar and cypress than in rooms with vinyl wallpaper.",
+            "body": [
+              "On December 22, 2026, Mitsui Home released findings from a study of bedroom finishes and sleep conducted with the University of Tokyo and Mitsui Fudosan.",
+              "At its Shin-Yurigaoka training center, Mitsui Home fitted out some guest rooms with wood, including Japanese cedar and cypress. Participants tried both the wood interiors and rooms with standard vinyl wallpaper.",
+              "The sleep satisfaction tests involved 15 people aged 22 to 23 in May and 16 people aged 35 to 58 in November. Both groups gave their sleep higher ratings on morning questionnaires after staying in the rooms with wood finishes.",
+              "From 2024 to 2026, the team varied the amount of wood and the ways it measured sleep. In a test using wearable devices, the results suggested that participants may spend less time awake during the night in rooms finished with Japanese cedar."
+            ],
+            "commentary": "When I choose finishes for a bedroom, I like to start by lying down. A ceiling I barely notice when I walk in can fill most of my view once my head hits the pillow.\nThis study made me wonder where I would put a fixed amount of wood. Would I prefer it on the wall behind the bed or on the ceiling above it? I would try a sample in each spot with the lights set the way I like them at bedtime.\nI would also turn the sample around to see which way I like the grain to run. Would I feel more comfortable looking up at long boards that run parallel to the bed or across it? I would make that call lying down, too.",
+            "briefing": [
+              "Mitsui Home changed the finishes in guest rooms at its training center.",
+              "Both younger and middle-aged participants rated their sleep higher in rooms with wood finishes.",
+              "Morning ratings and readings from wearable devices measure different things."
+            ],
+            "hojosen": [
+              {
+                "title": "Where the wood goes",
+                "body": "The team compared visible interior finishes. It did not test whether the material used for structural columns and beams affected sleep."
+              },
+              {
+                "title": "Sleep satisfaction",
+                "body": "Participants rated how well they felt they had slept when they woke up. That rating is distinct from the amount of time they spent asleep."
+              }
+            ]
+          }
+        },
+        {
+          "id": "issue-2027-01-01-s3",
+          "number": 3,
+          "title": "カイロ都市圏に心臓病院が開院　湖とピラミッドを望む病室の向きに工夫",
+          "summary": "エジプトのカイロ都市圏で心臓病院の第1期が開院しました。病室から遠くの景色を楽しめる一方で、向かいの病室の中は見えにくい配置です。",
+          "body": [
+            "エジプトのカイロ都市圏にある10月6日市で2026年12月15日、マグディ・ヤクーブ・グローバル・ハート・センターの第1期の開院式が行われました。英国のフォスター・アンド・パートナーズがダル・アル・ハンダサと共同で設計しました。",
+            "病棟では、個室と2人部屋から隣接する湖やギザのピラミッドを見渡せるよう、部屋の向きを調整しました。病室同士で互いの室内が見えにくくなるようにも配慮しています。",
+            "手術室や病室、研究や研修のためのスペースを一つの建物にまとめました。緑のある吹き抜けや中庭が各エリアを区切り、建物の奥にも自然光を届けます。"
+          ],
+          "commentary": "せっかく大きな窓があるのに、向かいの建物からの視線が気になって、昼間もカーテンを閉めたまま。皆さんもそんな経験、ありませんか？\nこの病院で僕が注目したのは、ピラミッドが見えることと、向かいの人と目が合いにくいことを、一緒に考えているところです。\n病室だと、窓際に立ったときよりも、ベッドに横になっている時間のほうが長い方もいますよね。頭の位置が少し変わるだけで、窓から切り取られる景色も変わります。\n家の内見でも、ここにソファを置くと決めたら、一度その場所で座る高さまで目線を下げてみてください。そこからカーテンを開けて過ごせそうですか？",
+          "briefing": [
+            "第1期の開院式は2026年12月15日でした。",
+            "個室と2人部屋からの眺めに配慮しました。",
+            "中庭や吹き抜けから自然光を取り込みます。"
+          ],
+          "hojosen": [
+            {
+              "title": "窓の正面に何があるか",
+              "body": "窓同士が正対すると、お互いの部屋の奥まで見通せます。窓の向きをずらすと、正面に広がる景色も変わります。"
+            },
+            {
+              "title": "寝た姿勢での眺め",
+              "body": "同じ窓でも、立って見るときとベッドから見るときでは、窓の下の壁に隠れる範囲が変わります。"
+            }
+          ],
+          "sources": [
+            {
+              "name": "エジプト国家情報局",
+              "url": "https://sis.gov.eg/en/media-center/news/pm-inaugurates-first-phase-of-magdi-yacoub-global-heart-center-in-cairo/"
+            },
+            {
+              "name": "Foster + Partners",
+              "url": "https://www.fosterandpartners.com/projects/magdi-yacoub-global-heart-centre"
+            },
+            {
+              "name": "Magdi Yacoub Global Heart Foundation",
+              "url": "https://myglobalheart.org/magdi-yacoub-global-heart-centre/"
+            }
+          ],
+          "sourceName": "エジプト国家情報局",
+          "sourceURL": "https://sis.gov.eg/en/media-center/news/pm-inaugurates-first-phase-of-magdi-yacoub-global-heart-center-in-cairo/",
+          "reliability": "高",
+          "shoComment": "",
+          "namesEn": {
+            "エジプト国家情報局": "Egypt State Information Service"
+          },
+          "en": {
+            "title": "Heart hospital near Cairo opens with patient rooms angled toward the lake and the pyramids",
+            "summary": "The first phase of a cardiac hospital has opened in Greater Cairo, Egypt. The architects positioned patient rooms to give people long views outdoors while limiting views into other rooms.",
+            "body": [
+              "Egypt held an opening ceremony on Dec 15, 2026, for the first phase of the Magdi Yacoub Global Heart Centre in 6th of October City, Greater Cairo. British architecture practice Foster + Partners designed the hospital with Dar Al-Handasah.",
+              "The architects angled single and double rooms to give patients views of the nearby lake and the Pyramids of Giza. The arrangement also helps preserve privacy between rooms.",
+              "Operating rooms, patient rooms, research facilities and training spaces share a single building. Planted atriums and courtyards separate different areas and bring daylight deep into the building."
+            ],
+            "commentary": "Have you ever had a big window and kept the curtains closed all day because you felt like the neighbors could see right in?\nWhat caught my eye here is that the architects thought about two things together. You want to see the pyramids, and you’d like to avoid making eye contact with the patient across the way.\nSome patients spend much more time lying in bed than standing by the window. Moving your head even a little changes the slice of the landscape you see through the glass.\nNext time you tour a home, pick a spot for your sofa. Lower your eyes to the height they’d be at if you were sitting there. Would you feel comfortable leaving the curtains open?",
+            "briefing": [
+              "The opening ceremony for the first phase took place on Dec 15, 2026.",
+              "The architects considered the views from both single and double rooms.",
+              "Courtyards and atriums bring daylight indoors."
+            ],
+            "hojosen": [
+              {
+                "title": "What faces the window?",
+                "body": "When two windows face each other directly, people can see deep into the opposite room. Angling the windows changes what lies straight ahead."
+              },
+              {
+                "title": "The view from bed",
+                "body": "The wall beneath a window hides different parts of the view depending on whether you stand up or lie in bed."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "issue-2026-12-31",
       "date": "2026-12-31",
       "weekday": "木",
@@ -7164,239 +7385,6 @@
           "imageCredit": "画像はイメージ（AI生成）",
           "imageKind": "ai",
           "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-03-s3"
-        }
-      ]
-    },
-    {
-      "id": "issue-2026-12-02",
-      "date": "2026-12-02",
-      "weekday": "水",
-      "isRead": false,
-      "readingMinutesSummary": 3,
-      "readingMinutesFull": 10,
-      "updatedAt": "07:00",
-      "stories": [
-        {
-          "id": "issue-2026-12-02-s1",
-          "number": 1,
-          "title": "建設DXの見本市「JAPAN BUILD TOKYO」きょう開幕 フィジカルAIゾーン新設",
-          "summary": "建築・土木・不動産の先端技術展「JAPAN BUILD TOKYO」が12月2日、東京ビッグサイトで開幕しました。会期は4日までです。",
-          "body": [
-            "建築・土木・不動産の分野の新しい技術を集めた展示会「JAPAN BUILD TOKYO －建築・土木・不動産の先端技術展－」が、12月2日に東京ビッグサイトで始まりました。11回目の開催で、会期は4日までの3日間、時間は午前10時から午後5時までです。",
-            "会場は、建設DX展、住宅DX展、不動産テックEXPO、スマートビルディングEXPOなど10の専門展で構成され、500社を超える企業が出展しています。今回は、建設業のフィジカルAIゾーン、測量・ドローンゾーン、建物のスマート化ゾーンが新たに設けられました。",
-            "会期中には全60講演のセミナーも開かれます。受講は無料ですが、来場の登録とは別に事前の申し込みが必要です。清水建設の技術者によるトンネル工事の省人化の講演や、建設用3Dプリンターの最前線を扱う講演などが予定されています。"
-          ],
-          "commentary": "今回の目玉の一つが、新しく設けられた「フィジカルAI」のゾーンです。チャットで質問に答えるAIは、画面の中にいますよね。フィジカルAIは、体を持って現実の空間で動くAIのことなんです。部屋の形を覚えて走り回るお掃除ロボットを、工事現場の大きさにしたものだと思ってもらうと近いです。なぜ建設の展示会でこれが柱になるのか。放送でも話したんですが、建設業界では2040年までに122万人の担い手が減ると言われています。図面を描く、測る、見回る。人の手がかかってきた仕事を、どこまで機械に渡せるか。それを各社が持ち寄って見せ合う場が、この展示会です。並ぶのは500社を超える企業、セミナーは60講演。会期は4日までの3日間です。",
-          "briefing": [
-            "主催者の公式Xは「日本最大級 550社が出展する」と案内しています。一方、公式サイトの出展社一覧には516社が掲載されており、併催展の数え方などで数字に幅があります。",
-            "12月2日には、特別講演として「建設DXアワード最優秀技術は現場を変えるのか？」と題したセッションが予定されています。",
-            "建設DX展は、今年7月1日から3日にも「建設DX展＋（プラス）」として東京ビッグサイトで追加開催されました。主催者は図面管理や現場の進捗共有、人手不足といった課題を挙げ、職種を問わず来場を呼びかけていました。"
-          ],
-          "sources": [
-            {
-              "name": "JAPAN BUILD TOKYO（公式・出展社一覧）",
-              "url": "https://www.japan-build.jp/tokyo/ja-jp/search/2026ui1202/directory.html"
-            },
-            {
-              "name": "monosashi",
-              "url": "https://monosashi-media.com/event/japan-build-tokyo-2026/"
-            },
-            {
-              "name": "PR TIMES（出展企業の発表）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000188.000122420.html"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "現場を歩くAI",
-              "body": "11月8日号では、大林組と東北大学が災害にも強い「フィジカルAI」の研究所を立ち上げたとお伝えしました。清水建設も今年7月、東京駅日本橋口前で建設中の「Torch Tower」の現場で、カメラを持ったヒューマノイドに決められた順路を巡回させる実証を行っています。ゼネコン各社が、見回りや塗装のような現場の仕事にAIロボットを使う研究を本格化させています。"
-            },
-            {
-              "title": "国も人材確保に動く",
-              "body": "11月9日号では、建設人材の不足に政府が省庁横断のタスクフォースを設けたことを取り上げました。AIや半導体の工場の建設を支えるため、年内に政策をまとめる方針です。展示会に並ぶ省人化の技術は、こうした人手不足への答えの一つとして位置づけられています。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "JAPAN BUILD TOKYO（公式・出展社一覧）",
-          "sourceURL": "https://www.japan-build.jp/tokyo/ja-jp/search/2026ui1202/directory.html",
-          "shoComment": "",
-          "en": {
-            "title": "JAPAN BUILD TOKYO, a trade show for construction tech, opens today with a new physical AI zone",
-            "summary": "JAPAN BUILD TOKYO, a show of advanced technology for architecture, civil engineering and real estate, opened on Dec 2 at Tokyo Big Sight, the city's largest convention center. It runs through Dec 4.",
-            "body": [
-              "\"JAPAN BUILD TOKYO: Advanced Technology Expo for Architecture, Civil Engineering and Real Estate,\" a trade show gathering new technology in those fields, opened on Dec 2 at Tokyo Big Sight, the convention center on Tokyo's waterfront. This is the 11th edition. It runs for three days through Dec 4, from 10 a.m. to 5 p.m.",
-              "The show is made up of 10 specialist exhibitions, including the Construction DX Expo, the Housing DX Expo, the Real Estate Tech Expo and the Smart Building Expo, with more than 500 exhibiting companies. (DX stands for digital transformation.) This year adds three new zones: physical AI for construction, surveying and drones, and smart buildings.",
-              "A seminar program of 60 talks also runs during the show. The talks are free, but they require advance registration separate from the visitor registration. Scheduled talks include one by a Shimizu Corporation engineer on reducing labor in tunnel construction, and one on the latest in 3D printers for construction."
-            ],
-            "commentary": "One of the highlights this year is the new physical AI zone. A chatbot that answers your questions lives inside a screen, right? Physical AI is AI with a body that moves around in real space. Think of a robot vacuum that learns the shape of your room and scoots around, then scale it up to a construction site. Why is this a pillar of a construction trade show? As I said on my show, Japan's construction industry is said to be on track to lose 1.22 million workers by 2040. Drawing plans, measuring, walking the site on patrol. How much of the work that has always taken human hands can be handed over to machines? This show is where companies bring their answers and show them to each other. More than 500 companies, 60 seminar talks. It runs for three days, through Dec 4.",
-            "briefing": [
-              "The organizer's official X account describes it as \"one of Japan's largest, with 550 exhibitors.\" The exhibitor list on the official website, however, shows 516 companies, so the figure varies depending on how co-located shows are counted.",
-              "On Dec 2, a special session titled \"Will the top technology of the Construction DX Awards change construction sites?\" is scheduled.",
-              "The Construction DX Expo also held an extra edition, \"Construction DX Expo Plus,\" at Tokyo Big Sight on July 1 to 3 this year. The organizer pointed to challenges such as managing drawings, sharing site progress and labor shortages, and invited visitors from every kind of job."
-            ],
-            "hojosen": [
-              {
-                "title": "AI that walks the site",
-                "body": "On Nov 8 we reported that Obayashi Corporation and Tohoku University had set up a research institute for physical AI that can also hold up in disasters. In July this year, Shimizu Corporation also ran a trial at the construction site of Torch Tower, in front of the Nihonbashi exit of Tokyo Station, in which a humanoid robot holding a camera patrolled a set route. Japan's general contractors are stepping up research into using AI robots for site work such as patrols and painting."
-              },
-              {
-                "title": "The government steps in too",
-                "body": "On Nov 9 we covered the government's new cross-ministry task force on the shortage of construction workers. It plans to put together policies by the end of the year to support the construction of AI and semiconductor plants. The labor-saving technology on display at the show is positioned as one answer to this shortage."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-02/s1.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-02-s1"
-        },
-        {
-          "id": "issue-2026-12-02-s2",
-          "number": 2,
-          "title": "横浜花博の会場を報道公開 隈研吾氏監修のテーマ館「ねっこ」、CLTを交互に組む",
-          "summary": "来年3月に開幕する横浜の国際園芸博覧会の協会が、隈研吾氏監修のテーマ館「ねっこ」など4施設の整備状況を報道陣に公開しました。",
-          "body": [
-            "2027年国際園芸博覧会（GREEN×EXPO 2027）の博覧会協会は11月26日、横浜市瀬谷区と旭区にまたがる会場で整備中の施設を報道陣に公開しました。対象は、テーマ館「ねっこ」、園芸文化館「いろはにわ」、屋内出展施設「はなめぐり」、日本政府苑の4施設です。",
-            "テーマ館は建築家の隈研吾氏が監修した木造の建物で、CLT（直交集成板）を交互に組み合わせ、屋根に向かって木材が細くなっていく意匠を採用しています。木の組み方で、植物が成長していく様子を表す設計だと伝えられています。日本政府苑は約2.5ヘクタールと会場で最大の展示で、2棟の建物と庭園を設け、真鶴町の小松石や14種類の桜を使って「令和の日本庭園」を表現します。",
-            "協会が管理するエリアでは、建物の骨組みの工事はおおむね終わりつつあり、今後は道路の舗装や造園工事が進みます。花の植え付けは12月から始まり、来年2月ごろにかけてピークを迎える予定です。博覧会の会期は2027年3月19日から9月26日までです。"
-          ],
-          "commentary": "木の板を、木目の向きを変えながら重ねていく。CLTはそうやってつくる板なんです。以前、鳥取のCLT工場を紹介した動画でも話したんですが、木は1枚だと反ったり割れたりしやすい。でも縦、横、縦と向きを交互にすると、反ろうとする力が打ち消し合って強い1枚になります。ベニヤ板を分厚くしたもの、と思ってもらうとイメージしやすいです。テーマ館「ねっこ」は、その板をさらに交互に組み上げて、屋根に向かって細くしていく形です。地面から伸びる根や茎のように、木の組み方そのものが植物の育ち方を表している。構造が、そのまま展示のテーマを語る建物です。木造の大きな建物は、これからも増えていくと思います。博覧会は、多くの人がその空間を自分の体で確かめられる場です。来年3月、あの木の組み方の下に立つとどんな光が落ちてくるのか、開幕まで気長に見ていきたいです。",
-          "briefing": [
-            "会場は旧上瀬谷通信施設の跡地です。テーマ館「ねっこ」、園芸文化館「いろはにわ」、屋内出展施設「はなめぐり」の愛称は公募で選ばれ、協会が9月15日に発表しました。",
-            "園芸文化館は、江戸時代から受け継がれた日本の園芸の美意識と技術を、実物や体験を通して伝える施設です。協会は「江戸の植木屋・花屋敷」をテーマにした展示イメージ図も公表しています。",
-            "テーマ館は「植物を中心に」を掲げ、植物の力や日本の伝統的な自然観を、見て、触れて、学べる展示を準備しています。"
-          ],
-          "sources": [
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/531263"
-            },
-            {
-              "name": "日刊建設工業新聞",
-              "url": "https://www.decn.co.jp/?p=189899"
-            },
-            {
-              "name": "産経新聞（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/bd25c83c0ec2ad41b056660650ebd1781e239c70"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "万博から花博へ",
-              "body": "2025年の大阪・関西万博では、木造の大屋根リングが会場のシンボルになりました。続く横浜の花博でも、主要な展示施設に木造が選ばれています。博覧会の建物は、新しい構法を多くの人に体験してもらう実験の場としての役割も担ってきました。"
-            },
-            {
-              "title": "CLTとは",
-              "body": "CLTは、ひき板を繊維の方向が直交するように重ねて接着した厚いパネルです。床や壁にそのまま使え、中高層の木造建築を可能にする材料として広がってきました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "東京新聞",
-          "sourceURL": "https://www.tokyo-np.co.jp/article/531263",
-          "shoComment": "",
-          "en": {
-            "title": "Yokohama flower expo shows press its Kengo Kuma-supervised theme pavilion of interlocking CLT",
-            "summary": "The organizer of the international horticultural expo opening in Yokohama next March showed the press the progress on four facilities, including the theme pavilion Nekko, whose design was supervised by Kengo Kuma.",
-            "body": [
-              "On Nov 26, the association organizing the 2027 International Horticultural Expo (GREEN x EXPO 2027) showed reporters facilities under construction at the venue, which spans Seya and Asahi wards in Yokohama, the port city just south of Tokyo. The four facilities were the theme pavilion Nekko (\"roots\"), the horticulture culture pavilion Irohaniwa, the indoor exhibition hall Hanameguri, and the Japanese Government Garden.",
-              "The theme pavilion is a timber building whose design was supervised by architect Kengo Kuma. It combines CLT (cross-laminated timber) panels in an alternating pattern, with the timber members growing thinner toward the roof. The way the wood is assembled is reported to express the way plants grow. The Japanese Government Garden is the largest exhibit at the venue, at about 2.5 hectares (6.2 acres). It will have two buildings and a garden, and will use Komatsu stone from the town of Manazuru and 14 varieties of cherry trees to create a \"Japanese garden of the Reiwa era,\" the name of Japan's current imperial era.",
-              "In the area managed by the association, work on the building structures is largely wrapping up, and road paving and landscaping will follow. Planting of flowers starts in December and is expected to peak around February. The expo runs from March 19 to Sept 26, 2027."
-            ],
-            "commentary": "You stack wooden boards, changing the direction of the grain each time. That's how CLT is made. As I said in a video introducing a CLT factory in Tottori, a single board of wood tends to warp and crack. But if you alternate the direction, lengthwise, crosswise, lengthwise, the forces trying to warp it cancel each other out, and you get one strong panel. It's easiest to picture as a very thick sheet of plywood. The theme pavilion Nekko goes a step further and assembles those panels in an alternating pattern, getting thinner toward the roof. Like roots and stems growing up from the ground, the way the wood is put together itself expresses how plants grow. It's a building whose structure tells the theme of the exhibit. I think we'll see more large timber buildings from here on. An expo is a place where many people can experience such spaces with their own bodies. Next March, what kind of light will fall when you stand under that woodwork? I'm happy to keep watching patiently until it opens.",
-            "briefing": [
-              "The venue is the former site of the Kamiseya communications facility. The nicknames Nekko for the theme pavilion, Irohaniwa for the horticulture culture pavilion and Hanameguri for the indoor exhibition hall were chosen through a public call for names, and the association announced them on Sept 15.",
-              "The horticulture culture pavilion conveys the aesthetics and techniques of Japanese gardening handed down since the Edo period (1603-1868), through real objects and hands-on experiences. The association has also released an image of an exhibit themed on \"Edo-era nurseries and flower gardens.\"",
-              "Under the motto \"Plants at the center,\" the theme pavilion is preparing exhibits where visitors can see, touch and learn about the power of plants and Japan's traditional view of nature."
-            ],
-            "hojosen": [
-              {
-                "title": "From Expo to flower expo",
-                "body": "At Expo 2025 Osaka, Kansai, the timber Grand Ring became the symbol of the venue. At the Yokohama horticultural expo that follows, timber was again chosen for the main exhibition facilities. Expo buildings have also served as testing grounds where many people can experience new construction methods."
-              },
-              {
-                "title": "What CLT is",
-                "body": "CLT is a thick panel made by gluing layers of sawn boards so that the grain of each layer runs at right angles to the next. It can be used directly for floors and walls, and it has spread as a material that makes mid- and high-rise timber buildings possible."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-02/s2.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-02-s2"
-        },
-        {
-          "id": "issue-2026-12-02-s3",
-          "number": 3,
-          "title": "米メンフィス美術館、ヘルツォーク＆ド・ムーロン設計の新館が6日開館 地元住民は無料",
-          "summary": "米テネシー州のメンフィス美術館が、ミシシッピ川沿いに建てた新館を12月6日に開館します。主に木でつくられ、地元の郡の住民は入館無料です。",
-          "body": [
-            "アメリカ・テネシー州メンフィスの美術館「メンフィス美術館」（旧メンフィス・ブルックス美術館）が、12月6日（日）にダウンタウンの新館で開館します。設計はスイスの建築設計事務所ヘルツォーク＆ド・ムーロンで、地元の設計事務所アーキマニアが、現地で設計の責任を負うアーキテクト・オブ・レコードを務めました。",
-            "新館はミシシッピ川を見下ろす高台に建ち、延べ面積は約1万1475平方メートルです。建物は主に集成材などのマスティンバー（大断面の木材）でつくられ、屋上のアートパーク、川沿いの野外劇場、地域に開いた中庭を備えています。",
-            "開館日は無料のグランドオープニングイベントとして開かれます。美術館はメンフィス市を含むシェルビー郡の住民について、今後ずっと入館料を無料にする方針を示しています。"
-          ],
-          "commentary": "川沿いの高台に建つ美術館の、柱や床の多くが木です。マスティンバーというのは、薄い板を何枚も貼り合わせて、太く大きな木の部材にしたものです。まな板を何十枚も重ねて1本の柱にする、くらいの感覚でしょうか。1万平方メートルを超える美術館を主に木でつくるのは、海外でも大きな挑戦です。もう一つ目を引くのが、郡の住民はずっと無料という方針です。建物の設計では、屋上のアートパークや野外劇場、中庭のように、チケットを買わなくても入れる場所が用意されています。展示室だけでなく、街の人が日常的に立ち寄れる場所として建物を開いているんです。美術館の入り口のハードルを下げるのは、建物の形なのか、料金なのか。その費用を誰が負担するのがいいのか、皆さんはどう思いますか。",
-          "briefing": [
-            "新館の場所は、ダウンタウンのフロント・ストリートとユニオン・アベニューの角です。床面積は12万3500平方フィートと発表されています。",
-            "休館日は火曜日と水曜日です。チケットは12月6日から美術館の公式サイトと窓口で販売されます。",
-            "建設は2023年7月に始まったと報じられており、今年1月の時点で美術館は工事中の写真と新しい完成予想図を公開していました。"
-          ],
-          "sources": [
-            {
-              "name": "Memphis Art Museum（公式）",
-              "url": "https://www.memphisartmuseum.org/press-releases/memphis-art-museum-unveils-inaugural-art-program-major-new-commissions-ahead-of-december-6-opening"
-            },
-            {
-              "name": "The Art Newspaper",
-              "url": "https://www.theartnewspaper.com/2026/06/17/memphis-art-museum-opening-date-exhibitions-free-admission-locals"
-            },
-            {
-              "name": "ARTnews",
-              "url": "https://www.artnews.com/art-news/news/memphis-art-museum-announces-opening-date-programming-1234789541/"
-            }
-          ],
-          "hojosen": [
-            {
-              "title": "日本との接点",
-              "body": "ヘルツォーク＆ド・ムーロンは、日本では東京・表参道のプラダ青山店（2003年）の設計で知られる事務所です。今回の美術館は、同じ事務所が大きな木造の公共建築に取り組んだ例になります。"
-            },
-            {
-              "title": "木造の美術館",
-              "body": "同じ号で取り上げた横浜花博のテーマ館のように、大きな公共建築を木でつくる動きは日本でも海外でも広がっています。鉄やコンクリートに比べて材料をつくるときの二酸化炭素の排出が少ないことが、理由の一つに挙げられてきました。"
-            }
-          ],
-          "reliability": "高",
-          "sourceName": "Memphis Art Museum（公式）",
-          "sourceURL": "https://www.memphisartmuseum.org/press-releases/memphis-art-museum-unveils-inaugural-art-program-major-new-commissions-ahead-of-december-6-opening",
-          "shoComment": "",
-          "en": {
-            "title": "Memphis Art Museum's new Herzog & de Meuron building opens Dec 6, free for local residents",
-            "summary": "The Memphis Art Museum in Tennessee opens its new building on the Mississippi River on Dec 6. The building is made mainly of wood, and residents of the local county get free admission.",
-            "body": [
-              "The Memphis Art Museum (formerly the Memphis Brooks Museum of Art) in Memphis, Tennessee, opens in its new downtown building on Sunday, Dec 6. It was designed by the Swiss architecture firm Herzog & de Meuron, with local firm archimania serving as architect of record, the firm with legal responsibility for the design on site.",
-              "The new building stands on a bluff overlooking the Mississippi River, with a total floor area of about 11,475 m² (123,500 sq ft). It is built mainly of mass timber, large structural members made from glued laminated wood, and includes a rooftop art park, a riverfront amphitheater and a courtyard open to the community.",
-              "Opening day will be held as a free grand opening celebration. The museum says admission will be free in perpetuity for residents of Shelby County, which includes the city of Memphis."
-            ],
-            "commentary": "At this museum on a bluff above the river, many of the columns and floors are wood. Mass timber means thin boards glued together, many at a time, into thick, large wooden members. Picture stacking dozens of cutting boards into a single column. Building a museum of more than 10,000 m² (108,000 sq ft) mainly from wood is a big challenge, even outside Japan. The other thing that catches the eye is the policy of free admission forever for county residents. The design includes places you can enter without buying a ticket, like the rooftop art park, the amphitheater and the courtyard. The building is opened up not just as galleries, but as a place where people in the city can drop by in their daily lives. Is it the shape of the building or the price of admission that lowers the barrier at a museum's entrance? And who should pay for it? What do you think?",
-            "briefing": [
-              "The new building is at the corner of Front Street and Union Avenue downtown. Its floor area has been announced as 123,500 square feet.",
-              "The museum is closed on Tuesdays and Wednesdays. Tickets go on sale on Dec 6 on the museum's official website and at the door.",
-              "Construction was reported to have started in July 2023, and in January this year the museum released construction photos and updated renderings."
-            ],
-            "hojosen": [
-              {
-                "title": "A link to Japan",
-                "body": "In Japan, Herzog & de Meuron is known for designing the Prada Aoyama store (2003) on Tokyo's Omotesando avenue. This museum is an example of the same firm taking on a large timber public building."
-              },
-              {
-                "title": "Timber museums",
-                "body": "As with the Yokohama horticultural expo's theme pavilion covered in this same issue, the move to build large public buildings from wood is spreading both in Japan and abroad. One reason often given is that making the materials emits less carbon dioxide than steel or concrete."
-              }
-            ]
-          },
-          "imageURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/img/2026-12-02/s3.jpg",
-          "imageCredit": "画像はイメージ（AI生成）",
-          "imageKind": "ai",
-          "imageCreditURL": "https://shonakamura345-creator.github.io/kenchiku3min-feed/credits/#p-2026-12-02-s3"
         }
       ]
     }
