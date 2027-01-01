@@ -274,6 +274,10 @@ def render_issue(issue: dict, prev_issue: dict | None, next_issue: dict | None) 
             '<figure style="margin:0 0 22px">'
             '<img src="../../assets/new-year-2027-sho-kinga.webp" alt="富士山と初日の出を背に、縁側で手を振る漫画のSho建築士「謹賀新年」" '
             'style="display:block;width:100%;height:auto;border-radius:18px" fetchpriority="high">'
+            '<figcaption style="text-align:center;margin-top:12px;line-height:1.8">'
+            '<strong style="font-size:clamp(15px,4.5vw,19px)">あけましておめでとうございます</strong><br>'
+            '<span style="font-size:clamp(13px,3.75vw,16px)"><span style="display:inline-block">今年も建築3分ニュースを</span><wbr><span style="display:inline-block">よろしくお願いします</span></span>'
+            '</figcaption>'
             '</figure>'
         )
     out.append('<div class="toc"><div class="kicker">IN THIS ISSUE</div><ol>')
