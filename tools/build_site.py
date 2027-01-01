@@ -272,7 +272,7 @@ def render_issue(issue: dict, prev_issue: dict | None, next_issue: dict | None) 
     if date == "2027-01-01":
         out.append(
             '<figure style="margin:0 0 22px">'
-            '<img src="../../assets/new-year-2027.webp" alt="木造の縁側から望む富士山と初日の出のイラスト" '
+            '<img src="../../assets/new-year-2027-sho.webp" alt="富士山と初日の出を背に、縁側で手を振る漫画のSho建築士" '
             'style="display:block;width:100%;height:auto;border-radius:18px" fetchpriority="high">'
             '<figcaption style="text-align:center;margin-top:10px;font-size:.95rem;font-weight:700">'
             'あけましておめでとうございます！</figcaption></figure>'
